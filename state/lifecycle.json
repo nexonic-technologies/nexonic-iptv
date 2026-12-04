@@ -61,10 +61,10 @@
      "languages": "7702c84f",
      "logo": "2be88ca4",
      "name": "322e4200",
-     "stream_url": "abb727b1",
+     "stream_url": "3cb9bd8c",
      "website": "778c8812"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-18",
     "name": "24 Horas Canarias",
     "published": false,
     "quarantined": false,
@@ -85,10 +85,10 @@
      "languages": "4049bc40",
      "logo": "2be88ca4",
      "name": "b5c6d998",
-     "stream_url": "6ce55765",
+     "stream_url": "0eea78fd",
      "website": "4bb1a239"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-18",
     "name": "24 Horas Catalunya",
     "published": false,
     "quarantined": false,
@@ -832,6 +832,30 @@
     "state": "working",
     "verified": true
    },
+   "acn-tv-cm": {
+    "automated": true,
+    "country": "cm",
+    "kind": "awaiting-first-check",
+    "meta": {
+     "broadcaster": "7c174530",
+     "categories": "702f74b4",
+     "epg_id": "de648d28",
+     "geo": "8a10efb4",
+     "languages": "fc333f77",
+     "logo": "2be88ca4",
+     "name": "7c174530",
+     "stream_url": "82e222d9",
+     "website": "14fac6ea"
+    },
+    "meta_changed_at": "2026-11-17",
+    "name": "ACN TV",
+    "published": false,
+    "quarantined": true,
+    "record": "approved",
+    "restored_at": null,
+    "state": "unreachable",
+    "verified": false
+   },
    "acw-ug-tv-ug": {
     "automated": true,
     "country": "ug",
@@ -1117,7 +1141,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "al-jazeera-english-pishow": {
@@ -1146,7 +1170,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "al-najah-news-ps": {
@@ -1296,7 +1320,7 @@
    "alternatv-ar": {
     "automated": true,
     "country": "ar",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "d76cdfb5",
      "categories": "38a1e205",
@@ -1310,12 +1334,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "AlternaTV",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-23T08:32:41Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-18T09:23:05Z",
+    "state": "intermittent",
+    "verified": true
    },
    "althingi-live": {
     "country": "is",
@@ -1334,15 +1358,15 @@
      "languages": "7702c84f",
      "logo": "2be88ca4",
      "name": "564d90e2",
-     "stream_url": "c8ddb09f",
+     "stream_url": "e9f79c59",
      "website": "93eb14fc"
     },
-    "meta_changed_at": "2026-11-11",
+    "meta_changed_at": "2026-11-18",
     "name": "America Internacional",
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-18T11:44:15Z",
     "state": "intermittent",
     "verified": true
    },
@@ -1660,7 +1684,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "atlas-us": {
@@ -2170,7 +2194,7 @@
    "big-civic-channel-us": {
     "automated": true,
     "country": "us",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "75f3cf6f",
      "categories": "a7aa4657",
@@ -2184,10 +2208,10 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "BIG Civic Channel",
-    "published": false,
+    "published": true,
     "quarantined": true,
     "record": "approved",
-    "restored_at": "2026-10-31T22:33:07Z",
+    "restored_at": "2026-11-17T09:47:58Z",
     "state": "unreachable",
     "verified": false
    },
@@ -2404,7 +2428,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "bonce-tv-cw": {
@@ -3076,7 +3100,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "canale-5-it": {
@@ -3121,7 +3145,7 @@
     "meta_changed_at": "2026-10-27",
     "name": "Capital 21",
     "published": false,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
     "state": "unreachable",
@@ -3371,10 +3395,10 @@
     "meta_changed_at": "2026-11-08",
     "name": "Channel 7",
     "published": false,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
-    "state": "unreachable",
+    "state": "restricted",
     "verified": false
    },
    "channel8-iq": {
@@ -3662,7 +3686,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "citynews-toronto-ca": {
@@ -3830,7 +3854,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "working",
     "verified": false
    },
    "congreso-de-los-diputados-1-es": {
@@ -4003,7 +4027,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "ct-n-live-stream-2-us": {
@@ -4027,7 +4051,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "ct-n-tv-conneticut-us": {
@@ -4105,7 +4129,7 @@
    "ctv-bo": {
     "automated": true,
     "country": "bo",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "0f84e8da",
      "categories": "a7aa4657",
@@ -4114,17 +4138,17 @@
      "languages": "7702c84f",
      "logo": "2be88ca4",
      "name": "0f84e8da",
-     "stream_url": "118969fe",
+     "stream_url": "e7b8db23",
      "website": "8a2713c6"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-18",
     "name": "CTV",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-18T09:23:19Z",
+    "state": "intermittent",
+    "verified": true
    },
    "dabanga-tv-sd": {
     "automated": true,
@@ -4171,7 +4195,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "das-erste": {
@@ -4194,7 +4218,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T08:04:27Z",
+    "restored_at": "2026-11-17T11:55:17Z",
     "state": "intermittent",
     "verified": true
    },
@@ -4219,7 +4243,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "dbs-tv-lc": {
@@ -4339,7 +4363,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "working",
     "verified": false
    },
    "detroit-channel-21-us": {
@@ -4368,7 +4392,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "working",
     "verified": false
    },
    "detroit-channel-68-us": {
@@ -4392,7 +4416,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "working",
     "verified": false
    },
    "digital-channel-bj": {
@@ -4415,7 +4439,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-19T11:40:07Z",
     "state": "intermittent",
     "verified": true
    },
@@ -5075,7 +5099,7 @@
    "ebc-general-education-kh": {
     "automated": true,
     "country": "kh",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "ebec397c",
      "categories": "d6635e4b",
@@ -5089,12 +5113,36 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "EBC General Education",
-    "published": false,
+    "published": true,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": "2026-11-16T08:37:23Z",
+    "state": "intermittent",
+    "verified": true
+   },
+   "ebc-lifelong-learning-kh": {
+    "automated": true,
+    "country": "kh",
+    "kind": null,
+    "meta": {
+     "broadcaster": "6ac3d082",
+     "categories": "d6635e4b",
+     "epg_id": "017e7034",
+     "geo": "8a10efb4",
+     "languages": "8c010e44",
+     "logo": "2be88ca4",
+     "name": "6ac3d082",
+     "stream_url": "4ef786bf",
+     "website": "a502d7db"
+    },
+    "meta_changed_at": "2026-11-17",
+    "name": "EBC Lifelong Learning",
+    "published": true,
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "invalid",
-    "verified": false
+    "state": "working",
+    "verified": true
    },
    "ebs-1tv-kr": {
     "automated": true,
@@ -5258,7 +5306,7 @@
     "meta_changed_at": "2026-10-17",
     "name": "ECO Television",
     "published": false,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
     "state": "unreachable",
@@ -5404,7 +5452,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T23:00:51Z",
+    "restored_at": "2026-11-17T11:53:40Z",
     "state": "intermittent",
     "verified": true
    },
@@ -5477,7 +5525,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "emi-tv-ro": {
@@ -5507,7 +5555,7 @@
    "emisora-comunitaria-104-1-fm-co": {
     "automated": true,
     "country": "co",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "d8e2cfbb",
      "categories": "a7aa4657",
@@ -5521,12 +5569,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Emisora Comunitaria 104.1 FM",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-01T17:08:54Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-18T11:42:43Z",
+    "state": "intermittent",
+    "verified": true
    },
    "epic-bharat-in": {
     "automated": true,
@@ -5679,7 +5727,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-french": {
@@ -5703,7 +5751,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-german": {
@@ -5727,7 +5775,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-greek": {
@@ -5823,7 +5871,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-portuguese": {
@@ -5901,7 +5949,7 @@
    "farra-play-py": {
     "automated": true,
     "country": "py",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "a0383e23",
      "categories": "28305442",
@@ -5915,12 +5963,12 @@
     },
     "meta_changed_at": "2026-10-29",
     "name": "Farra Play",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-02T11:09:00Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-16T11:19:23Z",
+    "state": "intermittent",
+    "verified": true
    },
    "fibwi-es": {
     "automated": true,
@@ -5949,7 +5997,7 @@
    "finest-tv-de": {
     "automated": true,
     "country": "de",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "aff87c25",
      "categories": "28305442",
@@ -5963,10 +6011,10 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Finest TV",
-    "published": false,
+    "published": true,
     "quarantined": true,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-18T09:23:50Z",
     "state": "unreachable",
     "verified": false
    },
@@ -6122,7 +6170,7 @@
    "france-24-arabic": {
     "automated": false,
     "country": "fr",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "489e9651",
      "categories": "702f74b4",
@@ -6136,17 +6184,17 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "France 24 Arabic",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-15T17:47:37Z",
+    "state": "intermittent",
+    "verified": true
    },
    "france-24-english": {
     "automated": false,
     "country": "fr",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "489e9651",
      "categories": "702f74b4",
@@ -6160,17 +6208,17 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "France 24 English",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-15T17:46:35Z",
+    "state": "intermittent",
+    "verified": true
    },
    "france-24-espanol": {
     "automated": false,
     "country": "fr",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "489e9651",
      "categories": "702f74b4",
@@ -6184,17 +6232,17 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "France 24 Español",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-15T17:47:31Z",
+    "state": "intermittent",
+    "verified": true
    },
    "france-24-french": {
     "automated": false,
     "country": "fr",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "489e9651",
      "categories": "702f74b4",
@@ -6208,12 +6256,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "France 24 Français",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-15T17:47:17Z",
+    "state": "intermittent",
+    "verified": true
    },
    "frikanalen-no": {
     "automated": true,
@@ -6356,7 +6404,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "gillette-public-access-television-channel-189-us": {
@@ -6380,7 +6428,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "gillette-public-access-television-channel-190-us": {
@@ -6404,7 +6452,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "gillette-public-access-television-channel-192-us": {
@@ -6428,7 +6476,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "git-ua": {
@@ -6500,7 +6548,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "grand-cinema-tr": {
@@ -6812,7 +6860,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "hlan-dtv-kr": {
@@ -7441,7 +7489,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "istoki-ru": {
@@ -7465,7 +7513,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "italia-1-it": {
@@ -7711,7 +7759,7 @@
    "kalu-tv-co": {
     "automated": true,
     "country": "co",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "1a569539",
      "categories": "a7aa4657",
@@ -7725,12 +7773,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Kalu TV",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-05T19:20:26Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-18T09:23:43Z",
+    "state": "intermittent",
+    "verified": true
    },
    "kan-11": {
     "country": "il",
@@ -7806,7 +7854,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "kcl-tv": {
@@ -8290,7 +8338,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-02T08:20:13Z",
+    "restored_at": "2026-11-16T21:07:16Z",
     "state": "intermittent",
     "verified": true
    },
@@ -8312,11 +8360,11 @@
     "meta_changed_at": "2026-10-17",
     "name": "Laura Dave Media TV",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
-    "verified": true
+    "state": "unreachable",
+    "verified": false
    },
    "law-crime-us": {
     "automated": true,
@@ -8362,7 +8410,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T08:02:05Z",
+    "restored_at": "2026-11-18T11:43:08Z",
     "state": "intermittent",
     "verified": true
    },
@@ -8441,7 +8489,7 @@
    "livexlive-us": {
     "automated": true,
     "country": "us",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "3d9ed704",
      "categories": "28305442",
@@ -8455,12 +8503,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "LIVExLIVE",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-03T10:55:50Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T01:17:19Z",
+    "state": "intermittent",
+    "verified": true
    },
    "love-tv-mk": {
     "country": "mk",
@@ -8629,11 +8677,11 @@
     "meta_changed_at": "2026-10-17",
     "name": "LTV7",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": "2026-10-26T09:01:59Z",
-    "state": "working",
-    "verified": true
+    "state": "unreachable",
+    "verified": false
    },
    "luxembourg-global-radio-tv-lu": {
     "automated": true,
@@ -9165,7 +9213,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "mnb-mn": {
@@ -9381,7 +9429,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "mora-net-tv-hu": {
@@ -9525,7 +9573,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "nar-tv-fi": {
@@ -9745,7 +9793,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:01:45Z",
+    "restored_at": "2026-11-17T09:45:53Z",
     "state": "intermittent",
     "verified": true
    },
@@ -9769,7 +9817,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-15T17:46:57Z",
     "state": "intermittent",
     "verified": true
    },
@@ -9793,7 +9841,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-15T17:47:21Z",
     "state": "intermittent",
     "verified": true
    },
@@ -10078,6 +10126,30 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "NosTV Bonaire 2",
+    "published": true,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": null,
+    "state": "working",
+    "verified": true
+   },
+   "novosadska-tv-rs": {
+    "automated": true,
+    "country": "rs",
+    "kind": null,
+    "meta": {
+     "broadcaster": "e87bca50",
+     "categories": "a7aa4657",
+     "epg_id": "d521b02c",
+     "geo": "8a10efb4",
+     "languages": "35b05e86",
+     "logo": "2be88ca4",
+     "name": "ab9b09f8",
+     "stream_url": "65dbe779",
+     "website": "cbba517b"
+    },
+    "meta_changed_at": "2026-11-19",
+    "name": "Novosadska TV",
     "published": true,
     "quarantined": false,
     "record": "approved",
@@ -10414,17 +10486,17 @@
      "languages": "4776a693",
      "logo": "2be88ca4",
      "name": "db4e2237",
-     "stream_url": "e000f28c",
+     "stream_url": "bf15b849",
      "website": "ef1cafb2"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-18",
     "name": "Oli TV",
     "published": true,
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
-    "verified": true
+    "state": "intermittent",
+    "verified": false
    },
    "onda-digital-pe": {
     "automated": true,
@@ -10447,7 +10519,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "one-ard": {
@@ -10495,7 +10567,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "orbita-tv-ua": {
@@ -10759,13 +10831,13 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "parlamento-de-navarra-es": {
     "automated": true,
     "country": "es",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "d901eed3",
      "categories": "e302bd2d",
@@ -10779,12 +10851,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Parlamento de Navarra",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-05T08:33:10Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T09:36:27Z",
+    "state": "intermittent",
+    "verified": true
    },
    "parranda-vallenata-co": {
     "automated": true,
@@ -11148,7 +11220,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "polar-tv-cz": {
@@ -11345,7 +11417,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "privesc-eu-tv-md": {
@@ -11431,7 +11503,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:03:05Z",
+    "restored_at": "2026-11-18T09:25:03Z",
     "state": "intermittent",
     "verified": true
    },
@@ -11972,7 +12044,7 @@
     "meta_changed_at": "2026-11-12",
     "name": "Raj Pariwar",
     "published": false,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
     "state": "unreachable",
@@ -12095,7 +12167,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "rctv3-us": {
@@ -12119,7 +12191,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "realitatea-plus-ro": {
@@ -12167,7 +12239,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "ric": {
@@ -12269,7 +12341,7 @@
     "record": "approved",
     "restored_at": null,
     "state": "working",
-    "verified": true
+    "verified": false
    },
    "rthk-tv-32": {
     "automated": false,
@@ -12337,16 +12409,16 @@
     "meta_changed_at": "2026-10-17",
     "name": "RTL Tele Letzebuerg",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": "2026-11-14T13:17:28Z",
-    "state": "intermittent",
-    "verified": true
+    "state": "unreachable",
+    "verified": false
    },
    "rtl-web-radio-tv-lu": {
     "automated": true,
     "country": "lu",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "ff70a707",
      "categories": "a7aa4657",
@@ -12360,12 +12432,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "RTL Web Radio TV",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:02:52Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T01:15:56Z",
+    "state": "intermittent",
+    "verified": true
    },
    "rtl-zwee-lu": {
     "automated": true,
@@ -12385,11 +12457,11 @@
     "meta_changed_at": "2026-10-17",
     "name": "RTL Zwee",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": "2026-11-14T13:19:17Z",
-    "state": "intermittent",
-    "verified": true
+    "state": "unreachable",
+    "verified": false
    },
    "rtm-cz": {
     "automated": true,
@@ -12524,8 +12596,8 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
-    "verified": false
+    "state": "intermittent",
+    "verified": true
    },
    "rtrs-tv-ba": {
     "automated": true,
@@ -12572,7 +12644,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "rtv-noord": {
@@ -12631,7 +12703,7 @@
    "rtv-zenica-ba": {
     "automated": true,
     "country": "ba",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "8108ccd0",
      "categories": "a7aa4657",
@@ -12645,12 +12717,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "RTV Zenica",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T01:14:13Z",
+    "state": "intermittent",
+    "verified": true
    },
    "ru-tv-kids-ru": {
     "automated": true,
@@ -12673,7 +12745,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "unreachable",
     "verified": false
    },
    "rudaw-tv-iq": {
@@ -12697,7 +12769,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "s1-ru": {
@@ -12774,7 +12846,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": "2026-11-14T08:03:36Z",
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "samarra-tv-iq": {
@@ -12822,7 +12894,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "sansad-tv-2": {
@@ -12893,7 +12965,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:04:13Z",
+    "restored_at": "2026-11-18T09:26:24Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13091,7 +13163,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "shef-ru": {
@@ -13187,7 +13259,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "simon-ua": {
@@ -13310,6 +13382,30 @@
     "state": "intermittent",
     "verified": true
    },
+   "smash-radio-tt-tt": {
+    "automated": true,
+    "country": "tt",
+    "kind": null,
+    "meta": {
+     "broadcaster": "36cd20ed",
+     "categories": "cd27c270",
+     "epg_id": "66c95ea2",
+     "geo": "8a10efb4",
+     "languages": "fc333f77",
+     "logo": "2be88ca4",
+     "name": "febcb1d8",
+     "stream_url": "a255b3cc",
+     "website": "bcec3eb6"
+    },
+    "meta_changed_at": "2026-11-17",
+    "name": "Smash Radio TT",
+    "published": true,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": null,
+    "state": "working",
+    "verified": true
+   },
    "snn-tv-ir": {
     "automated": true,
     "country": "ir",
@@ -13409,7 +13505,7 @@
    "st-lucie-public-schools": {
     "automated": false,
     "country": "us",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "43256b8e",
      "categories": "d6635e4b",
@@ -13423,11 +13519,11 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "St Lucie Public Schools",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-31T22:33:42Z",
-    "state": "unreachable",
+    "restored_at": "2026-11-17T09:48:32Z",
+    "state": "intermittent",
     "verified": false
    },
    "star-channel-international": {
@@ -13474,7 +13570,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:16:06Z",
+    "restored_at": "2026-11-17T09:45:31Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13498,7 +13594,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:06Z",
+    "restored_at": "2026-11-17T09:48:34Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13522,7 +13618,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:29Z",
+    "restored_at": "2026-11-17T09:48:58Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13546,7 +13642,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:40Z",
+    "restored_at": "2026-11-17T09:49:10Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13570,7 +13666,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:45Z",
+    "restored_at": "2026-11-17T09:49:16Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13599,7 +13695,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:49Z",
+    "restored_at": "2026-11-17T09:49:22Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13623,7 +13719,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:52Z",
+    "restored_at": "2026-11-17T09:49:25Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13647,7 +13743,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:55Z",
+    "restored_at": "2026-11-17T09:49:28Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13671,7 +13767,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:58Z",
+    "restored_at": "2026-11-17T09:49:31Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13695,7 +13791,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:05:44Z",
+    "restored_at": "2026-11-17T09:49:34Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13719,7 +13815,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-19T08:52:33Z",
+    "restored_at": "2026-11-17T09:49:37Z",
     "state": "intermittent",
     "verified": true
    },
@@ -13743,7 +13839,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-19T08:52:40Z",
+    "restored_at": "2026-11-17T09:49:40Z",
     "state": "intermittent",
     "verified": true
    },
@@ -14080,7 +14176,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tagesschau24": {
@@ -14104,7 +14200,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "talent-tv-lk": {
@@ -14128,7 +14224,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tam-tv-ve": {
@@ -14264,9 +14360,9 @@
      "logo": "2be88ca4",
      "name": "be41dcd3",
      "stream_url": "b0969f34",
-     "website": "54a0b6d4"
+     "website": "73b47e10"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-19",
     "name": "TDI Radio TV",
     "published": true,
     "quarantined": false,
@@ -14488,7 +14584,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "teledeporte": {
@@ -14896,7 +14992,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tisza-tv-hu": {
@@ -15139,414 +15235,6 @@
     "state": "working",
     "verified": true
    },
-   "trace-africa-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "31d12830",
-     "categories": "28305442",
-     "epg_id": "20be7a54",
-     "geo": "8a10efb4",
-     "languages": "20400af1",
-     "logo": "2be88ca4",
-     "name": "31d12830",
-     "stream_url": "5ccf1d16",
-     "website": "a2542de1"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Africa",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-afrikora-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "80c138cf",
-     "categories": "28305442",
-     "epg_id": "1c5d1b61",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "80c138cf",
-     "stream_url": "e5fa12a7",
-     "website": "14db74c8"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Afrikora",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-ayiti-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "438a4bfd",
-     "categories": "28305442",
-     "epg_id": "db66fccb",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "438a4bfd",
-     "stream_url": "1eabc885",
-     "website": "3fc56aa3"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Ayiti",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-brazuca-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "d6abcc96",
-     "categories": "28305442",
-     "epg_id": "650b1344",
-     "geo": "8a10efb4",
-     "languages": "1abb651f",
-     "logo": "2be88ca4",
-     "name": "d6abcc96",
-     "stream_url": "ae82ec5a",
-     "website": "81a3084d"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Brazuca",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-caribbean-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "76fb64a4",
-     "categories": "28305442",
-     "epg_id": "3608d915",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "76fb64a4",
-     "stream_url": "6291b31f",
-     "website": "7245933d"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Caribbean",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-jama-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "f889e38f",
-     "categories": "28305442",
-     "epg_id": "ae97e68c",
-     "geo": "8a10efb4",
-     "languages": "fc333f77",
-     "logo": "2be88ca4",
-     "name": "f889e38f",
-     "stream_url": "6bfe0d07",
-     "website": "8ebee50c"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Jama",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-kitoko-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "e41ce8ed",
-     "categories": "28305442",
-     "epg_id": "ccda0c2e",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "e41ce8ed",
-     "stream_url": "d86fe890",
-     "website": "daf34a44"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Kitoko",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-latina-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "81acf671",
-     "categories": "28305442",
-     "epg_id": "5830a903",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "81acf671",
-     "stream_url": "b93206f7",
-     "website": "96b87c77"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Latina",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-mboa-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "168dfe50",
-     "categories": "28305442",
-     "epg_id": "b067c66b",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "168dfe50",
-     "stream_url": "f858baf8",
-     "website": "ceaf9bb3"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Mboa",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-muzika-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "0a83a1c5",
-     "categories": "28305442",
-     "epg_id": "6ddef5fe",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "0a83a1c5",
-     "stream_url": "fbc71847",
-     "website": "e109dd22"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Muzika",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-mziki-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "72c84f53",
-     "categories": "28305442",
-     "epg_id": "db82fd0c",
-     "geo": "8a10efb4",
-     "languages": "fc333f77",
-     "logo": "2be88ca4",
-     "name": "72c84f53",
-     "stream_url": "5e085db9",
-     "website": "bf97db41"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Mziki",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-naija-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "018e9c81",
-     "categories": "28305442",
-     "epg_id": "f45be8aa",
-     "geo": "8a10efb4",
-     "languages": "fc333f77",
-     "logo": "2be88ca4",
-     "name": "018e9c81",
-     "stream_url": "77448c9d",
-     "website": "20f93804"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Naija",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-sport-stars-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "562b243a",
-     "categories": "0c7126d3",
-     "epg_id": "f99ad85a",
-     "geo": "8a10efb4",
-     "languages": "20400af1",
-     "logo": "2be88ca4",
-     "name": "562b243a",
-     "stream_url": "7c5ea878",
-     "website": "aeca88c4"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Sport Stars",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-toca-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "e1de726f",
-     "categories": "28305442",
-     "epg_id": "2ce0276b",
-     "geo": "8a10efb4",
-     "languages": "1abb651f",
-     "logo": "2be88ca4",
-     "name": "e1de726f",
-     "stream_url": "ce785b49",
-     "website": "9fc6979e"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Toca",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-uk-uk": {
-    "automated": true,
-    "country": "uk",
-    "kind": null,
-    "meta": {
-     "broadcaster": "91f17083",
-     "categories": "28305442",
-     "epg_id": "76a90d94",
-     "geo": "8a10efb4",
-     "languages": "fc333f77",
-     "logo": "2be88ca4",
-     "name": "c477f3bb",
-     "stream_url": "42372da8",
-     "website": "fa20d60f"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace UK",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-urban-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "ff431377",
-     "categories": "28305442",
-     "epg_id": "d04f2453",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "61e38030",
-     "stream_url": "c04245b9",
-     "website": "de9c7f13"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Urban",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-vanilla-islands-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "3243f871",
-     "categories": "28305442",
-     "epg_id": "75273e7c",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "3243f871",
-     "stream_url": "4c833d5a",
-     "website": "a84d3084"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Vanilla Islands",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
    "trivu-pe": {
     "automated": true,
     "country": "pe",
@@ -15591,9 +15279,9 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-01T10:31:05Z",
+    "restored_at": "2026-11-15T10:56:49Z",
     "state": "intermittent",
-    "verified": false
+    "verified": true
    },
    "trt-2": {
     "automated": false,
@@ -15617,7 +15305,7 @@
     "record": "approved",
     "restored_at": "2026-11-05T08:36:03Z",
     "state": "working",
-    "verified": false
+    "verified": true
    },
    "trt-arabi": {
     "automated": false,
@@ -15779,7 +15467,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-17T09:48:29Z",
     "state": "intermittent",
     "verified": true
    },
@@ -15832,7 +15520,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T17:11:40Z",
+    "restored_at": "2026-11-19T01:17:49Z",
     "state": "intermittent",
     "verified": true
    },
@@ -16007,7 +15695,7 @@
    "tv-canal-sur-do": {
     "automated": true,
     "country": "do",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "36a78a9f",
      "categories": "21b558d1",
@@ -16016,17 +15704,17 @@
      "languages": "7702c84f",
      "logo": "2be88ca4",
      "name": "36a78a9f",
-     "stream_url": "ca0157db",
+     "stream_url": "7a0d9e61",
      "website": "d8f1ac69"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-19",
     "name": "TV Canal Sur",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T09:36:16Z",
+    "state": "intermittent",
+    "verified": true
    },
    "tv-cultura-br": {
     "automated": true,
@@ -16076,6 +15764,30 @@
     "state": "working",
     "verified": true
    },
+   "tv-jefimija-rs": {
+    "automated": true,
+    "country": "rs",
+    "kind": "awaiting-first-check",
+    "meta": {
+     "broadcaster": "2550d217",
+     "categories": "a7aa4657",
+     "epg_id": "438f2d37",
+     "geo": "8a10efb4",
+     "languages": "35b05e86",
+     "logo": "2be88ca4",
+     "name": "514ee0ce",
+     "stream_url": "2a1a1f5b",
+     "website": "a401ed2b"
+    },
+    "meta_changed_at": "2026-11-19",
+    "name": "TV Jefimija",
+    "published": false,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": null,
+    "state": "unreachable",
+    "verified": false
+   },
    "tv-legislativa-ec": {
     "automated": true,
     "country": "ec",
@@ -16121,7 +15833,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tv-maldives-mv": {
@@ -16148,6 +15860,30 @@
     "state": "unknown",
     "verified": false
    },
+   "tv-pi-kanal-rs": {
+    "automated": true,
+    "country": "rs",
+    "kind": null,
+    "meta": {
+     "broadcaster": "7da8b0e3",
+     "categories": "a7aa4657",
+     "epg_id": "7bedfd85",
+     "geo": "8a10efb4",
+     "languages": "35b05e86",
+     "logo": "2be88ca4",
+     "name": "2a1abd1b",
+     "stream_url": "6ebf4a55",
+     "website": "df9a7fd9"
+    },
+    "meta_changed_at": "2026-11-19",
+    "name": "TV Pi Kanal",
+    "published": true,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": null,
+    "state": "working",
+    "verified": true
+   },
    "tv-pro-ru": {
     "automated": true,
     "country": "ru",
@@ -16169,7 +15905,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tv-rain-nl": {
@@ -16674,7 +16410,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tve-star-es": {
@@ -17329,7 +17065,7 @@
    "ulytau-kz": {
     "automated": true,
     "country": "kz",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "c2f81f40",
      "categories": "a7aa4657",
@@ -17343,12 +17079,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Ulytau",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T09:37:13Z",
+    "state": "intermittent",
+    "verified": true
    },
    "uninettuno-tv": {
     "country": "it",
@@ -17400,7 +17136,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "vantage-classic-ee": {
@@ -17771,7 +17507,7 @@
    "wdr-fernsehen": {
     "automated": false,
     "country": "de",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "53922c27",
      "categories": "a7aa4657",
@@ -17785,12 +17521,12 @@
     },
     "meta_changed_at": "2026-10-27",
     "name": "WDR Fernsehen",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-16T11:20:24Z",
+    "state": "intermittent",
+    "verified": true
    },
    "weathernation-us": {
     "automated": true,
@@ -17932,7 +17668,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T17:11:42Z",
+    "restored_at": "2026-11-17T09:48:31Z",
     "state": "intermittent",
     "verified": true
    },
@@ -18221,7 +17957,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "zb-cinema-in": {
@@ -18245,7 +17981,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "zb-music-in": {
@@ -18269,7 +18005,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "zdf": {
@@ -18364,7 +18100,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-19T08:52:40Z",
+    "restored_at": "2026-11-17T09:49:43Z",
     "state": "intermittent",
     "verified": true
    },
@@ -18441,7 +18177,7 @@
     "verified": true
    }
   },
-  "reference_time": "2026-11-14T23:05:07Z"
+  "reference_time": "2026-11-19T11:46:00Z"
  },
  "previous": {
   "channels": {
@@ -18505,10 +18241,10 @@
      "languages": "7702c84f",
      "logo": "2be88ca4",
      "name": "322e4200",
-     "stream_url": "abb727b1",
+     "stream_url": "3cb9bd8c",
      "website": "778c8812"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-18",
     "name": "24 Horas Canarias",
     "published": false,
     "quarantined": false,
@@ -18529,10 +18265,10 @@
      "languages": "4049bc40",
      "logo": "2be88ca4",
      "name": "b5c6d998",
-     "stream_url": "6ce55765",
+     "stream_url": "0eea78fd",
      "website": "4bb1a239"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-18",
     "name": "24 Horas Catalunya",
     "published": false,
     "quarantined": false,
@@ -19276,6 +19012,30 @@
     "state": "working",
     "verified": true
    },
+   "acn-tv-cm": {
+    "automated": true,
+    "country": "cm",
+    "kind": "awaiting-first-check",
+    "meta": {
+     "broadcaster": "7c174530",
+     "categories": "702f74b4",
+     "epg_id": "de648d28",
+     "geo": "8a10efb4",
+     "languages": "fc333f77",
+     "logo": "2be88ca4",
+     "name": "7c174530",
+     "stream_url": "82e222d9",
+     "website": "14fac6ea"
+    },
+    "meta_changed_at": "2026-11-17",
+    "name": "ACN TV",
+    "published": false,
+    "quarantined": true,
+    "record": "approved",
+    "restored_at": null,
+    "state": "unreachable",
+    "verified": false
+   },
    "acw-ug-tv-ug": {
     "automated": true,
     "country": "ug",
@@ -19393,7 +19153,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "africanews-french": {
@@ -19417,7 +19177,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "al-arabiya": {
@@ -19561,7 +19321,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "al-jazeera-english-pishow": {
@@ -19590,7 +19350,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "al-najah-news-ps": {
@@ -19740,7 +19500,7 @@
    "alternatv-ar": {
     "automated": true,
     "country": "ar",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "d76cdfb5",
      "categories": "38a1e205",
@@ -19754,12 +19514,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "AlternaTV",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-23T08:32:41Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-18T09:23:05Z",
+    "state": "intermittent",
+    "verified": true
    },
    "althingi-live": {
     "country": "is",
@@ -19778,15 +19538,15 @@
      "languages": "7702c84f",
      "logo": "2be88ca4",
      "name": "564d90e2",
-     "stream_url": "c8ddb09f",
+     "stream_url": "e9f79c59",
      "website": "93eb14fc"
     },
-    "meta_changed_at": "2026-11-11",
+    "meta_changed_at": "2026-11-18",
     "name": "America Internacional",
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-18T11:44:15Z",
     "state": "intermittent",
     "verified": true
    },
@@ -20014,7 +19774,7 @@
    "asharq-news-sa": {
     "automated": true,
     "country": "sa",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "2a5e789e",
      "categories": "9f520bb5",
@@ -20028,12 +19788,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Asharq News",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
     "restored_at": "2026-11-04T08:03:34Z",
-    "state": "unreachable",
-    "verified": false
+    "state": "intermittent",
+    "verified": true
    },
    "asia-tv-lk": {
     "automated": true,
@@ -20104,7 +19864,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "atlas-us": {
@@ -20614,7 +20374,7 @@
    "big-civic-channel-us": {
     "automated": true,
     "country": "us",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "75f3cf6f",
      "categories": "a7aa4657",
@@ -20628,10 +20388,10 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "BIG Civic Channel",
-    "published": false,
+    "published": true,
     "quarantined": true,
     "record": "approved",
-    "restored_at": "2026-10-31T22:33:07Z",
+    "restored_at": "2026-11-17T09:47:58Z",
     "state": "unreachable",
     "verified": false
    },
@@ -20848,7 +20608,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "bonce-tv-cw": {
@@ -21520,7 +21280,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "canale-5-it": {
@@ -21565,7 +21325,7 @@
     "meta_changed_at": "2026-10-27",
     "name": "Capital 21",
     "published": false,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
     "state": "unreachable",
@@ -21815,7 +21575,7 @@
     "meta_changed_at": "2026-11-08",
     "name": "Channel 7",
     "published": false,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
     "state": "unreachable",
@@ -22106,7 +21866,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "citynews-toronto-ca": {
@@ -22130,7 +21890,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "citynews-vancouver-ca": {
@@ -22154,7 +21914,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "clan": {
@@ -22226,7 +21986,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "cloudflare-tv-us": {
@@ -22274,7 +22034,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "working",
     "verified": false
    },
    "congreso-de-los-diputados-1-es": {
@@ -22549,7 +22309,7 @@
    "ctv-bo": {
     "automated": true,
     "country": "bo",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "0f84e8da",
      "categories": "a7aa4657",
@@ -22558,17 +22318,17 @@
      "languages": "7702c84f",
      "logo": "2be88ca4",
      "name": "0f84e8da",
-     "stream_url": "118969fe",
+     "stream_url": "e7b8db23",
      "website": "8a2713c6"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-18",
     "name": "CTV",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-18T09:23:19Z",
+    "state": "intermittent",
+    "verified": true
    },
    "dabanga-tv-sd": {
     "automated": true,
@@ -22615,7 +22375,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "das-erste": {
@@ -22638,7 +22398,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T08:04:27Z",
+    "restored_at": "2026-11-17T11:55:17Z",
     "state": "intermittent",
     "verified": true
    },
@@ -22663,7 +22423,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "dbs-tv-lc": {
@@ -22783,7 +22543,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "working",
     "verified": false
    },
    "detroit-channel-21-us": {
@@ -22812,7 +22572,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "working",
     "verified": false
    },
    "detroit-channel-68-us": {
@@ -22836,7 +22596,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "working",
     "verified": false
    },
    "digital-channel-bj": {
@@ -22857,11 +22617,11 @@
     "meta_changed_at": "2026-11-07",
     "name": "Digital Channel",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
-    "restored_at": null,
-    "state": "intermittent",
-    "verified": true
+    "restored_at": "2026-11-18T09:23:16Z",
+    "state": "unreachable",
+    "verified": false
    },
    "district-of-columbia-network-us": {
     "automated": true,
@@ -23519,7 +23279,7 @@
    "ebc-general-education-kh": {
     "automated": true,
     "country": "kh",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "ebec397c",
      "categories": "d6635e4b",
@@ -23533,12 +23293,36 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "EBC General Education",
-    "published": false,
+    "published": true,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": "2026-11-16T08:37:23Z",
+    "state": "intermittent",
+    "verified": true
+   },
+   "ebc-lifelong-learning-kh": {
+    "automated": true,
+    "country": "kh",
+    "kind": null,
+    "meta": {
+     "broadcaster": "6ac3d082",
+     "categories": "d6635e4b",
+     "epg_id": "017e7034",
+     "geo": "8a10efb4",
+     "languages": "8c010e44",
+     "logo": "2be88ca4",
+     "name": "6ac3d082",
+     "stream_url": "4ef786bf",
+     "website": "a502d7db"
+    },
+    "meta_changed_at": "2026-11-17",
+    "name": "EBC Lifelong Learning",
+    "published": true,
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "invalid",
-    "verified": false
+    "state": "working",
+    "verified": true
    },
    "ebs-1tv-kr": {
     "automated": true,
@@ -23702,7 +23486,7 @@
     "meta_changed_at": "2026-10-17",
     "name": "ECO Television",
     "published": false,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
     "state": "unreachable",
@@ -23831,7 +23615,7 @@
    "eldo-tv-lu": {
     "automated": true,
     "country": "lu",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "400f495f",
      "categories": "21b558d1",
@@ -23845,12 +23629,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "eldo.TV",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:02:49Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-17T11:53:40Z",
+    "state": "intermittent",
+    "verified": true
    },
    "elektrika-tv-cz": {
     "automated": true,
@@ -23921,7 +23705,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "emi-tv-ro": {
@@ -23951,7 +23735,7 @@
    "emisora-comunitaria-104-1-fm-co": {
     "automated": true,
     "country": "co",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "d8e2cfbb",
      "categories": "a7aa4657",
@@ -23965,12 +23749,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Emisora Comunitaria 104.1 FM",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-01T17:08:54Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-18T11:42:43Z",
+    "state": "intermittent",
+    "verified": true
    },
    "epic-bharat-in": {
     "automated": true,
@@ -24123,7 +23907,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-french": {
@@ -24147,7 +23931,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-german": {
@@ -24171,7 +23955,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-greek": {
@@ -24195,7 +23979,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-hungarian": {
@@ -24219,7 +24003,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-italian": {
@@ -24243,7 +24027,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-pl": {
@@ -24267,7 +24051,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-portuguese": {
@@ -24291,7 +24075,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-russian-fr": {
@@ -24315,7 +24099,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "euronews-spanish": {
@@ -24339,13 +24123,13 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "farra-play-py": {
     "automated": true,
     "country": "py",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "a0383e23",
      "categories": "28305442",
@@ -24359,12 +24143,12 @@
     },
     "meta_changed_at": "2026-10-29",
     "name": "Farra Play",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-02T11:09:00Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-16T11:19:23Z",
+    "state": "intermittent",
+    "verified": true
    },
    "fibwi-es": {
     "automated": true,
@@ -24393,7 +24177,7 @@
    "finest-tv-de": {
     "automated": true,
     "country": "de",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "aff87c25",
      "categories": "28305442",
@@ -24407,10 +24191,10 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Finest TV",
-    "published": false,
+    "published": true,
     "quarantined": true,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-18T09:23:50Z",
     "state": "unreachable",
     "verified": false
    },
@@ -24435,7 +24219,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "folk-tv-mk": {
@@ -24566,7 +24350,7 @@
    "france-24-arabic": {
     "automated": false,
     "country": "fr",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "489e9651",
      "categories": "702f74b4",
@@ -24580,17 +24364,17 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "France 24 Arabic",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-15T17:47:37Z",
+    "state": "intermittent",
+    "verified": true
    },
    "france-24-english": {
     "automated": false,
     "country": "fr",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "489e9651",
      "categories": "702f74b4",
@@ -24604,17 +24388,17 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "France 24 English",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-15T17:46:35Z",
+    "state": "intermittent",
+    "verified": true
    },
    "france-24-espanol": {
     "automated": false,
     "country": "fr",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "489e9651",
      "categories": "702f74b4",
@@ -24628,17 +24412,17 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "France 24 Español",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-15T17:47:31Z",
+    "state": "intermittent",
+    "verified": true
    },
    "france-24-french": {
     "automated": false,
     "country": "fr",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "489e9651",
      "categories": "702f74b4",
@@ -24652,12 +24436,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "France 24 Français",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-15T17:47:17Z",
+    "state": "intermittent",
+    "verified": true
    },
    "frikanalen-no": {
     "automated": true,
@@ -24800,7 +24584,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "gillette-public-access-television-channel-189-us": {
@@ -24824,7 +24608,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "gillette-public-access-television-channel-190-us": {
@@ -24848,7 +24632,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "gillette-public-access-television-channel-192-us": {
@@ -24872,7 +24656,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "git-ua": {
@@ -24944,7 +24728,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "grand-cinema-tr": {
@@ -25256,7 +25040,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "hlan-dtv-kr": {
@@ -25525,7 +25309,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "icn-digital-hn": {
@@ -25885,7 +25669,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "istoki-ru": {
@@ -25909,7 +25693,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "italia-1-it": {
@@ -26155,7 +25939,7 @@
    "kalu-tv-co": {
     "automated": true,
     "country": "co",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "1a569539",
      "categories": "a7aa4657",
@@ -26169,12 +25953,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Kalu TV",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-05T19:20:26Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-18T09:23:43Z",
+    "state": "intermittent",
+    "verified": true
    },
    "kan-11": {
     "country": "il",
@@ -26717,7 +26501,7 @@
    "larivision-tv-do": {
     "automated": true,
     "country": "do",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "5b2915c2",
      "categories": "a7aa4657",
@@ -26731,12 +26515,12 @@
     },
     "meta_changed_at": "2026-11-02",
     "name": "Larivision TV",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-02T08:20:13Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-16T21:07:16Z",
+    "state": "intermittent",
+    "verified": true
    },
    "laura-dave-media-tv-cm": {
     "automated": true,
@@ -26756,11 +26540,11 @@
     "meta_changed_at": "2026-10-17",
     "name": "Laura Dave Media TV",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
-    "verified": true
+    "state": "unreachable",
+    "verified": false
    },
    "law-crime-us": {
     "automated": true,
@@ -26806,7 +26590,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T08:02:05Z",
+    "restored_at": "2026-11-18T11:43:08Z",
     "state": "intermittent",
     "verified": true
    },
@@ -26885,7 +26669,7 @@
    "livexlive-us": {
     "automated": true,
     "country": "us",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "3d9ed704",
      "categories": "28305442",
@@ -26899,12 +26683,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "LIVExLIVE",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-03T10:55:50Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T01:17:19Z",
+    "state": "intermittent",
+    "verified": true
    },
    "love-tv-mk": {
     "country": "mk",
@@ -27073,11 +26857,11 @@
     "meta_changed_at": "2026-10-17",
     "name": "LTV7",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": "2026-10-26T09:01:59Z",
-    "state": "working",
-    "verified": true
+    "state": "unreachable",
+    "verified": false
    },
    "luxembourg-global-radio-tv-lu": {
     "automated": true,
@@ -27537,7 +27321,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "meteonews-ch": {
@@ -27609,7 +27393,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "mnb-mn": {
@@ -27825,7 +27609,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "mora-net-tv-hu": {
@@ -27969,7 +27753,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "nar-tv-fi": {
@@ -28189,7 +27973,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:01:45Z",
+    "restored_at": "2026-11-17T09:45:53Z",
     "state": "intermittent",
     "verified": true
    },
@@ -28213,7 +27997,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-15T17:46:57Z",
     "state": "intermittent",
     "verified": true
    },
@@ -28237,7 +28021,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-15T17:47:21Z",
     "state": "intermittent",
     "verified": true
    },
@@ -28262,7 +28046,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "ndtv-24x7": {
@@ -28522,6 +28306,30 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "NosTV Bonaire 2",
+    "published": true,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": null,
+    "state": "working",
+    "verified": true
+   },
+   "novosadska-tv-rs": {
+    "automated": true,
+    "country": "rs",
+    "kind": null,
+    "meta": {
+     "broadcaster": "e87bca50",
+     "categories": "a7aa4657",
+     "epg_id": "d521b02c",
+     "geo": "8a10efb4",
+     "languages": "35b05e86",
+     "logo": "2be88ca4",
+     "name": "ab9b09f8",
+     "stream_url": "65dbe779",
+     "website": "cbba517b"
+    },
+    "meta_changed_at": "2026-11-19",
+    "name": "Novosadska TV",
     "published": true,
     "quarantined": false,
     "record": "approved",
@@ -28858,16 +28666,16 @@
      "languages": "4776a693",
      "logo": "2be88ca4",
      "name": "db4e2237",
-     "stream_url": "e000f28c",
+     "stream_url": "bf15b849",
      "website": "ef1cafb2"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-18",
     "name": "Oli TV",
     "published": true,
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "onda-digital-pe": {
@@ -28891,7 +28699,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "one-ard": {
@@ -28939,7 +28747,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "orbita-tv-ua": {
@@ -29203,13 +29011,13 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "parlamento-de-navarra-es": {
     "automated": true,
     "country": "es",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "d901eed3",
      "categories": "e302bd2d",
@@ -29223,12 +29031,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Parlamento de Navarra",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-05T08:33:10Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T09:36:27Z",
+    "state": "intermittent",
+    "verified": true
    },
    "parranda-vallenata-co": {
     "automated": true,
@@ -29592,7 +29400,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "polar-tv-cz": {
@@ -29789,7 +29597,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "privesc-eu-tv-md": {
@@ -29875,7 +29683,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:03:05Z",
+    "restored_at": "2026-11-18T09:25:03Z",
     "state": "intermittent",
     "verified": true
    },
@@ -30416,7 +30224,7 @@
     "meta_changed_at": "2026-11-12",
     "name": "Raj Pariwar",
     "published": false,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": null,
     "state": "unreachable",
@@ -30539,7 +30347,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "rctv3-us": {
@@ -30563,7 +30371,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "realitatea-plus-ro": {
@@ -30611,7 +30419,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "ric": {
@@ -30781,16 +30589,16 @@
     "meta_changed_at": "2026-10-17",
     "name": "RTL Tele Letzebuerg",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": "2026-11-14T13:17:28Z",
-    "state": "intermittent",
-    "verified": true
+    "state": "unreachable",
+    "verified": false
    },
    "rtl-web-radio-tv-lu": {
     "automated": true,
     "country": "lu",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "ff70a707",
      "categories": "a7aa4657",
@@ -30804,12 +30612,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "RTL Web Radio TV",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:02:52Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T01:15:56Z",
+    "state": "intermittent",
+    "verified": true
    },
    "rtl-zwee-lu": {
     "automated": true,
@@ -30829,11 +30637,11 @@
     "meta_changed_at": "2026-10-17",
     "name": "RTL Zwee",
     "published": true,
-    "quarantined": false,
+    "quarantined": true,
     "record": "approved",
     "restored_at": "2026-11-14T13:19:17Z",
-    "state": "intermittent",
-    "verified": true
+    "state": "unreachable",
+    "verified": false
    },
    "rtm-cz": {
     "automated": true,
@@ -30968,7 +30776,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": false
    },
    "rtrs-tv-ba": {
@@ -31016,7 +30824,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "rtv-noord": {
@@ -31075,7 +30883,7 @@
    "rtv-zenica-ba": {
     "automated": true,
     "country": "ba",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "8108ccd0",
      "categories": "a7aa4657",
@@ -31089,12 +30897,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "RTV Zenica",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T01:14:13Z",
+    "state": "intermittent",
+    "verified": true
    },
    "ru-tv-kids-ru": {
     "automated": true,
@@ -31117,7 +30925,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "unknown",
+    "state": "unreachable",
     "verified": false
    },
    "rudaw-tv-iq": {
@@ -31141,7 +30949,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "s1-ru": {
@@ -31218,7 +31026,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": "2026-11-14T08:03:36Z",
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "samarra-tv-iq": {
@@ -31266,7 +31074,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "sansad-tv-2": {
@@ -31337,7 +31145,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:04:13Z",
+    "restored_at": "2026-11-18T09:26:24Z",
     "state": "intermittent",
     "verified": true
    },
@@ -31535,7 +31343,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "shef-ru": {
@@ -31631,7 +31439,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "simon-ua": {
@@ -31754,6 +31562,30 @@
     "state": "intermittent",
     "verified": true
    },
+   "smash-radio-tt-tt": {
+    "automated": true,
+    "country": "tt",
+    "kind": null,
+    "meta": {
+     "broadcaster": "36cd20ed",
+     "categories": "cd27c270",
+     "epg_id": "66c95ea2",
+     "geo": "8a10efb4",
+     "languages": "fc333f77",
+     "logo": "2be88ca4",
+     "name": "febcb1d8",
+     "stream_url": "a255b3cc",
+     "website": "bcec3eb6"
+    },
+    "meta_changed_at": "2026-11-17",
+    "name": "Smash Radio TT",
+    "published": true,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": null,
+    "state": "working",
+    "verified": true
+   },
    "snn-tv-ir": {
     "automated": true,
     "country": "ir",
@@ -31853,7 +31685,7 @@
    "st-lucie-public-schools": {
     "automated": false,
     "country": "us",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "43256b8e",
      "categories": "d6635e4b",
@@ -31867,12 +31699,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "St Lucie Public Schools",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-31T22:33:42Z",
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-17T09:48:32Z",
+    "state": "intermittent",
+    "verified": true
    },
    "star-channel-international": {
     "automated": false,
@@ -31918,7 +31750,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:16:06Z",
+    "restored_at": "2026-11-17T09:45:31Z",
     "state": "intermittent",
     "verified": true
    },
@@ -31942,7 +31774,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:06Z",
+    "restored_at": "2026-11-17T09:48:34Z",
     "state": "intermittent",
     "verified": true
    },
@@ -31966,7 +31798,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:29Z",
+    "restored_at": "2026-11-17T09:48:58Z",
     "state": "intermittent",
     "verified": true
    },
@@ -31990,7 +31822,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:40Z",
+    "restored_at": "2026-11-17T09:49:10Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32014,7 +31846,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:45Z",
+    "restored_at": "2026-11-17T09:49:16Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32043,7 +31875,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:49Z",
+    "restored_at": "2026-11-17T09:49:22Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32067,7 +31899,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:52Z",
+    "restored_at": "2026-11-17T09:49:25Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32091,7 +31923,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:55Z",
+    "restored_at": "2026-11-17T09:49:28Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32115,7 +31947,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T13:19:58Z",
+    "restored_at": "2026-11-17T09:49:31Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32139,7 +31971,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-04T08:05:44Z",
+    "restored_at": "2026-11-17T09:49:34Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32163,7 +31995,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-19T08:52:33Z",
+    "restored_at": "2026-11-17T09:49:37Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32187,7 +32019,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-19T08:52:40Z",
+    "restored_at": "2026-11-17T09:49:40Z",
     "state": "intermittent",
     "verified": true
    },
@@ -32524,7 +32356,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tagesschau24": {
@@ -32548,7 +32380,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "talent-tv-lk": {
@@ -32572,7 +32404,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tam-tv-ve": {
@@ -32708,9 +32540,9 @@
      "logo": "2be88ca4",
      "name": "be41dcd3",
      "stream_url": "b0969f34",
-     "website": "54a0b6d4"
+     "website": "73b47e10"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-19",
     "name": "TDI Radio TV",
     "published": true,
     "quarantined": false,
@@ -32932,7 +32764,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "teledeporte": {
@@ -33340,7 +33172,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tisza-tv-hu": {
@@ -33583,414 +33415,6 @@
     "state": "working",
     "verified": true
    },
-   "trace-africa-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "31d12830",
-     "categories": "28305442",
-     "epg_id": "20be7a54",
-     "geo": "8a10efb4",
-     "languages": "20400af1",
-     "logo": "2be88ca4",
-     "name": "31d12830",
-     "stream_url": "5ccf1d16",
-     "website": "a2542de1"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Africa",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-afrikora-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "80c138cf",
-     "categories": "28305442",
-     "epg_id": "1c5d1b61",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "80c138cf",
-     "stream_url": "e5fa12a7",
-     "website": "14db74c8"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Afrikora",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-ayiti-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "438a4bfd",
-     "categories": "28305442",
-     "epg_id": "db66fccb",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "438a4bfd",
-     "stream_url": "1eabc885",
-     "website": "3fc56aa3"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Ayiti",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-brazuca-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "d6abcc96",
-     "categories": "28305442",
-     "epg_id": "650b1344",
-     "geo": "8a10efb4",
-     "languages": "1abb651f",
-     "logo": "2be88ca4",
-     "name": "d6abcc96",
-     "stream_url": "ae82ec5a",
-     "website": "81a3084d"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Brazuca",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-caribbean-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "76fb64a4",
-     "categories": "28305442",
-     "epg_id": "3608d915",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "76fb64a4",
-     "stream_url": "6291b31f",
-     "website": "7245933d"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Caribbean",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-jama-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "f889e38f",
-     "categories": "28305442",
-     "epg_id": "ae97e68c",
-     "geo": "8a10efb4",
-     "languages": "fc333f77",
-     "logo": "2be88ca4",
-     "name": "f889e38f",
-     "stream_url": "6bfe0d07",
-     "website": "8ebee50c"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Jama",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-kitoko-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "e41ce8ed",
-     "categories": "28305442",
-     "epg_id": "ccda0c2e",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "e41ce8ed",
-     "stream_url": "d86fe890",
-     "website": "daf34a44"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Kitoko",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-latina-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "81acf671",
-     "categories": "28305442",
-     "epg_id": "5830a903",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "81acf671",
-     "stream_url": "b93206f7",
-     "website": "96b87c77"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Latina",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-mboa-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "168dfe50",
-     "categories": "28305442",
-     "epg_id": "b067c66b",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "168dfe50",
-     "stream_url": "f858baf8",
-     "website": "ceaf9bb3"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Mboa",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-muzika-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "0a83a1c5",
-     "categories": "28305442",
-     "epg_id": "6ddef5fe",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "0a83a1c5",
-     "stream_url": "fbc71847",
-     "website": "e109dd22"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Muzika",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-mziki-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "72c84f53",
-     "categories": "28305442",
-     "epg_id": "db82fd0c",
-     "geo": "8a10efb4",
-     "languages": "fc333f77",
-     "logo": "2be88ca4",
-     "name": "72c84f53",
-     "stream_url": "5e085db9",
-     "website": "bf97db41"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Mziki",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-naija-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "018e9c81",
-     "categories": "28305442",
-     "epg_id": "f45be8aa",
-     "geo": "8a10efb4",
-     "languages": "fc333f77",
-     "logo": "2be88ca4",
-     "name": "018e9c81",
-     "stream_url": "77448c9d",
-     "website": "20f93804"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Naija",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-sport-stars-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "562b243a",
-     "categories": "0c7126d3",
-     "epg_id": "f99ad85a",
-     "geo": "8a10efb4",
-     "languages": "20400af1",
-     "logo": "2be88ca4",
-     "name": "562b243a",
-     "stream_url": "7c5ea878",
-     "website": "aeca88c4"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Sport Stars",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-toca-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "e1de726f",
-     "categories": "28305442",
-     "epg_id": "2ce0276b",
-     "geo": "8a10efb4",
-     "languages": "1abb651f",
-     "logo": "2be88ca4",
-     "name": "e1de726f",
-     "stream_url": "ce785b49",
-     "website": "9fc6979e"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Toca",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-uk-uk": {
-    "automated": true,
-    "country": "uk",
-    "kind": null,
-    "meta": {
-     "broadcaster": "91f17083",
-     "categories": "28305442",
-     "epg_id": "76a90d94",
-     "geo": "8a10efb4",
-     "languages": "fc333f77",
-     "logo": "2be88ca4",
-     "name": "c477f3bb",
-     "stream_url": "42372da8",
-     "website": "fa20d60f"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace UK",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-urban-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "ff431377",
-     "categories": "28305442",
-     "epg_id": "d04f2453",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "61e38030",
-     "stream_url": "c04245b9",
-     "website": "de9c7f13"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Urban",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
-   "trace-vanilla-islands-fr": {
-    "automated": true,
-    "country": "fr",
-    "kind": null,
-    "meta": {
-     "broadcaster": "3243f871",
-     "categories": "28305442",
-     "epg_id": "75273e7c",
-     "geo": "8a10efb4",
-     "languages": "3dbc6087",
-     "logo": "2be88ca4",
-     "name": "3243f871",
-     "stream_url": "4c833d5a",
-     "website": "a84d3084"
-    },
-    "meta_changed_at": "2026-10-17",
-    "name": "Trace Vanilla Islands",
-    "published": true,
-    "quarantined": false,
-    "record": "approved",
-    "restored_at": null,
-    "state": "unknown",
-    "verified": false
-   },
    "trivu-pe": {
     "automated": true,
     "country": "pe",
@@ -34035,7 +33459,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-01T10:31:05Z",
+    "restored_at": "2026-11-15T10:56:49Z",
     "state": "intermittent",
     "verified": true
    },
@@ -34061,7 +33485,7 @@
     "record": "approved",
     "restored_at": "2026-11-05T08:36:03Z",
     "state": "working",
-    "verified": false
+    "verified": true
    },
    "trt-arabi": {
     "automated": false,
@@ -34138,7 +33562,7 @@
     "record": "approved",
     "restored_at": null,
     "state": "working",
-    "verified": true
+    "verified": false
    },
    "trt-eba-ilkokul": {
     "automated": false,
@@ -34223,7 +33647,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
+    "restored_at": "2026-11-17T09:48:29Z",
     "state": "intermittent",
     "verified": true
    },
@@ -34276,7 +33700,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T17:11:40Z",
+    "restored_at": "2026-11-19T01:17:49Z",
     "state": "intermittent",
     "verified": true
    },
@@ -34451,7 +33875,7 @@
    "tv-canal-sur-do": {
     "automated": true,
     "country": "do",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "36a78a9f",
      "categories": "21b558d1",
@@ -34460,17 +33884,17 @@
      "languages": "7702c84f",
      "logo": "2be88ca4",
      "name": "36a78a9f",
-     "stream_url": "ca0157db",
+     "stream_url": "7a0d9e61",
      "website": "d8f1ac69"
     },
-    "meta_changed_at": "2026-10-17",
+    "meta_changed_at": "2026-11-19",
     "name": "TV Canal Sur",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T09:36:16Z",
+    "state": "intermittent",
+    "verified": true
    },
    "tv-cultura-br": {
     "automated": true,
@@ -34520,6 +33944,30 @@
     "state": "working",
     "verified": true
    },
+   "tv-jefimija-rs": {
+    "automated": true,
+    "country": "rs",
+    "kind": "awaiting-first-check",
+    "meta": {
+     "broadcaster": "2550d217",
+     "categories": "a7aa4657",
+     "epg_id": "438f2d37",
+     "geo": "8a10efb4",
+     "languages": "35b05e86",
+     "logo": "2be88ca4",
+     "name": "514ee0ce",
+     "stream_url": "2a1a1f5b",
+     "website": "a401ed2b"
+    },
+    "meta_changed_at": "2026-11-19",
+    "name": "TV Jefimija",
+    "published": false,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": null,
+    "state": "unreachable",
+    "verified": false
+   },
    "tv-legislativa-ec": {
     "automated": true,
     "country": "ec",
@@ -34565,7 +34013,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tv-maldives-mv": {
@@ -34592,6 +34040,30 @@
     "state": "unknown",
     "verified": false
    },
+   "tv-pi-kanal-rs": {
+    "automated": true,
+    "country": "rs",
+    "kind": null,
+    "meta": {
+     "broadcaster": "7da8b0e3",
+     "categories": "a7aa4657",
+     "epg_id": "7bedfd85",
+     "geo": "8a10efb4",
+     "languages": "35b05e86",
+     "logo": "2be88ca4",
+     "name": "2a1abd1b",
+     "stream_url": "6ebf4a55",
+     "website": "df9a7fd9"
+    },
+    "meta_changed_at": "2026-11-19",
+    "name": "TV Pi Kanal",
+    "published": true,
+    "quarantined": false,
+    "record": "approved",
+    "restored_at": null,
+    "state": "working",
+    "verified": true
+   },
    "tv-pro-ru": {
     "automated": true,
     "country": "ru",
@@ -34613,7 +34085,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tv-rain-nl": {
@@ -35118,7 +34590,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "tve-star-es": {
@@ -35773,7 +35245,7 @@
    "ulytau-kz": {
     "automated": true,
     "country": "kz",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "c2f81f40",
      "categories": "a7aa4657",
@@ -35787,12 +35259,12 @@
     },
     "meta_changed_at": "2026-10-17",
     "name": "Ulytau",
-    "published": false,
+    "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-19T09:37:13Z",
+    "state": "intermittent",
+    "verified": true
    },
    "uninettuno-tv": {
     "country": "it",
@@ -35844,7 +35316,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "vantage-classic-ee": {
@@ -36215,7 +35687,7 @@
    "wdr-fernsehen": {
     "automated": false,
     "country": "de",
-    "kind": "stale",
+    "kind": null,
     "meta": {
      "broadcaster": "53922c27",
      "categories": "a7aa4657",
@@ -36229,12 +35701,12 @@
     },
     "meta_changed_at": "2026-10-27",
     "name": "WDR Fernsehen",
-    "published": false,
-    "quarantined": true,
+    "published": true,
+    "quarantined": false,
     "record": "approved",
-    "restored_at": null,
-    "state": "unreachable",
-    "verified": false
+    "restored_at": "2026-11-16T11:20:24Z",
+    "state": "intermittent",
+    "verified": true
    },
    "weathernation-us": {
     "automated": true,
@@ -36376,7 +35848,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-11-14T17:11:42Z",
+    "restored_at": "2026-11-17T09:48:31Z",
     "state": "intermittent",
     "verified": true
    },
@@ -36665,7 +36137,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "zb-cinema-in": {
@@ -36689,7 +36161,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "zb-music-in": {
@@ -36713,7 +36185,7 @@
     "quarantined": false,
     "record": "approved",
     "restored_at": null,
-    "state": "working",
+    "state": "intermittent",
     "verified": true
    },
    "zdf": {
@@ -36808,7 +36280,7 @@
     "published": true,
     "quarantined": false,
     "record": "approved",
-    "restored_at": "2026-10-19T08:52:40Z",
+    "restored_at": "2026-11-17T09:49:43Z",
     "state": "intermittent",
     "verified": true
    },
@@ -36885,7 +36357,7 @@
     "verified": true
    }
   },
-  "reference_time": "2026-11-14T17:13:59Z"
+  "reference_time": "2026-11-19T09:41:29Z"
  },
  "schema": 1
 }
