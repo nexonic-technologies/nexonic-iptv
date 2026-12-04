@@ -44,6 +44,22 @@ def test_actions_pinned_to_sha(path):
             assert re.search(r"@[0-9a-f]{40}$", m.group(1)), f"unpinned action: {m.group(1)}"
 
 
+def test_data_workflows_are_guarded_by_the_current_repository():
+    """Data-writing jobs only run in the canonical repository (never in forks). The guard must name the repository
+    in nexonic/config.py: after the move to the organization an old owner check silently skipped every scheduled run.
+    """
+    from nexonic import config
+
+    canonical = config.REPO
+    writers = [p for p in WORKFLOWS if load(p)["permissions"].get("contents") == "write" and "schedule" in str(load(p))]
+    writers += [ROOT / ".github" / "workflows" / "generate-playlists.yml"]
+    for path in {*writers, ROOT / "docs" / "workflows" / "verify-streams.suggested.yml"}:
+        text = path.read_text()
+        guards = re.findall(r"github\.repository(?:_owner)?\s*==\s*'([^']+)'", text)
+        assert guards, f"{path.name}: data-writing job has no repository guard"
+        assert set(guards) == {canonical}, f"{path.name}: guard names {guards}, expected {canonical!r}"
+
+
 def test_no_secrets_in_verify_steps():
     text = (ROOT / ".github" / "workflows" / "verify-streams.yml").read_text()
     assert "secrets." not in text

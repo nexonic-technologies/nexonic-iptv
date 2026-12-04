@@ -46,3 +46,21 @@ cd website && npm ci && npm run dev         # http://localhost:4321/nexonic-iptv
 - Settings → Actions → General → Workflow permissions: read (workflows request write themselves where needed).
 - Settings → Code security → enable private vulnerability reporting and secret scanning.
 - Branch protection on `main`: require the CI workflow and one review.
+
+## Handoff notes
+
+### 2026-12-04: automation restored
+- **Cause.** After the move to the `nexonic-technologies` organization, the Refresh catalog, Verify streams and
+  Generate playlists jobs still had the guard `github.repository_owner == 'Shahrukhalid'`, so every scheduled run was
+  skipped. The last successful verification was 19 Nov 2026. The guards now name `nexonic-technologies/nexonic-iptv`,
+  and `tests/test_repo_hygiene.py` checks them against `nexonic/config.py`.
+- **Extra sources.** The four lists under `[[discovery.extra_m3u]]` were never read by the scheduled refresh (local
+  clones disable downloads). The workflow now passes `--extra-sources`.
+- **Commit retries.** `scripts/commit_via_api.py` also retries 408, 429 and 499.
+- **Dry run on 2026-12-04** with live iptv-org data: 21 new records, 80 waiting for their first live check, 546
+  channels published, publication guard passed, 0 validation errors. The stream checks themselves cannot run from the
+  maintainer sandbox, so the first real result is the first scheduled Verify streams run after the merge.
+- **After merging.** The push of `scripts/expand_catalog.py` and the workflow file starts Refresh catalog at once;
+  Verify streams and Deploy website follow automatically. Check the job summaries and `reports/changes.md`.
+- **Open items.** 153 records wait for a maintainer to confirm their evidence URL (warnings in
+  `reports/validation.json`, not errors).

@@ -49,6 +49,14 @@ def test_retries_server_errors_then_commits(mod, monkeypatch):
     assert len(calls) == 4
 
 
+@pytest.mark.parametrize("status", [408, 429, 499])
+def test_gateway_timeouts_and_rate_limits_are_retried(mod, monkeypatch, status):
+    monkeypatch.setattr(mod, "_already_committed", lambda *a: False)
+    calls = _replies(monkeypatch, mod, [_resp(status), _resp(200, OK)])
+    assert mod.main() == 0
+    assert len(calls) == 2
+
+
 def test_error_after_the_commit_landed_is_success(mod, monkeypatch):
     monkeypatch.setattr(mod, "_already_committed", lambda *a: True)
     calls = _replies(monkeypatch, mod, [_resp(504)])

@@ -24,7 +24,7 @@ jobs:
   verify:
     # Runs only on trusted refs (schedule, manual, push to main) — never on pull requests from forks.
     if: >-
-      github.repository_owner == 'Shahrukhalid' &&
+      github.repository == 'nexonic-technologies/nexonic-iptv' &&
       (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 90
