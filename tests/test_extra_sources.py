@@ -332,6 +332,28 @@ def test_offline_inputs_and_the_opt_out_flag_never_download_extras(tmp_path, mon
     assert sorted(records(tmp_path)) == ["DemoNews.de@SD"]  # iptv-org alone: the restream host stays rejected
 
 
+def test_local_clones_with_extra_sources_flag_also_read_the_extra_lists(tmp_path, monkeypatch):
+    # The scheduled workflow clones iptv-org and passes both directories; --extra-sources must still read the extra
+    # lists (without downloading iptv-org again) and give the same result as a full download.
+    seen = playlists(tmp_path, monkeypatch)
+    args = ["--streams", str(tmp_path / "streams"), "--database", str(tmp_path / "db"), "--extra-sources"]
+    assert ec.main([*args, "--date", "2026-01-01"]) == 0
+    assert seen["extra"] is True
+    assert "org" not in seen
+    assert sorted(records(tmp_path)) == ["DemoNews.de@SD", "Kids.de@SD", "OtherTV.de@SD", "Third.de@SD"]
+
+
+def test_extra_sources_and_its_opt_out_cannot_be_combined(tmp_path, monkeypatch):
+    playlists(tmp_path, monkeypatch)
+    with pytest.raises(SystemExit):
+        ec.main(["--extra-sources", "--no-extra-sources"])
+
+
+def test_the_scheduled_refresh_reads_the_extra_sources():
+    text = (Path(__file__).resolve().parent.parent / ".github/workflows/refresh-catalog.yml").read_text()
+    assert "expand_catalog.py --streams /tmp/iptv/streams --database /tmp/database/data --extra-sources" in text
+
+
 def test_failed_extra_download_exits_nonzero_and_leaves_data_alone(tmp_path, monkeypatch, capsys):
     playlists(tmp_path, monkeypatch)
 

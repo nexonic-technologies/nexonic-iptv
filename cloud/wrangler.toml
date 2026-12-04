@@ -9,6 +9,11 @@ preview_urls = false
 [observability]
 enabled = true
 
+# Pull requests are built by Cloudflare with `npx wrangler preview`, which refuses to run without this block (the
+# PR check "Workers Builds" failed with "configuration is missing a `previews` block"). Empty is enough: everything
+# else stays at the top level. Production deploys from main are unaffected.
+[previews]
+
 [vars]
 DATA_URL = "https://nexonic-technologies.github.io/nexonic-iptv"
 XTREAM_USER = "nexonic"

@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
-    if: github.repository_owner == 'Shahrukhalid'
+    if: github.repository == 'nexonic-technologies/nexonic-iptv'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

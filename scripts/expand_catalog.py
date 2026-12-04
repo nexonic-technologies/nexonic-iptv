@@ -19,8 +19,8 @@ so nothing reaches a playlist on the strength of this script alone.
     python scripts/expand_catalog.py --streams DIR --database DIR [--extra-m3u FILE ...]
     python scripts/expand_catalog.py            # no paths: downloads the iptv-org data over HTTPS (retries, backoff)
 
-Without both ``--streams`` and ``--database`` the M3U files listed under ``[[discovery.extra_m3u]]`` in
-config/pipeline.toml are downloaded too (https, allowed hosts, retries, size cap) and treated exactly like
+Without both ``--streams`` and ``--database`` (or with ``--extra-sources``, which the scheduled workflow uses next to
+its local clones) the M3U files listed under ``[[discovery.extra_m3u]]`` in config/pipeline.toml are downloaded too (https, allowed hosts, retries, size cap) and treated exactly like
 ``--extra-m3u`` inputs: same rules, no exceptions. Sources are read in a fixed order (iptv-org, ``--extra-m3u`` files,
 configured sources in file order); for one channel the first source that offers an admissible stream wins, and
 duplicates (same normalised URL or same channel identity) are never admitted twice. ``source.reference_url`` points at
@@ -212,15 +212,22 @@ def main(argv=None) -> int:
         action="store_true",
         help="do not download the [[discovery.extra_m3u]] playlists (they are only downloaded when the iptv-org data is)",
     )
+    ap.add_argument(
+        "--extra-sources",
+        action="store_true",
+        help="also download the [[discovery.extra_m3u]] playlists when --streams and --database are given",
+    )
     args = ap.parse_args(argv)
-    if args.streams and args.database:
+    if args.no_extra_sources and args.extra_sources:
+        ap.error("--extra-sources and --no-extra-sources cannot be combined")
+    if args.streams and args.database and not args.extra_sources:
         return run(args, args.streams, args.database)
     cfg = load_pipeline().discovery
     need = tuple(n for n, given in (("iptv", args.streams), ("database", args.database)) if not given)
     with tempfile.TemporaryDirectory() as tmp:
         extras: list[ExtraPlaylist] = []
         try:
-            got = fetch_iptv_org(cfg, Path(tmp), need)
+            got = fetch_iptv_org(cfg, Path(tmp), need) if need else {}
             if not args.no_extra_sources and cfg.extra_m3u:
                 missing: list[str] = []
                 extras = fetch_extra_m3u(cfg, Path(tmp), missing=missing)

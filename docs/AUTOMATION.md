@@ -126,7 +126,8 @@ entries that carry `#EXTHTTP`, `#KODIPROP` or a `|Header=value` suffix are refus
   read, admitted and quarantined per source.
 - **Failures.** A file that no longer exists (404) is skipped with a warning; any other download failure exits non-zero
   and changes nothing. `--no-extra-sources` skips the extra downloads; with both `--streams` and `--database` no
-  network access happens at all.
+  network access happens at all, unless `--extra-sources` is added (the scheduled Refresh catalog workflow does this:
+  it clones iptv-org and still reads the extra lists).
 - **Choosing sources.** Add only repositories with an open licence, plain M3U files and no paid, premium, VOD,
   restream, Xtream or credential-bearing content. Lists without a licence are not used.
 - Quarantined records that a maintainer annotated ("Quarantine reviewed: ...") stay in
@@ -189,6 +190,11 @@ pytest && ruff check . && ruff format --check .
 
 ## Schedule
 Everything runs on GitHub-hosted Actions runners; no self-hosted runner is used.
+
+The data-writing jobs (Refresh catalog, Verify streams, Generate playlists) only run in
+`nexonic-technologies/nexonic-iptv`, so forks never commit or publish. The name in their `if:` guard must match
+`REPO` in `nexonic/config.py`; `tests/test_repo_hygiene.py` fails otherwise. If the repository moves or is renamed,
+update both, or every scheduled run is silently skipped (as happened from 20 Nov to 4 Dec 2026).
 
 | Workflow | Trigger | What it does |
 |---|---|---|

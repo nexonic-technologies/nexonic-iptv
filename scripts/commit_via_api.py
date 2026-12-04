@@ -8,7 +8,7 @@ Only paths under the given prefixes are committed, and nothing is committed when
 
 Requires GITHUB_TOKEN (contents: write) and GITHUB_REPOSITORY; branch defaults to GITHUB_REF_NAME.
 
-GitHub's API sometimes answers 502/503/504 or drops the connection. Those calls are retried with growing pauses,
+GitHub's API sometimes answers 408/429/499/5xx (499: its gateway gave up on a slow request) or drops the connection. Those calls are retried with growing pauses,
 so a long verification run is not thrown away. A timed-out request may still have created the commit, so before
 retrying the script checks whether the branch already holds exactly these changes and then reports success.
 """
@@ -28,7 +28,9 @@ import httpx
 ROOT = Path(__file__).resolve().parent.parent
 MAX_BYTES = 200 * 1024 * 1024  # the whole change; it is sent in parts of at most BATCH_BYTES
 BATCH_BYTES = 30 * 1024 * 1024  # encoded contents per request (GitHub's limit is 45 MB per request)
-RETRY_STATUS = {500, 502, 503, 504}
+# 499 is what GitHub's gateway returns when it gives up on a slow request (it lost a whole verification run once);
+# 408 and 429 are timeouts and rate limits. All of them are temporary.
+RETRY_STATUS = {408, 429, 499, 500, 502, 503, 504}
 WAITS = (5, 15, 45, 90, 180)  # seconds between attempts after a server or network error
 
 
