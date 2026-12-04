@@ -64,3 +64,6 @@ cd website && npm ci && npm run dev         # http://localhost:4321/nexonic-iptv
   Verify streams and Deploy website follow automatically. Check the job summaries and `reports/changes.md`.
 - **Open items.** 153 records wait for a maintainer to confirm their evidence URL (warnings in
   `reports/validation.json`, not errors).
+- **Cloudflare PR check.** Workers Builds runs `npx wrangler preview` for pull requests, which failed with "configuration
+  is missing a `previews` block". `cloud/wrangler.toml` now has an empty `[previews]` table. The dashboard shows root
+  directory `/` while `cloud/README.md` says `/cloud`; production builds from `main` work either way.
