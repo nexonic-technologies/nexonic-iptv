@@ -39,6 +39,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: cine-1-tr
+  name: Cine 1
+  alt_names: []
+  broadcaster: Cine 1
+  country: tr
+  languages:
+  - tr
+  categories:
+  - general
+  website: https://www.cine1.com.tr/
+  stream:
+    url: https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/tr.m3u
+    evidence_url: https://www.cine1.com.tr/
+    evidence_summary: 'Automated owner-domain match: stream host canliyayin.cine1.com.tr is on the broadcaster''s domain cine1.com.tr.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: Cine1.tr@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: edessa-tv-tr
   name: Edessa TV
   alt_names: []
@@ -185,6 +222,82 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-17'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: kudus-tv-tr
+  name: Kudus TV
+  alt_names:
+  - Kudüs TV
+  broadcaster: Kudus TV
+  country: tr
+  languages:
+  - tr
+  categories:
+  - news
+  website: https://www.kudustv.com.tr/
+  stream:
+    url: https://yayin.kudustv.com/981680400/kudustv/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/omerdenizhan/IPTV-M3U/blob/main/m3u/turkiye-iptv-org.m3u
+    evidence_url: https://www.kudustv.com.tr/
+    evidence_summary: 'Automated owner-domain match: stream host yayin.kudustv.com (kudustv.com) shares the broadcaster''s
+      domain name ''kudustv'' (kudustv.com.tr). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: KudusTV.tr@SD
+  logo: null
+  geo:
+    restricted: true
+    regions:
+    - tr
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: moj-tv-tr
+  name: Moj TV
+  alt_names: []
+  broadcaster: Moj TV
+  country: tr
+  languages:
+  - ar
+  categories:
+  - general
+  website: https://mojtv.wns.live/
+  stream:
+    url: https://mojhls.wns.live/hls/stream.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/tr.m3u
+    evidence_url: https://mojtv.wns.live/
+    evidence_summary: 'Automated owner-domain match: stream host mojhls.wns.live is on the broadcaster''s domain wns.live.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: MojTV.tr@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -415,6 +528,44 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: sports-tv-tr
+  name: Sports TV
+  alt_names: []
+  broadcaster: Sports TV
+  country: tr
+  languages:
+  - tr
+  categories:
+  - sports
+  website: http://www.sportstv.com.tr/
+  stream:
+    url: https://live.sportstv.com.tr/hls/low/sportstv.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/omerdenizhan/IPTV-M3U/blob/main/m3u/turkiye-iptv-org.m3u
+    evidence_url: http://www.sportstv.com.tr/
+    evidence_summary: 'Automated owner-domain match: stream host live.sportstv.com.tr is on the broadcaster''s domain sportstv.com.tr.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: SportsTV.tr@SD
+  logo: null
+  geo:
+    restricted: true
+    regions:
+    - tr
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: tgrt-haber-tr
   name: TGRT Haber
   alt_names: []
@@ -537,13 +688,13 @@ channels:
   - general
   website: https://www.tv42.com.tr/
   stream:
-    url: https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8
+    url: https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/tr.m3u
     evidence_url: https://www.tv42.com.tr/
-    evidence_summary: 'Automated owner-domain match: stream host canli.tv42.com.tr is on the broadcaster''s domain tv42.com.tr.
+    evidence_summary: 'Automated owner-domain match: stream host canliyayin.tv42.com.tr is on the broadcaster''s domain tv42.com.tr.
       Channel metadata from iptv-org/database.'
     evidence_checked: null
     notes: ''
@@ -558,7 +709,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

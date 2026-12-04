@@ -636,6 +636,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: cartoon-cartoons-us
+  name: Cartoon Cartoons
+  alt_names: []
+  broadcaster: Cartoon Cartoons
+  country: us
+  languages:
+  - en
+  categories:
+  - kids
+  website: https://cartooncartoons.thatsoretro.com/
+  stream:
+    url: https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/us.m3u
+    evidence_url: https://cartooncartoons.thatsoretro.com/
+    evidence_summary: 'Automated owner-domain match: stream host cartooncartoons.thatsoretro.com is on the broadcaster''s
+      domain thatsoretro.com. Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: CartoonCartoons.us@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: cbs-news-detroit-us
   name: CBS News Detroit
   alt_names: []
@@ -1117,6 +1154,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: fintech-tv-us
+  name: FINTECH.TV
+  alt_names: []
+  broadcaster: FINTECH.TV
+  country: us
+  languages:
+  - en
+  categories:
+  - business
+  website: https://terminal.fintech.tv/
+  stream:
+    url: https://ftv247iovescdn1.fintech.tv/hls/main.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/us.m3u
+    evidence_url: https://terminal.fintech.tv/
+    evidence_summary: 'Automated owner-domain match: stream host ftv247iovescdn1.fintech.tv is on the broadcaster''s domain
+      fintech.tv. Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: FINTECHTV.us@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: fox-news-radio-us
   name: Fox News Radio
   alt_names: []
@@ -1291,44 +1365,6 @@ channels:
     notes: ''
     method: automated-domain-match
   epg_id: GillettePublicAccessTelevisionChannel192.us@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
-- id: gunaz-tv-us
-  name: GunAz TV
-  alt_names:
-  - GünAz TV
-  broadcaster: Ahmad Obali
-  country: us
-  languages:
-  - az
-  categories:
-  - general
-  website: https://www.gunaz.tv/
-  stream:
-    url: https://tv.gunaz.tv/hls/live.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/us.m3u
-    evidence_url: https://www.gunaz.tv/
-    evidence_summary: 'Automated owner-domain match: stream host tv.gunaz.tv is on the broadcaster''s domain gunaz.tv. Channel
-      metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: GunAzTV.us@SD
   logo: null
   geo:
     restricted: unknown
@@ -2534,6 +2570,43 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-17'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: wox-tv-us
+  name: WOX TV
+  alt_names: []
+  broadcaster: WOX TV
+  country: us
+  languages:
+  - es
+  categories:
+  - music
+  website: https://woxtv.net/
+  stream:
+    url: https://www.woxtv.net/senal/woxtv.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/us.m3u
+    evidence_url: https://woxtv.net/
+    evidence_summary: 'Automated owner-domain match: stream host www.woxtv.net is on the broadcaster''s domain woxtv.net.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: WOXTV.us@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

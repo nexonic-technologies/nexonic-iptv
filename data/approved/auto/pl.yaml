@@ -195,6 +195,80 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: telewizja-imperium-pl
+  name: Telewizja Imperium
+  alt_names: []
+  broadcaster: Telewizja Imperium
+  country: pl
+  languages:
+  - pl
+  categories:
+  - general
+  website: https://imperiummedia.pl/
+  stream:
+    url: https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/pl.m3u
+    evidence_url: https://imperiummedia.pl/
+    evidence_summary: 'Automated owner-domain match: stream host str10.imperiummedia.pl is on the broadcaster''s domain imperiummedia.pl.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: TelewizjaImperium.pl@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: tvk-smnt-pl
+  name: TVK SMNT
+  alt_names: []
+  broadcaster: TVK SMNT
+  country: pl
+  languages:
+  - pl
+  categories:
+  - entertainment
+  website: https://tvk.smnt.pl/
+  stream:
+    url: https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/pl.m3u
+    evidence_url: https://tvk.smnt.pl/
+    evidence_summary: 'Automated owner-domain match: stream host tvk.smnt.pl is on the broadcaster''s domain smnt.pl. Channel
+      metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: TVKSMNT.pl@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: tvk-stella-pl
   name: TVK Stella
   alt_names:

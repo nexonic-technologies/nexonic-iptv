@@ -1,6 +1,44 @@
 # Automatically admitted channels (scripts/expand_catalog.py). Published only after a successful live
 # check. Edit by moving a record to data/approved/<cc>.yaml (human-reviewed) or data/rejected/.
 channels:
+- id: 3-16-channel-sa
+  name: 3.16 Channel
+  alt_names: []
+  broadcaster: 3.16 Channel
+  country: sa
+  languages:
+  - ar
+  - en
+  categories:
+  - general
+  website: https://316tv.wns.live/
+  stream:
+    url: https://316hls.wns.live/hls/stream.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/sa.m3u
+    evidence_url: https://316tv.wns.live/
+    evidence_summary: 'Automated owner-domain match: stream host 316hls.wns.live is on the broadcaster''s domain wns.live.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: 316Channel.sa@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: asharq-news-sa
   name: Asharq News
   alt_names:

@@ -10,19 +10,19 @@
 
 | Metric | Value |
 |---|---:|
-| Published channels | 550 |
-| In verified playlist | 490 |
-| Quarantined | 152 |
-| Excluded approved records | 195 |
-| Pending authorization | 43 |
-| New candidates discovered (not published) | 0 |
+| Published channels | 546 |
+| In verified playlist | 486 |
+| Quarantined | 147 |
+| Excluded approved records | 229 |
+| Pending authorization | 44 |
+| New candidates discovered (not published) | 41 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 14 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 0 |
 | Restored (verified again after quarantine) | 1 |
-| Removed from publication | 0 |
+| Removed from publication | 4 |
 
 ## Tiers
 
@@ -30,22 +30,22 @@ Tiers are published separately. Community streams are not limited to the broadca
 
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
-| Official | 550 | 490 | 60 |
-| Community: verified | 3908 | 3908 | 0 |
-| Community: untested | 407 | 0 | 407 |
+| Official | 546 | 486 | 60 |
+| Community: verified | 3901 | 3901 | 0 |
+| Community: untested | 401 | 0 | 401 |
 | Free VOD (items) | 4361 | n/a | n/a |
 
-Community catalogue: 7400 streams (built 2026-11-19T09:41:42Z); never checked: 0; held back after a failed check: 3085; verified means worked at the latest check within 7 days.
+Community catalogue: 7400 streams (built 2026-11-19T09:41:42Z); never checked: 0; held back after a failed check: 3083; verified means worked at the latest check within 7 days.
 
 ## Lifecycle of published channels
 
 | State | Channels |
 |---|---:|
-| intermittent | 164 |
+| intermittent | 161 |
 | restricted | 42 |
 | unknown | 5 |
 | unreachable | 6 |
-| working | 333 |
+| working | 332 |
 
 ## Integrity
 
@@ -63,23 +63,75 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 622 |
+| aggregator-host | 1099 |
+| already-curated | 572 |
+| closed | 113 |
+| duplicate-channel-in-other-source | 172 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1433 |
+| host-not-owned-by-broadcaster | 8737 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1195 |
+| no-database-entry | 3239 |
+| nsfw-or-blocklisted | 7 |
+| sanctions-exclusion | 657 |
+| streams | 23255 |
+| subscription-service | 124 |
+| url-policy | 5209 |
+
+## New candidates discovered (not published) (41)
+
+| Channel | Country | Detail |
+|---|---|---|
+| 3.16 Channel (`3-16-channel-sa`) | sa | record: approved, kind: awaiting-first-check |
+| Agro TV Moldova (`agro-tv-moldova-md`) | md | record: approved, kind: awaiting-first-check |
+| Air Connect TV (`air-connect-tv-fr`) | fr | record: approved, kind: awaiting-first-check |
+| Atlantic TV (`atlantic-tv-tt`) | tt | record: approved, kind: awaiting-first-check |
+| Atlantico Television (`atlantico-television-es`) | es | record: approved, kind: awaiting-first-check |
+| Aupur Television (`aupur-television-co`) | co | record: approved, kind: awaiting-first-check |
+| BAM-TV (`bam-tv-be`) | be | record: approved, kind: awaiting-first-check |
+| BurrianaTeVe (`burrianateve-es`) | es | record: approved, kind: awaiting-first-check |
+| Busuioc TV (`busuioc-tv-md`) | md | record: approved, kind: awaiting-first-check |
+| Canal 3 Arroyito (`canal-3-arroyito-ar`) | ar | record: approved, kind: awaiting-first-check |
+| Cartoon Cartoons (`cartoon-cartoons-us`) | us | record: approved, kind: awaiting-first-check |
+| Cine 1 (`cine-1-tr`) | tr | record: approved, kind: awaiting-first-check |
+| Daabaaru TV (`daabaaru-tv-bj`) | bj | record: approved, kind: awaiting-first-check |
+| Dream Channel (`dream-channel-cm`) | cm | record: pending |
+| Fieri Tv (`fieri-tv-al`) | al | record: approved, kind: awaiting-first-check |
+| FINTECH.TV (`fintech-tv-us`) | us | record: approved, kind: awaiting-first-check |
+| Kanal 0 (`kanal-0-bg`) | bg | record: approved, kind: awaiting-first-check |
+| KBS TV (`kbs-tv-ug`) | ug | record: approved, kind: awaiting-first-check |
+| KTV (`ktv-ug`) | ug | record: approved, kind: awaiting-first-check |
+| Kudus TV (`kudus-tv-tr`) | tr | record: approved, kind: awaiting-first-check |
+| Moj TV (`moj-tv-tr`) | tr | record: approved, kind: awaiting-first-check |
+| MSJ TV (`msj-tv-kh`) | kh | record: approved, kind: awaiting-first-check |
+| Osorno TV (`osorno-tv-cl`) | cl | record: approved, kind: awaiting-first-check |
+| Patefona TV (`patefona-tv-il`) | il | record: approved, kind: awaiting-first-check |
+| Show Plus TV (`show-plus-tv-az`) | az | record: approved, kind: awaiting-first-check |
+
+16 more in `reports/changes.json`.
+
+## Channels updated (metadata or URL) (14)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Alawla TV (`alawla-tv-iq`) | iq | fields: ['website'], url_changed: False |
+| AlternaTV (`alternatv-ar`) | ar | fields: ['stream_url'], url_changed: True |
+| Baku.TV (`baku-tv-az`) | az | fields: ['epg_id'], url_changed: False |
+| CGTN Arabic (`cgtn-arabic-cn`) | cn | fields: ['stream_url'], url_changed: True |
+| CGTN French (`cgtn-french-cn`) | cn | fields: ['stream_url'], url_changed: True |
+| CGTN Russian (`cgtn-russian-cn`) | cn | fields: ['stream_url'], url_changed: True |
+| CGTN Spanish (`cgtn-spanish-cn`) | cn | fields: ['stream_url'], url_changed: True |
+| CTV (`ctv-bo`) | bo | fields: ['broadcaster'], url_changed: False |
+| ICONE TV (`icone-tv-bj`) | bj | fields: ['stream_url'], url_changed: True |
+| Ictimai TV (`ictimai-tv-az`) | az | fields: ['epg_id', 'geo'], url_changed: False |
+| La 1 Canarias (`la-1-canarias-es`) | es | fields: ['geo', 'stream_url'], url_changed: True |
+| La 1 Catalunya (`la-1-catalunya-es`) | es | fields: ['geo', 'stream_url'], url_changed: True |
+| Samarra TV (`samarra-tv-iq`) | iq | fields: ['stream_url'], url_changed: True |
+| TV 42 (`tv-42-tr`) | tr | fields: ['stream_url'], url_changed: True |
 
 ## Newly failing (1)
 
@@ -92,3 +144,12 @@ Nothing.
 | Channel | Country | Detail |
 |---|---|---|
 | Digital Channel (`digital-channel-bj`) | bj | restored_at: 2026-11-19T11:40:07Z |
+
+## Removed from publication (4)
+
+| Channel | Country | Detail |
+|---|---|---|
+| APA Tv (`apa-tv-az`) | az |  |
+| Epic Bharat (`epic-bharat-in`) | in |  |
+| GunAz TV (`gunaz-tv-us`) | us |  |
+| Parlamento de Navarra (`parlamento-de-navarra-es`) | es |  |

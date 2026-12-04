@@ -113,45 +113,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: epic-bharat-in
-  name: Epic Bharat
-  alt_names:
-  - EPIC भारत
-  - Nazara TV
-  broadcaster: The Epic Company
-  country: in
-  languages:
-  - hi
-  categories:
-  - entertainment
-  website: https://www.epicon.in/live-tv/nazara-live-tv
-  stream:
-    url: https://epiconvh.akamaized.net/live/nazara/master.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/in.m3u
-    evidence_url: https://www.epicon.in/live-tv/nazara-live-tv
-    evidence_summary: 'Automated owner-domain match: CDN hostname epiconvh.akamaized.net is named for the broadcaster''s domain
-      ''epicon'' (epicon.in). Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: EpicBharat.in@Digital
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: guarantee-news-in
   name: Guarantee News
   alt_names: []
@@ -338,43 +299,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: raj-pariwar-in
-  name: Raj Pariwar
-  alt_names: []
-  broadcaster: Raj Television Network
-  country: in
-  languages:
-  - hi
-  categories:
-  - news
-  website: http://www.rajtvnet.in/
-  stream:
-    url: https://livestream.rajtvnet.in/hlslive/Admin/px08241089/live/Raj_Pariwar/master_1.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/in.m3u
-    evidence_url: http://www.rajtvnet.in/
-    evidence_summary: 'Automated owner-domain match: stream host livestream.rajtvnet.in is on the broadcaster''s domain rajtvnet.in.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: RajPariwar.in@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-11-12'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-11-12'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: tarang-music-in
   name: Tarang Music
   alt_names:
@@ -521,6 +445,44 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-17'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: wayanad-vision-in
+  name: Wayanad Vision
+  alt_names:
+  - Wayanad Vision Live
+  broadcaster: Wayanad Vision Communicators Pvt. Ltd.
+  country: in
+  languages:
+  - ml
+  categories:
+  - general
+  website: https://wayanadvision.in/
+  stream:
+    url: https://online.wayanadvision.in/hls/wayanadvision.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/in.m3u
+    evidence_url: https://wayanadvision.in/
+    evidence_summary: 'Automated owner-domain match: stream host online.wayanadvision.in is on the broadcaster''s domain wayanadvision.in.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: WayanadVision.in@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

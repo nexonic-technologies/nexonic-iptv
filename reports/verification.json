@@ -4,16 +4,16 @@
     "started_at": "2026-11-19T11:39:55Z",
     "finished_at": "2026-11-19T11:46:00Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 745,
+    "checked": 735,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 59,
+      "GEO_RESTRICTED": 58,
       "INVALID_STREAM": 9,
       "TIMEOUT": 26,
-      "UNAVAILABLE": 125,
+      "UNAVAILABLE": 120,
       "UNKNOWN": 53,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 470
+      "VERIFIED_WORKING": 466
     },
     "results": [
       {
@@ -1310,32 +1310,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "apa-tv-az",
-        "status": "VERIFIED_WORKING",
-        "checked_at": "2026-11-19T11:40:02Z",
-        "level": 5,
-        "http_status": 200,
-        "latency_ms": 434,
-        "error": "",
-        "media_readable": true,
-        "details": {
-          "content_type": "application/vnd.apple.mpegurl",
-          "ffprobe": "ok",
-          "ffprobe_height": 1080,
-          "ffprobe_streams": [
-            "video"
-          ],
-          "max_resolution": "1080p",
-          "run_id": "run-20261119T113955Z",
-          "segment_container": "fmp4",
-          "segments_listed": 7,
-          "target_duration": 2.0,
-          "variants": 1
-        },
-        "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "apsara-tv11-kh",
         "status": "UNAVAILABLE",
         "checked_at": "2026-11-19T11:41:32Z",
@@ -2456,21 +2430,6 @@
           "variants": 1
         },
         "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "canal-1-mar-menor-torre-pacheco-es",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-11-19T11:40:51Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261119T113955Z"
-        },
-        "method": "httpx",
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
@@ -5179,35 +5138,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "epic-bharat-in",
-        "status": "VERIFIED_WORKING",
-        "checked_at": "2026-11-19T11:41:16Z",
-        "level": 5,
-        "http_status": 200,
-        "latency_ms": 618,
-        "error": "",
-        "media_readable": true,
-        "details": {
-          "content_type": "application/x-mpegurl",
-          "ffprobe": "ok",
-          "ffprobe_height": 360,
-          "ffprobe_streams": [
-            "audio",
-            "data",
-            "video"
-          ],
-          "max_resolution": "1080p",
-          "note": "playlist has EXT-X-ENDLIST (not a live window)",
-          "run_id": "run-20261119T113955Z",
-          "segment_container": "mpeg-ts",
-          "segments_listed": 10,
-          "target_duration": 6.0,
-          "variants": 4
-        },
-        "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "esport3",
         "status": "GEO_RESTRICTED",
         "checked_at": "2026-11-19T11:44:25Z",
@@ -5593,21 +5523,6 @@
           "target_duration": 10.0
         },
         "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "fibwi-es",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-11-19T11:40:55Z",
-        "level": 2,
-        "http_status": 404,
-        "latency_ms": 712,
-        "error": "HTTP 404 (stream not found)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261119T113955Z"
-        },
-        "method": "httpx",
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
@@ -6228,31 +6143,6 @@
           "segment_container": "mpeg-ts",
           "segments_listed": 3,
           "target_duration": 10.0
-        },
-        "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "gunaz-tv-us",
-        "status": "VERIFIED_WORKING",
-        "checked_at": "2026-11-19T11:43:05Z",
-        "level": 5,
-        "http_status": 200,
-        "latency_ms": 514,
-        "error": "",
-        "media_readable": true,
-        "details": {
-          "content_type": "application/vnd.apple.mpegurl",
-          "ffprobe": "ok",
-          "ffprobe_height": 1080,
-          "ffprobe_streams": [
-            "audio",
-            "video"
-          ],
-          "run_id": "run-20261119T113955Z",
-          "segment_container": "mpeg-ts",
-          "segments_listed": 5,
-          "target_duration": 4.0
         },
         "method": "httpx+ffprobe",
         "location": "github-actions (Linux, GitHub-hosted runner)"
@@ -7635,36 +7525,6 @@
           "target_duration": 7.0
         },
         "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "la-urban-tv-es",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-11-19T11:40:56Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'urbanrevolution.es'. (_ssl.c:1011)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261119T113955Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "la5-it",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-11-19T11:44:35Z",
-        "level": 1,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "DNS resolution failed for live3-mediaset-it.akamaized.net: [Errno -2] Name or service not known",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261119T113955Z"
-        },
-        "method": "httpx",
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
@@ -10086,34 +9946,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "parlamento-de-navarra-es",
-        "status": "VERIFIED_WORKING",
-        "checked_at": "2026-11-19T11:40:57Z",
-        "level": 5,
-        "http_status": 200,
-        "latency_ms": 687,
-        "error": "",
-        "media_readable": true,
-        "details": {
-          "content_type": "application/vnd.apple.mpegurl",
-          "ffprobe": "ok",
-          "ffprobe_height": 720,
-          "ffprobe_streams": [
-            "audio",
-            "data",
-            "video"
-          ],
-          "max_resolution": "720p",
-          "run_id": "run-20261119T113955Z",
-          "segment_container": "mpeg-ts",
-          "segments_listed": 3,
-          "target_duration": 10.0,
-          "variants": 1
-        },
-        "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "parranda-vallenata-co",
         "status": "VERIFIED_WORKING",
         "checked_at": "2026-11-19T11:43:46Z",
@@ -11149,21 +10981,6 @@
         "http_status": 403,
         "latency_ms": 180,
         "error": "HTTP 403 for a stream known or hinted to be region-limited",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261119T113955Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "raj-pariwar-in",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-11-19T11:41:18Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
         "media_readable": null,
         "details": {
           "run_id": "run-20261119T113955Z"
@@ -14863,21 +14680,6 @@
         "level": 2,
         "http_status": 403,
         "latency_ms": 76,
-        "error": "HTTP 403 for a stream known or hinted to be region-limited",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261119T113955Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "tv5monde-info-fr",
-        "status": "GEO_RESTRICTED",
-        "checked_at": "2026-11-19T11:44:21Z",
-        "level": 2,
-        "http_status": 403,
-        "latency_ms": 77,
         "error": "HTTP 403 for a stream known or hinted to be region-limited",
         "media_readable": null,
         "details": {

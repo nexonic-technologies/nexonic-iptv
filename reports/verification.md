@@ -3,20 +3,20 @@
 - Run: `run-20261119T113955Z`
 - Started: 2026-11-19T11:39:55Z (UTC) · Finished: 2026-11-19T11:46:00Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 745
+- Channels checked: 735
 
 Results describe reachability **from the checker's network location at that time** only.
 
 | Status | Count |
 |---|---:|
 | `AUTH_REQUIRED` | 2 |
-| `GEO_RESTRICTED` | 59 |
+| `GEO_RESTRICTED` | 58 |
 | `INVALID_STREAM` | 9 |
 | `TIMEOUT` | 26 |
-| `UNAVAILABLE` | 125 |
+| `UNAVAILABLE` | 120 |
 | `UNKNOWN` | 53 |
 | `UNSUPPORTED` | 1 |
-| `VERIFIED_WORKING` | 470 |
+| `VERIFIED_WORKING` | 466 |
 
 | Channel | Status | Level | HTTP | Latency | Checked (UTC) | Note |
 |---|---|---:|---:|---:|---|---|
@@ -77,7 +77,6 @@ Results describe reachability **from the checker's network location at that time
 | AlternaTV | `VERIFIED_WORKING` | 5 | 200 | 532 ms | 2026-11-19T11:39:57Z |  |
 | America Internacional | `UNAVAILABLE` | 4 | 200 | 382 ms | 2026-11-19T11:42:07Z | connection error: ConnectError |
 | Anand TV | `VERIFIED_WORKING` | 5 | 200 | 921 ms | 2026-11-19T11:42:57Z | 720p |
-| APA Tv | `VERIFIED_WORKING` | 5 | 200 | 434 ms | 2026-11-19T11:40:02Z | 1080p |
 | Apsara TV11 | `UNAVAILABLE` | 2 | – | – | 2026-11-19T11:41:32Z | connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed |
 | ARD-alpha | `UNAVAILABLE` | 2 | – | – | 2026-11-19T11:40:40Z | connection error: ConnectError: All connection attempts failed |
 | ARDB TV | `VERIFIED_WORKING` | 5 | 200 | 665 ms | 2026-11-19T11:41:32Z |  |
@@ -132,7 +131,6 @@ Results describe reachability **from the checker's network location at that time
 | BX Arts | `UNKNOWN` | 2 | 403 | 58 ms | 2026-11-19T11:44:08Z | HTTP 403 forbidden (could be regional limits or access control) |
 | BX Culture | `UNKNOWN` | 2 | 403 | 63 ms | 2026-11-19T11:43:40Z | HTTP 403 forbidden (could be regional limits or access control) |
 | Can Tho TV | `VERIFIED_WORKING` | 5 | 200 | 642 ms | 2026-11-19T11:43:12Z | 1080p |
-| Canal 1 Mar Menor Torre Pacheco | `UNAVAILABLE` | 2 | – | – | 2026-11-19T11:40:51Z | connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed |
 | Canal 10 | `INVALID_STREAM` | 3 | 200 | 82 ms | 2026-11-19T11:42:00Z | unexpected content type text/html |
 | Canal 24 Horas | `UNKNOWN` | 2 | 403 | 56 ms | 2026-11-19T11:44:34Z | HTTP 403 forbidden (could be regional limits or access control) |
 | Canal 5 TV Max | `VERIFIED_WORKING` | 5 | 200 | 174 ms | 2026-11-19T11:42:12Z |  |
@@ -250,7 +248,6 @@ Results describe reachability **from the checker's network location at that time
 | Elyssa TV | `VERIFIED_WORKING` | 5 | 200 | 529 ms | 2026-11-19T11:42:41Z | 1080p |
 | EMI TV | `VERIFIED_WORKING` | 5 | 200 | 1058 ms | 2026-11-19T11:42:16Z |  |
 | Emisora Comunitaria 104.1 FM | `UNAVAILABLE` | 2 | 404 | 595 ms | 2026-11-19T11:40:34Z | HTTP 404 (stream not found) |
-| Epic Bharat | `VERIFIED_WORKING` | 5 | 200 | 618 ms | 2026-11-19T11:41:16Z | 1080p |
 | Esport3 | `GEO_RESTRICTED` | 2 | 403 | 75 ms | 2026-11-19T11:44:25Z | HTTP 403 for a stream known or hinted to be region-limited |
 | ETV 2 | `VERIFIED_WORKING` | 5 | 200 | 569 ms | 2026-11-19T11:43:47Z |  |
 | ETV | `VERIFIED_WORKING` | 5 | 200 | 708 ms | 2026-11-19T11:40:49Z |  |
@@ -266,7 +263,6 @@ Results describe reachability **from the checker's network location at that time
 | Euronews Russian | `VERIFIED_WORKING` | 5 | 200 | 176 ms | 2026-11-19T11:41:02Z | 720p |
 | Euronews Español | `VERIFIED_WORKING` | 5 | 200 | 182 ms | 2026-11-19T11:44:38Z | 720p |
 | Farra Play | `VERIFIED_WORKING` | 5 | 200 | 158 ms | 2026-11-19T11:42:13Z |  |
-| Fibwi | `UNAVAILABLE` | 2 | 404 | 712 ms | 2026-11-19T11:40:55Z | HTTP 404 (stream not found) |
 | Finest TV | `TIMEOUT` | 2 | – | – | 2026-11-19T11:40:42Z | no response within 10s |
 | FNX | `VERIFIED_WORKING` | 5 | 200 | 142 ms | 2026-11-19T11:43:40Z | 1080p |
 | Folk TV | `VERIFIED_WORKING` | 5 | 200 | 425 ms | 2026-11-19T11:43:57Z |  |
@@ -293,7 +289,6 @@ Results describe reachability **from the checker's network location at that time
 | Grand Cinema | `VERIFIED_WORKING` | 5 | 200 | 405 ms | 2026-11-19T11:42:45Z |  |
 | Guangzhou TV | `VERIFIED_WORKING` | 5 | 200 | 1170 ms | 2026-11-19T11:40:27Z |  |
 | Guarantee News | `VERIFIED_WORKING` | 5 | 200 | 737 ms | 2026-11-19T11:41:16Z |  |
-| GunAz TV | `VERIFIED_WORKING` | 5 | 200 | 514 ms | 2026-11-19T11:43:05Z |  |
 | GZT | `VERIFIED_WORKING` | 5 | 200 | 403 ms | 2026-11-19T11:43:39Z | 1080p |
 | Hamdard TV | `VERIFIED_WORKING` | 5 | 200 | 972 ms | 2026-11-19T11:40:17Z | 720p |
 | Harbin Comprehensive News Channel | `VERIFIED_WORKING` | 5 | 200 | 1033 ms | 2026-11-19T11:40:28Z |  |
@@ -358,8 +353,6 @@ Results describe reachability **from the checker's network location at that time
 | La 2 Catalunya | `UNKNOWN` | 2 | 403 | 58 ms | 2026-11-19T11:44:21Z | HTTP 403 forbidden (could be regional limits or access control) |
 | La Otra | `UNAVAILABLE` | 2 | 400 | 65 ms | 2026-11-19T11:43:26Z | HTTP 400 |
 | La Tremenda TV | `VERIFIED_WORKING` | 5 | 200 | 273 ms | 2026-11-19T11:42:09Z |  |
-| La Urban TV | `UNAVAILABLE` | 2 | – | – | 2026-11-19T11:40:56Z | connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed |
-| La5 | `UNAVAILABLE` | 1 | – | – | 2026-11-19T11:44:35Z | DNS resolution failed for live3-mediaset-it.akamaized.net: [Errno -2] Name or service not  |
 | Laboral TV | `UNAVAILABLE` | 1 | – | – | 2026-11-19T11:40:11Z | DNS resolution failed for tv.laboralsst.com.br: [Errno -2] Name or service not known |
 | Lakewood Channel 8 | `UNAVAILABLE` | 2 | 404 | 189 ms | 2026-11-19T11:43:06Z | HTTP 404 (stream not found) |
 | Lang Son TV | `VERIFIED_WORKING` | 5 | 200 | 1018 ms | 2026-11-19T11:43:12Z | 1080p |
@@ -467,7 +460,6 @@ Results describe reachability **from the checker's network location at that time
 | Palm Beaches TV | `VERIFIED_WORKING` | 5 | 200 | 222 ms | 2026-11-19T11:43:08Z | 720p |
 | Pamir TV | `VERIFIED_WORKING` | 5 | 200 | 201 ms | 2026-11-19T11:40:17Z |  |
 | Paraguay TV | `VERIFIED_WORKING` | 5 | 200 | 2692 ms | 2026-11-19T11:42:14Z |  |
-| Parlamento de Navarra | `VERIFIED_WORKING` | 5 | 200 | 687 ms | 2026-11-19T11:40:57Z | 720p |
 | Parranda Vallenata | `VERIFIED_WORKING` | 5 | 200 | 492 ms | 2026-11-19T11:43:46Z |  |
 | PBS Kids Alaska | `VERIFIED_WORKING` | 5 | 200 | 129 ms | 2026-11-19T11:44:26Z | 720p |
 | PBS Kids Hawaii | `VERIFIED_WORKING` | 5 | 200 | 134 ms | 2026-11-19T11:44:33Z | 720p |
@@ -515,7 +507,6 @@ Results describe reachability **from the checker's network location at that time
 | Rai Sport | `GEO_RESTRICTED` | 2 | 403 | 168 ms | 2026-11-19T11:44:39Z | HTTP 403 for a stream known or hinted to be region-limited |
 | Rai Storia | `GEO_RESTRICTED` | 2 | 403 | 271 ms | 2026-11-19T11:44:12Z | HTTP 403 for a stream known or hinted to be region-limited |
 | Rai YoYo | `GEO_RESTRICTED` | 2 | 403 | 180 ms | 2026-11-19T11:44:37Z | HTTP 403 for a stream known or hinted to be region-limited |
-| Raj Pariwar | `UNAVAILABLE` | 2 | – | – | 2026-11-19T11:41:18Z | connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed |
 | Rakosmente TV | `TIMEOUT` | 2 | – | – | 2026-11-19T11:41:11Z | no response within 10s |
 | Rally TV | `VERIFIED_WORKING` | 5 | 200 | 172 ms | 2026-11-19T11:43:09Z | 1080p |
 | rbb Fernsehen Berlin | `GEO_RESTRICTED` | 2 | 403 | 352 ms | 2026-11-19T11:43:24Z | HTTP 403 for a stream known or hinted to be region-limited |
@@ -684,7 +675,6 @@ Results describe reachability **from the checker's network location at that time
 | TV5Monde Asia | `GEO_RESTRICTED` | 2 | 403 | 232 ms | 2026-11-19T11:41:04Z | HTTP 403 for a stream known or hinted to be region-limited |
 | TV5Monde Europe | `GEO_RESTRICTED` | 2 | 403 | 93 ms | 2026-11-19T11:43:49Z | HTTP 403 for a stream known or hinted to be region-limited |
 | TV5Monde France Belgium Switzerland Monaco | `GEO_RESTRICTED` | 2 | 403 | 76 ms | 2026-11-19T11:44:12Z | HTTP 403 for a stream known or hinted to be region-limited |
-| TV5Monde Info | `GEO_RESTRICTED` | 2 | 403 | 77 ms | 2026-11-19T11:44:21Z | HTTP 403 for a stream known or hinted to be region-limited |
 | TV5Monde Pacific | `GEO_RESTRICTED` | 2 | 403 | 21 ms | 2026-11-19T11:44:26Z | HTTP 403 for a stream known or hinted to be region-limited |
 | TV5Monde Style | `VERIFIED_WORKING` | 5 | 200 | 221 ms | 2026-11-19T11:44:30Z | 1080p |
 | TV7+ | `UNAVAILABLE` | 2 | 404 | 657 ms | 2026-11-19T11:42:55Z | HTTP 404 (stream not found) |
@@ -772,15 +762,15 @@ Compared with the run at 2026-11-19T09:41:29Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 41 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 14 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 0 |
 | Restored (verified again after quarantine) | 1 |
-| Removed from publication | 0 |
+| Removed from publication | 4 |
 
-Published 550 · verified playlist 490 · quarantined 152 · pending authorization 43 · integrity OK. Details: `reports/changes.md`.
+Published 546 · verified playlist 486 · quarantined 147 · pending authorization 44 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 550 (490 verified) · community 3908 verified / 407 untested · free VOD 4361 items.
+Tiers: official 546 (486 verified) · community 3901 verified / 401 untested · free VOD 4361 items.

@@ -321,3 +321,41 @@ channels:
       with a WEB TV section, but no live player or host was visible. Maintainer must confirm the WEB TV page plays this stream
       (port 8443) free without login.'
     rejection_reason: ''
+- id: dream-channel-cm
+  name: Dream Channel
+  alt_names: []
+  broadcaster: Dream Channel
+  country: cm
+  languages:
+  - fr
+  categories:
+  - culture
+  website: https://webtv.dreamtv.cm/
+  stream:
+    url: https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/cm.m3u
+    evidence_url: https://webtv.dreamtv.cm/
+    evidence_summary: 'Automated owner-domain match: stream host webtv.dreamtv.cm is on the broadcaster''s domain dreamtv.cm.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: DreamChannel.cm@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: pending
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: none
+    adult_screening: uncertain
+    notes: 'Quarantined by moderation: name: ambiguous term(s) [''dream''] need manual review; broadcaster: ambiguous term(s)
+      [''dream''] need manual review'
+    rejection_reason: ''

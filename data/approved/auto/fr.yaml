@@ -76,6 +76,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: air-connect-tv-fr
+  name: Air Connect TV
+  alt_names: []
+  broadcaster: Air Connect TV
+  country: fr
+  languages:
+  - fr
+  categories:
+  - music
+  website: https://airconnectradio.com/tv
+  stream:
+    url: https://tv.airconnectradio.com/live.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/fr.m3u
+    evidence_url: https://airconnectradio.com/tv
+    evidence_summary: 'Automated owner-domain match: stream host tv.airconnectradio.com is on the broadcaster''s domain airconnectradio.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: AirConnectTV.fr@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: euronews-russian-fr
   name: Euronews Russian
   alt_names:
@@ -187,6 +224,193 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-17'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: trace-africa-fr
+  name: Trace Africa
+  alt_names: []
+  broadcaster: Trace Africa
+  country: fr
+  languages:
+  - en
+  - fr
+  categories:
+  - music
+  website: http://trace.tv/trace-africa/
+  stream:
+    url: https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/LITUATUI/M3UPT/blob/main/M3U/M3UPT.m3u
+    evidence_url: http://trace.tv/trace-africa/
+    evidence_summary: 'Automated owner-domain match: stream host channels.trace.plus (trace.plus) shares the broadcaster''s
+      domain name ''trace'' (trace.tv). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: TraceAfrica.fr
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: trace-kitoko-fr
+  name: Trace Kitoko
+  alt_names: []
+  broadcaster: Trace Kitoko
+  country: fr
+  languages:
+  - fr
+  categories:
+  - music
+  website: https://trace.company/activities/television/trace-kitoko/
+  stream:
+    url: https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/LITUATUI/M3UPT/blob/main/M3U/M3UPT.m3u
+    evidence_url: https://trace.company/activities/television/trace-kitoko/
+    evidence_summary: 'Automated owner-domain match: stream host channels.trace.plus (trace.plus) shares the broadcaster''s
+      domain name ''trace'' (trace.company). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: TraceKitoko.fr
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: trace-naija-fr
+  name: Trace Naija
+  alt_names: []
+  broadcaster: Trace Naija
+  country: fr
+  languages:
+  - en
+  categories:
+  - music
+  website: http://trace.tv/trace-naija/
+  stream:
+    url: https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/LITUATUI/M3UPT/blob/main/M3U/M3UPT.m3u
+    evidence_url: http://trace.tv/trace-naija/
+    evidence_summary: 'Automated owner-domain match: stream host channels.trace.plus (trace.plus) shares the broadcaster''s
+      domain name ''trace'' (trace.tv). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: TraceNaija.fr
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: trace-toca-fr
+  name: Trace Toca
+  alt_names: []
+  broadcaster: Trace Toca
+  country: fr
+  languages:
+  - pt
+  categories:
+  - music
+  website: https://fr.trace.tv/trace-toca/
+  stream:
+    url: https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/LITUATUI/M3UPT/blob/main/M3U/M3UPT.m3u
+    evidence_url: https://fr.trace.tv/trace-toca/
+    evidence_summary: 'Automated owner-domain match: stream host channels.trace.plus (trace.plus) shares the broadcaster''s
+      domain name ''trace'' (trace.tv). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: TraceToca.fr
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: tv5-monde-fr
+  name: TV5 Monde
+  alt_names:
+  - TV5
+  broadcaster: France Télévisions
+  country: fr
+  languages:
+  - fr
+  categories:
+  - general
+  website: http://www.tv5monde.com/
+  stream:
+    url: https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/LITUATUI/M3UPT/blob/main/M3U/M3UPT.m3u
+    evidence_url: http://www.tv5monde.com/
+    evidence_summary: 'Automated owner-domain match: stream host ott.tv5monde.com is on the broadcaster''s domain tv5monde.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: TV5Monde.fr
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -305,44 +529,6 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
-- id: tv5monde-info-fr
-  name: TV5Monde Info
-  alt_names: []
-  broadcaster: TV5Monde Info
-  country: fr
-  languages:
-  - fr
-  categories:
-  - news
-  website: https://maghreb-orient.tv5monde.com/en/direct-tv5monde-info
-  stream:
-    url: https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/fr.m3u
-    evidence_url: https://maghreb-orient.tv5monde.com/en/direct-tv5monde-info
-    evidence_summary: 'Automated owner-domain match: stream host ott.tv5monde.com is on the broadcaster''s domain tv5monde.com.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: TV5MondeInfo.fr@SD
-  logo: null
-  geo:
-    restricted: true
-    regions:
-    - fr
-  is_nsfw: false
-  first_discovered: '2026-10-28'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

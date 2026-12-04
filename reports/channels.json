@@ -564,7 +564,7 @@
     "general"
    ],
    "website": "https://tv.alterna.ar/",
-   "stream_url": "https://tv.alterna.ar/stream/hls/live.m3u8",
+   "stream_url": "https://tv.alterna.ar/web/live.m3u8",
    "protocol": "hls",
    "epg_id": "AlternaTV.ar@SD",
    "geo_restricted": "unknown",
@@ -589,7 +589,7 @@
    "quarantined": false,
    "restored_at": "2026-11-18T09:23:05Z",
    "last_validated": "2026-11-19T11:39:57Z",
-   "last_metadata_update": "2026-10-17",
+   "last_metadata_update": "2026-11-19",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/ar.m3u",
     "evidence_url": "https://tv.alterna.ar/",
@@ -598,7 +598,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-04"
    }
   },
   {
@@ -1206,60 +1206,6 @@
    }
   },
   {
-   "id": "apa-tv-az",
-   "name": "APA Tv",
-   "broadcaster": "APA Tv",
-   "country": "az",
-   "country_name": "Azerbaijan",
-   "flag": "🇦🇿",
-   "languages": [
-    "az"
-   ],
-   "language_names": [
-    "Azerbaijani"
-   ],
-   "categories": [
-    "news"
-   ],
-   "website": "https://apa.tv/",
-   "stream_url": "http://stream.apa.tv/apastream/index.m3u8",
-   "protocol": "hls",
-   "epg_id": "APATv.az@SD",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://apa.tv/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": "1080p",
-   "health": {
-    "score": 100,
-    "grade": "Excellent",
-    "display_status": "verified-recently",
-    "last_checked": "2026-11-19T11:40:02Z",
-    "last_success": "2026-11-19T11:40:02Z",
-    "last_status": "VERIFIED_WORKING",
-    "checks_in_window": 21,
-    "success_rate": 1.0,
-    "median_latency_ms": 434
-   },
-   "lifecycle": "working",
-   "quarantined": false,
-   "restored_at": null,
-   "last_validated": "2026-11-19T11:40:02Z",
-   "last_metadata_update": "2026-10-17",
-   "provenance": {
-    "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/az.m3u",
-    "evidence_url": "https://apa.tv/",
-    "evidence_summary": "Automated owner-domain match: stream host stream.apa.tv is on the broadcaster's domain apa.tv. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-10-17",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
-   }
-  },
-  {
    "id": "baku-tv-az",
    "name": "Baku.TV",
    "broadcaster": "Baku.TV",
@@ -1278,7 +1224,7 @@
    "website": "https://baku.tv/",
    "stream_url": "https://rtmp.baku.tv/hls/bakutv.m3u8",
    "protocol": "hls",
-   "epg_id": "BakuTV.az@SD",
+   "epg_id": "BakuTV.az",
    "geo_restricted": "unknown",
    "geo_regions": [],
    "evidence_url": "https://baku.tv/",
@@ -1301,7 +1247,7 @@
    "quarantined": false,
    "restored_at": null,
    "last_validated": "2026-11-19T11:40:02Z",
-   "last_metadata_update": "2026-10-17",
+   "last_metadata_update": "2026-11-19",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/az.m3u",
     "evidence_url": "https://baku.tv/",
@@ -1310,7 +1256,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-04"
    }
   },
   {
@@ -1918,7 +1864,7 @@
   {
    "id": "ctv-bo",
    "name": "CTV",
-   "broadcaster": "CTV",
+   "broadcaster": "Copacabana de Televisión S.R.L. CTV S.R.L.",
    "country": "bo",
    "country_name": "Bolivia",
    "flag": "🇧🇴",
@@ -1957,7 +1903,7 @@
    "quarantined": false,
    "restored_at": "2026-11-18T09:23:19Z",
    "last_validated": "2026-11-19T11:40:10Z",
-   "last_metadata_update": "2026-11-18",
+   "last_metadata_update": "2026-11-19",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/bo.m3u",
     "evidence_url": "https://ctvbolivia.com/",
@@ -1966,7 +1912,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-11-18"
+    "reviewed_at": "2026-12-04"
    }
   },
   {
@@ -4414,7 +4360,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-04"
    }
   },
   {
@@ -9297,62 +9243,6 @@
    }
   },
   {
-   "id": "parlamento-de-navarra-es",
-   "name": "Parlamento de Navarra",
-   "broadcaster": "Parlamento de Navarra",
-   "country": "es",
-   "country_name": "Spain",
-   "flag": "🇪🇸",
-   "languages": [
-    "es",
-    "eu"
-   ],
-   "language_names": [
-    "Spanish",
-    "Basque"
-   ],
-   "categories": [
-    "legislative"
-   ],
-   "website": "https://www.parlamentodenavarra.es/",
-   "stream_url": "https://broadcasting.parlamentodenavarra.es/live/canal1/master.m3u8",
-   "protocol": "hls",
-   "epg_id": "ParlamentodeNavarra.es@SD",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://www.parlamentodenavarra.es/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": "720p",
-   "health": {
-    "score": 52,
-    "grade": "Fair",
-    "display_status": "verified-recently",
-    "last_checked": "2026-11-19T11:40:57Z",
-    "last_success": "2026-11-19T11:40:57Z",
-    "last_status": "VERIFIED_WORKING",
-    "checks_in_window": 21,
-    "success_rate": 0.2,
-    "median_latency_ms": 461
-   },
-   "lifecycle": "intermittent",
-   "quarantined": false,
-   "restored_at": "2026-11-19T09:36:27Z",
-   "last_validated": "2026-11-19T11:40:57Z",
-   "last_metadata_update": "2026-10-17",
-   "provenance": {
-    "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/es.m3u",
-    "evidence_url": "https://www.parlamentodenavarra.es/",
-    "evidence_summary": "Automated owner-domain match: stream host broadcasting.parlamentodenavarra.es is on the broadcaster's domain parlamentodenavarra.es. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-10-17",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
-   }
-  },
-  {
    "id": "sx3",
    "name": "SX3",
    "broadcaster": "Corporació Catalana de Mitjans Audiovisuals (3Cat)",
@@ -12567,60 +12457,6 @@
    }
   },
   {
-   "id": "epic-bharat-in",
-   "name": "Epic Bharat",
-   "broadcaster": "The Epic Company",
-   "country": "in",
-   "country_name": "India",
-   "flag": "🇮🇳",
-   "languages": [
-    "hi"
-   ],
-   "language_names": [
-    "Hindi"
-   ],
-   "categories": [
-    "entertainment"
-   ],
-   "website": "https://www.epicon.in/live-tv/nazara-live-tv",
-   "stream_url": "https://epiconvh.akamaized.net/live/nazara/master.m3u8",
-   "protocol": "hls",
-   "epg_id": "EpicBharat.in@Digital",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://www.epicon.in/live-tv/nazara-live-tv",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": "1080p",
-   "health": {
-    "score": 99,
-    "grade": "Excellent",
-    "display_status": "verified-recently",
-    "last_checked": "2026-11-19T11:41:16Z",
-    "last_success": "2026-11-19T11:41:16Z",
-    "last_status": "VERIFIED_WORKING",
-    "checks_in_window": 21,
-    "success_rate": 1.0,
-    "median_latency_ms": 589
-   },
-   "lifecycle": "intermittent",
-   "quarantined": false,
-   "restored_at": null,
-   "last_validated": "2026-11-19T11:41:16Z",
-   "last_metadata_update": "2026-10-17",
-   "provenance": {
-    "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/in.m3u",
-    "evidence_url": "https://www.epicon.in/live-tv/nazara-live-tv",
-    "evidence_summary": "Automated owner-domain match: CDN hostname epiconvh.akamaized.net is named for the broadcaster's domain 'epicon' (epicon.in). Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-10-17",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
-   }
-  },
-  {
    "id": "guarantee-news-in",
    "name": "Guarantee News",
    "broadcaster": "Guarantee News",
@@ -13615,13 +13451,13 @@
    "categories": [
     "general"
    ],
-   "website": "https://alawla.tv/live.html",
+   "website": "https://alawla.tv/",
    "stream_url": "https://live.alawla.tv/hls/stream.m3u8",
    "protocol": "hls",
    "epg_id": "AlawlaTV.iq@SD",
    "geo_restricted": "unknown",
    "geo_regions": [],
-   "evidence_url": "https://alawla.tv/live.html",
+   "evidence_url": "https://alawla.tv/",
    "authorization_basis": "official-broadcaster-stream",
    "admission": "automated",
    "in_verified_playlist": true,
@@ -13641,16 +13477,16 @@
    "quarantined": false,
    "restored_at": null,
    "last_validated": "2026-11-19T11:41:21Z",
-   "last_metadata_update": "2026-10-17",
+   "last_metadata_update": "2026-11-19",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/iq.m3u",
-    "evidence_url": "https://alawla.tv/live.html",
+    "evidence_url": "https://alawla.tv/",
     "evidence_summary": "Automated owner-domain match: stream host live.alawla.tv is on the broadcaster's domain alawla.tv. Channel metadata from iptv-org/database.",
     "evidence_checked": null,
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-04"
    }
   },
   {
@@ -27713,60 +27549,6 @@
    }
   },
   {
-   "id": "gunaz-tv-us",
-   "name": "GunAz TV",
-   "broadcaster": "Ahmad Obali",
-   "country": "us",
-   "country_name": "United States",
-   "flag": "🇺🇸",
-   "languages": [
-    "az"
-   ],
-   "language_names": [
-    "Azerbaijani"
-   ],
-   "categories": [
-    "general"
-   ],
-   "website": "https://www.gunaz.tv/",
-   "stream_url": "https://tv.gunaz.tv/hls/live.m3u8",
-   "protocol": "hls",
-   "epg_id": "GunAzTV.us@SD",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://www.gunaz.tv/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": "1080p",
-   "health": {
-    "score": 100,
-    "grade": "Excellent",
-    "display_status": "verified-recently",
-    "last_checked": "2026-11-19T11:43:05Z",
-    "last_success": "2026-11-19T11:43:05Z",
-    "last_status": "VERIFIED_WORKING",
-    "checks_in_window": 21,
-    "success_rate": 1.0,
-    "median_latency_ms": 515
-   },
-   "lifecycle": "intermittent",
-   "quarantined": false,
-   "restored_at": "2026-10-29T07:44:28Z",
-   "last_validated": "2026-11-19T11:43:05Z",
-   "last_metadata_update": "2026-10-17",
-   "provenance": {
-    "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/us.m3u",
-    "evidence_url": "https://www.gunaz.tv/",
-    "evidence_summary": "Automated owner-domain match: stream host tv.gunaz.tv is on the broadcaster's domain gunaz.tv. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-10-17",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
-   }
-  },
-  {
    "id": "law-crime-us",
    "name": "Law & Crime",
    "broadcaster": "Law & Crime",
@@ -30026,6 +29808,22 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "fieri-tv-al",
+   "name": "Fieri Tv",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "canal-3-arroyito-ar",
+   "name": "Canal 3 Arroyito",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "tv-universidad-ar",
    "name": "TV Universidad",
    "reasons": [
@@ -30090,6 +29888,14 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "show-plus-tv-az",
+   "name": "Show Plus TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "televizija-m-ba",
    "name": "Televizija M",
    "reasons": [
@@ -30098,12 +29904,36 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "bam-tv-be",
+   "name": "BAM-TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "kanal-0-bg",
+   "name": "Kanal 0",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "benin-web-tv-bj",
    "name": "Benin Web TV",
    "reasons": [
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "daabaaru-tv-bj",
+   "name": "Daabaaru TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "hc2-tv-bj",
@@ -30168,6 +29998,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "osorno-tv-cl",
+   "name": "Osorno TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "acn-tv-cm",
@@ -30258,6 +30096,14 @@
    "lifecycle": "restricted"
   },
   {
+   "id": "aupur-television-co",
+   "name": "Aupur Television",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "rtm-cz",
    "name": "RTM+",
    "reasons": [
@@ -30338,6 +30184,14 @@
    "lifecycle": "restricted"
   },
   {
+   "id": "atlantico-television-es",
+   "name": "Atlantico Television",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "bailen-tv-es",
    "name": "Bailen TV",
    "reasons": [
@@ -30346,12 +30200,12 @@
    "lifecycle": "unreachable"
   },
   {
-   "id": "canal-1-mar-menor-torre-pacheco-es",
-   "name": "Canal 1 Mar Menor Torre Pacheco",
+   "id": "burrianateve-es",
+   "name": "BurrianaTeVe",
    "reasons": [
-    "stale: failed its last 3+ checks and has not worked for 7+ days"
+    "automated record awaiting its first successful live check"
    ],
-   "lifecycle": "unreachable"
+   "lifecycle": "unknown"
   },
   {
    "id": "congreso-de-los-diputados-1-es",
@@ -30394,14 +30248,6 @@
    "lifecycle": "unreachable"
   },
   {
-   "id": "fibwi-es",
-   "name": "Fibwi",
-   "reasons": [
-    "stale: failed its last 3+ checks and has not worked for 7+ days"
-   ],
-   "lifecycle": "unreachable"
-  },
-  {
    "id": "la-1-canarias-es",
    "name": "La 1 Canarias",
    "reasons": [
@@ -30436,14 +30282,6 @@
   {
    "id": "la-otra",
    "name": "La Otra",
-   "reasons": [
-    "stale: failed its last 3+ checks and has not worked for 7+ days"
-   ],
-   "lifecycle": "unreachable"
-  },
-  {
-   "id": "la-urban-tv-es",
-   "name": "La Urban TV",
    "reasons": [
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
@@ -30506,12 +30344,60 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "air-connect-tv-fr",
+   "name": "Air Connect TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "telegohelle-fr",
    "name": "TeleGohelle",
    "reasons": [
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "trace-africa-fr",
+   "name": "Trace Africa",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "trace-kitoko-fr",
+   "name": "Trace Kitoko",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "trace-naija-fr",
+   "name": "Trace Naija",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "trace-toca-fr",
+   "name": "Trace Toca",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "tv5-monde-fr",
+   "name": "TV5 Monde",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "tv5monde-asia-fr",
@@ -30532,14 +30418,6 @@
   {
    "id": "tv5monde-france-belgium-switzerland-monaco-fr",
    "name": "TV5Monde France Belgium Switzerland Monaco",
-   "reasons": [
-    "automated record awaiting its first successful live check"
-   ],
-   "lifecycle": "restricted"
-  },
-  {
-   "id": "tv5monde-info-fr",
-   "name": "TV5Monde Info",
    "reasons": [
     "automated record awaiting its first successful live check"
    ],
@@ -30642,12 +30520,12 @@
    "lifecycle": "unreachable"
   },
   {
-   "id": "raj-pariwar-in",
-   "name": "Raj Pariwar",
+   "id": "patefona-tv-il",
+   "name": "Patefona TV",
    "reasons": [
     "automated record awaiting its first successful live check"
    ],
-   "lifecycle": "unreachable"
+   "lifecycle": "unknown"
   },
   {
    "id": "vistaar-news-in",
@@ -30656,6 +30534,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "wayanad-vision-in",
+   "name": "Wayanad Vision",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "afaq-tv-iq",
@@ -30738,14 +30624,6 @@
    "lifecycle": "unreachable"
   },
   {
-   "id": "la5-it",
-   "name": "La5",
-   "reasons": [
-    "stale: failed its last 3+ checks and has not worked for 7+ days"
-   ],
-   "lifecycle": "unreachable"
-  },
-  {
    "id": "rai-3-it",
    "name": "Rai 3",
    "reasons": [
@@ -30800,6 +30678,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "msj-tv-kh",
+   "name": "MSJ TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "hlcn-dtv-kr",
@@ -30866,12 +30752,36 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "agro-tv-moldova-md",
+   "name": "Agro TV Moldova",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "busuioc-tv-md",
+   "name": "Busuioc TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "pro-tv-chisinau-md",
    "name": "PRO TV Chisinau",
    "reasons": [
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "unu-tv-md",
+   "name": "UNU TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "m-net-hd-mk",
@@ -30904,6 +30814,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "uni-tv-mm",
+   "name": "Uni TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "canal-macau-mo",
@@ -30984,6 +30902,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "tvm-internacional-mz",
+   "name": "TVM Internacional",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "canal-10-ni",
@@ -31138,6 +31064,14 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "telelima-pe",
+   "name": "Telelima",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "btb-pl",
    "name": "BTB",
    "reasons": [
@@ -31152,6 +31086,22 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "invalid"
+  },
+  {
+   "id": "telewizja-imperium-pl",
+   "name": "Telewizja Imperium",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "tvk-smnt-pl",
+   "name": "TVK SMNT",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "tv-jefimija-rs",
@@ -31266,6 +31216,22 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "world-fashion-channel-ru",
+   "name": "World Fashion Channel",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "3-16-channel-sa",
+   "name": "3.16 Channel",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "aryen-tv-se",
    "name": "Aryen TV",
    "reasons": [
@@ -31322,12 +31288,44 @@
    "lifecycle": "restricted"
   },
   {
+   "id": "cine-1-tr",
+   "name": "Cine 1",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "kanal-7",
    "name": "Kanal 7",
    "reasons": [
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "restricted"
+  },
+  {
+   "id": "kudus-tv-tr",
+   "name": "Kudus TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "moj-tv-tr",
+   "name": "Moj TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "sports-tv-tr",
+   "name": "Sports TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "tjk-tv-2-tr",
@@ -31360,6 +31358,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "atlantic-tv-tt",
+   "name": "Atlantic TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "git-ua",
@@ -31410,12 +31416,36 @@
    "lifecycle": "invalid"
   },
   {
+   "id": "kbs-tv-ug",
+   "name": "KBS TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "ktv-ug",
+   "name": "KTV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "sheffield-live-tv-uk",
    "name": "Sheffield Live TV",
    "reasons": [
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "trace-uk-uk",
+   "name": "Trace UK",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "30a-lionel-nation-us",
@@ -31466,6 +31496,14 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "cartoon-cartoons-us",
+   "name": "Cartoon Cartoons",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "cbs-news-detroit-us",
    "name": "CBS News Detroit",
    "reasons": [
@@ -31480,6 +31518,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "fintech-tv-us",
+   "name": "FINTECH.TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "hctv-educational-access-channel",
@@ -31544,6 +31590,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "wox-tv-us",
+   "name": "WOX TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "biz-cinema-uz",

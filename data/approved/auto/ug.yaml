@@ -76,3 +76,80 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: kbs-tv-ug
+  name: KBS TV
+  alt_names: []
+  broadcaster: KBS TV
+  country: ug
+  languages:
+  - en
+  categories:
+  - general
+  website: http://www.kbstv.co.ug/
+  stream:
+    url: https://kbstv.co.ug/live/abr/master.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ug.m3u
+    evidence_url: http://www.kbstv.co.ug/
+    evidence_summary: 'Automated owner-domain match: stream host kbstv.co.ug is on the broadcaster''s domain kbstv.co.ug.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: KBSTV.ug@SD
+  logo: null
+  geo:
+    restricted: true
+    regions:
+    - ug
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: ktv-ug
+  name: KTV
+  alt_names:
+  - KingdomTV
+  broadcaster: Kingdom Media
+  country: ug
+  languages:
+  - en
+  - lg
+  categories:
+  - general
+  website: https://kingdommediaug.com/
+  stream:
+    url: https://stream.kingdommediaug.com/ktv/video.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ug.m3u
+    evidence_url: https://kingdommediaug.com/
+    evidence_summary: 'Automated owner-domain match: stream host stream.kingdommediaug.com is on the broadcaster''s domain
+      kingdommediaug.com. Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: KTV.ug@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''

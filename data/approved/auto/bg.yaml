@@ -38,6 +38,44 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: kanal-0-bg
+  name: Kanal 0
+  alt_names:
+  - Канал 0
+  broadcaster: Kanal 0
+  country: bg
+  languages:
+  - bg
+  categories:
+  - general
+  website: https://rn-tv.com/%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB-0/
+  stream:
+    url: https://old.rn-tv.com/k0/stream.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/bg.m3u
+    evidence_url: https://rn-tv.com/%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB-0/
+    evidence_summary: 'Automated owner-domain match: stream host old.rn-tv.com is on the broadcaster''s domain rn-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: Kanal0.bg@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: tv-spravedliva-bulgariya-bg
   name: TV Spravedliva Bulgariya
   alt_names:

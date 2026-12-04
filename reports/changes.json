@@ -4,63 +4,64 @@
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 550,
-    "verified_playlist": 490,
-    "excluded": 195,
-    "pending_authorization": 43,
-    "quarantined": 152,
+    "published": 546,
+    "verified_playlist": 486,
+    "excluded": 229,
+    "pending_authorization": 44,
+    "quarantined": 147,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 41,
     "new_published": 0,
-    "updated": 0,
+    "updated": 14,
     "duplicates_removed": 0,
     "newly_failing": 1,
     "newly_quarantined": 0,
     "restored": 1,
-    "removed": 0
+    "removed": 4
   },
   "lifecycle_counts": {
-    "intermittent": 164,
+    "intermittent": 161,
     "restricted": 42,
     "unknown": 5,
     "unreachable": 6,
-    "working": 333
+    "working": 332
   },
   "latest_run": {
     "run_id": "run-20261119T113955Z",
     "started_at": "2026-11-19T11:39:55Z",
     "finished_at": "2026-11-19T11:46:00Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 745,
+    "checked": 735,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 59,
+      "GEO_RESTRICTED": 58,
       "INVALID_STREAM": 9,
       "TIMEOUT": 26,
-      "UNAVAILABLE": 125,
+      "UNAVAILABLE": 120,
       "UNKNOWN": 53,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 470
+      "VERIFIED_WORKING": 466
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 622,
+    "aggregator-host": 1099,
+    "already-curated": 572,
+    "closed": 113,
+    "duplicate-channel-in-other-source": 172,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1433,
+    "host-not-owned-by-broadcaster": 8737,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1195,
+    "no-database-entry": 3239,
+    "nsfw-or-blocklisted": 7,
+    "sanctions-exclusion": 657,
+    "streams": 23255,
+    "subscription-service": 124,
+    "url-policy": 5209
   },
   "integrity": {
     "ok": true,
@@ -72,9 +73,427 @@
   },
   "attention": [],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "3-16-channel-sa",
+        "name": "3.16 Channel",
+        "country": "sa",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "agro-tv-moldova-md",
+        "name": "Agro TV Moldova",
+        "country": "md",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "air-connect-tv-fr",
+        "name": "Air Connect TV",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "atlantic-tv-tt",
+        "name": "Atlantic TV",
+        "country": "tt",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "atlantico-television-es",
+        "name": "Atlantico Television",
+        "country": "es",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "aupur-television-co",
+        "name": "Aupur Television",
+        "country": "co",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "bam-tv-be",
+        "name": "BAM-TV",
+        "country": "be",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "burrianateve-es",
+        "name": "BurrianaTeVe",
+        "country": "es",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "busuioc-tv-md",
+        "name": "Busuioc TV",
+        "country": "md",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "canal-3-arroyito-ar",
+        "name": "Canal 3 Arroyito",
+        "country": "ar",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "cartoon-cartoons-us",
+        "name": "Cartoon Cartoons",
+        "country": "us",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "cine-1-tr",
+        "name": "Cine 1",
+        "country": "tr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "daabaaru-tv-bj",
+        "name": "Daabaaru TV",
+        "country": "bj",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "dream-channel-cm",
+        "name": "Dream Channel",
+        "country": "cm",
+        "record": "pending",
+        "kind": null
+      },
+      {
+        "id": "fieri-tv-al",
+        "name": "Fieri Tv",
+        "country": "al",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "fintech-tv-us",
+        "name": "FINTECH.TV",
+        "country": "us",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "kanal-0-bg",
+        "name": "Kanal 0",
+        "country": "bg",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "kbs-tv-ug",
+        "name": "KBS TV",
+        "country": "ug",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "ktv-ug",
+        "name": "KTV",
+        "country": "ug",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "kudus-tv-tr",
+        "name": "Kudus TV",
+        "country": "tr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "moj-tv-tr",
+        "name": "Moj TV",
+        "country": "tr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "msj-tv-kh",
+        "name": "MSJ TV",
+        "country": "kh",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "osorno-tv-cl",
+        "name": "Osorno TV",
+        "country": "cl",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "patefona-tv-il",
+        "name": "Patefona TV",
+        "country": "il",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "show-plus-tv-az",
+        "name": "Show Plus TV",
+        "country": "az",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "sports-tv-tr",
+        "name": "Sports TV",
+        "country": "tr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "telelima-pe",
+        "name": "Telelima",
+        "country": "pe",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "telewizja-imperium-pl",
+        "name": "Telewizja Imperium",
+        "country": "pl",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "trace-africa-fr",
+        "name": "Trace Africa",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "trace-kitoko-fr",
+        "name": "Trace Kitoko",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "trace-naija-fr",
+        "name": "Trace Naija",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "trace-toca-fr",
+        "name": "Trace Toca",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "trace-uk-uk",
+        "name": "Trace UK",
+        "country": "uk",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "tv5-monde-fr",
+        "name": "TV5 Monde",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "tvk-smnt-pl",
+        "name": "TVK SMNT",
+        "country": "pl",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "tvm-internacional-mz",
+        "name": "TVM Internacional",
+        "country": "mz",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "uni-tv-mm",
+        "name": "Uni TV",
+        "country": "mm",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "unu-tv-md",
+        "name": "UNU TV",
+        "country": "md",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "wayanad-vision-in",
+        "name": "Wayanad Vision",
+        "country": "in",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "world-fashion-channel-ru",
+        "name": "World Fashion Channel",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "wox-tv-us",
+        "name": "WOX TV",
+        "country": "us",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
-    "updated": [],
+    "updated": [
+      {
+        "id": "alawla-tv-iq",
+        "name": "Alawla TV",
+        "country": "iq",
+        "fields": [
+          "website"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "alternatv-ar",
+        "name": "AlternaTV",
+        "country": "ar",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "baku-tv-az",
+        "name": "Baku.TV",
+        "country": "az",
+        "fields": [
+          "epg_id"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "cgtn-arabic-cn",
+        "name": "CGTN Arabic",
+        "country": "cn",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "cgtn-french-cn",
+        "name": "CGTN French",
+        "country": "cn",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "cgtn-russian-cn",
+        "name": "CGTN Russian",
+        "country": "cn",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "cgtn-spanish-cn",
+        "name": "CGTN Spanish",
+        "country": "cn",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "ctv-bo",
+        "name": "CTV",
+        "country": "bo",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "icone-tv-bj",
+        "name": "ICONE TV",
+        "country": "bj",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "ictimai-tv-az",
+        "name": "Ictimai TV",
+        "country": "az",
+        "fields": [
+          "epg_id",
+          "geo"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "la-1-canarias-es",
+        "name": "La 1 Canarias",
+        "country": "es",
+        "fields": [
+          "geo",
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "la-1-catalunya-es",
+        "name": "La 1 Catalunya",
+        "country": "es",
+        "fields": [
+          "geo",
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "samarra-tv-iq",
+        "name": "Samarra TV",
+        "country": "iq",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "tv-42-tr",
+        "name": "TV 42",
+        "country": "tr",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      }
+    ],
     "duplicates_removed": [],
     "newly_failing": [
       {
@@ -94,28 +513,49 @@
         "restored_at": "2026-11-19T11:40:07Z"
       }
     ],
-    "removed": []
+    "removed": [
+      {
+        "id": "apa-tv-az",
+        "name": "APA Tv",
+        "country": "az"
+      },
+      {
+        "id": "epic-bharat-in",
+        "name": "Epic Bharat",
+        "country": "in"
+      },
+      {
+        "id": "gunaz-tv-us",
+        "name": "GunAz TV",
+        "country": "us"
+      },
+      {
+        "id": "parlamento-de-navarra-es",
+        "name": "Parlamento de Navarra",
+        "country": "es"
+      }
+    ]
   },
   "truncated": {},
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 550,
-      "verified": 490,
+      "published": 546,
+      "verified": 486,
       "not_verified": 60,
-      "with_measured_quality": 482,
+      "with_measured_quality": 478,
       "per_quality": {
-        "1080p": 250,
+        "1080p": 247,
         "4k": 1,
-        "720p": 161,
+        "720p": 160,
         "sd": 70
       }
     },
     "community": {
-      "published": 4315,
-      "verified": 3908,
-      "untested": 407,
-      "held_back_after_failed_check": 3085,
+      "published": 4302,
+      "verified": 3901,
+      "untested": 401,
+      "held_back_after_failed_check": 3083,
       "never_checked": 0,
       "catalog_streams": 7400,
       "catalog_built_at": "2026-11-19T09:41:42Z",
@@ -123,14 +563,16 @@
       "countries": 157,
       "languages": 92,
       "lifecycle": {
-        "intermittent": 586,
+        "intermittent": 584,
         "invalid": 929,
-        "restricted": 176,
-        "unknown": 492,
-        "unreachable": 1879,
-        "working": 3338
+        "restricted": 175,
+        "unknown": 487,
+        "unreachable": 1877,
+        "working": 3333
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 15
+      },
       "top_countries": [
         {
           "code": "us",
@@ -145,7 +587,7 @@
         {
           "code": "ru",
           "name": "Russia",
-          "streams": 201
+          "streams": 200
         },
         {
           "code": "it",
@@ -155,12 +597,12 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 134
+          "streams": 132
         },
         {
           "code": "fr",
           "name": "France",
-          "streams": 122
+          "streams": 118
         },
         {
           "code": "cl",

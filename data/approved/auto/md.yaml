@@ -1,6 +1,80 @@
 # Automatically admitted channels (scripts/expand_catalog.py). Published only after a successful live
 # check. Edit by moving a record to data/approved/<cc>.yaml (human-reviewed) or data/rejected/.
 channels:
+- id: agro-tv-moldova-md
+  name: Agro TV Moldova
+  alt_names: []
+  broadcaster: Agro TV Moldova
+  country: md
+  languages:
+  - ro
+  categories:
+  - lifestyle
+  website: https://agrotv.md/
+  stream:
+    url: https://live.agrotv.md/hls/agrotv/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/md.m3u
+    evidence_url: https://agrotv.md/
+    evidence_summary: 'Automated owner-domain match: stream host live.agrotv.md is on the broadcaster''s domain agrotv.md.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: AgroTVMoldova.md@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: busuioc-tv-md
+  name: Busuioc TV
+  alt_names: []
+  broadcaster: Busuioc TV
+  country: md
+  languages:
+  - ro
+  categories:
+  - music
+  website: https://busuioctv.md/
+  stream:
+    url: https://live.busuioctv.md/hls/busuioctv/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/md.m3u
+    evidence_url: https://busuioctv.md/
+    evidence_summary: 'Automated owner-domain match: stream host live.busuioctv.md is on the broadcaster''s domain busuioctv.md.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: BusuiocTV.md@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: moldova-1-md
   name: Moldova 1
   alt_names: []
@@ -261,6 +335,43 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-17'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: unu-tv-md
+  name: UNU TV
+  alt_names: []
+  broadcaster: Independent Trust Media SRL
+  country: md
+  languages:
+  - ro
+  categories:
+  - news
+  website: https://unutv.md/
+  stream:
+    url: https://live.unutv.md/hls/unutv/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/md.m3u
+    evidence_url: https://unutv.md/
+    evidence_summary: 'Automated owner-domain match: stream host live.unutv.md is on the broadcaster''s domain unutv.md. Channel
+      metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: UNUTV.md@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
