@@ -6,11 +6,11 @@
   "counts": {
     "published": 572,
     "verified_playlist": 477,
-    "excluded": 203,
+    "excluded": 204,
     "pending_authorization": 44,
     "quarantined": 143,
     "duplicates_excluded_total": 0,
-    "new_candidates": 14,
+    "new_candidates": 15,
     "new_published": 29,
     "updated": 14,
     "duplicates_removed": 0,
@@ -43,23 +43,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 623,
+    "aggregator-host": 1103,
+    "already-curated": 571,
+    "closed": 113,
+    "duplicate-channel-in-other-source": 168,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1438,
+    "host-not-owned-by-broadcaster": 8788,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1201,
+    "no-database-entry": 3239,
+    "nsfw-or-blocklisted": 7,
+    "sanctions-exclusion": 664,
+    "streams": 23356,
+    "subscription-service": 124,
+    "url-policy": 5241
   },
   "integrity": {
     "ok": true,
@@ -85,6 +86,13 @@
         "id": "kanal-0-bg",
         "name": "Kanal 0",
         "country": "bg",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "kpoptv-play-br",
+        "name": "KpopTV Play",
+        "country": "br",
         "record": "approved",
         "kind": "awaiting-first-check"
       },
@@ -981,7 +989,7 @@
       "published": 4545,
       "verified": 2753,
       "untested": 1792,
-      "held_back_after_failed_check": 2790,
+      "held_back_after_failed_check": 2789,
       "never_checked": 0,
       "catalog_streams": 7335,
       "catalog_built_at": "2026-12-04T23:34:24Z",
@@ -992,10 +1000,12 @@
         "invalid": 182,
         "restricted": 208,
         "unknown": 2498,
-        "unreachable": 1694,
+        "unreachable": 1693,
         "working": 2753
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",

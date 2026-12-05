@@ -166,7 +166,7 @@ channel data. Do not edit them by hand.
 | Languages | 92 |
 | Working at the latest check (`verified.m3u`) | 3230 |
 | Waiting for a check (`playlists/community/untested.m3u`) | 1792 |
-| Held back after a failed check (retried automatically) | 2790 |
+| Held back after a failed check (retried automatically) | 2789 |
 | Free movies and series (VOD) | 4743 |
 | Open media videos (documentaries, animation, science) | 3029 |
 | Free radio stations | 30000 |

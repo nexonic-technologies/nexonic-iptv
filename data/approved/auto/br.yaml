@@ -112,6 +112,44 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: kpoptv-play-br
+  name: KpopTV Play
+  alt_names: []
+  broadcaster: KpopTV Play
+  country: br
+  languages:
+  - ko
+  - pt
+  categories:
+  - music
+  website: https://kpoptv.live/
+  stream:
+    url: https://live.kpoptv.top/cdn/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/br.m3u
+    evidence_url: https://kpoptv.live/
+    evidence_summary: 'Automated owner-domain match: stream host live.kpoptv.top (kpoptv.top) shares the broadcaster''s domain
+      name ''kpoptv'' (kpoptv.live). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: KpopTVPlay.br@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-05'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-05'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: laboral-tv-br
   name: Laboral TV
   alt_names:

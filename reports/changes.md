@@ -13,9 +13,9 @@
 | Published channels | 572 |
 | In verified playlist | 477 |
 | Quarantined | 143 |
-| Excluded approved records | 203 |
+| Excluded approved records | 204 |
 | Pending authorization | 44 |
-| New candidates discovered (not published) | 14 |
+| New candidates discovered (not published) | 15 |
 | New channels published | 29 |
 | Channels updated (metadata or URL) | 14 |
 | Duplicates removed | 0 |
@@ -35,7 +35,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Community: untested | 1792 | 0 | 1792 |
 | Free VOD (items) | 4743 | n/a | n/a |
 
-Community catalogue: 7335 streams (built 2026-12-04T23:34:24Z); never checked: 0; held back after a failed check: 2790; verified means worked at the latest check within 7 days.
+Community catalogue: 7335 streams (built 2026-12-04T23:34:24Z); never checked: 0; held back after a failed check: 2789; verified means worked at the latest check within 7 days.
 
 ## Lifecycle of published channels
 
@@ -62,30 +62,32 @@ Community catalogue: 7335 streams (built 2026-12-04T23:34:24Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 623 |
+| aggregator-host | 1103 |
+| already-curated | 571 |
+| closed | 113 |
+| duplicate-channel-in-other-source | 168 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1438 |
+| host-not-owned-by-broadcaster | 8788 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1201 |
+| no-database-entry | 3239 |
+| nsfw-or-blocklisted | 7 |
+| sanctions-exclusion | 664 |
+| streams | 23356 |
+| subscription-service | 124 |
+| url-policy | 5241 |
 
-## New candidates discovered (not published) (14)
+## New candidates discovered (not published) (15)
 
 | Channel | Country | Detail |
 |---|---|---|
 | Dream Channel (`dream-channel-cm`) | cm | record: pending |
 | Kanal 0 (`kanal-0-bg`) | bg | record: approved, kind: awaiting-first-check |
+| KpopTV Play (`kpoptv-play-br`) | br | record: approved, kind: awaiting-first-check |
 | Kudus TV (`kudus-tv-tr`) | tr | record: approved, kind: awaiting-first-check |
 | MSJ TV (`msj-tv-kh`) | kh | record: approved, kind: awaiting-first-check |
 | Sports TV (`sports-tv-tr`) | tr | record: approved, kind: awaiting-first-check |
