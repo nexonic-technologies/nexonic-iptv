@@ -16,7 +16,7 @@ as **free-to-air IPTV** in VLC, Kodi or any IPTV player. There is a playlist for
 **country-specific IPTV** (for example Germany, India or the United States), plus playlists by language and category.
 Every stream is checked automatically, every channel records its evidence, and adult-oriented channels are excluded.
 
-Website: https://nexonic-technologies.github.io/nexonic-iptv/
+**Website:** <https://nexonictechnologies.com/project/nexonic-iptv/> · **Browse channels:** <https://nexonic-technologies.github.io/nexonic-iptv/> · Made by [Nexonic Technologies](https://nexonictechnologies.com/)
 
 > Big and honest: thousands of channels from ten openly licensed sources, and only streams that pass a real check are
 > published. Dead or questionable links never reach the playlists.
