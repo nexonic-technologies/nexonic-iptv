@@ -1,52 +1,51 @@
 {
-  "reference_time": "2026-11-19T11:46:00Z",
+  "reference_time": "2026-12-04T23:34:14Z",
   "records": {
     "approved": 775,
     "pending": 44,
     "rejected": 16
   },
-  "published_channels": 546,
-  "excluded_approved": 229,
-  "countries": 96,
+  "published_channels": 572,
+  "excluded_approved": 203,
+  "countries": 97,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 486,
-  "playlist_files": 538,
+  "verified_playlist_channels": 477,
+  "playlist_files": 541,
   "latest_run": {
-    "run_id": "run-20261119T113955Z",
-    "started_at": "2026-11-19T11:39:55Z",
-    "finished_at": "2026-11-19T11:46:00Z",
+    "run_id": "run-20261204T232753Z",
+    "started_at": "2026-12-04T23:27:53Z",
+    "finished_at": "2026-12-04T23:34:14Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 735,
+    "checked": 775,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 58,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 26,
-      "UNAVAILABLE": 120,
-      "UNKNOWN": 53,
+      "GEO_RESTRICTED": 62,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 30,
+      "UNAVAILABLE": 141,
+      "UNKNOWN": 52,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 466
+      "VERIFIED_WORKING": 477
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 466,
-    "UNAVAILABLE": 120,
-    "GEO_RESTRICTED": 58,
+    "VERIFIED_WORKING": 477,
+    "UNAVAILABLE": 141,
+    "GEO_RESTRICTED": 62,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 26,
-    "INVALID_STREAM": 9,
+    "TIMEOUT": 30,
+    "INVALID_STREAM": 10,
     "UNSUPPORTED": 1,
-    "UNKNOWN": 53,
+    "UNKNOWN": 52,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 9,
     "geo-restricted": 42,
-    "previously-working": 24,
+    "previously-working": 48,
     "unknown": 5,
-    "verified-recently": 466
+    "verified-recently": 477
   },
   "per_country": {
     "ae": {
@@ -62,7 +61,7 @@
     "al": {
       "name": "Albania",
       "flag": "🇦🇱",
-      "channels": 2
+      "channels": 3
     },
     "am": {
       "name": "Armenia",
@@ -72,7 +71,7 @@
     "ar": {
       "name": "Argentina",
       "flag": "🇦🇷",
-      "channels": 5
+      "channels": 6
     },
     "at": {
       "name": "Austria",
@@ -87,7 +86,7 @@
     "az": {
       "name": "Azerbaijan",
       "flag": "🇦🇿",
-      "channels": 1
+      "channels": 2
     },
     "ba": {
       "name": "Bosnia and Herzegovina",
@@ -97,7 +96,7 @@
     "be": {
       "name": "Belgium",
       "flag": "🇧🇪",
-      "channels": 2
+      "channels": 3
     },
     "bg": {
       "name": "Bulgaria",
@@ -112,7 +111,7 @@
     "bj": {
       "name": "Benin",
       "flag": "🇧🇯",
-      "channels": 2
+      "channels": 5
     },
     "bo": {
       "name": "Bolivia",
@@ -142,7 +141,7 @@
     "cl": {
       "name": "Chile",
       "flag": "🇨🇱",
-      "channels": 6
+      "channels": 7
     },
     "cm": {
       "name": "Cameroon",
@@ -152,7 +151,7 @@
     "cn": {
       "name": "China",
       "flag": "🇨🇳",
-      "channels": 14
+      "channels": 17
     },
     "co": {
       "name": "Colombia",
@@ -177,7 +176,7 @@
     "de": {
       "name": "Germany",
       "flag": "🇩🇪",
-      "channels": 33
+      "channels": 31
     },
     "dk": {
       "name": "Denmark",
@@ -202,7 +201,7 @@
     "es": {
       "name": "Spain",
       "flag": "🇪🇸",
-      "channels": 27
+      "channels": 29
     },
     "fi": {
       "name": "Finland",
@@ -212,7 +211,7 @@
     "fr": {
       "name": "France",
       "flag": "🇫🇷",
-      "channels": 20
+      "channels": 21
     },
     "ge": {
       "name": "Georgia",
@@ -237,7 +236,7 @@
     "gr": {
       "name": "Greece",
       "flag": "🇬🇷",
-      "channels": 3
+      "channels": 2
     },
     "gy": {
       "name": "Guyana",
@@ -269,15 +268,20 @@
       "flag": "🇮🇩",
       "channels": 4
     },
+    "il": {
+      "name": "Israel",
+      "flag": "🇮🇱",
+      "channels": 1
+    },
     "in": {
       "name": "India",
       "flag": "🇮🇳",
-      "channels": 21
+      "channels": 22
     },
     "iq": {
       "name": "Iraq",
       "flag": "🇮🇶",
-      "channels": 4
+      "channels": 5
     },
     "ir": {
       "name": "Iran",
@@ -332,12 +336,12 @@
     "lu": {
       "name": "Luxembourg",
       "flag": "🇱🇺",
-      "channels": 7
+      "channels": 5
     },
     "lv": {
       "name": "Latvia",
       "flag": "🇱🇻",
-      "channels": 2
+      "channels": 1
     },
     "mc": {
       "name": "Monaco",
@@ -347,7 +351,7 @@
     "md": {
       "name": "Moldova",
       "flag": "🇲🇩",
-      "channels": 7
+      "channels": 10
     },
     "mk": {
       "name": "North Macedonia",
@@ -382,7 +386,7 @@
     "mz": {
       "name": "Mozambique",
       "flag": "🇲🇿",
-      "channels": 1
+      "channels": 2
     },
     "ng": {
       "name": "Nigeria",
@@ -417,7 +421,7 @@
     "pl": {
       "name": "Poland",
       "flag": "🇵🇱",
-      "channels": 4
+      "channels": 6
     },
     "ps": {
       "name": "Palestine",
@@ -442,12 +446,12 @@
     "rs": {
       "name": "Serbia",
       "flag": "🇷🇸",
-      "channels": 4
+      "channels": 5
     },
     "ru": {
       "name": "Russia",
       "flag": "🇷🇺",
-      "channels": 13
+      "channels": 14
     },
     "rw": {
       "name": "Rwanda",
@@ -457,7 +461,7 @@
     "sa": {
       "name": "Saudi Arabia",
       "flag": "🇸🇦",
-      "channels": 1
+      "channels": 2
     },
     "sd": {
       "name": "Sudan",
@@ -487,12 +491,12 @@
     "tr": {
       "name": "Turkiye",
       "flag": "🇹🇷",
-      "channels": 24
+      "channels": 27
     },
     "tt": {
       "name": "Trinidad and Tobago",
       "flag": "🇹🇹",
-      "channels": 2
+      "channels": 3
     },
     "ua": {
       "name": "Ukraine",
@@ -502,7 +506,7 @@
     "ug": {
       "name": "Uganda",
       "flag": "🇺🇬",
-      "channels": 1
+      "channels": 3
     },
     "uk": {
       "name": "United Kingdom",
@@ -537,7 +541,7 @@
     },
     "ar": {
       "name": "Arabic",
-      "channels": 21
+      "channels": 25
     },
     "as": {
       "name": "Assamese",
@@ -545,7 +549,7 @@
     },
     "az": {
       "name": "Azerbaijani",
-      "channels": 2
+      "channels": 3
     },
     "bg": {
       "name": "Bulgarian",
@@ -561,7 +565,7 @@
     },
     "ca": {
       "name": "Catalan",
-      "channels": 10
+      "channels": 11
     },
     "cs": {
       "name": "Czech",
@@ -577,19 +581,19 @@
     },
     "de": {
       "name": "German",
-      "channels": 39
+      "channels": 36
     },
     "el": {
       "name": "Greek",
-      "channels": 5
+      "channels": 4
     },
     "en": {
       "name": "English",
-      "channels": 139
+      "channels": 145
     },
     "es": {
       "name": "Spanish",
-      "channels": 71
+      "channels": 75
     },
     "et": {
       "name": "Estonian",
@@ -609,7 +613,7 @@
     },
     "fr": {
       "name": "French",
-      "channels": 19
+      "channels": 23
     },
     "hi": {
       "name": "Hindi",
@@ -665,11 +669,11 @@
     },
     "lb": {
       "name": "Luxembourgish",
-      "channels": 5
+      "channels": 3
     },
     "lg": {
       "name": "Ganda",
-      "channels": 1
+      "channels": 2
     },
     "lt": {
       "name": "Lithuanian",
@@ -677,7 +681,7 @@
     },
     "lv": {
       "name": "Latvian",
-      "channels": 2
+      "channels": 1
     },
     "mk": {
       "name": "Macedonian",
@@ -685,7 +689,7 @@
     },
     "ml": {
       "name": "Malayalam",
-      "channels": 2
+      "channels": 3
     },
     "mn": {
       "name": "Mongolian",
@@ -713,7 +717,7 @@
     },
     "pl": {
       "name": "Polish",
-      "channels": 4
+      "channels": 6
     },
     "ps": {
       "name": "Pashto",
@@ -721,15 +725,15 @@
     },
     "pt": {
       "name": "Portuguese",
-      "channels": 11
+      "channels": 12
     },
     "ro": {
       "name": "Romanian",
-      "channels": 27
+      "channels": 30
     },
     "ru": {
       "name": "Russian",
-      "channels": 21
+      "channels": 24
     },
     "rw": {
       "name": "Kinyarwanda",
@@ -741,11 +745,11 @@
     },
     "sq": {
       "name": "Albanian",
-      "channels": 3
+      "channels": 4
     },
     "sr": {
       "name": "Serbian",
-      "channels": 6
+      "channels": 7
     },
     "sv": {
       "name": "Swedish",
@@ -769,7 +773,7 @@
     },
     "tr": {
       "name": "Turkish",
-      "channels": 22
+      "channels": 23
     },
     "uk": {
       "name": "Ukrainian",
@@ -789,17 +793,17 @@
     },
     "zh": {
       "name": "Chinese",
-      "channels": 18
+      "channels": 17
     }
   },
   "per_category": {
     "business": {
       "name": "Business",
-      "channels": 7
+      "channels": 8
     },
     "culture": {
       "name": "Culture",
-      "channels": 27
+      "channels": 29
     },
     "documentary": {
       "name": "Documentary",
@@ -807,19 +811,19 @@
     },
     "education": {
       "name": "Education",
-      "channels": 43
+      "channels": 41
     },
     "entertainment": {
       "name": "Entertainment",
-      "channels": 36
+      "channels": 39
     },
     "general": {
       "name": "General",
-      "channels": 207
+      "channels": 218
     },
     "kids": {
       "name": "Kids",
-      "channels": 21
+      "channels": 22
     },
     "legislative": {
       "name": "Legislative",
@@ -827,7 +831,7 @@
     },
     "lifestyle": {
       "name": "Lifestyle",
-      "channels": 15
+      "channels": 17
     },
     "movies": {
       "name": "Movies",
@@ -835,11 +839,11 @@
     },
     "music": {
       "name": "Music",
-      "channels": 72
+      "channels": 73
     },
     "news": {
       "name": "News",
-      "channels": 100
+      "channels": 108
     },
     "series": {
       "name": "Series",
@@ -847,7 +851,7 @@
     },
     "sports": {
       "name": "Sports",
-      "channels": 12
+      "channels": 11
     },
     "weather": {
       "name": "Weather",
@@ -857,253 +861,249 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 546,
-      "verified": 486,
-      "not_verified": 60,
-      "with_measured_quality": 478,
+      "published": 572,
+      "verified": 477,
+      "not_verified": 95,
+      "with_measured_quality": 502,
       "per_quality": {
-        "1080p": 247,
+        "1080p": 267,
         "4k": 1,
-        "720p": 160,
-        "sd": 70
+        "720p": 168,
+        "sd": 66
       }
     },
     "community": {
-      "published": 4302,
-      "verified": 3901,
-      "untested": 401,
-      "held_back_after_failed_check": 3083,
+      "published": 4545,
+      "verified": 2753,
+      "untested": 1792,
+      "held_back_after_failed_check": 2790,
       "never_checked": 0,
-      "catalog_streams": 7400,
-      "catalog_built_at": "2026-11-19T09:41:42Z",
+      "catalog_streams": 7335,
+      "catalog_built_at": "2026-12-04T23:34:24Z",
       "verified_days": 7,
-      "countries": 157,
-      "languages": 92,
+      "countries": 160,
+      "languages": 93,
       "lifecycle": {
-        "intermittent": 584,
-        "invalid": 929,
-        "restricted": 175,
-        "unknown": 487,
-        "unreachable": 1877,
-        "working": 3333
+        "invalid": 182,
+        "restricted": 208,
+        "unknown": 2498,
+        "unreachable": 1694,
+        "working": 2753
       },
-      "removed_at_generation": {
-        "official-duplicate": 15
-      },
+      "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 735
+          "streams": 779
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 549
+          "streams": 586
         },
         {
           "code": "ru",
           "name": "Russia",
-          "streams": 200
+          "streams": 235
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 144
+          "streams": 146
         },
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 132
+          "streams": 135
         },
         {
           "code": "fr",
           "name": "France",
-          "streams": 118
+          "streams": 124
         },
         {
           "code": "cl",
           "name": "Chile",
-          "streams": 114
-        },
-        {
-          "code": "do",
-          "name": "Dominican Republic",
-          "streams": 107
-        },
-        {
-          "code": "es",
-          "name": "Spain",
-          "streams": 100
+          "streams": 122
         },
         {
           "code": "br",
           "name": "Brazil",
-          "streams": 99
+          "streams": 103
+        },
+        {
+          "code": "de",
+          "name": "Germany",
+          "streams": 103
+        },
+        {
+          "code": "do",
+          "name": "Dominican Republic",
+          "streams": 102
         }
       ],
       "playlist_files": 1,
       "build_report": {
-        "read": 23575,
+        "read": 23255,
         "after": {
-          "has-database-entry": 19955,
-          "not-nsfw-or-blocklisted": 19948,
-          "not-closed": 19839,
-          "no-special-headers": 18451,
-          "url-policy": 13563,
-          "hls-or-dash": 13559,
-          "policy-exclusions": 12986,
-          "adult-screening-pass": 12653,
-          "community-exclusions": 12653
+          "has-database-entry": 20016,
+          "not-nsfw-or-blocklisted": 20009,
+          "not-closed": 19895,
+          "no-special-headers": 18559,
+          "url-policy": 13774,
+          "hls-or-dash": 13770,
+          "policy-exclusions": 13149,
+          "adult-screening-pass": 12812,
+          "community-exclusions": 12812
         },
         "dropped": {
-          "adult-screening-quarantine": 301,
-          "adult-screening-reject": 32,
-          "closed": 109,
-          "needs-special-headers": 1388,
-          "no-database-entry": 3620,
+          "adult-screening-quarantine": 297,
+          "adult-screening-reject": 40,
+          "closed": 114,
+          "needs-special-headers": 1336,
+          "no-database-entry": 3239,
           "not-hls-or-dash": 4,
           "nsfw-or-blocklisted": 7,
-          "policy-exclusion": 573,
-          "url-policy-ip-host": 1038,
+          "policy-exclusion": 621,
+          "url-policy-ip-host": 973,
           "url-policy-other": 2,
-          "url-policy-port": 3458,
-          "url-policy-restream-or-dynamic-dns": 65,
-          "url-policy-scheme": 42,
-          "url-policy-token": 283
+          "url-policy-port": 3432,
+          "url-policy-restream-or-dynamic-dns": 67,
+          "url-policy-scheme": 40,
+          "url-policy-token": 271
         },
         "sources": {
           "ipmx": 18,
-          "iprtl": 636,
-          "iptv-com": 1191,
+          "iptv-com": 1212,
           "iptv-ecuador": 36,
           "iptv-m3u-tr": 288,
-          "iptv-org": 18857,
+          "iptv-org": 19110,
           "iptv-spain": 68,
-          "listalibre": 1394,
-          "m3upt": 962,
+          "listalibre": 1422,
+          "m3upt": 976,
           "openiptvitaly": 125
         },
         "deduplicated": {
-          "duplicate-channel": 2375,
-          "duplicate-url": 1415,
-          "official-duplicate-channel": 518,
-          "official-duplicate-name": 14,
-          "official-duplicate-stream": 931
+          "duplicate-channel": 2489,
+          "duplicate-url": 1489,
+          "official-duplicate-channel": 523,
+          "official-duplicate-name": 13,
+          "official-duplicate-stream": 963
         },
-        "catalog": 7400,
+        "catalog": 7335,
         "per_country": {
-          "us": 1628,
+          "us": 1655,
           "in": 691,
-          "de": 375,
-          "se": 370,
-          "ru": 265,
-          "uk": 195,
-          "it": 192,
-          "br": 185,
-          "es": 165,
-          "tr": 161,
-          "fr": 151,
-          "cl": 131,
-          "nl": 130,
-          "do": 127,
+          "de": 337,
+          "ru": 287,
+          "se": 257,
+          "uk": 197,
+          "it": 193,
+          "br": 175,
+          "tr": 162,
+          "fr": 152,
+          "cl": 137,
+          "es": 131,
+          "do": 128,
           "ca": 120,
-          "pe": 118,
-          "mx": 116,
-          "ar": 91,
-          "vn": 86,
-          "ro": 74,
-          "ua": 72,
-          "co": 66,
-          "cn": 64,
-          "pl": 63,
-          "bo": 48,
-          "id": 48,
-          "iq": 48,
-          "sa": 44,
+          "nl": 120,
+          "mx": 119,
+          "pe": 115,
+          "ar": 96,
+          "ro": 94,
+          "vn": 89,
+          "ua": 70,
+          "cn": 68,
+          "pl": 67,
+          "co": 65,
+          "bo": 51,
+          "id": 51,
+          "iq": 49,
+          "sa": 49,
+          "hn": 46,
           "ve": 44,
           "ec": 43,
-          "hn": 40,
-          "ng": 40,
+          "ng": 41,
           "sk": 39,
-          "cr": 38,
           "il": 37,
-          "pt": 37,
-          "be": 34,
+          "cr": 36,
+          "pt": 36,
           "ir": 34,
+          "th": 34,
           "au": 33,
           "kr": 33,
-          "th": 33,
+          "ch": 32,
           "uz": 32,
-          "ch": 30,
+          "be": 31,
           "pk": 30,
+          "hu": 28,
           "kz": 28,
           "py": 28,
           "ae": 27,
-          "at": 25,
-          "hu": 25,
-          "bd": 24,
-          "cz": 24,
-          "gr": 24,
-          "gt": 24,
-          "lb": 23,
+          "at": 26,
+          "bd": 26,
+          "cz": 26,
+          "gr": 26,
+          "lb": 24,
           "za": 23,
+          "gt": 22,
+          "bg": 20,
           "tw": 20,
-          "pr": 19,
-          "bg": 18,
+          "lk": 19,
           "sg": 18,
+          "sv": 18,
           "fi": 17,
-          "sv": 17,
+          "pr": 16,
+          "ug": 16,
           "kh": 15,
-          "lk": 14,
+          "af": 14,
+          "cy": 14,
           "rs": 14,
-          "af": 13,
-          "cy": 13,
-          "ge": 13,
           "jo": 13,
           "mm": 13,
           "pa": 13,
           "tj": 13,
-          "ug": 13,
           "by": 12,
           "eg": 11,
+          "ge": 11,
+          "gh": 11,
           "kw": 11,
           "mk": 11,
           "ni": 11,
           "nz": 11,
           "ph": 11,
+          "ps": 11,
           "si": 11,
           "sn": 11,
-          "ba": 10,
-          "ps": 10,
-          "gh": 9,
+          "az": 10,
+          "dk": 9,
           "hk": 9,
           "ht": 9,
           "jp": 9,
           "la": 9,
-          "qa": 9,
           "uy": 9,
-          "az": 8,
-          "dk": 8,
+          "al": 8,
+          "ee": 8,
           "hr": 8,
           "ie": 8,
           "lv": 8,
           "mv": 8,
+          "qa": 8,
           "tm": 8,
           "xk": 8,
-          "al": 7,
           "aw": 7,
+          "ba": 7,
           "jm": 7,
+          "ma": 7,
           "np": 7,
           "cd": 6,
           "ci": 6,
-          "ee": 6,
+          "gn": 6,
           "lt": 6,
-          "ma": 6,
           "no": 6,
           "sx": 6,
           "tz": 6,
-          "bf": 5,
           "bh": 5,
           "bj": 5,
           "cg": 5,
@@ -1112,6 +1112,9 @@
           "mz": 5,
           "om": 5,
           "tg": 5,
+          "am": 4,
+          "bf": 4,
+          "bq": 4,
           "bs": 4,
           "lu": 4,
           "md": 4,
@@ -1119,10 +1122,9 @@
           "rw": 4,
           "tt": 4,
           "ye": 4,
-          "am": 3,
           "ao": 3,
-          "bq": 3,
           "cw": 3,
+          "dz": 3,
           "et": 3,
           "gp": 3,
           "gy": 3,
@@ -1131,10 +1133,8 @@
           "mq": 3,
           "bn": 2,
           "bz": 2,
-          "dz": 2,
           "is": 2,
           "mc": 2,
-          "me": 2,
           "ml": 2,
           "na": 2,
           "sm": 2,
@@ -1145,11 +1145,12 @@
           "eh": 1,
           "er": 1,
           "gf": 1,
-          "gn": 1,
           "gq": 1,
           "gu": 1,
+          "me": 1,
           "mo": 1,
           "mt": 1,
+          "mw": 1,
           "my": 1,
           "pf": 1,
           "pg": 1,
@@ -1165,67 +1166,67 @@
       }
     },
     "vod": {
-      "items": 4361,
-      "movies": 3378,
-      "series_items": 983,
-      "cached_items": 7443,
+      "items": 4743,
+      "movies": 3731,
+      "series_items": 1012,
+      "cached_items": 7551,
       "not_published": {
-        "no-playable-file": 144,
-        "no-playable-file-yet": 2938
+        "no-playable-file": 162,
+        "no-playable-file-yet": 2646
       },
       "by_licence": {
         "CC BY 2.0": 5,
         "CC BY 2.5": 19,
-        "CC BY 3.0": 437,
-        "CC BY 4.0": 5,
+        "CC BY 3.0": 443,
+        "CC BY 4.0": 15,
         "CC BY-NC 2.0": 6,
         "CC BY-NC 2.5": 4,
         "CC BY-NC 3.0": 26,
-        "CC BY-NC 4.0": 12,
-        "CC BY-NC-ND 2.0": 22,
+        "CC BY-NC 4.0": 20,
+        "CC BY-NC-ND 2.0": 26,
         "CC BY-NC-ND 2.1": 1,
-        "CC BY-NC-ND 2.5": 86,
-        "CC BY-NC-ND 3.0": 205,
-        "CC BY-NC-ND 4.0": 53,
-        "CC BY-NC-SA 2.0": 16,
-        "CC BY-NC-SA 2.5": 38,
-        "CC BY-NC-SA 3.0": 73,
-        "CC BY-NC-SA 4.0": 93,
+        "CC BY-NC-ND 2.5": 91,
+        "CC BY-NC-ND 3.0": 211,
+        "CC BY-NC-ND 4.0": 70,
+        "CC BY-NC-SA 2.0": 17,
+        "CC BY-NC-SA 2.5": 48,
+        "CC BY-NC-SA 3.0": 76,
+        "CC BY-NC-SA 4.0": 99,
         "CC BY-ND 2.0": 3,
         "CC BY-ND 2.5": 9,
-        "CC BY-ND 3.0": 38,
-        "CC BY-ND 4.0": 8,
+        "CC BY-ND 3.0": 43,
+        "CC BY-ND 4.0": 19,
         "CC BY-SA 2.0": 4,
         "CC BY-SA 2.5": 10,
-        "CC BY-SA 3.0": 61,
-        "CC BY-SA 4.0": 1,
-        "CC0 1.0": 608,
-        "Public Domain Mark 1.0": 2492,
-        "Public domain (rights statement)": 26
+        "CC BY-SA 3.0": 62,
+        "CC BY-SA 4.0": 2,
+        "CC0 1.0": 649,
+        "Public Domain Mark 1.0": 2738,
+        "Public domain (rights statement)": 27
       },
       "by_collection": {
-        "Comedy_Films": 130,
-        "Film_Noir": 89,
+        "Comedy_Films": 145,
+        "Film_Noir": 94,
         "SciFi_Horror": 128,
-        "animationandcartoons": 592,
+        "animationandcartoons": 646,
         "classic_cartoons": 6,
-        "classic_tv": 983,
-        "feature_films": 1423,
-        "prelinger": 46,
-        "short_films": 663,
-        "silent_films": 301
+        "classic_tv": 1012,
+        "feature_films": 1651,
+        "prelinger": 48,
+        "short_films": 698,
+        "silent_films": 315
       },
-      "playlist_files": 34,
+      "playlist_files": 35,
       "search": {
         "metadata_read": 400,
         "rejected": {
-          "adult-screening": 82,
-          "no-open-licence": 242
+          "adult-screening": 41,
+          "no-open-licence": 423
         },
         "searched_pages": 10,
-        "seen": 2000
+        "seen": 903
       },
-      "last_run": "2026-11-19T09:53:41Z"
+      "last_run": "2026-12-04T23:51:02Z"
     }
   }
 }
