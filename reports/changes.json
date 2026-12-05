@@ -1,995 +1,187 @@
 {
-  "reference_time": "2026-12-04T23:34:14Z",
-  "baseline_reference_time": "2026-11-19T11:46:00Z",
+  "reference_time": "2026-12-05T09:53:55Z",
+  "baseline_reference_time": "2026-12-04T23:34:14Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 572,
-    "verified_playlist": 477,
+    "verified_playlist": 492,
     "excluded": 204,
     "pending_authorization": 44,
-    "quarantined": 143,
+    "quarantined": 144,
     "duplicates_excluded_total": 0,
-    "new_candidates": 15,
-    "new_published": 29,
-    "updated": 14,
+    "new_candidates": 0,
+    "new_published": 1,
+    "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 55,
-    "newly_quarantined": 6,
-    "restored": 10,
-    "removed": 4
+    "newly_failing": 4,
+    "newly_quarantined": 4,
+    "restored": 3,
+    "removed": 0
   },
   "lifecycle_counts": {
+    "intermittent": 29,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 43,
-    "working": 477
+    "unreachable": 27,
+    "working": 464
   },
   "latest_run": {
-    "run_id": "run-20261204T232753Z",
-    "started_at": "2026-12-04T23:27:53Z",
-    "finished_at": "2026-12-04T23:34:14Z",
+    "run_id": "run-20261205T094744Z",
+    "started_at": "2026-12-05T09:47:44Z",
+    "finished_at": "2026-12-05T09:53:55Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 775,
+    "checked": 776,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 62,
+      "GEO_RESTRICTED": 61,
       "INVALID_STREAM": 10,
-      "TIMEOUT": 30,
-      "UNAVAILABLE": 141,
-      "UNKNOWN": 52,
+      "TIMEOUT": 35,
+      "UNAVAILABLE": 133,
+      "UNKNOWN": 56,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 477
+      "VERIFIED_WORKING": 478
     }
   },
   "discovery": {
-    "admitted": 623,
-    "aggregator-host": 1103,
-    "already-curated": 571,
-    "closed": 113,
-    "duplicate-channel-in-other-source": 168,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1438,
-    "host-not-owned-by-broadcaster": 8788,
-    "language-not-supported": 4,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1201,
-    "no-database-entry": 3239,
-    "nsfw-or-blocklisted": 7,
-    "sanctions-exclusion": 664,
-    "streams": 23356,
-    "subscription-service": 124,
-    "url-policy": 5241
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
     "record_errors": 0,
     "playlist_index_matches_files": true,
     "published_streams_unique": true,
-    "playlist_files": 541,
+    "playlist_files": 546,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "6 channel(s) newly quarantined (failing repeatedly)"
+    "4 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
-      {
-        "id": "dream-channel-cm",
-        "name": "Dream Channel",
-        "country": "cm",
-        "record": "pending",
-        "kind": null
-      },
-      {
-        "id": "kanal-0-bg",
-        "name": "Kanal 0",
-        "country": "bg",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
+    "new_candidates": [],
+    "new_published": [
       {
         "id": "kpoptv-play-br",
         "name": "KpopTV Play",
-        "country": "br",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "kudus-tv-tr",
-        "name": "Kudus TV",
-        "country": "tr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "msj-tv-kh",
-        "name": "MSJ TV",
-        "country": "kh",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "sports-tv-tr",
-        "name": "Sports TV",
-        "country": "tr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "telelima-pe",
-        "name": "Telelima",
-        "country": "pe",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "trace-africa-fr",
-        "name": "Trace Africa",
-        "country": "fr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "trace-kitoko-fr",
-        "name": "Trace Kitoko",
-        "country": "fr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "trace-naija-fr",
-        "name": "Trace Naija",
-        "country": "fr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "trace-toca-fr",
-        "name": "Trace Toca",
-        "country": "fr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "trace-uk-uk",
-        "name": "Trace UK",
-        "country": "uk",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "tv5-monde-fr",
-        "name": "TV5 Monde",
-        "country": "fr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "uni-tv-mm",
-        "name": "Uni TV",
-        "country": "mm",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "wox-tv-us",
-        "name": "WOX TV",
-        "country": "us",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "br"
       }
     ],
-    "new_published": [
-      {
-        "id": "3-16-channel-sa",
-        "name": "3.16 Channel",
-        "country": "sa"
-      },
-      {
-        "id": "acn-tv-cm",
-        "name": "ACN TV",
-        "country": "cm"
-      },
-      {
-        "id": "agro-tv-moldova-md",
-        "name": "Agro TV Moldova",
-        "country": "md"
-      },
-      {
-        "id": "air-connect-tv-fr",
-        "name": "Air Connect TV",
-        "country": "fr"
-      },
-      {
-        "id": "atlantic-tv-tt",
-        "name": "Atlantic TV",
-        "country": "tt"
-      },
-      {
-        "id": "atlantico-television-es",
-        "name": "Atlantico Television",
-        "country": "es"
-      },
-      {
-        "id": "aupur-television-co",
-        "name": "Aupur Television",
-        "country": "co"
-      },
-      {
-        "id": "bam-tv-be",
-        "name": "BAM-TV",
-        "country": "be"
-      },
-      {
-        "id": "burrianateve-es",
-        "name": "BurrianaTeVe",
-        "country": "es"
-      },
-      {
-        "id": "busuioc-tv-md",
-        "name": "Busuioc TV",
-        "country": "md"
-      },
-      {
-        "id": "canal-3-arroyito-ar",
-        "name": "Canal 3 Arroyito",
-        "country": "ar"
-      },
-      {
-        "id": "cartoon-cartoons-us",
-        "name": "Cartoon Cartoons",
-        "country": "us"
-      },
-      {
-        "id": "cine-1-tr",
-        "name": "Cine 1",
-        "country": "tr"
-      },
-      {
-        "id": "daabaaru-tv-bj",
-        "name": "Daabaaru TV",
-        "country": "bj"
-      },
-      {
-        "id": "fieri-tv-al",
-        "name": "Fieri Tv",
-        "country": "al"
-      },
-      {
-        "id": "fintech-tv-us",
-        "name": "FINTECH.TV",
-        "country": "us"
-      },
-      {
-        "id": "kbs-tv-ug",
-        "name": "KBS TV",
-        "country": "ug"
-      },
-      {
-        "id": "ktv-ug",
-        "name": "KTV",
-        "country": "ug"
-      },
-      {
-        "id": "moj-tv-tr",
-        "name": "Moj TV",
-        "country": "tr"
-      },
-      {
-        "id": "osorno-tv-cl",
-        "name": "Osorno TV",
-        "country": "cl"
-      },
-      {
-        "id": "patefona-tv-il",
-        "name": "Patefona TV",
-        "country": "il"
-      },
-      {
-        "id": "show-plus-tv-az",
-        "name": "Show Plus TV",
-        "country": "az"
-      },
-      {
-        "id": "telewizja-imperium-pl",
-        "name": "Telewizja Imperium",
-        "country": "pl"
-      },
-      {
-        "id": "tv-jefimija-rs",
-        "name": "TV Jefimija",
-        "country": "rs"
-      },
-      {
-        "id": "tvk-smnt-pl",
-        "name": "TVK SMNT",
-        "country": "pl"
-      },
-      {
-        "id": "tvm-internacional-mz",
-        "name": "TVM Internacional",
-        "country": "mz"
-      },
-      {
-        "id": "unu-tv-md",
-        "name": "UNU TV",
-        "country": "md"
-      },
-      {
-        "id": "wayanad-vision-in",
-        "name": "Wayanad Vision",
-        "country": "in"
-      },
-      {
-        "id": "world-fashion-channel-ru",
-        "name": "World Fashion Channel",
-        "country": "ru"
-      }
-    ],
-    "updated": [
-      {
-        "id": "alawla-tv-iq",
-        "name": "Alawla TV",
-        "country": "iq",
-        "fields": [
-          "website"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "alternatv-ar",
-        "name": "AlternaTV",
-        "country": "ar",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "baku-tv-az",
-        "name": "Baku.TV",
-        "country": "az",
-        "fields": [
-          "epg_id"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "cgtn-arabic-cn",
-        "name": "CGTN Arabic",
-        "country": "cn",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "cgtn-french-cn",
-        "name": "CGTN French",
-        "country": "cn",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "cgtn-russian-cn",
-        "name": "CGTN Russian",
-        "country": "cn",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "cgtn-spanish-cn",
-        "name": "CGTN Spanish",
-        "country": "cn",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "ctv-bo",
-        "name": "CTV",
-        "country": "bo",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "icone-tv-bj",
-        "name": "ICONE TV",
-        "country": "bj",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "ictimai-tv-az",
-        "name": "Ictimai TV",
-        "country": "az",
-        "fields": [
-          "epg_id",
-          "geo"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "la-1-canarias-es",
-        "name": "La 1 Canarias",
-        "country": "es",
-        "fields": [
-          "geo",
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "la-1-catalunya-es",
-        "name": "La 1 Catalunya",
-        "country": "es",
-        "fields": [
-          "geo",
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "samarra-tv-iq",
-        "name": "Samarra TV",
-        "country": "iq",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "tv-42-tr",
-        "name": "TV 42",
-        "country": "tr",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      }
-    ],
+    "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "state": "unreachable",
-        "error": "connection error: ConnectError"
-      },
-      {
-        "id": "ard-alpha-de",
-        "name": "ARD-alpha",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "canal-dos-co",
-        "name": "Canal Dos",
-        "country": "co",
-        "state": "unreachable",
-        "error": "DNS resolution failed for stream2.micanal2.tv: [Errno -2] Name or service not known"
-      },
-      {
-        "id": "canal-once",
-        "name": "Canal Once",
-        "country": "mx",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "cctv-1-cn",
-        "name": "CCTV+ 1",
-        "country": "cn",
-        "state": "unreachable",
-        "error": "segment: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "emisora-comunitaria-104-1-fm-co",
-        "name": "Emisora Comunitaria 104.1 FM",
-        "country": "co",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "farra-play-py",
-        "name": "Farra Play",
-        "country": "py",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
-      },
-      {
-        "id": "fx-1-ir",
-        "name": "FX 1",
-        "country": "ir",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "ibc-24-in",
-        "name": "IBC 24",
-        "country": "in",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "icn-digital-hn",
-        "name": "ICN Digital",
-        "country": "hn",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "kanal-0-bg",
-        "name": "Kanal 0",
-        "country": "bg",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)"
-      },
-      {
-        "id": "le-figaro-tv-ile-de-france-fr",
-        "name": "Le Figaro TV Ile-de-France",
-        "country": "fr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError"
-      },
-      {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
+        "id": "city-of-loveland-tv-us",
+        "name": "City of Loveland TV",
         "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "msj-tv-kh",
-        "name": "MSJ TV",
-        "country": "kh",
-        "state": "unreachable",
-        "error": "HTTP 503 (server error)"
-      },
-      {
-        "id": "ndr-fernsehen-de",
-        "name": "NDR Fernsehen",
-        "country": "de",
+        "id": "hctv-educational-access-channel",
+        "name": "HCTV Educational Access Channel",
+        "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
+      {
+        "id": "hktv-us",
+        "name": "HKTV",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "ru-tv-kids-ru",
+        "name": "RU.TV Kids",
+        "country": "ru",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      }
+    ],
+    "newly_quarantined": [
       {
         "id": "ndr-mecklenburg-vorpommern",
         "name": "NDR Fernsehen Mecklenburg-Vorpommern",
         "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "since": "2026-12-05T09:51:38Z"
       },
       {
         "id": "ndr-niedersachsen",
         "name": "NDR Fernsehen Niedersachsen",
         "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "nopola-news-fi",
-        "name": "Nopola News",
-        "country": "fi",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
-      },
-      {
-        "id": "palestine-al-yawm-lb",
-        "name": "Palestine Al Yawm",
-        "country": "lb",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
-      },
-      {
-        "id": "pbs-us",
-        "name": "PBS",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "qmusic-nl",
-        "name": "Qmusic",
-        "country": "nl",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "rtl-gold-lu",
-        "name": "RTL Gold",
-        "country": "lu",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "rtrs-tv-ba",
-        "name": "RTRS TV",
-        "country": "ba",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
-      },
-      {
-        "id": "rtv-noord",
-        "name": "RTV Noord",
-        "country": "nl",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "simon-ua",
-        "name": "Simon",
-        "country": "ua",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "sports-tv-tr",
-        "name": "Sports TV",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certifica"
-      },
-      {
-        "id": "st-lucie-public-schools",
-        "name": "St Lucie Public Schools",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-classica-ca",
-        "name": "Stingray Classica",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-holidayscapes-ca",
-        "name": "Stingray Holidayscapes",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-karaoke-ca",
-        "name": "Stingray Karaoke",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-naturescape-ca",
-        "name": "Stingray Naturescape",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-nothin-but-90s-ca",
-        "name": "Stingray Nothin' But 90s",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-smooth-jazz-ca",
-        "name": "Stingray Smooth Jazz",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-soul-storm-ca",
-        "name": "Stingray Soul Storm",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-the-spa-ca",
-        "name": "Stingray The Spa",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-today-s-k-pop-ca",
-        "name": "Stingray Today's K-Pop",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "telelima-pe",
-        "name": "Telelima",
-        "country": "pe",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certifica"
-      },
-      {
-        "id": "today-radio-lu",
-        "name": "Today Radio",
-        "country": "lu",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "since": "2026-12-05T09:52:00Z"
       },
       {
         "id": "trt-1",
         "name": "TRT 1",
         "country": "tr",
-        "state": "unreachable",
-        "error": "segment: HTTP 400"
+        "since": "2026-12-05T09:51:29Z"
       },
       {
         "id": "trt-muzik",
         "name": "TRT Müzik",
         "country": "tr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "trt-world",
-        "name": "TRT World",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "tv-den-tr",
-        "name": "TV Den",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
-      },
-      {
-        "id": "tv-senado-cl",
-        "name": "TV Senado",
-        "country": "cl",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "tv-universidad-ar",
-        "name": "TV Universidad",
-        "country": "ar",
-        "state": "unreachable",
-        "error": "connection error: RemoteProtocolError: Server disconnected without sending a response."
-      },
-      {
-        "id": "world-channel",
-        "name": "World Channel",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "wox-tv-us",
-        "name": "WOX TV",
-        "country": "us",
-        "state": "invalid",
-        "error": "unsafe URL in manifest: port 3594 not allowed"
-      },
-      {
-        "id": "yerkir-media-am",
-        "name": "Yerkir Media",
-        "country": "am",
-        "state": "unreachable",
-        "error": "segment: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "zenlife-by-stingray-ca",
-        "name": "ZenLIFE by Stingray",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "since": "2026-12-05T09:51:31Z"
       }
     ],
-    "newly_quarantined": [
+    "restored": [
       {
         "id": "america-internacional-pe",
         "name": "America Internacional",
         "country": "pe",
-        "since": "2026-12-04T23:30:12Z"
-      },
-      {
-        "id": "ard-alpha-de",
-        "name": "ARD-alpha",
-        "country": "de",
-        "since": "2026-12-04T23:28:39Z"
+        "restored_at": "2026-12-05T09:49:54Z"
       },
       {
         "id": "cctv-1-cn",
         "name": "CCTV+ 1",
         "country": "cn",
-        "since": "2026-12-04T23:28:25Z"
+        "restored_at": "2026-12-05T09:48:14Z"
       },
       {
-        "id": "emisora-comunitaria-104-1-fm-co",
-        "name": "Emisora Comunitaria 104.1 FM",
-        "country": "co",
-        "since": "2026-12-04T23:28:33Z"
-      },
-      {
-        "id": "st-lucie-public-schools",
-        "name": "St Lucie Public Schools",
-        "country": "us",
-        "since": "2026-12-04T23:31:53Z"
-      },
-      {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "since": "2026-12-04T23:31:36Z"
+        "id": "jogja-tv-id",
+        "name": "Jogja TV",
+        "country": "id",
+        "restored_at": "2026-12-05T09:48:55Z"
       }
     ],
-    "restored": [
-      {
-        "id": "acn-tv-cm",
-        "name": "ACN TV",
-        "country": "cm",
-        "restored_at": "2026-12-04T23:28:24Z"
-      },
-      {
-        "id": "benin-web-tv-bj",
-        "name": "Benin Web TV",
-        "country": "bj",
-        "restored_at": "2026-12-04T23:28:07Z"
-      },
-      {
-        "id": "cgtn-arabic-cn",
-        "name": "CGTN Arabic",
-        "country": "cn",
-        "restored_at": "2026-12-04T23:28:26Z"
-      },
-      {
-        "id": "cgtn-french-cn",
-        "name": "CGTN French",
-        "country": "cn",
-        "restored_at": "2026-12-04T23:28:28Z"
-      },
-      {
-        "id": "cgtn-russian-cn",
-        "name": "CGTN Russian",
-        "country": "cn",
-        "restored_at": "2026-12-04T23:28:28Z"
-      },
-      {
-        "id": "cgtn-spanish-cn",
-        "name": "CGTN Spanish",
-        "country": "cn",
-        "restored_at": "2026-12-04T23:28:29Z"
-      },
-      {
-        "id": "eco-television-pe",
-        "name": "ECO Television",
-        "country": "pe",
-        "restored_at": "2026-12-04T23:30:13Z"
-      },
-      {
-        "id": "icone-tv-bj",
-        "name": "ICONE TV",
-        "country": "bj",
-        "restored_at": "2026-12-04T23:28:09Z"
-      },
-      {
-        "id": "samarra-tv-iq",
-        "name": "Samarra TV",
-        "country": "iq",
-        "restored_at": "2026-12-04T23:29:22Z"
-      },
-      {
-        "id": "tv-42-tr",
-        "name": "TV 42",
-        "country": "tr",
-        "restored_at": "2026-12-04T23:30:58Z"
-      }
-    ],
-    "removed": [
-      {
-        "id": "apa-tv-az",
-        "name": "APA Tv",
-        "country": "az"
-      },
-      {
-        "id": "epic-bharat-in",
-        "name": "Epic Bharat",
-        "country": "in"
-      },
-      {
-        "id": "gunaz-tv-us",
-        "name": "GunAz TV",
-        "country": "us"
-      },
-      {
-        "id": "parlamento-de-navarra-es",
-        "name": "Parlamento de Navarra",
-        "country": "es"
-      }
-    ]
+    "removed": []
   },
   "truncated": {},
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 572,
-      "verified": 477,
-      "not_verified": 95,
+      "verified": 492,
+      "not_verified": 80,
       "with_measured_quality": 502,
       "per_quality": {
-        "1080p": 267,
+        "1080p": 260,
         "4k": 1,
-        "720p": 168,
-        "sd": 66
+        "720p": 170,
+        "sd": 71
       }
     },
     "community": {
-      "published": 4545,
-      "verified": 2753,
-      "untested": 1792,
-      "held_back_after_failed_check": 2789,
+      "published": 4492,
+      "verified": 3912,
+      "untested": 580,
+      "held_back_after_failed_check": 2842,
       "never_checked": 0,
       "catalog_streams": 7335,
       "catalog_built_at": "2026-12-04T23:34:24Z",
@@ -997,11 +189,11 @@
       "countries": 160,
       "languages": 93,
       "lifecycle": {
-        "invalid": 182,
-        "restricted": 208,
-        "unknown": 2498,
-        "unreachable": 1693,
-        "working": 2753
+        "invalid": 283,
+        "restricted": 211,
+        "unknown": 1154,
+        "unreachable": 1774,
+        "working": 3912
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -1010,22 +202,22 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 779
+          "streams": 742
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 586
+          "streams": 581
         },
         {
           "code": "ru",
           "name": "Russia",
-          "streams": 235
+          "streams": 236
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 146
+          "streams": 144
         },
         {
           "code": "uk",
@@ -1035,27 +227,27 @@
         {
           "code": "fr",
           "name": "France",
-          "streams": 124
+          "streams": 122
         },
         {
           "code": "cl",
           "name": "Chile",
-          "streams": 122
+          "streams": 119
         },
         {
           "code": "br",
           "name": "Brazil",
-          "streams": 103
+          "streams": 104
         },
         {
           "code": "de",
           "name": "Germany",
-          "streams": 103
+          "streams": 102
         },
         {
           "code": "do",
           "name": "Dominican Republic",
-          "streams": 102
+          "streams": 101
         }
       ],
       "playlist_files": 1,

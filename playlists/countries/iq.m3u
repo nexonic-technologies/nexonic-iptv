@@ -9,6 +9,8 @@ https://live.rudaw.net/hls/rudaw-tv/master.m3u8
 https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ShamsTV.iq@SD" tvg-name="Shams TV" tvg-country="IQ" tvg-language="Arabic" group-title="News",Shams TV
 https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ABNsat.iq@SD" tvg-name="ABNsat" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/WhPlJzh.jpeg" group-title="Culture" x-tier="community" x-status="verified" x-quality="720p",ABNsat
+https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 #EXTINF:-1 tvg-id="AfarinTV.iq@SD" tvg-name="Afarin TV" tvg-country="IQ" tvg-language="Kurdish" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="1080p",Afarin TV
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlIraqia.iq@SD" tvg-name="Al Iraqia" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Al Iraqia
@@ -17,6 +19,8 @@ https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
 #EXTINF:-1 tvg-id="AlIraqiaNews.iq@SD" tvg-name="Al Iraqia News" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="News" x-tier="community" x-status="verified" x-quality="720p",Al Iraqia News
 https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1 tvg-id="AlIraqiaSport.iq@SD" tvg-name="Al Iraqia Sport" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Sports" x-tier="community" x-status="verified" x-quality="720p",Al Iraqia Sport
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1 tvg-id="AlRasheedTV.iq@SD" tvg-name="Al Rasheed TV" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Al Rasheed TV
 https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSharqiya.iq@SD" tvg-name="Al Sharqiya" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/mJIG5IV.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Al Sharqiya
@@ -51,12 +55,20 @@ http://ur.imamhossaintv.com/live/ih4.m3u8
 http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV6.iq@SD" tvg-name="Imam Hussein TV 6" tvg-country="IQ" tvg-language="Persian" tvg-logo="https://i.imgur.com/lqhU0PY.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="1080p",Imam Hussein TV 6
 http://live.imamhossaintv.com/live/ih6.m3u8
+#EXTINF:-1 tvg-id="IraqFuture.iq@SD" tvg-name="Iraq Future" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/Z7woTe5.png" group-title="General" x-tier="community" x-status="verified" x-quality="sd",Iraq Future
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="IshtarTV.iq@SD" tvg-name="Ishtar TV" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/qzApokm.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="1080p",Ishtar TV
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 #EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="1080p",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1 tvg-id="KurdChannel.iq@SD" tvg-name="Kurd Channel" tvg-country="IQ" tvg-language="Kurdish" tvg-logo="https://i.imgur.com/xPwzad9.png" group-title="General" x-tier="community" x-status="verified" x-quality="sd",Kurd Channel
 https://kurdchhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Kurdistan24.iq@SD" tvg-name="Kurdistan 24" tvg-country="IQ" tvg-language="Kurdish" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Kurdistan 24
+https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
+#EXTINF:-1 tvg-id="Kurdsat.iq@SD" tvg-name="Kurdsat" tvg-country="IQ" tvg-language="Kurdish;Arabic" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="Entertainment" x-tier="community" x-status="verified" x-quality="1080p",Kurdsat
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-id="KurdsatNews.iq@SD" tvg-name="Kurdsat News" tvg-country="IQ" tvg-language="Kurdish;Arabic" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Kurdsat News
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
 #EXTINF:-1 tvg-id="MahdawiounTV.iq@HD" tvg-name="MahdawiounTV" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="1080p",MahdawiounTV
 https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
 #EXTINF:-1 tvg-id="ManuChat.iq@SD" tvg-name="Manu Chat" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/voyoljW.png" group-title="General" x-tier="community" x-status="verified" x-quality="sd",Manu Chat
@@ -67,7 +79,15 @@ https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
 https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
 #EXTINF:-1 tvg-id="MarjaeyatTVPersian.iq@SD" tvg-name="Marjaeyat TV Persian" tvg-country="IQ" tvg-language="Persian" tvg-logo="https://i.imgur.com/fCj05f0.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="1080p",Marjaeyat TV Persian
 https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCIraq.iq@SD" tvg-name="MBC Iraq" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/D0LxiPE.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",MBC Iraq
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 #EXTINF:-1 tvg-id="NRTSport.iq@HD" tvg-name="NRT Sport" tvg-country="IQ" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",NRT Sport
 https://andam.uk/ytlive/nrtsport/index.m3u8
+#EXTINF:-1 tvg-id="PayamTV.iq@SD" tvg-name="Payam TV" tvg-country="IQ" tvg-language="Kurdish" tvg-logo="https://i.imgur.com/qySEibb.png" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",Payam TV
+https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
 #EXTINF:-1 tvg-id="UTV.iq@SD" tvg-name="UTV" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",UTV
 https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
+#EXTINF:-1 tvg-id="WaarTV.iq@SD" tvg-name="Waar TV" tvg-country="IQ" tvg-language="Kurdish" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Waar TV
+https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
+#EXTINF:-1 tvg-id="ZagrosTV.iq@SD" tvg-name="Zagros TV" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Zagros TV
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
