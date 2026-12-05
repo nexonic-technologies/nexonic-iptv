@@ -38,6 +38,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: osorno-tv-cl
+  name: Osorno TV
+  alt_names: []
+  broadcaster: Osorno TV
+  country: cl
+  languages:
+  - es
+  categories:
+  - general
+  website: https://www.osornotv.cl/
+  stream:
+    url: https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/cl.m3u
+    evidence_url: https://www.osornotv.cl/
+    evidence_summary: 'Automated owner-domain match: stream host envivo.osornotv.cl is on the broadcaster''s domain osornotv.cl.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: OsornoTV.cl@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: radio-suyai-tv-cl
   name: Radio Suyai TV
   alt_names:

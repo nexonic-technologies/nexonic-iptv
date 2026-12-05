@@ -75,6 +75,44 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: fieri-tv-al
+  name: Fieri Tv
+  alt_names:
+  - Fieri Televizion
+  broadcaster: Fieri Tv
+  country: al
+  languages:
+  - sq
+  categories:
+  - general
+  website: http://www.fieritv.com
+  stream:
+    url: https://live.fieritv.com/hls/fieritv/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/al.m3u
+    evidence_url: http://www.fieritv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.fieritv.com is on the broadcaster''s domain fieritv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: FieriTv.al@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: news-24-al
   name: News 24
   alt_names: []

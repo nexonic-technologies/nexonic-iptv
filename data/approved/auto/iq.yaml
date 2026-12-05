@@ -51,14 +51,14 @@ channels:
   - ar
   categories:
   - general
-  website: https://alawla.tv/live.html
+  website: https://alawla.tv/
   stream:
     url: https://live.alawla.tv/hls/stream.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/iq.m3u
-    evidence_url: https://alawla.tv/live.html
+    evidence_url: https://alawla.tv/
     evidence_summary: 'Automated owner-domain match: stream host live.alawla.tv is on the broadcaster''s domain alawla.tv.
       Channel metadata from iptv-org/database.'
     evidence_checked: null
@@ -74,7 +74,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -168,14 +168,14 @@ channels:
   - general
   website: http://www.samarra.tv/
   stream:
-    url: https://samarra.tv/proxy.php/hls/main3/playlist.m3u8
+    url: https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/iq.m3u
     evidence_url: http://www.samarra.tv/
-    evidence_summary: 'Automated owner-domain match: stream host samarra.tv is on the broadcaster''s domain samarra.tv. Channel
-      metadata from iptv-org/database.'
+    evidence_summary: 'Automated owner-domain match: stream host live.samarra.tv is on the broadcaster''s domain samarra.tv.
+      Channel metadata from iptv-org/database.'
     evidence_checked: null
     notes: ''
     method: automated-domain-match
@@ -189,7 +189,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

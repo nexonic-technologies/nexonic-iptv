@@ -1,6 +1,44 @@
 # Automatically admitted channels (scripts/expand_catalog.py). Published only after a successful live
 # check. Edit by moving a record to data/approved/<cc>.yaml (human-reviewed) or data/rejected/.
 channels:
+- id: aupur-television-co
+  name: Aupur Television
+  alt_names:
+  - Aupur Televisión
+  broadcaster: Aupur Television
+  country: co
+  languages:
+  - es
+  categories:
+  - general
+  website: https://aupurtv.co/en-vivo
+  stream:
+    url: https://canal.aupurtv.co/live/stream/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/co.m3u
+    evidence_url: https://aupurtv.co/en-vivo
+    evidence_summary: 'Automated owner-domain match: stream host canal.aupurtv.co is on the broadcaster''s domain aupurtv.co.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: AupurTelevision.co@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: buenisima-radio-tv-co
   name: Buenisima Radio TV
   alt_names:

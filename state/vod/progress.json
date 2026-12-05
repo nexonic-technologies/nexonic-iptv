@@ -2,67 +2,64 @@
  "counters": {
   "metadata_read": 400,
   "rejected": {
-   "adult-screening": 82,
-   "no-open-licence": 242
+   "adult-screening": 41,
+   "no-open-licence": 423
   },
   "searched_pages": 10,
-  "seen": 2000
+  "seen": 903
  },
- "last_run": "2026-11-19T09:53:41Z",
+ "last_run": "2026-12-04T23:51:02Z",
  "schema": 1,
  "views": {
   "Comedy_Films|cc": {
-   "done": true,
-   "done_at": "2026-11-18T09:41:06Z",
+   "done": false,
    "found": 616,
-   "page": 4,
+   "page": 2,
    "rejected": {
-    "adult-screening": 25,
-    "no-open-licence": 299
+    "adult-screening": 2,
+    "no-open-licence": 162
    },
-   "seen": 616
+   "seen": 200
   },
   "Comedy_Films|rights": {
    "done": true,
-   "done_at": "2026-11-15T08:44:31Z",
+   "done_at": "2026-12-04T23:51:02Z",
    "found": 3,
    "page": 1,
    "rejected": {},
    "seen": 3
   },
   "Film_Noir|cc": {
-   "done": true,
-   "done_at": "2026-11-16T08:52:25Z",
+   "done": false,
    "found": 309,
    "page": 2,
    "rejected": {
-    "adult-screening": 32,
+    "adult-screening": 20,
     "no-open-licence": 69
    },
-   "seen": 309
+   "seen": 200
   },
   "Film_Noir|rights": {
    "done": true,
-   "done_at": "2026-11-15T08:44:31Z",
+   "done_at": "2026-12-04T23:51:02Z",
    "found": 3,
    "page": 1,
    "rejected": {},
    "seen": 3
   },
   "SciFi_Horror|cc": {
-   "done": true,
-   "done_at": "2026-11-15T08:44:31Z",
+   "done": false,
    "found": 382,
    "page": 2,
    "rejected": {
-    "adult-screening": 26,
-    "no-open-licence": 153
+    "adult-screening": 5,
+    "no-open-licence": 140
    },
-   "seen": 382
+   "seen": 200
   },
   "SciFi_Horror|rights": {
    "done": true,
-   "done_at": "2026-11-14T08:17:10Z",
+   "done_at": "2026-12-04T23:51:02Z",
    "found": 4,
    "page": 1,
    "rejected": {
@@ -81,18 +78,15 @@
    "seen": 1000
   },
   "animationandcartoons|rights": {
-   "done": true,
-   "done_at": "2026-11-15T08:44:31Z",
-   "found": 7,
+   "done": false,
+   "found": 0,
    "page": 1,
-   "rejected": {
-    "adult-screening": 1
-   },
-   "seen": 7
+   "rejected": {},
+   "seen": 0
   },
   "classic_cartoons|cc": {
    "done": true,
-   "done_at": "2026-11-14T08:17:10Z",
+   "done_at": "2026-12-04T23:51:02Z",
    "found": 46,
    "page": 1,
    "rejected": {
@@ -103,32 +97,25 @@
   },
   "classic_cartoons|rights": {
    "done": true,
-   "done_at": "2026-11-14T08:17:10Z",
+   "done_at": "2026-12-04T23:51:02Z",
    "found": 0,
    "page": 1,
    "rejected": {},
    "seen": 0
   },
   "classic_tv|cc": {
-   "done": true,
-   "done_at": "2026-11-18T09:41:06Z",
-   "found": 2520,
-   "page": 13,
-   "rejected": {
-    "adult-screening": 93,
-    "no-open-licence": 1232
-   },
-   "seen": 2520
+   "done": false,
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
   },
   "classic_tv|rights": {
-   "done": true,
-   "done_at": "2026-11-14T08:17:10Z",
-   "found": 40,
+   "done": false,
+   "found": 0,
    "page": 1,
-   "rejected": {
-    "no-open-licence": 35
-   },
-   "seen": 40
+   "rejected": {},
+   "seen": 0
   },
   "comedy_films|cc": {
    "done": true,
@@ -148,17 +135,17 @@
   },
   "feature_films|cc": {
    "done": false,
-   "found": 9133,
-   "page": 32,
+   "found": 9178,
+   "page": 33,
    "rejected": {
-    "adult-screening": 402,
+    "adult-screening": 412,
     "no-open-licence": 1526
    },
-   "seen": 6200
+   "seen": 6400
   },
   "feature_films|rights": {
    "done": true,
-   "done_at": "2026-11-14T08:17:10Z",
+   "done_at": "2026-12-04T23:51:02Z",
    "found": 47,
    "page": 1,
    "rejected": {
@@ -184,67 +171,46 @@
    "seen": 0
   },
   "prelinger|cc": {
-   "done": true,
-   "done_at": "2026-11-16T08:52:25Z",
-   "found": 1914,
-   "page": 10,
-   "rejected": {
-    "adult-screening": 1,
-    "no-open-licence": 1873
-   },
-   "seen": 1914
+   "done": false,
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
   },
   "prelinger|rights": {
-   "done": true,
-   "done_at": "2026-11-16T08:52:25Z",
-   "found": 57,
+   "done": false,
+   "found": 0,
    "page": 1,
-   "rejected": {
-    "no-open-licence": 47
-   },
-   "seen": 57
+   "rejected": {},
+   "seen": 0
   },
   "short_films|cc": {
-   "done": true,
-   "done_at": "2026-11-16T08:52:25Z",
-   "found": 1858,
-   "page": 10,
-   "rejected": {
-    "adult-screening": 106,
-    "no-open-licence": 777
-   },
-   "seen": 1858
+   "done": false,
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
   },
   "short_films|rights": {
-   "done": true,
-   "done_at": "2026-11-16T08:52:25Z",
-   "found": 5,
+   "done": false,
+   "found": 0,
    "page": 1,
-   "rejected": {
-    "no-open-licence": 3
-   },
-   "seen": 5
+   "rejected": {},
+   "seen": 0
   },
   "silent_films|cc": {
-   "done": true,
-   "done_at": "2026-11-18T09:41:06Z",
-   "found": 729,
-   "page": 4,
-   "rejected": {
-    "adult-screening": 118,
-    "no-open-licence": 176
-   },
-   "seen": 729
+   "done": false,
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
   },
   "silent_films|rights": {
-   "done": true,
-   "done_at": "2026-11-15T08:44:31Z",
-   "found": 7,
+   "done": false,
+   "found": 0,
    "page": 1,
-   "rejected": {
-    "no-open-licence": 2
-   },
-   "seen": 7
+   "rejected": {},
+   "seen": 0
   }
  }
 }

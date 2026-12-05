@@ -192,6 +192,44 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: atlantico-television-es
+  name: Atlantico Television
+  alt_names:
+  - Atlántico Televisión
+  broadcaster: Grupo Plató del Atlántico
+  country: es
+  languages:
+  - es
+  categories:
+  - news
+  website: https://www.atlanticotelevision.com/
+  stream:
+    url: https://live.atlanticotelevision.com/hls/hi/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
+    evidence_url: https://www.atlanticotelevision.com/
+    evidence_summary: 'Automated owner-domain match: stream host live.atlanticotelevision.com is on the broadcaster''s domain
+      atlanticotelevision.com. Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: AtlanticoTelevision.es@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: bailen-tv-es
   name: Bailen TV
   alt_names:
@@ -230,40 +268,39 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: canal-1-mar-menor-torre-pacheco-es
-  name: Canal 1 Mar Menor Torre Pacheco
+- id: burrianateve-es
+  name: BurrianaTeVe
   alt_names: []
-  broadcaster: Consorcio del Mar Menor
+  broadcaster: BurrianaTeVe
   country: es
   languages:
-  - es
+  - ca
   categories:
   - general
-  - news
-  website: https://www.tuwebtv.es/
+  website: https://www.burrianateve.com/
   stream:
-    url: https://directo.tuwebtv.es/canal1.m3u8
+    url: https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
-    evidence_url: https://www.tuwebtv.es/
-    evidence_summary: 'Automated owner-domain match: stream host directo.tuwebtv.es is on the broadcaster''s domain tuwebtv.es.
+    evidence_url: https://www.burrianateve.com/
+    evidence_summary: 'Automated owner-domain match: stream host stream.burrianateve.com is on the broadcaster''s domain burrianateve.com.
       Channel metadata from iptv-org/database.'
     evidence_checked: null
     notes: ''
     method: automated-domain-match
-  epg_id: Canal1MarMenorTorrePacheco.es@SD
+  epg_id: BurrianaTeVe.es@SD
   logo: null
   geo:
     restricted: unknown
     regions: []
   is_nsfw: false
-  first_discovered: '2026-10-17'
+  first_discovered: '2026-12-04'
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -604,43 +641,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: fibwi-es
-  name: Fibwi
-  alt_names: []
-  broadcaster: Fibwi
-  country: es
-  languages:
-  - es
-  categories:
-  - general
-  website: https://fibwi.live/
-  stream:
-    url: https://hostcdn3.fibwi.com/fibwi_diario/index.fmp4.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
-    evidence_url: https://fibwi.live/
-    evidence_summary: 'Automated owner-domain match: stream host hostcdn3.fibwi.com (fibwi.com) shares the broadcaster''s
-      domain name ''fibwi'' (fibwi.live). Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: Not 24/7 according to iptv-org.
-    method: automated-domain-match
-  epg_id: Fibwi.es@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: interalmeria-tv-es
   name: Interalmeria TV
   alt_names:
@@ -690,28 +690,29 @@ channels:
   - general
   website: http://www.rtve.es/television/tve-canarias/
   stream:
-    url: https://ztnr.rtve.es/ztnr/5190066.m3u8
+    url: https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
     evidence_url: http://www.rtve.es/television/tve-canarias/
-    evidence_summary: 'Automated owner-domain match: stream host ztnr.rtve.es is on the broadcaster''s domain rtve.es. Channel
-      metadata from iptv-org/database.'
+    evidence_summary: 'Automated owner-domain match: stream host rtvelivestream.rtve.es is on the broadcaster''s domain rtve.es.
+      Channel metadata from iptv-org/database.'
     evidence_checked: null
     notes: ''
     method: automated-domain-match
   epg_id: La1Canarias.es@SD
   logo: null
   geo:
-    restricted: unknown
-    regions: []
+    restricted: true
+    regions:
+    - es
   is_nsfw: false
   first_discovered: '2026-10-17'
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -728,28 +729,29 @@ channels:
   - general
   website: https://www.rtve.es/television/catalunya/
   stream:
-    url: https://ztnr.rtve.es/ztnr/3293681.m3u8
+    url: https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
     evidence_url: https://www.rtve.es/television/catalunya/
-    evidence_summary: 'Automated owner-domain match: stream host ztnr.rtve.es is on the broadcaster''s domain rtve.es. Channel
-      metadata from iptv-org/database.'
+    evidence_summary: 'Automated owner-domain match: stream host rtvelivestream.rtve.es is on the broadcaster''s domain rtve.es.
+      Channel metadata from iptv-org/database.'
     evidence_checked: null
     notes: ''
     method: automated-domain-match
   epg_id: La1Catalunya.es@SD
   logo: null
   geo:
-    restricted: unknown
-    regions: []
+    restricted: true
+    regions:
+    - es
   is_nsfw: false
   first_discovered: '2026-10-17'
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -829,43 +831,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: la-urban-tv-es
-  name: La Urban TV
-  alt_names: []
-  broadcaster: La Urban TV
-  country: es
-  languages:
-  - es
-  categories:
-  - music
-  website: https://www.urbanrevolution.es/emision-en-directo-de-la-urban-tv/
-  stream:
-    url: https://urbanrevolution.es:8443/live/TV/playlist.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
-    evidence_url: https://www.urbanrevolution.es/emision-en-directo-de-la-urban-tv/
-    evidence_summary: 'Automated owner-domain match: stream host urbanrevolution.es is on the broadcaster''s domain urbanrevolution.es.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: Not 24/7 according to iptv-org.
-    method: automated-domain-match
-  epg_id: LaUrbanTV.es@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: maestrat-tv-es
   name: Maestrat TV
   alt_names: []
@@ -889,44 +854,6 @@ channels:
     notes: ''
     method: automated-domain-match
   epg_id: MaestratTV.es@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
-- id: parlamento-de-navarra-es
-  name: Parlamento de Navarra
-  alt_names: []
-  broadcaster: Parlamento de Navarra
-  country: es
-  languages:
-  - es
-  - eu
-  categories:
-  - legislative
-  website: https://www.parlamentodenavarra.es/
-  stream:
-    url: https://broadcasting.parlamentodenavarra.es/live/canal1/master.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
-    evidence_url: https://www.parlamentodenavarra.es/
-    evidence_summary: 'Automated owner-domain match: stream host broadcasting.parlamentodenavarra.es is on the broadcaster''s
-      domain parlamentodenavarra.es. Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: Not 24/7 according to iptv-org.
-    method: automated-domain-match
-  epg_id: ParlamentodeNavarra.es@SD
   logo: null
   geo:
     restricted: unknown

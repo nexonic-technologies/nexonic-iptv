@@ -1,3 +1,17 @@
 #EXTM3U x-nexonic-playlist="Myanmar"
 #EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-name="DVB TV" tvg-country="MM" tvg-language="Burmese" group-title="News",DVB TV
 https://live-stream.dvb.no/hls/stream_src/index.m3u8
+#EXTINF:-1 tvg-id="HluttawSD.mm@SD" tvg-name="Hluttaw S & D" tvg-country="MM" tvg-language="Burmese" tvg-logo="https://i.imgur.com/Gffq8ks.png" group-title="Legislative" x-tier="community" x-status="verified" x-quality="1080p",Hluttaw S & D
+https://mrtvott.com/cache/MRTV-HLUTTAW/master.m3u8
+#EXTINF:-1 tvg-id="MRTV.mm@SD" tvg-name="MRTV" tvg-country="MM" tvg-language="Burmese" tvg-logo="https://i.imgur.com/uyv7oJH.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",MRTV
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
+#EXTINF:-1 tvg-id="MRTVEntertainment.mm@SD" tvg-name="MRTV Entertainment" tvg-country="MM" tvg-language="Burmese" tvg-logo="https://i.imgur.com/c9q6oT0.png" group-title="Entertainment" x-tier="community" x-status="verified" x-quality="1080p",MRTV Entertainment
+https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
+#EXTINF:-1 tvg-id="MRTVFarmer.mm@SD" tvg-name="MRTV Farmer" tvg-country="MM" tvg-language="Burmese" tvg-logo="https://i.imgur.com/f4PWvrW.jpg" group-title="Documentary" x-tier="community" x-status="verified" x-quality="1080p",MRTV Farmer
+https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
+#EXTINF:-1 tvg-id="MRTVNRC.mm@SD" tvg-name="MRTV NRC" tvg-country="MM" tvg-language="Burmese" tvg-logo="https://i.imgur.com/5aLFslk.jpg" group-title="Culture" x-tier="community" x-status="verified" x-quality="1080p",MRTV NRC
+https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
+#EXTINF:-1 tvg-id="MRTVSports.mm@SD" tvg-name="MRTV Sports" tvg-country="MM" tvg-language="Burmese" tvg-logo="https://i.imgur.com/cFTR4kC.png" group-title="Sports" x-tier="community" x-status="verified" x-quality="1080p",MRTV Sports
+https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
+#EXTINF:-1 tvg-id="MyanmarInternationalTV.mm@SD" tvg-name="Myanmar International TV" tvg-country="MM" tvg-language="English" tvg-logo="https://i.imgur.com/ClmWqE5.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Myanmar International TV
+https://mrtvott.com/cache/MITV/master.m3u8

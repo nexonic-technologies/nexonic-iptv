@@ -39,6 +39,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: daabaaru-tv-bj
+  name: Daabaaru TV
+  alt_names: []
+  broadcaster: Daabaaru TV
+  country: bj
+  languages:
+  - fr
+  categories:
+  - general
+  website: https://daabaaru.bj/dtv/
+  stream:
+    url: https://tv.daabaaru.bj/hls/live.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/bj.m3u
+    evidence_url: https://daabaaru.bj/dtv/
+    evidence_summary: 'Automated owner-domain match: stream host tv.daabaaru.bj is on the broadcaster''s domain daabaaru.bj.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: DaabaaruTV.bj@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-04'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-04'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: digital-channel-bj
   name: Digital Channel
   alt_names: []
@@ -124,7 +161,7 @@ channels:
   - news
   website: https://iconetv.bj/
   stream:
-    url: https://lecteur.iconetv.bj/hls/stream.m3u8
+    url: https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
     protocol: hls
     quality: unknown
   source:
@@ -145,7 +182,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-04'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

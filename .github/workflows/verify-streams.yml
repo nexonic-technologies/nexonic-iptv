@@ -9,7 +9,7 @@ on:
         type: boolean
         default: true
   workflow_run:
-    # Verify right after the monthly catalog refresh (commits made with GITHUB_TOKEN do not trigger push events).
+    # Verify right after the daily catalog refresh (commits made with GITHUB_TOKEN do not trigger push events).
     workflows: ["Refresh catalog"]
     types: [completed]
 permissions:
@@ -21,7 +21,7 @@ jobs:
   verify:
     # Runs only on trusted refs (schedule, manual, push to main) — never on pull requests from forks.
     if: >-
-      github.repository_owner == 'Shahrukhalid' &&
+      github.repository == 'nexonic-technologies/nexonic-iptv' &&
       (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 60

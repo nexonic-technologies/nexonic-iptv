@@ -16,6 +16,15 @@
   past GitHub's 45 MB limit for one commit request, so every Verify streams run failed at its last step, and the
   website and playlists stopped updating with newly found channels. Results are now committed in parts of at most
   30 MB each. The website also redeploys after each daily catalog refresh.
+- Automation was switched off by the move to the `nexonic-technologies` organization: the data workflows only ran
+  for the old owner, so from 20 Nov 2026 every scheduled catalog refresh, stream check and playlist update was skipped
+  and no channels were added or removed. They now run for `nexonic-technologies/nexonic-iptv` again, and a test fails
+  if the workflows and `nexonic/config.py` ever name different repositories.
+- The daily catalog refresh now also reads the extra public M3U lists in `config/pipeline.toml`
+  (`[[discovery.extra_m3u]]`). The workflow passed local copies of the iptv-org data, and in that mode the script
+  skipped the extra lists; the new `--extra-sources` flag reads them next to the local copies.
+- Committing results now also retries GitHub answers 408, 429 and 499 (the gateway giving up on a slow request).
+  A 499 had discarded a whole verification run on 18 Nov 2026.
 
 ## 1.2.0 — 2026-10-29
 - One playlist with everything that works: verified streams from public lists are now added to `all.m3u`,

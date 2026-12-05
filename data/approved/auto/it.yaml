@@ -233,44 +233,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: la5-it
-  name: La5
-  alt_names: []
-  broadcaster: MFE - MediaForEurope
-  country: it
-  languages:
-  - it
-  categories:
-  - entertainment
-  website: https://www.mediasetplay.mediaset.it/la5
-  stream:
-    url: https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ka)/index.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/it.m3u
-    evidence_url: https://www.mediasetplay.mediaset.it/la5
-    evidence_summary: 'Automated owner-domain match: CDN hostname live3-mediaset-it.akamaized.net is named for the broadcaster''s
-      domain ''mediaset'' (mediaset.it). Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: La5.it@SD
-  logo: null
-  geo:
-    restricted: true
-    regions:
-    - it
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: peer-tv-alto-adige-it
   name: Peer TV Alto Adige
   alt_names:
