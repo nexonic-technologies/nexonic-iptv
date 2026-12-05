@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-05T09:53:55Z",
+  "reference_time": "2026-12-05T12:02:51Z",
   "records": {
     "approved": 776,
     "pending": 44,
     "rejected": 16
   },
-  "published_channels": 572,
-  "excluded_approved": 204,
-  "countries": 97,
+  "published_channels": 563,
+  "excluded_approved": 213,
+  "countries": 96,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 492,
+  "verified_playlist_channels": 509,
   "playlist_files": 546,
   "latest_run": {
-    "run_id": "run-20261205T094744Z",
-    "started_at": "2026-12-05T09:47:44Z",
-    "finished_at": "2026-12-05T09:53:55Z",
+    "run_id": "run-20261205T115700Z",
+    "started_at": "2026-12-05T11:57:00Z",
+    "finished_at": "2026-12-05T12:02:51Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 776,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 61,
-      "INVALID_STREAM": 10,
-      "TIMEOUT": 35,
-      "UNAVAILABLE": 133,
-      "UNKNOWN": 56,
+      "GEO_RESTRICTED": 60,
+      "INVALID_STREAM": 11,
+      "TIMEOUT": 27,
+      "UNAVAILABLE": 128,
+      "UNKNOWN": 55,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 478
+      "VERIFIED_WORKING": 492
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 478,
-    "UNAVAILABLE": 133,
-    "GEO_RESTRICTED": 61,
+    "VERIFIED_WORKING": 492,
+    "UNAVAILABLE": 128,
+    "GEO_RESTRICTED": 60,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 35,
-    "INVALID_STREAM": 10,
+    "TIMEOUT": 27,
+    "INVALID_STREAM": 11,
     "UNSUPPORTED": 1,
-    "UNKNOWN": 56,
+    "UNKNOWN": 55,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
     "geo-restricted": 42,
-    "previously-working": 47,
+    "previously-working": 24,
     "unknown": 5,
-    "verified-recently": 478
+    "verified-recently": 492
   },
   "per_country": {
     "ae": {
@@ -156,7 +156,7 @@
     "co": {
       "name": "Colombia",
       "flag": "🇨🇴",
-      "channels": 9
+      "channels": 7
     },
     "cw": {
       "name": "Curacao",
@@ -206,7 +206,7 @@
     "fi": {
       "name": "Finland",
       "flag": "🇫🇮",
-      "channels": 6
+      "channels": 5
     },
     "fr": {
       "name": "France",
@@ -236,7 +236,7 @@
     "gr": {
       "name": "Greece",
       "flag": "🇬🇷",
-      "channels": 2
+      "channels": 3
     },
     "gy": {
       "name": "Guyana",
@@ -286,7 +286,7 @@
     "ir": {
       "name": "Iran",
       "flag": "🇮🇷",
-      "channels": 7
+      "channels": 6
     },
     "is": {
       "name": "Iceland",
@@ -318,11 +318,6 @@
       "flag": "🇰🇿",
       "channels": 3
     },
-    "lb": {
-      "name": "Lebanon",
-      "flag": "🇱🇧",
-      "channels": 1
-    },
     "lk": {
       "name": "Sri Lanka",
       "flag": "🇱🇰",
@@ -336,7 +331,7 @@
     "lu": {
       "name": "Luxembourg",
       "flag": "🇱🇺",
-      "channels": 5
+      "channels": 3
     },
     "lv": {
       "name": "Latvia",
@@ -396,7 +391,7 @@
     "nl": {
       "name": "Netherlands",
       "flag": "🇳🇱",
-      "channels": 9
+      "channels": 8
     },
     "no": {
       "name": "Norway",
@@ -431,7 +426,7 @@
     "py": {
       "name": "Paraguay",
       "flag": "🇵🇾",
-      "channels": 4
+      "channels": 3
     },
     "qa": {
       "name": "Qatar",
@@ -516,7 +511,7 @@
     "us": {
       "name": "United States",
       "flag": "🇺🇸",
-      "channels": 68
+      "channels": 67
     },
     "ve": {
       "name": "Venezuela",
@@ -541,7 +536,7 @@
     },
     "ar": {
       "name": "Arabic",
-      "channels": 25
+      "channels": 24
     },
     "as": {
       "name": "Assamese",
@@ -585,15 +580,15 @@
     },
     "el": {
       "name": "Greek",
-      "channels": 4
+      "channels": 5
     },
     "en": {
       "name": "English",
-      "channels": 145
+      "channels": 144
     },
     "es": {
       "name": "Spanish",
-      "channels": 76
+      "channels": 73
     },
     "et": {
       "name": "Estonian",
@@ -605,11 +600,11 @@
     },
     "fa": {
       "name": "Persian",
-      "channels": 17
+      "channels": 16
     },
     "fi": {
       "name": "Finnish",
-      "channels": 4
+      "channels": 3
     },
     "fr": {
       "name": "French",
@@ -669,7 +664,7 @@
     },
     "lb": {
       "name": "Luxembourgish",
-      "channels": 3
+      "channels": 1
     },
     "lg": {
       "name": "Ganda",
@@ -701,7 +696,7 @@
     },
     "nl": {
       "name": "Dutch",
-      "channels": 9
+      "channels": 8
     },
     "no": {
       "name": "Norwegian",
@@ -815,11 +810,11 @@
     },
     "entertainment": {
       "name": "Entertainment",
-      "channels": 38
+      "channels": 37
     },
     "general": {
       "name": "General",
-      "channels": 217
+      "channels": 213
     },
     "kids": {
       "name": "Kids",
@@ -839,11 +834,11 @@
     },
     "music": {
       "name": "Music",
-      "channels": 73
+      "channels": 71
     },
     "news": {
       "name": "News",
-      "channels": 109
+      "channels": 107
     },
     "series": {
       "name": "Series",
@@ -861,15 +856,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 572,
-      "verified": 492,
-      "not_verified": 80,
-      "with_measured_quality": 502,
+      "published": 563,
+      "verified": 509,
+      "not_verified": 54,
+      "with_measured_quality": 494,
       "per_quality": {
-        "1080p": 260,
+        "1080p": 256,
         "4k": 1,
-        "720p": 170,
-        "sd": 71
+        "720p": 169,
+        "sd": 68
       }
     },
     "community": {
@@ -884,9 +879,9 @@
       "countries": 160,
       "languages": 93,
       "lifecycle": {
-        "invalid": 283,
+        "invalid": 383,
         "restricted": 211,
-        "unknown": 1154,
+        "unknown": 1054,
         "unreachable": 1774,
         "working": 3912
       },

@@ -1,46 +1,45 @@
 {
-  "reference_time": "2026-12-05T09:53:55Z",
-  "baseline_reference_time": "2026-12-04T23:34:14Z",
+  "reference_time": "2026-12-05T12:02:51Z",
+  "baseline_reference_time": "2026-12-05T09:53:55Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 572,
-    "verified_playlist": 492,
-    "excluded": 204,
+    "published": 563,
+    "verified_playlist": 509,
+    "excluded": 213,
     "pending_authorization": 44,
-    "quarantined": 144,
+    "quarantined": 158,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 1,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 4,
-    "newly_quarantined": 4,
-    "restored": 3,
+    "newly_failing": 1,
+    "newly_quarantined": 16,
+    "restored": 2,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 29,
+    "intermittent": 54,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 27,
-    "working": 464
+    "working": 457
   },
   "latest_run": {
-    "run_id": "run-20261205T094744Z",
-    "started_at": "2026-12-05T09:47:44Z",
-    "finished_at": "2026-12-05T09:53:55Z",
+    "run_id": "run-20261205T115700Z",
+    "started_at": "2026-12-05T11:57:00Z",
+    "finished_at": "2026-12-05T12:02:51Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 776,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 61,
-      "INVALID_STREAM": 10,
-      "TIMEOUT": 35,
-      "UNAVAILABLE": 133,
-      "UNKNOWN": 56,
+      "GEO_RESTRICTED": 60,
+      "INVALID_STREAM": 11,
+      "TIMEOUT": 27,
+      "UNAVAILABLE": 128,
+      "UNKNOWN": 55,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 478
+      "VERIFIED_WORKING": 492
     }
   },
   "discovery": {
@@ -71,93 +70,132 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "4 channel(s) newly quarantined (failing repeatedly)"
+    "16 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "kpoptv-play-br",
-        "name": "KpopTV Play",
-        "country": "br"
-      }
-    ],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "city-of-loveland-tv-us",
-        "name": "City of Loveland TV",
-        "country": "us",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "hctv-educational-access-channel",
-        "name": "HCTV Educational Access Channel",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "hktv-us",
-        "name": "HKTV",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "ru-tv-kids-ru",
-        "name": "RU.TV Kids",
-        "country": "ru",
-        "state": "unreachable",
-        "error": "no response within 10s"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "ndr-mecklenburg-vorpommern",
-        "name": "NDR Fernsehen Mecklenburg-Vorpommern",
-        "country": "de",
-        "since": "2026-12-05T09:51:38Z"
+        "id": "canal-dos-co",
+        "name": "Canal Dos",
+        "country": "co",
+        "since": "2026-12-05T11:57:37Z"
       },
       {
-        "id": "ndr-niedersachsen",
-        "name": "NDR Fernsehen Niedersachsen",
-        "country": "de",
-        "since": "2026-12-05T09:52:00Z"
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "since": "2026-12-05T11:58:45Z"
       },
       {
-        "id": "trt-1",
-        "name": "TRT 1",
+        "id": "farra-play-py",
+        "name": "Farra Play",
+        "country": "py",
+        "since": "2026-12-05T11:59:12Z"
+      },
+      {
+        "id": "fx-1-ir",
+        "name": "FX 1",
+        "country": "ir",
+        "since": "2026-12-05T11:58:25Z"
+      },
+      {
+        "id": "kanal-0-bg",
+        "name": "Kanal 0",
+        "country": "bg",
+        "since": "2026-12-05T11:57:09Z"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "since": "2026-12-05T12:00:00Z"
+      },
+      {
+        "id": "msj-tv-kh",
+        "name": "MSJ TV",
+        "country": "kh",
+        "since": "2026-12-05T11:58:29Z"
+      },
+      {
+        "id": "nopola-news-fi",
+        "name": "Nopola News",
+        "country": "fi",
+        "since": "2026-12-05T11:57:59Z"
+      },
+      {
+        "id": "palestine-al-yawm-lb",
+        "name": "Palestine Al Yawm",
+        "country": "lb",
+        "since": "2026-12-05T11:58:42Z"
+      },
+      {
+        "id": "qmusic-nl",
+        "name": "Qmusic",
+        "country": "nl",
+        "since": "2026-12-05T11:59:01Z"
+      },
+      {
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "since": "2026-12-05T11:58:46Z"
+      },
+      {
+        "id": "senal-colombia",
+        "name": "Señal Colombia",
+        "country": "co",
+        "since": "2026-12-05T12:00:09Z"
+      },
+      {
+        "id": "sports-tv-tr",
+        "name": "Sports TV",
         "country": "tr",
-        "since": "2026-12-05T09:51:29Z"
+        "since": "2026-12-05T11:59:44Z"
+      },
+      {
+        "id": "telelima-pe",
+        "name": "Telelima",
+        "country": "pe",
+        "since": "2026-12-05T11:59:08Z"
+      },
+      {
+        "id": "tv-den-tr",
+        "name": "TV Den",
+        "country": "tr",
+        "since": "2026-12-05T11:59:45Z"
+      },
+      {
+        "id": "wox-tv-us",
+        "name": "WOX TV",
+        "country": "us",
+        "since": "2026-12-05T12:00:03Z"
+      }
+    ],
+    "restored": [
+      {
+        "id": "star-channel-international",
+        "name": "Star Channel International",
+        "country": "gr",
+        "restored_at": "2026-12-05T12:00:15Z"
       },
       {
         "id": "trt-muzik",
         "name": "TRT Müzik",
         "country": "tr",
-        "since": "2026-12-05T09:51:31Z"
-      }
-    ],
-    "restored": [
-      {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "restored_at": "2026-12-05T09:49:54Z"
-      },
-      {
-        "id": "cctv-1-cn",
-        "name": "CCTV+ 1",
-        "country": "cn",
-        "restored_at": "2026-12-05T09:48:14Z"
-      },
-      {
-        "id": "jogja-tv-id",
-        "name": "Jogja TV",
-        "country": "id",
-        "restored_at": "2026-12-05T09:48:55Z"
+        "restored_at": "2026-12-05T12:00:27Z"
       }
     ],
     "removed": []
@@ -166,15 +204,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 572,
-      "verified": 492,
-      "not_verified": 80,
-      "with_measured_quality": 502,
+      "published": 563,
+      "verified": 509,
+      "not_verified": 54,
+      "with_measured_quality": 494,
       "per_quality": {
-        "1080p": 260,
+        "1080p": 256,
         "4k": 1,
-        "720p": 170,
-        "sd": 71
+        "720p": 169,
+        "sd": 68
       }
     },
     "community": {
@@ -189,9 +227,9 @@
       "countries": 160,
       "languages": 93,
       "lifecycle": {
-        "invalid": 283,
+        "invalid": 383,
         "restricted": 211,
-        "unknown": 1154,
+        "unknown": 1054,
         "unreachable": 1774,
         "working": 3912
       },
