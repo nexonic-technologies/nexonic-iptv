@@ -1,52 +1,52 @@
 {
-  "reference_time": "2026-12-06T09:35:49Z",
+  "reference_time": "2026-12-06T11:59:53Z",
   "records": {
     "approved": 777,
     "pending": 44,
     "rejected": 16
   },
-  "published_channels": 574,
-  "excluded_approved": 203,
+  "published_channels": 575,
+  "excluded_approved": 202,
   "countries": 97,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 514,
+  "verified_playlist_channels": 515,
   "playlist_files": 547,
   "latest_run": {
-    "run_id": "run-20261206T092923Z",
-    "started_at": "2026-12-06T09:29:23Z",
-    "finished_at": "2026-12-06T09:35:49Z",
+    "run_id": "run-20261206T115403Z",
+    "started_at": "2026-12-06T11:54:03Z",
+    "finished_at": "2026-12-06T11:59:53Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 777,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 60,
-      "INVALID_STREAM": 12,
+      "INVALID_STREAM": 13,
       "TIMEOUT": 28,
-      "UNAVAILABLE": 129,
-      "UNKNOWN": 58,
+      "UNAVAILABLE": 118,
+      "UNKNOWN": 56,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 487
+      "VERIFIED_WORKING": 499
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 487,
-    "UNAVAILABLE": 129,
+    "VERIFIED_WORKING": 499,
+    "UNAVAILABLE": 118,
     "GEO_RESTRICTED": 60,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
     "TIMEOUT": 28,
-    "INVALID_STREAM": 12,
+    "INVALID_STREAM": 13,
     "UNSUPPORTED": 1,
-    "UNKNOWN": 58,
+    "UNKNOWN": 56,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 5,
+    "currently-failing": 10,
     "geo-restricted": 42,
-    "previously-working": 35,
+    "previously-working": 19,
     "unknown": 5,
-    "verified-recently": 487
+    "verified-recently": 499
   },
   "per_country": {
     "ae": {
@@ -337,7 +337,7 @@
     "lu": {
       "name": "Luxembourg",
       "flag": "🇱🇺",
-      "channels": 4
+      "channels": 5
     },
     "lv": {
       "name": "Latvia",
@@ -670,7 +670,7 @@
     },
     "lb": {
       "name": "Luxembourgish",
-      "channels": 2
+      "channels": 3
     },
     "lg": {
       "name": "Ganda",
@@ -820,7 +820,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 219
+      "channels": 220
     },
     "kids": {
       "name": "Kids",
@@ -862,22 +862,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 574,
-      "verified": 514,
+      "published": 575,
+      "verified": 515,
       "not_verified": 60,
-      "with_measured_quality": 502,
+      "with_measured_quality": 503,
       "per_quality": {
         "1080p": 262,
         "4k": 1,
         "720p": 172,
-        "sd": 67
+        "sd": 68
       }
     },
     "community": {
-      "published": 4515,
-      "verified": 3971,
-      "untested": 544,
-      "held_back_after_failed_check": 2885,
+      "published": 4516,
+      "verified": 3978,
+      "untested": 538,
+      "held_back_after_failed_check": 2884,
       "never_checked": 0,
       "catalog_streams": 7401,
       "catalog_built_at": "2026-12-06T01:04:03Z",
@@ -886,11 +886,11 @@
       "languages": 93,
       "lifecycle": {
         "intermittent": 249,
-        "invalid": 589,
+        "invalid": 682,
         "restricted": 220,
-        "unknown": 809,
+        "unknown": 709,
         "unreachable": 1805,
-        "working": 3728
+        "working": 3735
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -939,7 +939,7 @@
         {
           "code": "de",
           "name": "Germany",
-          "streams": 102
+          "streams": 103
         },
         {
           "code": "do",

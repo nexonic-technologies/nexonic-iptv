@@ -1,46 +1,46 @@
 {
-  "reference_time": "2026-12-06T09:35:49Z",
-  "baseline_reference_time": "2026-12-06T01:03:52Z",
+  "reference_time": "2026-12-06T11:59:53Z",
+  "baseline_reference_time": "2026-12-06T09:35:49Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 574,
-    "verified_playlist": 514,
-    "excluded": 203,
+    "published": 575,
+    "verified_playlist": 515,
+    "excluded": 202,
     "pending_authorization": 44,
-    "quarantined": 153,
+    "quarantined": 152,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 3,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 6,
-    "newly_quarantined": 4,
-    "restored": 5,
+    "newly_failing": 0,
+    "newly_quarantined": 0,
+    "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 65,
+    "intermittent": 66,
     "restricted": 42,
     "unknown": 10,
     "unreachable": 5,
     "working": 452
   },
   "latest_run": {
-    "run_id": "run-20261206T092923Z",
-    "started_at": "2026-12-06T09:29:23Z",
-    "finished_at": "2026-12-06T09:35:49Z",
+    "run_id": "run-20261206T115403Z",
+    "started_at": "2026-12-06T11:54:03Z",
+    "finished_at": "2026-12-06T11:59:53Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 777,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 60,
-      "INVALID_STREAM": 12,
+      "INVALID_STREAM": 13,
       "TIMEOUT": 28,
-      "UNAVAILABLE": 129,
-      "UNKNOWN": 58,
+      "UNAVAILABLE": 118,
+      "UNKNOWN": 56,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 487
+      "VERIFIED_WORKING": 499
     }
   },
   "discovery": {
@@ -70,130 +70,20 @@
     "playlist_files": 547,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [
-    "4 channel(s) newly quarantined (failing repeatedly)"
-  ],
+  "attention": [],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "dt-play-bo",
-        "name": "DT Play",
-        "country": "bo"
-      },
-      {
-        "id": "goierri-irrati-telebista-es",
-        "name": "Goierri Irrati Telebista",
-        "country": "es"
-      },
-      {
-        "id": "msj-tv-kh",
-        "name": "MSJ TV",
-        "country": "kh"
-      }
-    ],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
-    "newly_failing": [
-      {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "state": "unreachable",
-        "error": "connection error: ConnectError"
-      },
-      {
-        "id": "asharq-news-sa",
-        "name": "Asharq News",
-        "country": "sa",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "pbs-us",
-        "name": "PBS",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "trt-arabi",
-        "name": "TRT Arabi",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "vsctv-us",
-        "name": "VSCTV",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      }
-    ],
-    "newly_quarantined": [
-      {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "since": "2026-12-06T09:31:45Z"
-      },
-      {
-        "id": "asharq-news-sa",
-        "name": "Asharq News",
-        "country": "sa",
-        "since": "2026-12-06T09:32:19Z"
-      },
-      {
-        "id": "pbs-us",
-        "name": "PBS",
-        "country": "us",
-        "since": "2026-12-06T09:32:55Z"
-      },
-      {
-        "id": "trt-arabi",
-        "name": "TRT Arabi",
-        "country": "tr",
-        "since": "2026-12-06T09:33:26Z"
-      }
-    ],
+    "newly_failing": [],
+    "newly_quarantined": [],
     "restored": [
       {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
         "country": "lu",
-        "restored_at": "2026-12-06T09:31:22Z"
-      },
-      {
-        "id": "laura-dave-media-tv-cm",
-        "name": "Laura Dave Media TV",
-        "country": "cm",
-        "restored_at": "2026-12-06T09:29:56Z"
-      },
-      {
-        "id": "msj-tv-kh",
-        "name": "MSJ TV",
-        "country": "kh",
-        "restored_at": "2026-12-06T09:31:07Z"
-      },
-      {
-        "id": "qmusic-nl",
-        "name": "Qmusic",
-        "country": "nl",
-        "restored_at": "2026-12-06T09:31:39Z"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "restored_at": "2026-12-06T09:33:03Z"
+        "restored_at": "2026-12-06T11:55:49Z"
       }
     ],
     "removed": []
@@ -202,22 +92,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 574,
-      "verified": 514,
+      "published": 575,
+      "verified": 515,
       "not_verified": 60,
-      "with_measured_quality": 502,
+      "with_measured_quality": 503,
       "per_quality": {
         "1080p": 262,
         "4k": 1,
         "720p": 172,
-        "sd": 67
+        "sd": 68
       }
     },
     "community": {
-      "published": 4515,
-      "verified": 3971,
-      "untested": 544,
-      "held_back_after_failed_check": 2885,
+      "published": 4516,
+      "verified": 3978,
+      "untested": 538,
+      "held_back_after_failed_check": 2884,
       "never_checked": 0,
       "catalog_streams": 7401,
       "catalog_built_at": "2026-12-06T01:04:03Z",
@@ -226,11 +116,11 @@
       "languages": 93,
       "lifecycle": {
         "intermittent": 249,
-        "invalid": 589,
+        "invalid": 682,
         "restricted": 220,
-        "unknown": 809,
+        "unknown": 709,
         "unreachable": 1805,
-        "working": 3728
+        "working": 3735
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -279,7 +169,7 @@
         {
           "code": "de",
           "name": "Germany",
-          "streams": 102
+          "streams": 103
         },
         {
           "code": "do",
