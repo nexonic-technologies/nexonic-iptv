@@ -12,10 +12,10 @@
 |---|---:|
 | Published channels | 567 |
 | In verified playlist | 512 |
-| Quarantined | 155 |
-| Excluded approved records | 209 |
+| Quarantined | 154 |
+| Excluded approved records | 210 |
 | Pending authorization | 44 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 2 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -31,7 +31,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 567 | 512 | 55 |
-| Community: verified | 3972 | 3972 | 0 |
+| Community: verified | 3971 | 3971 | 0 |
 | Community: untested | 545 | 0 | 545 |
 | Free VOD (items) | 5065 | n/a | n/a |
 
@@ -63,23 +63,31 @@ Community catalogue: 7401 streams (built 2026-12-06T01:04:03Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 624 |
+| aggregator-host | 1105 |
+| already-curated | 570 |
+| closed | 114 |
+| duplicate-channel-in-other-source | 164 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1441 |
+| host-not-owned-by-broadcaster | 8847 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1203 |
+| no-database-entry | 3240 |
+| nsfw-or-blocklisted | 7 |
+| sanctions-exclusion | 665 |
+| streams | 23440 |
+| subscription-service | 125 |
+| url-policy | 5259 |
+
+## New candidates discovered (not published) (2)
+
+| Channel | Country | Detail |
+|---|---|---|
+| DT Play (`dt-play-bo`) | bo | record: approved, kind: awaiting-first-check |
+| Goierri Irrati Telebista (`goierri-irrati-telebista-es`) | es | record: approved, kind: awaiting-first-check |
 
 ## Newly failing (1)
 

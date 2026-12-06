@@ -3,7 +3,7 @@
 - Run: `run-20261206T005801Z`
 - Started: 2026-12-06T00:58:01Z (UTC) · Finished: 2026-12-06T01:03:52Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 776
+- Channels checked: 775
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -13,7 +13,7 @@ Results describe reachability **from the checker's network location at that time
 | `GEO_RESTRICTED` | 61 |
 | `INVALID_STREAM` | 12 |
 | `TIMEOUT` | 28 |
-| `UNAVAILABLE` | 122 |
+| `UNAVAILABLE` | 121 |
 | `UNKNOWN` | 55 |
 | `UNSUPPORTED` | 1 |
 | `VERIFIED_WORKING` | 495 |
@@ -513,7 +513,6 @@ Results describe reachability **from the checker's network location at that time
 | Qonaev Media | `TIMEOUT` | 2 | – | – | 2026-12-06T00:59:44Z | no response within 10s |
 | QPVN | `VERIFIED_WORKING` | 5 | 200 | 1222 ms | 2026-12-06T01:01:07Z | 1080p |
 | QTV Gambia | `UNAVAILABLE` | 2 | 404 | 1286 ms | 2026-12-06T00:59:03Z | HTTP 404 (stream not found) |
-| Racing.com | `UNAVAILABLE` | 2 | 400 | 727 ms | 2026-12-06T00:58:07Z | HTTP 400 |
 | Radio 3 | `UNKNOWN` | 2 | 403 | 11 ms | 2026-12-06T01:02:14Z | HTTP 403 forbidden (could be regional limits or access control) |
 | Radio 350 | `VERIFIED_WORKING` | 5 | 200 | 726 ms | 2026-12-06T01:00:04Z |  |
 | Radio Ideal | `VERIFIED_WORKING` | 5 | 200 | 2418 ms | 2026-12-06T00:59:05Z |  |
@@ -803,7 +802,7 @@ Compared with the run at 2026-12-05T12:02:51Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 2 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -812,9 +811,9 @@ Compared with the run at 2026-12-05T12:02:51Z (UTC).
 | Restored (verified again after quarantine) | 4 |
 | Removed from publication | 0 |
 
-Published 567 · verified playlist 512 · quarantined 155 · pending authorization 44 · integrity OK. Details: `reports/changes.md`.
+Published 567 · verified playlist 512 · quarantined 154 · pending authorization 44 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 567 (512 verified) · community 3972 verified / 545 untested · free VOD 5065 items.
+Tiers: official 567 (512 verified) · community 3971 verified / 545 untested · free VOD 5065 items.
 
 **Needs attention:**
 

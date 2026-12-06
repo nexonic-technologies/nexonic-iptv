@@ -1,12 +1,12 @@
 {
   "reference_time": "2026-12-06T01:03:52Z",
   "records": {
-    "approved": 776,
+    "approved": 777,
     "pending": 44,
     "rejected": 16
   },
   "published_channels": 567,
-  "excluded_approved": 209,
+  "excluded_approved": 210,
   "countries": 97,
   "languages": 65,
   "categories": 15,
@@ -17,13 +17,13 @@
     "started_at": "2026-12-06T00:58:01Z",
     "finished_at": "2026-12-06T01:03:52Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 776,
+    "checked": 775,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 61,
       "INVALID_STREAM": 12,
       "TIMEOUT": 28,
-      "UNAVAILABLE": 122,
+      "UNAVAILABLE": 121,
       "UNKNOWN": 55,
       "UNSUPPORTED": 1,
       "VERIFIED_WORKING": 495
@@ -31,7 +31,7 @@
   },
   "latest_run_status_counts": {
     "VERIFIED_WORKING": 495,
-    "UNAVAILABLE": 122,
+    "UNAVAILABLE": 121,
     "GEO_RESTRICTED": 61,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
@@ -874,8 +874,8 @@
       }
     },
     "community": {
-      "published": 4517,
-      "verified": 3972,
+      "published": 4516,
+      "verified": 3971,
       "untested": 545,
       "held_back_after_failed_check": 2884,
       "never_checked": 0,
@@ -890,9 +890,11 @@
         "restricted": 220,
         "unknown": 909,
         "unreachable": 1803,
-        "working": 3746
+        "working": 3745
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",

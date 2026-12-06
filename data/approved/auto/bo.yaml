@@ -39,3 +39,40 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: dt-play-bo
+  name: DT Play
+  alt_names: []
+  broadcaster: DT Play
+  country: bo
+  languages:
+  - es
+  categories:
+  - sports
+  website: https://deportetotal.com.bo/dtplay/
+  stream:
+    url: https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/bo.m3u
+    evidence_url: https://deportetotal.com.bo/dtplay/
+    evidence_summary: 'Automated owner-domain match: stream host stmv1.deportetotal.com.bo is on the broadcaster''s domain
+      deportetotal.com.bo. Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: DTPlay.bo@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-06'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-06'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''

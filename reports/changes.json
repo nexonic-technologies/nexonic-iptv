@@ -6,11 +6,11 @@
   "counts": {
     "published": 567,
     "verified_playlist": 512,
-    "excluded": 209,
+    "excluded": 210,
     "pending_authorization": 44,
-    "quarantined": 155,
+    "quarantined": 154,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 2,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
@@ -31,36 +31,37 @@
     "started_at": "2026-12-06T00:58:01Z",
     "finished_at": "2026-12-06T01:03:52Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 776,
+    "checked": 775,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 61,
       "INVALID_STREAM": 12,
       "TIMEOUT": 28,
-      "UNAVAILABLE": 122,
+      "UNAVAILABLE": 121,
       "UNKNOWN": 55,
       "UNSUPPORTED": 1,
       "VERIFIED_WORKING": 495
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 624,
+    "aggregator-host": 1105,
+    "already-curated": 570,
+    "closed": 114,
+    "duplicate-channel-in-other-source": 164,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1441,
+    "host-not-owned-by-broadcaster": 8847,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1203,
+    "no-database-entry": 3240,
+    "nsfw-or-blocklisted": 7,
+    "sanctions-exclusion": 665,
+    "streams": 23440,
+    "subscription-service": 125,
+    "url-policy": 5259
   },
   "integrity": {
     "ok": true,
@@ -74,7 +75,22 @@
     "1 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "dt-play-bo",
+        "name": "DT Play",
+        "country": "bo",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "goierri-irrati-telebista-es",
+        "name": "Goierri Irrati Telebista",
+        "country": "es",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],
@@ -139,8 +155,8 @@
       }
     },
     "community": {
-      "published": 4517,
-      "verified": 3972,
+      "published": 4516,
+      "verified": 3971,
       "untested": 545,
       "held_back_after_failed_check": 2884,
       "never_checked": 0,
@@ -155,9 +171,11 @@
         "restricted": 220,
         "unknown": 909,
         "unreachable": 1803,
-        "working": 3746
+        "working": 3745
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",

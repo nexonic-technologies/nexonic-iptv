@@ -4,13 +4,13 @@
     "started_at": "2026-12-06T00:58:01Z",
     "finished_at": "2026-12-06T01:03:52Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 776,
+    "checked": 775,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 61,
       "INVALID_STREAM": 12,
       "TIMEOUT": 28,
-      "UNAVAILABLE": 122,
+      "UNAVAILABLE": 121,
       "UNKNOWN": 55,
       "UNSUPPORTED": 1,
       "VERIFIED_WORKING": 495
@@ -11218,21 +11218,6 @@
         "http_status": 404,
         "latency_ms": 1286,
         "error": "HTTP 404 (stream not found)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261206T005801Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "racing-com-au",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-06T00:58:07Z",
-        "level": 2,
-        "http_status": 400,
-        "latency_ms": 727,
-        "error": "HTTP 400",
         "media_readable": null,
         "details": {
           "run_id": "run-20261206T005801Z"
