@@ -1,67 +1,66 @@
 {
-  "reference_time": "2026-12-06T01:03:52Z",
-  "baseline_reference_time": "2026-12-05T12:02:51Z",
+  "reference_time": "2026-12-06T09:35:49Z",
+  "baseline_reference_time": "2026-12-06T01:03:52Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 567,
-    "verified_playlist": 512,
-    "excluded": 210,
+    "published": 574,
+    "verified_playlist": 514,
+    "excluded": 203,
     "pending_authorization": 44,
-    "quarantined": 154,
+    "quarantined": 153,
     "duplicates_excluded_total": 0,
-    "new_candidates": 2,
-    "new_published": 0,
+    "new_candidates": 0,
+    "new_published": 3,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 1,
-    "newly_quarantined": 1,
-    "restored": 4,
+    "newly_failing": 6,
+    "newly_quarantined": 4,
+    "restored": 5,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 62,
+    "intermittent": 65,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 1,
+    "unreachable": 5,
     "working": 452
   },
   "latest_run": {
-    "run_id": "run-20261206T005801Z",
-    "started_at": "2026-12-06T00:58:01Z",
-    "finished_at": "2026-12-06T01:03:52Z",
+    "run_id": "run-20261206T092923Z",
+    "started_at": "2026-12-06T09:29:23Z",
+    "finished_at": "2026-12-06T09:35:49Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 775,
+    "checked": 777,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 61,
+      "GEO_RESTRICTED": 60,
       "INVALID_STREAM": 12,
       "TIMEOUT": 28,
-      "UNAVAILABLE": 121,
-      "UNKNOWN": 55,
+      "UNAVAILABLE": 129,
+      "UNKNOWN": 58,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 495
+      "VERIFIED_WORKING": 487
     }
   },
   "discovery": {
-    "admitted": 624,
-    "aggregator-host": 1105,
-    "already-curated": 570,
-    "closed": 114,
-    "duplicate-channel-in-other-source": 164,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1441,
-    "host-not-owned-by-broadcaster": 8847,
-    "language-not-supported": 4,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1203,
-    "no-database-entry": 3240,
-    "nsfw-or-blocklisted": 7,
-    "sanctions-exclusion": 665,
-    "streams": 23440,
-    "subscription-service": 125,
-    "url-policy": 5259
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -72,69 +71,129 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "1 channel(s) newly quarantined (failing repeatedly)"
+    "4 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
+    "new_candidates": [],
+    "new_published": [
       {
         "id": "dt-play-bo",
         "name": "DT Play",
-        "country": "bo",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "bo"
       },
       {
         "id": "goierri-irrati-telebista-es",
         "name": "Goierri Irrati Telebista",
-        "country": "es",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "es"
+      },
+      {
+        "id": "msj-tv-kh",
+        "name": "MSJ TV",
+        "country": "kh"
       }
     ],
-    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "canal-i-ve",
-        "name": "Canal I",
-        "country": "ve",
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
         "state": "unreachable",
-        "error": "variant playlist: HTTP 404 (stream not found)"
+        "error": "connection error: ConnectError"
+      },
+      {
+        "id": "asharq-news-sa",
+        "name": "Asharq News",
+        "country": "sa",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "one-ard",
+        "name": "ONE",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "trt-arabi",
+        "name": "TRT Arabi",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "vsctv-us",
+        "name": "VSCTV",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "canal-i-ve",
-        "name": "Canal I",
-        "country": "ve",
-        "since": "2026-12-06T01:01:07Z"
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "since": "2026-12-06T09:31:45Z"
+      },
+      {
+        "id": "asharq-news-sa",
+        "name": "Asharq News",
+        "country": "sa",
+        "since": "2026-12-06T09:32:19Z"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "since": "2026-12-06T09:32:55Z"
+      },
+      {
+        "id": "trt-arabi",
+        "name": "TRT Arabi",
+        "country": "tr",
+        "since": "2026-12-06T09:33:26Z"
       }
     ],
     "restored": [
       {
-        "id": "ard-alpha-de",
-        "name": "ARD-alpha",
-        "country": "de",
-        "restored_at": "2026-12-06T00:58:43Z"
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "restored_at": "2026-12-06T09:31:22Z"
       },
       {
-        "id": "palestine-al-yawm-lb",
-        "name": "Palestine Al Yawm",
-        "country": "lb",
-        "restored_at": "2026-12-06T00:59:45Z"
+        "id": "laura-dave-media-tv-cm",
+        "name": "Laura Dave Media TV",
+        "country": "cm",
+        "restored_at": "2026-12-06T09:29:56Z"
       },
       {
-        "id": "trt-1",
-        "name": "TRT 1",
-        "country": "tr",
-        "restored_at": "2026-12-06T01:01:31Z"
+        "id": "msj-tv-kh",
+        "name": "MSJ TV",
+        "country": "kh",
+        "restored_at": "2026-12-06T09:31:07Z"
       },
       {
-        "id": "tv-den-tr",
-        "name": "TV Den",
-        "country": "tr",
-        "restored_at": "2026-12-06T01:00:47Z"
+        "id": "qmusic-nl",
+        "name": "Qmusic",
+        "country": "nl",
+        "restored_at": "2026-12-06T09:31:39Z"
+      },
+      {
+        "id": "senal-colombia",
+        "name": "Señal Colombia",
+        "country": "co",
+        "restored_at": "2026-12-06T09:33:03Z"
       }
     ],
     "removed": []
@@ -143,22 +202,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 567,
-      "verified": 512,
-      "not_verified": 55,
-      "with_measured_quality": 498,
+      "published": 574,
+      "verified": 514,
+      "not_verified": 60,
+      "with_measured_quality": 502,
       "per_quality": {
-        "1080p": 259,
+        "1080p": 262,
         "4k": 1,
-        "720p": 170,
-        "sd": 68
+        "720p": 172,
+        "sd": 67
       }
     },
     "community": {
-      "published": 4516,
+      "published": 4515,
       "verified": 3971,
-      "untested": 545,
-      "held_back_after_failed_check": 2884,
+      "untested": 544,
+      "held_back_after_failed_check": 2885,
       "never_checked": 0,
       "catalog_streams": 7401,
       "catalog_built_at": "2026-12-06T01:04:03Z",
@@ -166,12 +225,12 @@
       "countries": 158,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 230,
-        "invalid": 493,
+        "intermittent": 249,
+        "invalid": 589,
         "restricted": 220,
-        "unknown": 909,
-        "unreachable": 1803,
-        "working": 3745
+        "unknown": 809,
+        "unreachable": 1805,
+        "working": 3728
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -185,7 +244,7 @@
         {
           "code": "in",
           "name": "India",
-          "streams": 584
+          "streams": 583
         },
         {
           "code": "ru",
