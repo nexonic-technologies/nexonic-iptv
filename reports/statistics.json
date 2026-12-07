@@ -1,12 +1,12 @@
 {
   "reference_time": "2026-12-07T01:18:52Z",
   "records": {
-    "approved": 777,
+    "approved": 809,
     "pending": 44,
     "rejected": 16
   },
   "published_channels": 575,
-  "excluded_approved": 202,
+  "excluded_approved": 234,
   "countries": 97,
   "languages": 65,
   "categories": 15,
@@ -874,8 +874,8 @@
       }
     },
     "community": {
-      "published": 4529,
-      "verified": 4015,
+      "published": 4497,
+      "verified": 3983,
       "untested": 514,
       "held_back_after_failed_check": 2911,
       "never_checked": 0,
@@ -890,9 +890,11 @@
         "restricted": 209,
         "unknown": 595,
         "unreachable": 1829,
-        "working": 3666
+        "working": 3634
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 32
+      },
       "top_countries": [
         {
           "code": "us",
@@ -907,7 +909,7 @@
         {
           "code": "ru",
           "name": "Russia",
-          "streams": 266
+          "streams": 236
         },
         {
           "code": "it",

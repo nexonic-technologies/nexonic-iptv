@@ -191,6 +191,1146 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: antenna-2000s-movies-ru
+  name: ANTENNA 2000s Movies
+  alt_names:
+  - ANTENNA Кино 2000-х
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/2000s/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNA2000sMovies.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-70s-movies-ru
+  name: ANTENNA 70s Movies
+  alt_names:
+  - ANTENNA Кино 70-х
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - entertainment
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/70s/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNA70sMovies.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-80s-movies-ru
+  name: ANTENNA 80s Movies
+  alt_names:
+  - ANTENNA Кино 80-х
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - entertainment
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/80s/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNA80sMovies.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-action-comedy-ru
+  name: ANTENNA Action Comedy
+  alt_names:
+  - ANTENNA Комедийные боевики
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - entertainment
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAActionComedy.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-adventure-ru
+  name: ANTENNA Adventure
+  alt_names:
+  - ANTENNA Приключения
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/priklyucheniya/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAAdventure.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-amoral-ru
+  name: ANTENNA Amoral
+  alt_names:
+  - ANTENNA Аморал
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/amoral/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAAmoral.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-anime-ru
+  name: ANTENNA Anime
+  alt_names:
+  - ANTENNA Аниме
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - kids
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/anime/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAAnime.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-cartoons-ru
+  name: ANTENNA Cartoons
+  alt_names:
+  - ANTENNA Мультфильмы
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - kids
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/multfilmy/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNACartoons.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-china-hong-kong-ru
+  name: ANTENNA China & Hong Kong
+  alt_names:
+  - ANTENNA Китай и Гонконг
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/kitay/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAChinaHongKong.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-comedy-ru
+  name: ANTENNA Comedy
+  alt_names:
+  - ANTENNA Комедии
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - entertainment
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/komedii/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAComedy.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-crime-ru
+  name: ANTENNA Crime
+  alt_names:
+  - ANTENNA Криминал
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/kriminal-film/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNACrime.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-detective-ru
+  name: ANTENNA Detective
+  alt_names:
+  - ANTENNA Детективы
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/detektivy/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNADetective.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-disaster-movies-ru
+  name: ANTENNA Disaster Movies
+  alt_names:
+  - ANTENNA Фильмы-катастрофы
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/katastrofy/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNADisasterMovies.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-epics-legends-ru
+  name: ANTENNA Epics & Legends
+  alt_names:
+  - ANTENNA Эпосы и легенды
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/epos/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAEpicsLegends.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-family-ru
+  name: ANTENNA Family
+  alt_names:
+  - ANTENNA Для всей семьи
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - entertainment
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/dlya-semi/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAFamily.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-fantasy-ru
+  name: ANTENNA Fantasy
+  alt_names:
+  - ANTENNA Фэнтези
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/fentezi/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAFantasy.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-german-cinema-ru
+  name: ANTENNA German Cinema
+  alt_names:
+  - ANTENNA Немецкое кино
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/nemeckoe/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAGermanCinema.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-history-movies-ru
+  name: ANTENNA History Movies
+  alt_names:
+  - ANTENNA История
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/istoriya/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAHistoryMovies.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-hollywood-classics-ru
+  name: ANTENNA Hollywood Classics
+  alt_names:
+  - ANTENNA Голливудская классика
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - entertainment
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAHollywoodClassics.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-horror-ru
+  name: ANTENNA Horror
+  alt_names:
+  - ANTENNA Ужасы
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/uzhasy/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAHorror.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-horror-comedy-ru
+  name: ANTENNA Horror Comedy
+  alt_names:
+  - ANTENNA Комедии ужасов
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - entertainment
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAHorrorComedy.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-kids-ru
+  name: ANTENNA Kids
+  alt_names:
+  - ANTENNA Детское кино
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - kids
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/detskoe/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAKids.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-korean-cinema-ru
+  name: ANTENNA Korean Cinema
+  alt_names:
+  - ANTENNA Корейское кино
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/koreyskoe/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAKoreanCinema.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-mafia-gangsters-ru
+  name: ANTENNA Mafia & Gangsters
+  alt_names:
+  - ANTENNA Мафия и гангстеры
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/mafiya/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAMafiaGangsters.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-martial-arts-ru
+  name: ANTENNA Martial Arts
+  alt_names:
+  - ANTENNA Боевые искусства
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAMartialArts.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-monsters-zombies-ru
+  name: ANTENNA Monsters & Zombies
+  alt_names:
+  - ANTENNA Монстры и зомби
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/monstry/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAMonstersZombies.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-new-releases-ru
+  name: ANTENNA New Releases
+  alt_names:
+  - ANTENNA Новинки
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/novinki/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNANewReleases.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-noir-ru
+  name: ANTENNA Noir
+  alt_names:
+  - ANTENNA Нуар
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - entertainment
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/noir/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNANoir.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-war-ru
+  name: ANTENNA War
+  alt_names:
+  - ANTENNA Военные
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/voennye/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAWar.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: antenna-westerns-ru
+  name: ANTENNA Westerns
+  alt_names:
+  - ANTENNA Вестерны
+  broadcaster: Antenna Media Network
+  country: ru
+  languages:
+  - ru
+  categories:
+  - movies
+  website: https://antenna-tv.com
+  stream:
+    url: https://live.antenna-tv.com/vesterny/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ru.m3u
+    evidence_url: https://antenna-tv.com
+    evidence_summary: 'Automated owner-domain match: stream host live.antenna-tv.com is on the broadcaster''s domain antenna-tv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ANTENNAWesterns.ru@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: astrahan-ru-sport-ru
   name: Astrahan.Ru Sport
   alt_names:

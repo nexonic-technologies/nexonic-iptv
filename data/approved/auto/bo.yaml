@@ -1,6 +1,43 @@
 # Automatically admitted channels (scripts/expand_catalog.py). Published only after a successful live
 # check. Edit by moving a record to data/approved/<cc>.yaml (human-reviewed) or data/rejected/.
 channels:
+- id: cinerama-television-bo
+  name: Cinerama Television
+  alt_names: []
+  broadcaster: Cinerama Television
+  country: bo
+  languages:
+  - es
+  categories:
+  - entertainment
+  website: https://cineramatvbo.com/
+  stream:
+    url: https://live.cineramatvbo.com/hls/stream.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/bo.m3u
+    evidence_url: https://cineramatvbo.com/
+    evidence_summary: 'Automated owner-domain match: stream host live.cineramatvbo.com is on the broadcaster''s domain cineramatvbo.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: CineramaTelevision.bo@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-07'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-07'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: ctv-bo
   name: CTV
   alt_names:

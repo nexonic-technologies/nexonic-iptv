@@ -13,9 +13,9 @@
 | Published channels | 575 |
 | In verified playlist | 516 |
 | Quarantined | 152 |
-| Excluded approved records | 202 |
+| Excluded approved records | 234 |
 | Pending authorization | 44 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 32 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -31,7 +31,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 575 | 516 | 59 |
-| Community: verified | 4015 | 4015 | 0 |
+| Community: verified | 3983 | 3983 | 0 |
 | Community: untested | 514 | 0 | 514 |
 | Free VOD (items) | 5447 | n/a | n/a |
 
@@ -63,23 +63,56 @@ Community catalogue: 7440 streams (built 2026-12-07T01:19:01Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 656 |
+| aggregator-host | 1105 |
+| already-curated | 571 |
+| closed | 112 |
+| duplicate-channel-in-other-source | 167 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1446 |
+| host-not-owned-by-broadcaster | 8853 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1202 |
+| no-database-entry | 2808 |
+| nsfw-or-blocklisted | 7 |
+| sanctions-exclusion | 665 |
+| streams | 23116 |
+| subscription-service | 125 |
+| url-policy | 5322 |
+
+## New candidates discovered (not published) (32)
+
+| Channel | Country | Detail |
+|---|---|---|
+| ANTENNA 2000s Movies (`antenna-2000s-movies-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA 70s Movies (`antenna-70s-movies-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA 80s Movies (`antenna-80s-movies-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Action Comedy (`antenna-action-comedy-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Adventure (`antenna-adventure-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Amoral (`antenna-amoral-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Anime (`antenna-anime-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Cartoons (`antenna-cartoons-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA China & Hong Kong (`antenna-china-hong-kong-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Comedy (`antenna-comedy-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Crime (`antenna-crime-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Detective (`antenna-detective-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Disaster Movies (`antenna-disaster-movies-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Epics & Legends (`antenna-epics-legends-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Family (`antenna-family-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Fantasy (`antenna-fantasy-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA German Cinema (`antenna-german-cinema-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA History Movies (`antenna-history-movies-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Hollywood Classics (`antenna-hollywood-classics-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Horror Comedy (`antenna-horror-comedy-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Horror (`antenna-horror-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Kids (`antenna-kids-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Korean Cinema (`antenna-korean-cinema-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Mafia & Gangsters (`antenna-mafia-gangsters-ru`) | ru | record: approved, kind: awaiting-first-check |
+| ANTENNA Martial Arts (`antenna-martial-arts-ru`) | ru | record: approved, kind: awaiting-first-check |
+
+7 more in `reports/changes.json`.
 
 ## Newly failing (4)
 

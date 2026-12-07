@@ -6,11 +6,11 @@
   "counts": {
     "published": 575,
     "verified_playlist": 516,
-    "excluded": 202,
+    "excluded": 234,
     "pending_authorization": 44,
     "quarantined": 152,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 32,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
@@ -44,23 +44,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 656,
+    "aggregator-host": 1105,
+    "already-curated": 571,
+    "closed": 112,
+    "duplicate-channel-in-other-source": 167,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1446,
+    "host-not-owned-by-broadcaster": 8853,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1202,
+    "no-database-entry": 2808,
+    "nsfw-or-blocklisted": 7,
+    "sanctions-exclusion": 665,
+    "streams": 23116,
+    "subscription-service": 125,
+    "url-policy": 5322
   },
   "integrity": {
     "ok": true,
@@ -74,7 +75,232 @@
     "4 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "antenna-2000s-movies-ru",
+        "name": "ANTENNA 2000s Movies",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-70s-movies-ru",
+        "name": "ANTENNA 70s Movies",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-80s-movies-ru",
+        "name": "ANTENNA 80s Movies",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-action-comedy-ru",
+        "name": "ANTENNA Action Comedy",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-adventure-ru",
+        "name": "ANTENNA Adventure",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-amoral-ru",
+        "name": "ANTENNA Amoral",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-anime-ru",
+        "name": "ANTENNA Anime",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-cartoons-ru",
+        "name": "ANTENNA Cartoons",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-china-hong-kong-ru",
+        "name": "ANTENNA China & Hong Kong",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-comedy-ru",
+        "name": "ANTENNA Comedy",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-crime-ru",
+        "name": "ANTENNA Crime",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-detective-ru",
+        "name": "ANTENNA Detective",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-disaster-movies-ru",
+        "name": "ANTENNA Disaster Movies",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-epics-legends-ru",
+        "name": "ANTENNA Epics & Legends",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-family-ru",
+        "name": "ANTENNA Family",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-fantasy-ru",
+        "name": "ANTENNA Fantasy",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-german-cinema-ru",
+        "name": "ANTENNA German Cinema",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-history-movies-ru",
+        "name": "ANTENNA History Movies",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-hollywood-classics-ru",
+        "name": "ANTENNA Hollywood Classics",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-horror-comedy-ru",
+        "name": "ANTENNA Horror Comedy",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-horror-ru",
+        "name": "ANTENNA Horror",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-kids-ru",
+        "name": "ANTENNA Kids",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-korean-cinema-ru",
+        "name": "ANTENNA Korean Cinema",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-mafia-gangsters-ru",
+        "name": "ANTENNA Mafia & Gangsters",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-martial-arts-ru",
+        "name": "ANTENNA Martial Arts",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-monsters-zombies-ru",
+        "name": "ANTENNA Monsters & Zombies",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-new-releases-ru",
+        "name": "ANTENNA New Releases",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-noir-ru",
+        "name": "ANTENNA Noir",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-war-ru",
+        "name": "ANTENNA War",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "antenna-westerns-ru",
+        "name": "ANTENNA Westerns",
+        "country": "ru",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "cinerama-television-bo",
+        "name": "Cinerama Television",
+        "country": "bo",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "ppp-tv-ke",
+        "name": "PPP TV",
+        "country": "ke",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],
@@ -178,8 +404,8 @@
       }
     },
     "community": {
-      "published": 4529,
-      "verified": 4015,
+      "published": 4497,
+      "verified": 3983,
       "untested": 514,
       "held_back_after_failed_check": 2911,
       "never_checked": 0,
@@ -194,9 +420,11 @@
         "restricted": 209,
         "unknown": 595,
         "unreachable": 1829,
-        "working": 3666
+        "working": 3634
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 32
+      },
       "top_countries": [
         {
           "code": "us",
@@ -211,7 +439,7 @@
         {
           "code": "ru",
           "name": "Russia",
-          "streams": 266
+          "streams": 236
         },
         {
           "code": "it",
