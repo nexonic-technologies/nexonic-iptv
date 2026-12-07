@@ -1,46 +1,46 @@
 {
-  "reference_time": "2026-12-07T10:42:01Z",
-  "baseline_reference_time": "2026-12-07T01:18:52Z",
+  "reference_time": "2026-12-07T13:35:09Z",
+  "baseline_reference_time": "2026-12-07T10:42:01Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 607,
-    "verified_playlist": 547,
-    "excluded": 202,
+    "published": 609,
+    "verified_playlist": 553,
+    "excluded": 200,
     "pending_authorization": 44,
-    "quarantined": 150,
+    "quarantined": 147,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 31,
+    "new_candidates": 0,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
     "newly_failing": 1,
     "newly_quarantined": 0,
-    "restored": 2,
+    "restored": 3,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 76,
+    "intermittent": 81,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 4,
-    "working": 475
+    "unreachable": 3,
+    "working": 473
   },
   "latest_run": {
-    "run_id": "run-20261207T103232Z",
-    "started_at": "2026-12-07T10:32:32Z",
-    "finished_at": "2026-12-07T10:42:01Z",
+    "run_id": "run-20261207T132450Z",
+    "started_at": "2026-12-07T13:24:50Z",
+    "finished_at": "2026-12-07T13:35:09Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 809,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 62,
-      "INVALID_STREAM": 10,
-      "TIMEOUT": 26,
-      "UNAVAILABLE": 114,
-      "UNKNOWN": 62,
+      "INVALID_STREAM": 12,
+      "TIMEOUT": 27,
+      "UNAVAILABLE": 124,
+      "UNKNOWN": 55,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 532
+      "VERIFIED_WORKING": 526
     }
   },
   "discovery": {
@@ -72,196 +72,38 @@
   },
   "attention": [],
   "lists": {
-    "new_candidates": [
-      {
-        "id": "cinerama-television-bo",
-        "name": "Cinerama Television",
-        "country": "bo",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      }
-    ],
-    "new_published": [
-      {
-        "id": "antenna-2000s-movies-ru",
-        "name": "ANTENNA 2000s Movies",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-70s-movies-ru",
-        "name": "ANTENNA 70s Movies",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-80s-movies-ru",
-        "name": "ANTENNA 80s Movies",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-action-comedy-ru",
-        "name": "ANTENNA Action Comedy",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-adventure-ru",
-        "name": "ANTENNA Adventure",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-amoral-ru",
-        "name": "ANTENNA Amoral",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-anime-ru",
-        "name": "ANTENNA Anime",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-cartoons-ru",
-        "name": "ANTENNA Cartoons",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-china-hong-kong-ru",
-        "name": "ANTENNA China & Hong Kong",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-comedy-ru",
-        "name": "ANTENNA Comedy",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-crime-ru",
-        "name": "ANTENNA Crime",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-detective-ru",
-        "name": "ANTENNA Detective",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-disaster-movies-ru",
-        "name": "ANTENNA Disaster Movies",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-epics-legends-ru",
-        "name": "ANTENNA Epics & Legends",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-family-ru",
-        "name": "ANTENNA Family",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-fantasy-ru",
-        "name": "ANTENNA Fantasy",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-german-cinema-ru",
-        "name": "ANTENNA German Cinema",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-history-movies-ru",
-        "name": "ANTENNA History Movies",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-hollywood-classics-ru",
-        "name": "ANTENNA Hollywood Classics",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-horror-comedy-ru",
-        "name": "ANTENNA Horror Comedy",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-horror-ru",
-        "name": "ANTENNA Horror",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-kids-ru",
-        "name": "ANTENNA Kids",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-korean-cinema-ru",
-        "name": "ANTENNA Korean Cinema",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-mafia-gangsters-ru",
-        "name": "ANTENNA Mafia & Gangsters",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-martial-arts-ru",
-        "name": "ANTENNA Martial Arts",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-monsters-zombies-ru",
-        "name": "ANTENNA Monsters & Zombies",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-new-releases-ru",
-        "name": "ANTENNA New Releases",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-noir-ru",
-        "name": "ANTENNA Noir",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-war-ru",
-        "name": "ANTENNA War",
-        "country": "ru"
-      },
-      {
-        "id": "antenna-westerns-ru",
-        "name": "ANTENNA Westerns",
-        "country": "ru"
-      },
-      {
-        "id": "ppp-tv-ke",
-        "name": "PPP TV",
-        "country": "ke"
-      }
-    ],
+    "new_candidates": [],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "cinerama-television-bo",
-        "name": "Cinerama Television",
-        "country": "bo",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
+        "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [],
     "restored": [
       {
-        "id": "cctv-1-cn",
-        "name": "CCTV+ 1",
-        "country": "cn",
-        "restored_at": "2026-12-07T10:33:03Z"
+        "id": "ndr-mecklenburg-vorpommern",
+        "name": "NDR Fernsehen Mecklenburg-Vorpommern",
+        "country": "de",
+        "restored_at": "2026-12-07T13:29:06Z"
       },
       {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "restored_at": "2026-12-07T10:35:49Z"
+        "id": "ndr-niedersachsen",
+        "name": "NDR Fernsehen Niedersachsen",
+        "country": "de",
+        "restored_at": "2026-12-07T13:29:35Z"
+      },
+      {
+        "id": "ndr-schleswig-holstein",
+        "name": "NDR Fernsehen Schleswig-Holstein",
+        "country": "de",
+        "restored_at": "2026-12-07T13:29:48Z"
       }
     ],
     "removed": []
@@ -270,22 +112,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 607,
-      "verified": 547,
-      "not_verified": 60,
-      "with_measured_quality": 534,
+      "published": 609,
+      "verified": 553,
+      "not_verified": 56,
+      "with_measured_quality": 537,
       "per_quality": {
-        "1080p": 282,
+        "1080p": 287,
         "4k": 1,
-        "720p": 183,
-        "sd": 68
+        "720p": 180,
+        "sd": 69
       }
     },
     "community": {
-      "published": 4498,
+      "published": 4496,
       "verified": 3985,
-      "untested": 513,
-      "held_back_after_failed_check": 2910,
+      "untested": 511,
+      "held_back_after_failed_check": 2912,
       "never_checked": 0,
       "catalog_streams": 7440,
       "catalog_built_at": "2026-12-07T01:19:01Z",
@@ -294,10 +136,10 @@
       "languages": 93,
       "lifecycle": {
         "intermittent": 383,
-        "invalid": 884,
+        "invalid": 983,
         "restricted": 209,
-        "unknown": 494,
-        "unreachable": 1829,
+        "unknown": 394,
+        "unreachable": 1830,
         "working": 3609
       },
       "removed_at_generation": {
@@ -307,7 +149,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 730
+          "streams": 729
         },
         {
           "code": "in",
