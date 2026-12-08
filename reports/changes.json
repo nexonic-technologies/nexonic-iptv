@@ -1,67 +1,66 @@
 {
-  "reference_time": "2026-12-08T06:35:59Z",
-  "baseline_reference_time": "2026-12-07T13:35:09Z",
+  "reference_time": "2026-12-08T12:34:28Z",
+  "baseline_reference_time": "2026-12-08T06:35:59Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 609,
-    "verified_playlist": 550,
-    "excluded": 205,
+    "published": 614,
+    "verified_playlist": 545,
+    "excluded": 200,
     "pending_authorization": 44,
-    "quarantined": 149,
+    "quarantined": 158,
     "duplicates_excluded_total": 0,
-    "new_candidates": 5,
-    "new_published": 0,
+    "new_candidates": 0,
+    "new_published": 5,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 5,
-    "newly_quarantined": 3,
+    "newly_failing": 11,
+    "newly_quarantined": 10,
     "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 83,
-    "restricted": 41,
+    "intermittent": 76,
+    "restricted": 42,
     "unknown": 10,
-    "unreachable": 4,
-    "working": 471
+    "unreachable": 13,
+    "working": 473
   },
   "latest_run": {
-    "run_id": "run-20261208T062711Z",
-    "started_at": "2026-12-08T06:27:11Z",
-    "finished_at": "2026-12-08T06:35:59Z",
+    "run_id": "run-20261208T122246Z",
+    "started_at": "2026-12-08T12:22:46Z",
+    "finished_at": "2026-12-08T12:34:28Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 809,
+    "checked": 814,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 59,
-      "INVALID_STREAM": 10,
-      "TIMEOUT": 25,
-      "UNAVAILABLE": 131,
+      "INVALID_STREAM": 11,
+      "TIMEOUT": 26,
+      "UNAVAILABLE": 130,
       "UNKNOWN": 61,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 520
+      "VERIFIED_WORKING": 524
     }
   },
   "discovery": {
-    "admitted": 661,
-    "aggregator-host": 1109,
-    "already-curated": 568,
-    "closed": 94,
-    "duplicate-channel-in-other-source": 169,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1445,
-    "host-not-owned-by-broadcaster": 8834,
-    "language-not-supported": 4,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1116,
-    "no-database-entry": 2806,
-    "nsfw-or-blocklisted": 8,
-    "sanctions-exclusion": 583,
-    "streams": 22818,
-    "subscription-service": 125,
-    "url-policy": 5223
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -72,112 +71,186 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "3 channel(s) newly quarantined (failing repeatedly)"
+    "10 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
+    "new_candidates": [],
+    "new_published": [
       {
         "id": "atm-rozrywka-pl",
         "name": "ATM Rozrywka",
-        "country": "pl",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "pl"
       },
       {
         "id": "botflix-news-network-us",
         "name": "Botflix News Network",
-        "country": "us",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "us"
       },
       {
         "id": "ihypnosis-tv-uk",
         "name": "iHypnosis TV",
-        "country": "uk",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "uk"
       },
       {
         "id": "pleasant-programming-us",
         "name": "Pleasant Programming",
-        "country": "us",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "us"
       },
       {
         "id": "vh010-us",
         "name": "VH010",
-        "country": "us",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "us"
       }
     ],
-    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "hktv-us",
-        "name": "HKTV",
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
         "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "ok-trier-de",
-        "name": "OK Trier",
+        "id": "one-ard",
+        "name": "ONE",
         "country": "de",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "ok54-de",
-        "name": "OK54",
-        "country": "de",
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "zb-cartoon-in",
-        "name": "ZB Cartoon",
-        "country": "in",
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
         "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "trt-arabi",
+        "name": "TRT Arabi",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "world-channel",
+        "name": "World Channel",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "cinerama-television-bo",
-        "name": "Cinerama Television",
-        "country": "bo",
-        "since": "2026-12-08T06:27:27Z"
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "since": "2026-12-08T12:24:39Z"
       },
       {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "since": "2026-12-08T06:30:42Z"
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "since": "2026-12-08T12:26:06Z"
       },
       {
-        "id": "zb-cartoon-in",
-        "name": "ZB Cartoon",
-        "country": "in",
-        "since": "2026-12-08T06:28:35Z"
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "since": "2026-12-08T12:24:41Z"
+      },
+      {
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
+        "since": "2026-12-08T12:26:42Z"
+      },
+      {
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
+        "since": "2026-12-08T12:27:08Z"
+      },
+      {
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "since": "2026-12-08T12:27:21Z"
+      },
+      {
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
+        "since": "2026-12-08T12:27:28Z"
+      },
+      {
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
+        "since": "2026-12-08T12:27:34Z"
+      },
+      {
+        "id": "trt-arabi",
+        "name": "TRT Arabi",
+        "country": "tr",
+        "since": "2026-12-08T12:26:38Z"
+      },
+      {
+        "id": "world-channel",
+        "name": "World Channel",
+        "country": "us",
+        "since": "2026-12-08T12:26:39Z"
       }
     ],
     "restored": [
       {
-        "id": "stou-channel-th",
-        "name": "STOU Channel",
-        "country": "th",
-        "restored_at": "2026-12-08T06:29:57Z"
+        "id": "star-channel-international",
+        "name": "Star Channel International",
+        "country": "gr",
+        "restored_at": "2026-12-08T12:26:25Z"
       }
     ],
     "removed": []
@@ -186,22 +259,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 609,
-      "verified": 550,
-      "not_verified": 59,
-      "with_measured_quality": 537,
+      "published": 614,
+      "verified": 545,
+      "not_verified": 69,
+      "with_measured_quality": 542,
       "per_quality": {
-        "1080p": 285,
+        "1080p": 284,
         "4k": 1,
-        "720p": 184,
-        "sd": 67
+        "720p": 185,
+        "sd": 72
       }
     },
     "community": {
-      "published": 4545,
-      "verified": 4132,
+      "published": 4597,
+      "verified": 4184,
       "untested": 413,
-      "held_back_after_failed_check": 2782,
+      "held_back_after_failed_check": 2730,
       "never_checked": 0,
       "catalog_streams": 7332,
       "catalog_built_at": "2026-12-08T06:36:13Z",
@@ -209,12 +282,12 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 599,
+        "intermittent": 680,
         "invalid": 1061,
-        "restricted": 208,
+        "restricted": 207,
         "unknown": 212,
-        "unreachable": 1711,
-        "working": 3536
+        "unreachable": 1660,
+        "working": 3507
       },
       "removed_at_generation": {
         "official-duplicate": 5
@@ -223,12 +296,12 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 782
+          "streams": 819
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 596
+          "streams": 600
         },
         {
           "code": "ru",
@@ -248,22 +321,22 @@
         {
           "code": "cl",
           "name": "Chile",
-          "streams": 119
+          "streams": 121
         },
         {
           "code": "fr",
           "name": "France",
-          "streams": 118
+          "streams": 119
         },
         {
           "code": "do",
           "name": "Dominican Republic",
-          "streams": 102
+          "streams": 103
         },
         {
-          "code": "de",
-          "name": "Germany",
-          "streams": 99
+          "code": "pe",
+          "name": "Peru",
+          "streams": 100
         },
         {
           "code": "br",
