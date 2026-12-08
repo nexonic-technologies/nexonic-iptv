@@ -1,52 +1,52 @@
 {
-  "reference_time": "2026-12-08T12:34:28Z",
+  "reference_time": "2026-12-08T22:32:20Z",
   "records": {
     "approved": 814,
     "pending": 44,
     "rejected": 16
   },
-  "published_channels": 614,
-  "excluded_approved": 200,
+  "published_channels": 615,
+  "excluded_approved": 199,
   "countries": 98,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 545,
+  "verified_playlist_channels": 548,
   "playlist_files": 549,
   "latest_run": {
-    "run_id": "run-20261208T122246Z",
-    "started_at": "2026-12-08T12:22:46Z",
-    "finished_at": "2026-12-08T12:34:28Z",
+    "run_id": "run-20261208T222424Z",
+    "started_at": "2026-12-08T22:24:24Z",
+    "finished_at": "2026-12-08T22:32:20Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 814,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 59,
-      "INVALID_STREAM": 11,
-      "TIMEOUT": 26,
-      "UNAVAILABLE": 130,
-      "UNKNOWN": 61,
+      "GEO_RESTRICTED": 62,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 27,
+      "UNAVAILABLE": 134,
+      "UNKNOWN": 58,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 524
+      "VERIFIED_WORKING": 520
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 524,
-    "UNAVAILABLE": 130,
-    "GEO_RESTRICTED": 59,
+    "VERIFIED_WORKING": 520,
+    "UNAVAILABLE": 134,
+    "GEO_RESTRICTED": 62,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 26,
-    "INVALID_STREAM": 11,
+    "TIMEOUT": 27,
+    "INVALID_STREAM": 10,
     "UNSUPPORTED": 1,
-    "UNKNOWN": 61,
+    "UNKNOWN": 58,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 13,
+    "currently-failing": 25,
     "geo-restricted": 42,
-    "previously-working": 30,
+    "previously-working": 23,
     "unknown": 5,
-    "verified-recently": 524
+    "verified-recently": 520
   },
   "per_country": {
     "ae": {
@@ -347,7 +347,7 @@
     "lv": {
       "name": "Latvia",
       "flag": "🇱🇻",
-      "channels": 1
+      "channels": 2
     },
     "mc": {
       "name": "Monaco",
@@ -687,7 +687,7 @@
     },
     "lv": {
       "name": "Latvian",
-      "channels": 1
+      "channels": 2
     },
     "mk": {
       "name": "Macedonian",
@@ -825,7 +825,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 223
+      "channels": 224
     },
     "kids": {
       "name": "Kids",
@@ -857,7 +857,7 @@
     },
     "sports": {
       "name": "Sports",
-      "channels": 12
+      "channels": 13
     },
     "weather": {
       "name": "Weather",
@@ -867,15 +867,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 614,
-      "verified": 545,
-      "not_verified": 69,
-      "with_measured_quality": 542,
+      "published": 615,
+      "verified": 548,
+      "not_verified": 67,
+      "with_measured_quality": 543,
       "per_quality": {
-        "1080p": 284,
+        "1080p": 288,
         "4k": 1,
-        "720p": 185,
-        "sd": 72
+        "720p": 183,
+        "sd": 71
       }
     },
     "community": {

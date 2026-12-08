@@ -1,46 +1,46 @@
 {
-  "reference_time": "2026-12-08T12:34:28Z",
-  "baseline_reference_time": "2026-12-08T06:35:59Z",
+  "reference_time": "2026-12-08T22:32:20Z",
+  "baseline_reference_time": "2026-12-08T12:34:28Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 614,
-    "verified_playlist": 545,
-    "excluded": 200,
+    "published": 615,
+    "verified_playlist": 548,
+    "excluded": 199,
     "pending_authorization": 44,
-    "quarantined": 158,
+    "quarantined": 155,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 5,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 11,
-    "newly_quarantined": 10,
-    "restored": 1,
+    "newly_failing": 0,
+    "newly_quarantined": 0,
+    "restored": 3,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 76,
+    "intermittent": 81,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 13,
-    "working": 473
+    "unreachable": 11,
+    "working": 471
   },
   "latest_run": {
-    "run_id": "run-20261208T122246Z",
-    "started_at": "2026-12-08T12:22:46Z",
-    "finished_at": "2026-12-08T12:34:28Z",
+    "run_id": "run-20261208T222424Z",
+    "started_at": "2026-12-08T22:24:24Z",
+    "finished_at": "2026-12-08T22:32:20Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 814,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 59,
-      "INVALID_STREAM": 11,
-      "TIMEOUT": 26,
-      "UNAVAILABLE": 130,
-      "UNKNOWN": 61,
+      "GEO_RESTRICTED": 62,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 27,
+      "UNAVAILABLE": 134,
+      "UNKNOWN": 58,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 524
+      "VERIFIED_WORKING": 520
     }
   },
   "discovery": {
@@ -70,187 +70,32 @@
     "playlist_files": 549,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [
-    "10 channel(s) newly quarantined (failing repeatedly)"
-  ],
+  "attention": [],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "atm-rozrywka-pl",
-        "name": "ATM Rozrywka",
-        "country": "pl"
-      },
-      {
-        "id": "botflix-news-network-us",
-        "name": "Botflix News Network",
-        "country": "us"
-      },
-      {
-        "id": "ihypnosis-tv-uk",
-        "name": "iHypnosis TV",
-        "country": "uk"
-      },
-      {
-        "id": "pleasant-programming-us",
-        "name": "Pleasant Programming",
-        "country": "us"
-      },
-      {
-        "id": "vh010-us",
-        "name": "VH010",
-        "country": "us"
-      }
-    ],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
-    "newly_failing": [
-      {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-holidayscapes-ca",
-        "name": "Stingray Holidayscapes",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-karaoke-ca",
-        "name": "Stingray Karaoke",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "trt-arabi",
-        "name": "TRT Arabi",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "world-channel",
-        "name": "World Channel",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      }
-    ],
-    "newly_quarantined": [
-      {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
-        "since": "2026-12-08T12:24:39Z"
-      },
-      {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "since": "2026-12-08T12:26:06Z"
-      },
-      {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
-        "since": "2026-12-08T12:24:41Z"
-      },
-      {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "since": "2026-12-08T12:26:42Z"
-      },
-      {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "since": "2026-12-08T12:27:08Z"
-      },
-      {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "since": "2026-12-08T12:27:21Z"
-      },
-      {
-        "id": "stingray-holidayscapes-ca",
-        "name": "Stingray Holidayscapes",
-        "country": "ca",
-        "since": "2026-12-08T12:27:28Z"
-      },
-      {
-        "id": "stingray-karaoke-ca",
-        "name": "Stingray Karaoke",
-        "country": "ca",
-        "since": "2026-12-08T12:27:34Z"
-      },
-      {
-        "id": "trt-arabi",
-        "name": "TRT Arabi",
-        "country": "tr",
-        "since": "2026-12-08T12:26:38Z"
-      },
-      {
-        "id": "world-channel",
-        "name": "World Channel",
-        "country": "us",
-        "since": "2026-12-08T12:26:39Z"
-      }
-    ],
+    "newly_failing": [],
+    "newly_quarantined": [],
     "restored": [
       {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "restored_at": "2026-12-08T12:26:25Z"
+        "id": "canal-i-ve",
+        "name": "Canal I",
+        "country": "ve",
+        "restored_at": "2026-12-08T22:27:48Z"
+      },
+      {
+        "id": "ltv7",
+        "name": "LTV7",
+        "country": "lv",
+        "restored_at": "2026-12-08T22:28:08Z"
+      },
+      {
+        "id": "zb-cartoon-in",
+        "name": "ZB Cartoon",
+        "country": "in",
+        "restored_at": "2026-12-08T22:25:49Z"
       }
     ],
     "removed": []
@@ -259,15 +104,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 614,
-      "verified": 545,
-      "not_verified": 69,
-      "with_measured_quality": 542,
+      "published": 615,
+      "verified": 548,
+      "not_verified": 67,
+      "with_measured_quality": 543,
       "per_quality": {
-        "1080p": 284,
+        "1080p": 288,
         "4k": 1,
-        "720p": 185,
-        "sd": 72
+        "720p": 183,
+        "sd": 71
       }
     },
     "community": {
