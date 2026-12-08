@@ -13,9 +13,9 @@
 | Published channels | 609 |
 | In verified playlist | 550 |
 | Quarantined | 149 |
-| Excluded approved records | 200 |
+| Excluded approved records | 205 |
 | Pending authorization | 44 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 5 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -31,7 +31,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 609 | 550 | 59 |
-| Community: verified | 4137 | 4137 | 0 |
+| Community: verified | 4132 | 4132 | 0 |
 | Community: untested | 413 | 0 | 413 |
 | Free VOD (items) | 5812 | n/a | n/a |
 
@@ -63,23 +63,34 @@ Community catalogue: 7332 streams (built 2026-12-08T06:36:13Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 661 |
+| aggregator-host | 1109 |
+| already-curated | 568 |
+| closed | 94 |
+| duplicate-channel-in-other-source | 169 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1445 |
+| host-not-owned-by-broadcaster | 8834 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1116 |
+| no-database-entry | 2806 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 583 |
+| streams | 22818 |
+| subscription-service | 125 |
+| url-policy | 5223 |
+
+## New candidates discovered (not published) (5)
+
+| Channel | Country | Detail |
+|---|---|---|
+| ATM Rozrywka (`atm-rozrywka-pl`) | pl | record: approved, kind: awaiting-first-check |
+| Botflix News Network (`botflix-news-network-us`) | us | record: approved, kind: awaiting-first-check |
+| iHypnosis TV (`ihypnosis-tv-uk`) | uk | record: approved, kind: awaiting-first-check |
+| Pleasant Programming (`pleasant-programming-us`) | us | record: approved, kind: awaiting-first-check |
+| VH010 (`vh010-us`) | us | record: approved, kind: awaiting-first-check |
 
 ## Newly failing (5)
 

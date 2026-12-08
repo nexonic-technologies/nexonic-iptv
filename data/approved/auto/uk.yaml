@@ -115,6 +115,46 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: ihypnosis-tv-uk
+  name: iHypnosis TV
+  alt_names: []
+  broadcaster: iHypnosis
+  country: uk
+  languages:
+  - en
+  - cs
+  categories:
+  - lifestyle
+  - education
+  - music
+  website: https://ihypnosis.org.uk
+  stream:
+    url: https://tv.ihypnosis.org.uk/live/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/uk.m3u
+    evidence_url: https://ihypnosis.org.uk
+    evidence_summary: 'Automated owner-domain match: stream host tv.ihypnosis.org.uk is on the broadcaster''s domain ihypnosis.org.uk.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: iHypnosisTV.uk@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-08'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-08'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: iranefarda-tv-uk
   name: IraneFarda TV
   alt_names: []

@@ -1,6 +1,44 @@
 # Automatically admitted channels (scripts/expand_catalog.py). Published only after a successful live
 # check. Edit by moving a record to data/approved/<cc>.yaml (human-reviewed) or data/rejected/.
 channels:
+- id: atm-rozrywka-pl
+  name: ATM Rozrywka
+  alt_names:
+  - ATM Rozrywka Fanmade
+  broadcaster: ATM Rozrywka
+  country: pl
+  languages:
+  - pl
+  categories:
+  - entertainment
+  website: https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
+  stream:
+    url: https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/pl.m3u
+    evidence_url: https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
+    evidence_summary: 'Automated owner-domain match: stream host 183.giatvcdn.com is on the broadcaster''s domain giatvcdn.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ATMRozrywka.pl@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-08'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-08'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: bialogardzka-telewizja-kablowa-pl
   name: Bialogardzka Telewizja Kablowa
   alt_names:

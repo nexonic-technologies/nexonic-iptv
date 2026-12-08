@@ -6,11 +6,11 @@
   "counts": {
     "published": 609,
     "verified_playlist": 550,
-    "excluded": 200,
+    "excluded": 205,
     "pending_authorization": 44,
     "quarantined": 149,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 5,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
@@ -44,23 +44,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 661,
+    "aggregator-host": 1109,
+    "already-curated": 568,
+    "closed": 94,
+    "duplicate-channel-in-other-source": 169,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1445,
+    "host-not-owned-by-broadcaster": 8834,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1116,
+    "no-database-entry": 2806,
+    "nsfw-or-blocklisted": 8,
+    "sanctions-exclusion": 583,
+    "streams": 22818,
+    "subscription-service": 125,
+    "url-policy": 5223
   },
   "integrity": {
     "ok": true,
@@ -74,7 +75,43 @@
     "3 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "atm-rozrywka-pl",
+        "name": "ATM Rozrywka",
+        "country": "pl",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "botflix-news-network-us",
+        "name": "Botflix News Network",
+        "country": "us",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "ihypnosis-tv-uk",
+        "name": "iHypnosis TV",
+        "country": "uk",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "pleasant-programming-us",
+        "name": "Pleasant Programming",
+        "country": "us",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "vh010-us",
+        "name": "VH010",
+        "country": "us",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],
@@ -161,8 +198,8 @@
       }
     },
     "community": {
-      "published": 4550,
-      "verified": 4137,
+      "published": 4545,
+      "verified": 4132,
       "untested": 413,
       "held_back_after_failed_check": 2782,
       "never_checked": 0,
@@ -177,14 +214,16 @@
         "restricted": 208,
         "unknown": 212,
         "unreachable": 1711,
-        "working": 3541
+        "working": 3536
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 5
+      },
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 785
+          "streams": 782
         },
         {
           "code": "in",
@@ -204,7 +243,7 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 140
+          "streams": 139
         },
         {
           "code": "cl",
