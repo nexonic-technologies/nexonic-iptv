@@ -1,25 +1,26 @@
 {
  "counters": {
-  "metadata_read": 386,
+  "metadata_read": 372,
   "rejected": {
-   "adult-screening": 106,
-   "no-open-licence": 630
+   "adult-screening": 89,
+   "no-open-licence": 808
   },
   "searched_pages": 10,
-  "seen": 1610
+  "seen": 1744
  },
- "last_run": "2026-12-07T01:26:16Z",
+ "last_run": "2026-12-08T06:46:19Z",
  "schema": 1,
  "views": {
   "Comedy_Films|cc": {
-   "done": false,
+   "done": true,
+   "done_at": "2026-12-08T06:46:19Z",
    "found": 616,
    "page": 4,
    "rejected": {
-    "adult-screening": 24,
+    "adult-screening": 25,
     "no-open-licence": 299
    },
-   "seen": 600
+   "seen": 616
   },
   "Comedy_Films|rights": {
    "done": true,
@@ -112,12 +113,12 @@
   "classic_tv|cc": {
    "done": false,
    "found": 2520,
-   "page": 2,
+   "page": 3,
    "rejected": {
-    "adult-screening": 4,
-    "no-open-licence": 160
+    "adult-screening": 8,
+    "no-open-licence": 318
    },
-   "seen": 200
+   "seen": 400
   },
   "classic_tv|rights": {
    "done": true,
@@ -147,13 +148,13 @@
   },
   "feature_films|cc": {
    "done": false,
-   "found": 9179,
-   "page": 36,
+   "found": 9185,
+   "page": 38,
    "rejected": {
-    "adult-screening": 429,
+    "adult-screening": 450,
     "no-open-licence": 1526
    },
-   "seen": 7000
+   "seen": 7400
   },
   "feature_films|rights": {
    "done": true,
@@ -185,11 +186,11 @@
   "prelinger|cc": {
    "done": false,
    "found": 1914,
-   "page": 2,
+   "page": 4,
    "rejected": {
-    "no-open-licence": 198
+    "no-open-licence": 597
    },
-   "seen": 200
+   "seen": 600
   },
   "prelinger|rights": {
    "done": true,
@@ -203,13 +204,13 @@
   },
   "short_films|cc": {
    "done": false,
-   "found": 3445,
-   "page": 3,
+   "found": 3442,
+   "page": 5,
    "rejected": {
-    "adult-screening": 38,
-    "no-open-licence": 271
+    "adult-screening": 59,
+    "no-open-licence": 500
    },
-   "seen": 400
+   "seen": 800
   },
   "short_films|rights": {
    "done": true,
@@ -222,14 +223,15 @@
    "seen": 5
   },
   "silent_films|cc": {
-   "done": false,
+   "done": true,
+   "done_at": "2026-12-08T06:46:19Z",
    "found": 728,
-   "page": 3,
+   "page": 4,
    "rejected": {
-    "adult-screening": 75,
-    "no-open-licence": 154
+    "adult-screening": 117,
+    "no-open-licence": 176
    },
-   "seen": 400
+   "seen": 728
   },
   "silent_films|rights": {
    "done": true,
