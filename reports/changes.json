@@ -1,46 +1,46 @@
 {
-  "reference_time": "2026-12-09T13:51:16Z",
-  "baseline_reference_time": "2026-12-08T22:32:20Z",
+  "reference_time": "2026-12-09T16:58:06Z",
+  "baseline_reference_time": "2026-12-09T13:51:16Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 616,
-    "verified_playlist": 551,
+    "verified_playlist": 549,
     "excluded": 199,
     "pending_authorization": 44,
-    "quarantined": 153,
+    "quarantined": 154,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 1,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 6,
-    "newly_quarantined": 4,
-    "restored": 6,
+    "newly_failing": 2,
+    "newly_quarantined": 2,
+    "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 92,
+    "intermittent": 96,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 9,
-    "working": 463
+    "unreachable": 10,
+    "working": 458
   },
   "latest_run": {
-    "run_id": "run-20261209T133853Z",
-    "started_at": "2026-12-09T13:38:53Z",
-    "finished_at": "2026-12-09T13:51:16Z",
+    "run_id": "run-20261209T164504Z",
+    "started_at": "2026-12-09T16:45:04Z",
+    "finished_at": "2026-12-09T16:58:06Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 815,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 60,
-      "INVALID_STREAM": 11,
-      "TIMEOUT": 26,
-      "UNAVAILABLE": 128,
-      "UNKNOWN": 57,
+      "GEO_RESTRICTED": 61,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 27,
+      "UNAVAILABLE": 130,
+      "UNKNOWN": 59,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 530
+      "VERIFIED_WORKING": 525
     }
   },
   "discovery": {
@@ -71,125 +71,49 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "4 channel(s) newly quarantined (failing repeatedly)"
+    "2 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "celeb-tv-uk-uk",
-        "name": "Celeb TV UK",
-        "country": "uk"
-      }
-    ],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "channel-7-th",
-        "name": "Channel 7",
-        "country": "th",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "law-crime-us",
-        "name": "Law & Crime",
-        "country": "us",
-        "state": "unreachable",
-        "error": "variant playlist: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "one-ard",
-        "name": "ONE",
+        "id": "ard-alpha-de",
+        "name": "ARD-alpha",
         "country": "de",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "qmusic-nl",
-        "name": "Qmusic",
-        "country": "nl",
+        "id": "trt-haber",
+        "name": "TRT Haber",
+        "country": "tr",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "tvk-smnt-pl",
-        "name": "TVK SMNT",
-        "country": "pl",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "law-crime-us",
-        "name": "Law & Crime",
-        "country": "us",
-        "since": "2026-12-09T13:42:05Z"
+        "id": "ard-alpha-de",
+        "name": "ARD-alpha",
+        "country": "de",
+        "since": "2026-12-09T16:45:48Z"
       },
       {
-        "id": "qmusic-nl",
-        "name": "Qmusic",
-        "country": "nl",
-        "since": "2026-12-09T13:40:59Z"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "since": "2026-12-09T13:42:18Z"
-      },
-      {
-        "id": "tvk-smnt-pl",
-        "name": "TVK SMNT",
-        "country": "pl",
-        "since": "2026-12-09T13:41:09Z"
+        "id": "trt-haber",
+        "name": "TRT Haber",
+        "country": "tr",
+        "since": "2026-12-09T16:48:45Z"
       }
     ],
     "restored": [
       {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "restored_at": "2026-12-09T13:42:40Z"
-      },
-      {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "restored_at": "2026-12-09T13:43:06Z"
-      },
-      {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "restored_at": "2026-12-09T13:43:18Z"
-      },
-      {
-        "id": "stingray-holidayscapes-ca",
-        "name": "Stingray Holidayscapes",
-        "country": "ca",
-        "restored_at": "2026-12-09T13:43:26Z"
-      },
-      {
-        "id": "stingray-karaoke-ca",
-        "name": "Stingray Karaoke",
-        "country": "ca",
-        "restored_at": "2026-12-09T13:43:31Z"
-      },
-      {
-        "id": "world-channel",
-        "name": "World Channel",
-        "country": "us",
-        "restored_at": "2026-12-09T13:42:38Z"
+        "id": "trt-arabi",
+        "name": "TRT Arabi",
+        "country": "tr",
+        "restored_at": "2026-12-09T16:48:46Z"
       }
     ],
     "removed": []
@@ -199,8 +123,8 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 616,
-      "verified": 551,
-      "not_verified": 65,
+      "verified": 549,
+      "not_verified": 67,
       "with_measured_quality": 544,
       "per_quality": {
         "1080p": 290,

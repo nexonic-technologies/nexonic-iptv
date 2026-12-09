@@ -164,13 +164,13 @@ channel data. Do not edit them by hand.
 | Channels in `all.m3u` | 4643 |
 | Countries | 162 |
 | Languages | 93 |
-| Working at the latest check (`verified.m3u`) | 4578 |
+| Working at the latest check (`verified.m3u`) | 4576 |
 | Waiting for a check (`playlists/community/untested.m3u`) | 423 |
 | Held back after a failed check (retried automatically) | 2873 |
 | Free movies and series (VOD) | 6195 |
 | Open media videos (documentaries, animation, science) | 3069 |
 | Free radio stations | 30000 |
-| Latest check (UTC) | 2026-12-09T14:04:13Z |
+| Latest check (UTC) | 2026-12-09T16:58:06Z |
 
 Every channel is checked automatically; a channel that stops working leaves the playlists until a later check succeeds, and a new one joins after its first successful check.
 
@@ -180,16 +180,16 @@ Every channel is checked automatically; a channel that stops working leaves the 
 
 | Change | Channels | Which |
 |---|---:|---|
-| New channels added | 1 | 🇬🇧 Celeb TV UK |
-| Working again (back in the playlists) | 6 | 🇨🇦 Stingray DJAZZ, 🇨🇦 Stingray Everything '80s, 🇨🇦 Stingray Hit List, 🇨🇦 Stingray Holidayscapes, 🇨🇦 Stingray Karaoke, 🇺🇸 World Channel |
-| Stopped working (taken out until they recover) | 4 | 🇺🇸 Law & Crime, 🇳🇱 Qmusic, 🇨🇴 Señal Colombia, 🇵🇱 TVK SMNT |
+| New channels added | 0 | - |
+| Working again (back in the playlists) | 1 | 🇹🇷 TRT Arabi |
+| Stopped working (taken out until they recover) | 2 | 🇩🇪 ARD-alpha, 🇹🇷 TRT Haber |
 | Removed for good | 0 | - |
 
 **Last 7 days:**
 
 | Date | New | Working again | Stopped working | Official channels working |
 |---|---:|---:|---:|---:|
-| 2026-12-09 | 1 | 6 | 4 | 463 |
+| 2026-12-09 | 0 | 1 | 2 | 458 |
 | 2026-12-08 | 0 | 3 | 0 | 471 |
 | 2026-12-07 | 0 | 3 | 0 | 473 |
 | 2026-12-06 | 0 | 1 | 0 | 452 |

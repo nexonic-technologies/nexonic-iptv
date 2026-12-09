@@ -1,5 +1,5 @@
 {
-  "reference_time": "2026-12-09T13:51:16Z",
+  "reference_time": "2026-12-09T16:58:06Z",
   "records": {
     "approved": 815,
     "pending": 44,
@@ -10,43 +10,43 @@
   "countries": 98,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 551,
+  "verified_playlist_channels": 549,
   "playlist_files": 548,
   "latest_run": {
-    "run_id": "run-20261209T133853Z",
-    "started_at": "2026-12-09T13:38:53Z",
-    "finished_at": "2026-12-09T13:51:16Z",
+    "run_id": "run-20261209T164504Z",
+    "started_at": "2026-12-09T16:45:04Z",
+    "finished_at": "2026-12-09T16:58:06Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 815,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 60,
-      "INVALID_STREAM": 11,
-      "TIMEOUT": 26,
-      "UNAVAILABLE": 128,
-      "UNKNOWN": 57,
+      "GEO_RESTRICTED": 61,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 27,
+      "UNAVAILABLE": 130,
+      "UNKNOWN": 59,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 530
+      "VERIFIED_WORKING": 525
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 530,
-    "UNAVAILABLE": 128,
-    "GEO_RESTRICTED": 60,
+    "VERIFIED_WORKING": 525,
+    "UNAVAILABLE": 130,
+    "GEO_RESTRICTED": 61,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 26,
-    "INVALID_STREAM": 11,
+    "TIMEOUT": 27,
+    "INVALID_STREAM": 10,
     "UNSUPPORTED": 1,
-    "UNKNOWN": 57,
+    "UNKNOWN": 59,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 9,
+    "currently-failing": 10,
     "geo-restricted": 42,
-    "previously-working": 30,
+    "previously-working": 34,
     "unknown": 5,
-    "verified-recently": 530
+    "verified-recently": 525
   },
   "per_country": {
     "ae": {
@@ -868,8 +868,8 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 616,
-      "verified": 551,
-      "not_verified": 65,
+      "verified": 549,
+      "not_verified": 67,
       "with_measured_quality": 544,
       "per_quality": {
         "1080p": 290,
