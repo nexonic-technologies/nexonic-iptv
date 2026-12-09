@@ -6,11 +6,11 @@
   "counts": {
     "published": 615,
     "verified_playlist": 548,
-    "excluded": 199,
+    "excluded": 200,
     "pending_authorization": 44,
     "quarantined": 155,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 1,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
@@ -44,23 +44,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 662,
+    "aggregator-host": 1109,
+    "already-curated": 571,
+    "closed": 95,
+    "duplicate-channel-in-other-source": 168,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1441,
+    "host-not-owned-by-broadcaster": 8854,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1115,
+    "no-database-entry": 2806,
+    "nsfw-or-blocklisted": 8,
+    "sanctions-exclusion": 581,
+    "streams": 22843,
+    "subscription-service": 123,
+    "url-policy": 5233
   },
   "integrity": {
     "ok": true,
@@ -72,7 +73,15 @@
   },
   "attention": [],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "celeb-tv-uk-uk",
+        "name": "Celeb TV UK",
+        "country": "uk",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],

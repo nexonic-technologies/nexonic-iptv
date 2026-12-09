@@ -13,9 +13,9 @@
 | Published channels | 615 |
 | In verified playlist | 548 |
 | Quarantined | 155 |
-| Excluded approved records | 199 |
+| Excluded approved records | 200 |
 | Pending authorization | 44 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -63,23 +63,30 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 662 |
+| aggregator-host | 1109 |
+| already-curated | 571 |
+| closed | 95 |
+| duplicate-channel-in-other-source | 168 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1441 |
+| host-not-owned-by-broadcaster | 8854 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1115 |
+| no-database-entry | 2806 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 581 |
+| streams | 22843 |
+| subscription-service | 123 |
+| url-policy | 5233 |
+
+## New candidates discovered (not published) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Celeb TV UK (`celeb-tv-uk-uk`) | uk | record: approved, kind: awaiting-first-check |
 
 ## Restored (verified again after quarantine) (3)
 
