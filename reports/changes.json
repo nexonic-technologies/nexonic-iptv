@@ -1,46 +1,46 @@
 {
-  "reference_time": "2026-12-09T16:58:06Z",
-  "baseline_reference_time": "2026-12-09T13:51:16Z",
+  "reference_time": "2026-12-10T08:29:30Z",
+  "baseline_reference_time": "2026-12-09T16:58:06Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 616,
-    "verified_playlist": 549,
+    "verified_playlist": 541,
     "excluded": 199,
     "pending_authorization": 44,
-    "quarantined": 154,
+    "quarantined": 163,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 2,
-    "newly_quarantined": 2,
-    "restored": 1,
+    "newly_failing": 11,
+    "newly_quarantined": 11,
+    "restored": 2,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 96,
+    "intermittent": 93,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 10,
-    "working": 458
+    "unreachable": 19,
+    "working": 452
   },
   "latest_run": {
-    "run_id": "run-20261209T164504Z",
-    "started_at": "2026-12-09T16:45:04Z",
-    "finished_at": "2026-12-09T16:58:06Z",
+    "run_id": "run-20261210T081738Z",
+    "started_at": "2026-12-10T08:17:38Z",
+    "finished_at": "2026-12-10T08:29:30Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 815,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 61,
+      "GEO_RESTRICTED": 62,
       "INVALID_STREAM": 10,
       "TIMEOUT": 27,
-      "UNAVAILABLE": 130,
-      "UNKNOWN": 59,
+      "UNAVAILABLE": 142,
+      "UNKNOWN": 56,
       "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 525
+      "VERIFIED_WORKING": 515
     }
   },
   "discovery": {
@@ -71,7 +71,7 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "2 channel(s) newly quarantined (failing repeatedly)"
+    "11 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
@@ -80,40 +80,163 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "ard-alpha-de",
-        "name": "ARD-alpha",
-        "country": "de",
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "state": "unreachable",
+        "error": "connection error: ConnectError"
+      },
+      {
+        "id": "asharq-news-sa",
+        "name": "Asharq News",
+        "country": "sa",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "trt-haber",
-        "name": "TRT Haber",
-        "country": "tr",
+        "id": "botflix-news-network-us",
+        "name": "Botflix News Network",
+        "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "botflix-radioo-us",
+        "name": "Botflix Radioo",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "botflix-tv-us",
+        "name": "Botflix TV",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "le-figaro-tv-ile-de-france-fr",
+        "name": "Le Figaro TV Ile-de-France",
+        "country": "fr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "pleasant-programming-us",
+        "name": "Pleasant Programming",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "red-bull-tv",
+        "name": "Red Bull TV",
+        "country": "at",
+        "state": "unreachable",
+        "error": "variant playlist: HTTP 404 (stream not found)"
+      },
+      {
+        "id": "vh010-us",
+        "name": "VH010",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "zb-cartoon-in",
+        "name": "ZB Cartoon",
+        "country": "in",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "ard-alpha-de",
-        "name": "ARD-alpha",
-        "country": "de",
-        "since": "2026-12-09T16:45:48Z"
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "since": "2026-12-10T08:19:56Z"
       },
       {
-        "id": "trt-haber",
-        "name": "TRT Haber",
-        "country": "tr",
-        "since": "2026-12-09T16:48:45Z"
+        "id": "asharq-news-sa",
+        "name": "Asharq News",
+        "country": "sa",
+        "since": "2026-12-10T08:20:28Z"
+      },
+      {
+        "id": "botflix-news-network-us",
+        "name": "Botflix News Network",
+        "country": "us",
+        "since": "2026-12-10T08:20:59Z"
+      },
+      {
+        "id": "botflix-radioo-us",
+        "name": "Botflix Radioo",
+        "country": "us",
+        "since": "2026-12-10T08:21:58Z"
+      },
+      {
+        "id": "botflix-tv-us",
+        "name": "Botflix TV",
+        "country": "us",
+        "since": "2026-12-10T08:22:16Z"
+      },
+      {
+        "id": "le-figaro-tv-ile-de-france-fr",
+        "name": "Le Figaro TV Ile-de-France",
+        "country": "fr",
+        "since": "2026-12-10T08:18:48Z"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "since": "2026-12-10T08:21:04Z"
+      },
+      {
+        "id": "pleasant-programming-us",
+        "name": "Pleasant Programming",
+        "country": "us",
+        "since": "2026-12-10T08:22:24Z"
+      },
+      {
+        "id": "red-bull-tv",
+        "name": "Red Bull TV",
+        "country": "at",
+        "since": "2026-12-10T08:17:38Z"
+      },
+      {
+        "id": "vh010-us",
+        "name": "VH010",
+        "country": "us",
+        "since": "2026-12-10T08:22:30Z"
+      },
+      {
+        "id": "zb-cartoon-in",
+        "name": "ZB Cartoon",
+        "country": "in",
+        "since": "2026-12-10T08:19:06Z"
       }
     ],
     "restored": [
       {
-        "id": "trt-arabi",
-        "name": "TRT Arabi",
-        "country": "tr",
-        "restored_at": "2026-12-09T16:48:46Z"
+        "id": "qmusic-nl",
+        "name": "Qmusic",
+        "country": "nl",
+        "restored_at": "2026-12-10T08:19:51Z"
+      },
+      {
+        "id": "senal-colombia",
+        "name": "Señal Colombia",
+        "country": "co",
+        "restored_at": "2026-12-10T08:21:14Z"
       }
     ],
     "removed": []
@@ -123,21 +246,21 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 616,
-      "verified": 549,
-      "not_verified": 67,
+      "verified": 541,
+      "not_verified": 75,
       "with_measured_quality": 544,
       "per_quality": {
-        "1080p": 290,
+        "1080p": 289,
         "4k": 1,
-        "720p": 181,
-        "sd": 72
+        "720p": 180,
+        "sd": 74
       }
     },
     "community": {
-      "published": 4450,
-      "verified": 4027,
-      "untested": 423,
-      "held_back_after_failed_check": 2873,
+      "published": 4410,
+      "verified": 3985,
+      "untested": 425,
+      "held_back_after_failed_check": 2913,
       "never_checked": 0,
       "catalog_streams": 7323,
       "catalog_built_at": "2026-12-09T13:51:41Z",
@@ -145,11 +268,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 598,
+        "intermittent": 557,
         "invalid": 1064,
         "restricted": 206,
         "unknown": 204,
-        "unreachable": 1805,
+        "unreachable": 1846,
         "working": 3446
       },
       "removed_at_generation": {},
@@ -157,12 +280,12 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 772
+          "streams": 761
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 569
+          "streams": 567
         },
         {
           "code": "ru",
@@ -177,12 +300,12 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 128
+          "streams": 127
         },
         {
           "code": "fr",
           "name": "France",
-          "streams": 120
+          "streams": 119
         },
         {
           "code": "cl",
@@ -200,9 +323,9 @@
           "streams": 98
         },
         {
-          "code": "pe",
-          "name": "Peru",
-          "streams": 98
+          "code": "br",
+          "name": "Brazil",
+          "streams": 97
         }
       ],
       "playlist_files": 1,
