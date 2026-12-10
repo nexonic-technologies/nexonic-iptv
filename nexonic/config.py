@@ -79,13 +79,6 @@ def _default_extra_m3u() -> list[dict]:
             "licence": "MIT",
         },
         {
-            "name": "iprtl",
-            "repo": "iprtl/m3u",
-            "ref": "live",
-            "paths": ["Freetv.m3u"],
-            "licence": "Unlicense",
-        },
-        {
             "name": "iptv-com",
             "repo": "iptv-com/iptv",
             "ref": "main",

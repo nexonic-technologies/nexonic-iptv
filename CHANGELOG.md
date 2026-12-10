@@ -23,6 +23,10 @@
 - The daily catalog refresh now also reads the extra public M3U lists in `config/pipeline.toml`
   (`[[discovery.extra_m3u]]`). The workflow passed local copies of the iptv-org data, and in that mode the script
   skipped the extra lists; the new `--extra-sources` flag reads them next to the local copies.
+- Removed the `iprtl/m3u` extra source: GitHub disabled that repository after a DMCA takedown notice. No published
+  channel ever came from it.
+- Cloudflare no longer builds pull request branches (they failed on every PR and could not produce a preview); deploys
+  from `main` are unchanged. See `cloud/README.md`.
 - Committing results now also retries GitHub answers 408, 429 and 499 (the gateway giving up on a slow request).
   A 499 had discarded a whole verification run on 18 Nov 2026.
 
