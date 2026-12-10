@@ -13,11 +13,11 @@
 | Published channels | 616 |
 | In verified playlist | 541 |
 | Quarantined | 163 |
-| Excluded approved records | 199 |
+| Excluded approved records | 201 |
 | Pending authorization | 44 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 2 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 11 |
 | Newly quarantined | 11 |
@@ -63,23 +63,37 @@ Community catalogue: 7323 streams (built 2026-12-09T13:51:41Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 664 |
+| aggregator-host | 1107 |
+| already-curated | 570 |
+| closed | 94 |
+| duplicate-channel-in-other-source | 168 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1446 |
+| host-not-owned-by-broadcaster | 8831 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1113 |
+| no-database-entry | 2806 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 558 |
+| streams | 22703 |
+| subscription-service | 123 |
+| url-policy | 5138 |
+
+## New candidates discovered (not published) (2)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Huelva TV (`huelva-tv-es`) | es | record: approved, kind: awaiting-first-check |
+| Kameme TV (`kameme-tv-ke`) | ke | record: approved, kind: awaiting-first-check |
+
+## Channels updated (metadata or URL) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Ventdelnord TV (`ventdelnord-tv-es`) | es | fields: ['stream_url'], url_changed: True |
 
 ## Newly failing (11)
 

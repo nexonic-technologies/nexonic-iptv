@@ -679,6 +679,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: huelva-tv-es
+  name: Huelva TV
+  alt_names: []
+  broadcaster: Huelva TV
+  country: es
+  languages:
+  - es
+  categories:
+  - general
+  website: http://huelvatv.com/directo/
+  stream:
+    url: https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
+    evidence_url: http://huelvatv.com/directo/
+    evidence_summary: 'Automated owner-domain match: stream host directo.huelvatv.com is on the broadcaster''s domain huelvatv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: HuelvaTV.es@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-10'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-10'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: interalmeria-tv-es
   name: Interalmeria TV
   alt_names:
@@ -1260,7 +1297,7 @@ channels:
   - general
   website: https://www.ventdelnord.tv/
   stream:
-    url: http://ventdelnord.tv:8080/hls/directe.m3u8
+    url: https://ventdelnord.tv:8080/hls/directe.m3u8
     protocol: hls
     quality: unknown
   source:
@@ -1281,7 +1318,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-10'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
