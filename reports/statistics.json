@@ -1,5 +1,5 @@
 {
-  "reference_time": "2026-12-10T16:14:02Z",
+  "reference_time": "2026-12-11T04:34:52Z",
   "records": {
     "approved": 817,
     "pending": 44,
@@ -10,43 +10,42 @@
   "countries": 98,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 549,
+  "verified_playlist_channels": 545,
   "playlist_files": 546,
   "latest_run": {
-    "run_id": "run-20261210T155952Z",
-    "started_at": "2026-12-10T15:59:52Z",
-    "finished_at": "2026-12-10T16:14:02Z",
+    "run_id": "run-20261211T042441Z",
+    "started_at": "2026-12-11T04:24:41Z",
+    "finished_at": "2026-12-11T04:34:52Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 817,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 62,
-      "INVALID_STREAM": 11,
-      "TIMEOUT": 27,
-      "UNAVAILABLE": 139,
-      "UNKNOWN": 60,
-      "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 515
+      "GEO_RESTRICTED": 61,
+      "INVALID_STREAM": 9,
+      "TIMEOUT": 29,
+      "UNAVAILABLE": 169,
+      "UNKNOWN": 58,
+      "VERIFIED_WORKING": 489
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 515,
-    "UNAVAILABLE": 139,
-    "GEO_RESTRICTED": 62,
+    "VERIFIED_WORKING": 489,
+    "UNAVAILABLE": 169,
+    "GEO_RESTRICTED": 61,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 27,
-    "INVALID_STREAM": 11,
-    "UNSUPPORTED": 1,
-    "UNKNOWN": 60,
+    "TIMEOUT": 29,
+    "INVALID_STREAM": 9,
+    "UNSUPPORTED": 0,
+    "UNKNOWN": 58,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 15,
+    "currently-failing": 19,
     "geo-restricted": 42,
-    "previously-working": 42,
+    "previously-working": 64,
     "unknown": 5,
-    "verified-recently": 515
+    "verified-recently": 489
   },
   "per_country": {
     "ae": {
@@ -868,20 +867,20 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 619,
-      "verified": 549,
-      "not_verified": 70,
+      "verified": 545,
+      "not_verified": 74,
       "with_measured_quality": 546,
       "per_quality": {
-        "1080p": 283,
+        "1080p": 290,
         "4k": 1,
-        "720p": 191,
-        "sd": 71
+        "720p": 182,
+        "sd": 73
       }
     },
     "community": {
       "published": 4348,
-      "verified": 3915,
-      "untested": 433,
+      "verified": 3916,
+      "untested": 432,
       "held_back_after_failed_check": 2901,
       "never_checked": 0,
       "catalog_streams": 7249,
@@ -890,11 +889,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 628,
+        "intermittent": 629,
         "invalid": 1062,
         "restricted": 206,
         "unknown": 210,
-        "unreachable": 1836,
+        "unreachable": 1835,
         "working": 3307
       },
       "removed_at_generation": {},

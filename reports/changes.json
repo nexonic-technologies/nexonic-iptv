@@ -1,46 +1,45 @@
 {
-  "reference_time": "2026-12-10T16:14:02Z",
-  "baseline_reference_time": "2026-12-10T08:29:30Z",
+  "reference_time": "2026-12-11T04:34:52Z",
+  "baseline_reference_time": "2026-12-10T16:14:02Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 619,
-    "verified_playlist": 549,
+    "verified_playlist": 545,
     "excluded": 198,
     "pending_authorization": 44,
-    "quarantined": 157,
+    "quarantined": 161,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 1,
-    "updated": 1,
+    "new_candidates": 0,
+    "new_published": 0,
+    "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 4,
-    "newly_quarantined": 2,
-    "restored": 8,
+    "newly_failing": 9,
+    "newly_quarantined": 7,
+    "restored": 3,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 101,
+    "intermittent": 127,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 15,
-    "working": 451
+    "unreachable": 19,
+    "working": 421
   },
   "latest_run": {
-    "run_id": "run-20261210T155952Z",
-    "started_at": "2026-12-10T15:59:52Z",
-    "finished_at": "2026-12-10T16:14:02Z",
+    "run_id": "run-20261211T042441Z",
+    "started_at": "2026-12-11T04:24:41Z",
+    "finished_at": "2026-12-11T04:34:52Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 817,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 62,
-      "INVALID_STREAM": 11,
-      "TIMEOUT": 27,
-      "UNAVAILABLE": 139,
-      "UNKNOWN": 60,
-      "UNSUPPORTED": 1,
-      "VERIFIED_WORKING": 515
+      "GEO_RESTRICTED": 61,
+      "INVALID_STREAM": 9,
+      "TIMEOUT": 29,
+      "UNAVAILABLE": 169,
+      "UNKNOWN": 58,
+      "VERIFIED_WORKING": 489
     }
   },
   "discovery": {
@@ -71,129 +70,140 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "2 channel(s) newly quarantined (failing repeatedly)"
+    "7 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
-      {
-        "id": "huelva-tv-es",
-        "name": "Huelva TV",
-        "country": "es",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      }
-    ],
-    "new_published": [
-      {
-        "id": "kameme-tv-ke",
-        "name": "Kameme TV",
-        "country": "ke"
-      }
-    ],
-    "updated": [
-      {
-        "id": "ventdelnord-tv-es",
-        "name": "Ventdelnord TV",
-        "country": "es",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      }
-    ],
+    "new_candidates": [],
+    "new_published": [],
+    "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "hktv-us",
-        "name": "HKTV",
-        "country": "us",
+        "id": "shams-tv-af",
+        "name": "Shams TV",
+        "country": "af",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "huelva-tv-es",
-        "name": "Huelva TV",
-        "country": "es",
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "vidusdaugavas-televizija-lv",
+        "name": "Vidusdaugavas Televizija",
+        "country": "lv",
         "state": "unreachable",
         "error": "HTTP 404 (stream not found)"
-      },
-      {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
-        "since": "2026-12-10T16:03:27Z"
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
+        "since": "2026-12-11T04:28:43Z"
       },
       {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "since": "2026-12-10T16:03:31Z"
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
+        "since": "2026-12-11T04:29:09Z"
+      },
+      {
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "since": "2026-12-11T04:29:22Z"
+      },
+      {
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
+        "since": "2026-12-11T04:29:29Z"
+      },
+      {
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
+        "since": "2026-12-11T04:29:35Z"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
+        "since": "2026-12-11T04:28:37Z"
+      },
+      {
+        "id": "vidusdaugavas-televizija-lv",
+        "name": "Vidusdaugavas Televizija",
+        "country": "lv",
+        "since": "2026-12-11T04:26:42Z"
       }
     ],
     "restored": [
       {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "restored_at": "2026-12-10T16:02:06Z"
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "restored_at": "2026-12-11T04:28:22Z"
       },
       {
-        "id": "asharq-news-sa",
-        "name": "Asharq News",
-        "country": "sa",
-        "restored_at": "2026-12-10T16:02:39Z"
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "restored_at": "2026-12-11T04:26:40Z"
       },
       {
-        "id": "farra-play-py",
-        "name": "Farra Play",
-        "country": "py",
-        "restored_at": "2026-12-10T16:02:14Z"
-      },
-      {
-        "id": "le-figaro-tv-ile-de-france-fr",
-        "name": "Le Figaro TV Ile-de-France",
-        "country": "fr",
-        "restored_at": "2026-12-10T16:01:01Z"
-      },
-      {
-        "id": "pbs-us",
-        "name": "PBS",
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
         "country": "us",
-        "restored_at": "2026-12-10T16:03:13Z"
-      },
-      {
-        "id": "trt-haber",
-        "name": "TRT Haber",
-        "country": "tr",
-        "restored_at": "2026-12-10T16:03:43Z"
-      },
-      {
-        "id": "ventdelnord-tv-es",
-        "name": "Ventdelnord TV",
-        "country": "es",
-        "restored_at": "2026-12-10T16:00:57Z"
-      },
-      {
-        "id": "zb-cartoon-in",
-        "name": "ZB Cartoon",
-        "country": "in",
-        "restored_at": "2026-12-10T16:01:17Z"
+        "restored_at": "2026-12-11T04:28:06Z"
       }
     ],
     "removed": []
@@ -203,20 +213,20 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 619,
-      "verified": 549,
-      "not_verified": 70,
+      "verified": 545,
+      "not_verified": 74,
       "with_measured_quality": 546,
       "per_quality": {
-        "1080p": 283,
+        "1080p": 290,
         "4k": 1,
-        "720p": 191,
-        "sd": 71
+        "720p": 182,
+        "sd": 73
       }
     },
     "community": {
       "published": 4348,
-      "verified": 3915,
-      "untested": 433,
+      "verified": 3916,
+      "untested": 432,
       "held_back_after_failed_check": 2901,
       "never_checked": 0,
       "catalog_streams": 7249,
@@ -225,11 +235,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 628,
+        "intermittent": 629,
         "invalid": 1062,
         "restricted": 206,
         "unknown": 210,
-        "unreachable": 1836,
+        "unreachable": 1835,
         "working": 3307
       },
       "removed_at_generation": {},
