@@ -115,44 +115,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: emisora-comunitaria-104-1-fm-co
-  name: Emisora Comunitaria 104.1 FM
-  alt_names:
-  - Emisora Comunitaria de Florencia
-  broadcaster: Emisora Comunitaria 104.1 FM
-  country: co
-  languages:
-  - es
-  categories:
-  - general
-  website: https://104florencia.co/
-  stream:
-    url: https://104florencia.co/wp-admin/admin-ajax.php?action=frp_hls_proxy&url=https://streamyes.alsolnet.com/comunitariafm/live/playlist.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/co.m3u
-    evidence_url: https://104florencia.co/
-    evidence_summary: 'Automated owner-domain match: stream host 104florencia.co is on the broadcaster''s domain 104florencia.co.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: EmisoraComunitaria1041FM.co@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: kalu-tv-co
   name: Kalu TV
   alt_names: []
@@ -176,45 +138,6 @@ channels:
     notes: ''
     method: automated-domain-match
   epg_id: KaluTV.co@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
-- id: mas-norte-tv-co
-  name: Mas Norte TV
-  alt_names:
-  - Más Norte TV
-  - +Norte TV
-  broadcaster: ARNOProducciones
-  country: co
-  languages:
-  - es
-  categories:
-  - general
-  website: https://arnoproducciones.com/
-  stream:
-    url: https://live.arnoproducciones.com/hls/norte.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/co.m3u
-    evidence_url: https://arnoproducciones.com/
-    evidence_summary: 'Automated owner-domain match: stream host live.arnoproducciones.com is on the broadcaster''s domain
-      arnoproducciones.com. Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: Not 24/7 according to iptv-org.
-    method: automated-domain-match
-  epg_id: MasNorteTV.co@SD
   logo: null
   geo:
     restricted: unknown

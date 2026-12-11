@@ -1,36 +1,36 @@
 {
   "reference_time": "2026-12-11T04:34:52Z",
   "records": {
-    "approved": 817,
+    "approved": 820,
     "pending": 44,
     "rejected": 16
   },
-  "published_channels": 619,
-  "excluded_approved": 198,
+  "published_channels": 616,
+  "excluded_approved": 204,
   "countries": 98,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 545,
+  "verified_playlist_channels": 543,
   "playlist_files": 546,
   "latest_run": {
     "run_id": "run-20261211T042441Z",
     "started_at": "2026-12-11T04:24:41Z",
     "finished_at": "2026-12-11T04:34:52Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 817,
+    "checked": 813,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 61,
       "INVALID_STREAM": 9,
       "TIMEOUT": 29,
-      "UNAVAILABLE": 169,
+      "UNAVAILABLE": 167,
       "UNKNOWN": 58,
-      "VERIFIED_WORKING": 489
+      "VERIFIED_WORKING": 487
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 489,
-    "UNAVAILABLE": 169,
+    "VERIFIED_WORKING": 487,
+    "UNAVAILABLE": 167,
     "GEO_RESTRICTED": 61,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
@@ -41,11 +41,11 @@
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 19,
+    "currently-failing": 18,
     "geo-restricted": 42,
     "previously-working": 64,
     "unknown": 5,
-    "verified-recently": 489
+    "verified-recently": 487
   },
   "per_country": {
     "ae": {
@@ -156,7 +156,7 @@
     "co": {
       "name": "Colombia",
       "flag": "🇨🇴",
-      "channels": 8
+      "channels": 7
     },
     "cw": {
       "name": "Curacao",
@@ -201,7 +201,7 @@
     "es": {
       "name": "Spain",
       "flag": "🇪🇸",
-      "channels": 31
+      "channels": 29
     },
     "fi": {
       "name": "Finland",
@@ -598,7 +598,7 @@
     },
     "es": {
       "name": "Spanish",
-      "channels": 77
+      "channels": 75
     },
     "et": {
       "name": "Estonian",
@@ -606,7 +606,7 @@
     },
     "eu": {
       "name": "Basque",
-      "channels": 2
+      "channels": 1
     },
     "fa": {
       "name": "Persian",
@@ -824,7 +824,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 226
+      "channels": 222
     },
     "kids": {
       "name": "Kids",
@@ -844,7 +844,7 @@
     },
     "music": {
       "name": "Music",
-      "channels": 78
+      "channels": 79
     },
     "news": {
       "name": "News",
@@ -866,15 +866,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 619,
-      "verified": 545,
-      "not_verified": 74,
-      "with_measured_quality": 546,
+      "published": 616,
+      "verified": 543,
+      "not_verified": 73,
+      "with_measured_quality": 544,
       "per_quality": {
         "1080p": 290,
         "4k": 1,
-        "720p": 182,
-        "sd": 73
+        "720p": 181,
+        "sd": 72
       }
     },
     "community": {

@@ -80,43 +80,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: 28-kanala-es
-  name: 28 kanala
-  alt_names: []
-  broadcaster: 28 kanala
-  country: es
-  languages:
-  - eu
-  categories:
-  - general
-  website: https://28kanala.eus/
-  stream:
-    url: https://streaming.28kanala.eus/hls/z.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
-    evidence_url: https://28kanala.eus/
-    evidence_summary: 'Automated owner-domain match: stream host streaming.28kanala.eus is on the broadcaster''s domain 28kanala.eus.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: 28kanala.es@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: 9-la-loma-tv-es
   name: 9 la Loma TV
   alt_names: []
@@ -301,43 +264,6 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-12-04'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
-- id: canal-56-es
-  name: Canal 56
-  alt_names: []
-  broadcaster: Canal 56
-  country: es
-  languages:
-  - es
-  categories:
-  - general
-  website: https://canal56.com/
-  stream:
-    url: https://videos.canal56.com/directe/stream/index.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
-    evidence_url: https://canal56.com/
-    evidence_summary: 'Automated owner-domain match: stream host videos.canal56.com is on the broadcaster''s domain canal56.com.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: Not 24/7 according to iptv-org.
-    method: automated-domain-match
-  epg_id: Canal56.es@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -943,6 +869,81 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: ocionews-tv-es
+  name: OcioNews TV
+  alt_names: []
+  broadcaster: OcioNews
+  country: es
+  languages:
+  - es
+  categories:
+  - general
+  - news
+  website: https://tv.ocionews.com/
+  stream:
+    url: https://stream.ocionews.com/ocionews/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
+    evidence_url: https://tv.ocionews.com/
+    evidence_summary: 'Automated owner-domain match: stream host stream.ocionews.com is on the broadcaster''s domain ocionews.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: OcioNewsTV.es@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-11'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-11'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: oizmendi-telebista-es
+  name: Oizmendi Telebista
+  alt_names: []
+  broadcaster: Oizmendi Telebista
+  country: es
+  languages:
+  - es
+  categories:
+  - culture
+  website: https://www.oizmendi.eus/
+  stream:
+    url: https://zuzenean.oizmendi.eus/hls/z.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
+    evidence_url: https://www.oizmendi.eus/
+    evidence_summary: 'Automated owner-domain match: stream host zuzenean.oizmendi.eus is on the broadcaster''s domain oizmendi.eus.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: OizmendiTelebista.es@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-11'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-11'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: radio-3-es
   name: Radio 3
   alt_names:
@@ -1057,6 +1058,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: telemotril-es
+  name: Telemotril
+  alt_names: []
+  broadcaster: Telemotril
+  country: es
+  languages:
+  - es
+  categories:
+  - general
+  website: https://telemotril.com/
+  stream:
+    url: https://video.telemotril.com/telemotril-channel-1/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/es.m3u
+    evidence_url: https://telemotril.com/
+    evidence_summary: 'Automated owner-domain match: stream host video.telemotril.com is on the broadcaster''s domain telemotril.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: Telemotril.es@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-11'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-11'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: tito-tv-es
   name: Tito TV
   alt_names: []
@@ -1065,7 +1103,7 @@ channels:
   languages:
   - es
   categories:
-  - general
+  - music
   website: https://tvomix.com/
   stream:
     url: https://cloud.tvomix.com/TITOTV/index.m3u8
@@ -1089,7 +1127,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-11'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

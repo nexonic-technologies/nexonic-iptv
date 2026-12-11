@@ -38,6 +38,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: galaxy-tv-ng
+  name: Galaxy TV
+  alt_names: []
+  broadcaster: Galaxy TV
+  country: ng
+  languages:
+  - en
+  categories:
+  - news
+  website: https://www.galaxytvonline.com/
+  stream:
+    url: https://www.galaxytvonline.com/hls/flip/master.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ng.m3u
+    evidence_url: https://www.galaxytvonline.com/
+    evidence_summary: 'Automated owner-domain match: stream host www.galaxytvonline.com is on the broadcaster''s domain galaxytvonline.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: GalaxyTV.ng@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-11'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-11'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: news-central-ng
   name: News Central
   alt_names: []

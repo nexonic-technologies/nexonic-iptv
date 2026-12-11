@@ -5828,60 +5828,6 @@
    }
   },
   {
-   "id": "mas-norte-tv-co",
-   "name": "Mas Norte TV",
-   "broadcaster": "ARNOProducciones",
-   "country": "co",
-   "country_name": "Colombia",
-   "flag": "🇨🇴",
-   "languages": [
-    "es"
-   ],
-   "language_names": [
-    "Spanish"
-   ],
-   "categories": [
-    "general"
-   ],
-   "website": "https://arnoproducciones.com/",
-   "stream_url": "https://live.arnoproducciones.com/hls/norte.m3u8",
-   "protocol": "hls",
-   "epg_id": "MasNorteTV.co@SD",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://arnoproducciones.com/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": false,
-   "quality": "sd",
-   "health": {
-    "score": 25,
-    "grade": "Poor",
-    "display_status": "currently-failing",
-    "last_checked": "2026-12-11T04:25:22Z",
-    "last_success": "2026-12-05T11:57:39Z",
-    "last_status": "UNAVAILABLE",
-    "checks_in_window": 17,
-    "success_rate": 0.0,
-    "median_latency_ms": 46
-   },
-   "lifecycle": "unreachable",
-   "quarantined": true,
-   "restored_at": "2026-11-04T18:39:27Z",
-   "last_validated": "2026-12-11T04:25:22Z",
-   "last_metadata_update": "2026-10-17",
-   "provenance": {
-    "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/co.m3u",
-    "evidence_url": "https://arnoproducciones.com/",
-    "evidence_summary": "Automated owner-domain match: stream host live.arnoproducciones.com is on the broadcaster's domain arnoproducciones.com. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-10-17",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
-   }
-  },
-  {
    "id": "momento24-co",
    "name": "Momento24",
    "broadcaster": "HV Multiplay",
@@ -8901,60 +8847,6 @@
    }
   },
   {
-   "id": "28-kanala-es",
-   "name": "28 kanala",
-   "broadcaster": "28 kanala",
-   "country": "es",
-   "country_name": "Spain",
-   "flag": "🇪🇸",
-   "languages": [
-    "eu"
-   ],
-   "language_names": [
-    "Basque"
-   ],
-   "categories": [
-    "general"
-   ],
-   "website": "https://28kanala.eus/",
-   "stream_url": "https://streaming.28kanala.eus/hls/z.m3u8",
-   "protocol": "hls",
-   "epg_id": "28kanala.es@SD",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://28kanala.eus/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": null,
-   "health": {
-    "score": 100,
-    "grade": "Excellent",
-    "display_status": "verified-recently",
-    "last_checked": "2026-12-11T04:25:36Z",
-    "last_success": "2026-12-11T04:25:36Z",
-    "last_status": "VERIFIED_WORKING",
-    "checks_in_window": 17,
-    "success_rate": 1.0,
-    "median_latency_ms": 498
-   },
-   "lifecycle": "working",
-   "quarantined": false,
-   "restored_at": null,
-   "last_validated": "2026-12-11T04:25:36Z",
-   "last_metadata_update": "2026-10-17",
-   "provenance": {
-    "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/es.m3u",
-    "evidence_url": "https://28kanala.eus/",
-    "evidence_summary": "Automated owner-domain match: stream host streaming.28kanala.eus is on the broadcaster's domain 28kanala.eus. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-10-17",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
-   }
-  },
-  {
    "id": "3cat-cameres-del-temps",
    "name": "3Cat Cameres del temps",
    "broadcaster": "Corporació Catalana de Mitjans Audiovisuals (3Cat)",
@@ -9495,60 +9387,6 @@
     "evidence_summary": "RTVE news channel; host rtve.es.",
     "evidence_checked": null,
     "discovery_method": "manual",
-    "first_discovered": "2026-10-17",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
-   }
-  },
-  {
-   "id": "canal-56-es",
-   "name": "Canal 56",
-   "broadcaster": "Canal 56",
-   "country": "es",
-   "country_name": "Spain",
-   "flag": "🇪🇸",
-   "languages": [
-    "es"
-   ],
-   "language_names": [
-    "Spanish"
-   ],
-   "categories": [
-    "general"
-   ],
-   "website": "https://canal56.com/",
-   "stream_url": "https://videos.canal56.com/directe/stream/index.m3u8",
-   "protocol": "hls",
-   "epg_id": "Canal56.es@SD",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://canal56.com/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": "720p",
-   "health": {
-    "score": 99,
-    "grade": "Excellent",
-    "display_status": "verified-recently",
-    "last_checked": "2026-12-11T04:25:41Z",
-    "last_success": "2026-12-11T04:25:41Z",
-    "last_status": "VERIFIED_WORKING",
-    "checks_in_window": 17,
-    "success_rate": 1.0,
-    "median_latency_ms": 701
-   },
-   "lifecycle": "working",
-   "quarantined": false,
-   "restored_at": null,
-   "last_validated": "2026-12-11T04:25:41Z",
-   "last_metadata_update": "2026-10-17",
-   "provenance": {
-    "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/es.m3u",
-    "evidence_url": "https://canal56.com/",
-    "evidence_summary": "Automated owner-domain match: stream host videos.canal56.com is on the broadcaster's domain canal56.com. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-10-17"
@@ -10286,7 +10124,7 @@
     "Spanish"
    ],
    "categories": [
-    "general"
+    "music"
    ],
    "website": "https://tvomix.com/",
    "stream_url": "https://cloud.tvomix.com/TITOTV/index.m3u8",
@@ -10314,7 +10152,7 @@
    "quarantined": false,
    "restored_at": null,
    "last_validated": "2026-12-11T04:25:45Z",
-   "last_metadata_update": "2026-10-17",
+   "last_metadata_update": "2026-12-11",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/es.m3u",
     "evidence_url": "https://tvomix.com/",
@@ -10323,7 +10161,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-11"
    }
   },
   {
@@ -33953,14 +33791,6 @@
    "lifecycle": "unreachable"
   },
   {
-   "id": "emisora-comunitaria-104-1-fm-co",
-   "name": "Emisora Comunitaria 104.1 FM",
-   "reasons": [
-    "stale: failed its last 3+ checks and has not worked for 7+ days"
-   ],
-   "lifecycle": "unreachable"
-  },
-  {
    "id": "rtm-cz",
    "name": "RTM+",
    "reasons": [
@@ -34023,6 +33853,22 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "sonovision-ec",
+   "name": "Sonovision",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "utv-ec",
+   "name": "UTV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "24-horas-canarias-es",
@@ -34153,6 +33999,22 @@
    "lifecycle": "unknown"
   },
   {
+   "id": "ocionews-tv-es",
+   "name": "OcioNews TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
+   "id": "oizmendi-telebista-es",
+   "name": "Oizmendi Telebista",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "radio-3-es",
    "name": "Radio 3",
    "reasons": [
@@ -34175,6 +34037,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "telemotril-es",
+   "name": "Telemotril",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "tve-internacional-asia-oceania-es",
@@ -34279,6 +34149,14 @@
     "automated record awaiting its first successful live check"
    ],
    "lifecycle": "restricted"
+  },
+  {
+   "id": "rioni-tv-2-ge",
+   "name": "Rioni TV 2",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "kriti-tv",
@@ -34711,6 +34589,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "galaxy-tv-ng",
+   "name": "Galaxy TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "canal-10-ni",

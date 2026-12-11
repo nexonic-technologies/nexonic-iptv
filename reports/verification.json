@@ -4,15 +4,15 @@
     "started_at": "2026-12-11T04:24:41Z",
     "finished_at": "2026-12-11T04:34:52Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 817,
+    "checked": 813,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 61,
       "INVALID_STREAM": 9,
       "TIMEOUT": 29,
-      "UNAVAILABLE": 169,
+      "UNAVAILABLE": 167,
       "UNKNOWN": 58,
-      "VERIFIED_WORKING": 489
+      "VERIFIED_WORKING": 487
     },
     "results": [
       {
@@ -96,32 +96,6 @@
           "segment_container": "mpeg-ts",
           "segments_listed": 20,
           "target_duration": 5.0
-        },
-        "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "28-kanala-es",
-        "status": "VERIFIED_WORKING",
-        "checked_at": "2026-12-11T04:25:36Z",
-        "level": 5,
-        "http_status": 200,
-        "latency_ms": 629,
-        "error": "",
-        "media_readable": true,
-        "details": {
-          "content_type": "application/vnd.apple.mpegurl",
-          "ffprobe": "ok",
-          "ffprobe_height": 404,
-          "ffprobe_streams": [
-            "audio",
-            "video"
-          ],
-          "run_id": "run-20261211T042441Z",
-          "segment_container": "mpeg-ts",
-          "segments_listed": 24,
-          "target_duration": 5.0,
-          "variants": 3
         },
         "method": "httpx+ffprobe",
         "location": "github-actions (Linux, GitHub-hosted runner)"
@@ -3500,31 +3474,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "canal-56-es",
-        "status": "VERIFIED_WORKING",
-        "checked_at": "2026-12-11T04:25:41Z",
-        "level": 5,
-        "http_status": 200,
-        "latency_ms": 660,
-        "error": "",
-        "media_readable": true,
-        "details": {
-          "content_type": "application/vnd.apple.mpegurl",
-          "ffprobe": "ok",
-          "ffprobe_height": 720,
-          "ffprobe_streams": [
-            "audio",
-            "video"
-          ],
-          "run_id": "run-20261211T042441Z",
-          "segment_container": "mpeg-ts",
-          "segments_listed": 5,
-          "target_duration": 10.0
-        },
-        "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "canal-cvision-ni",
         "status": "UNAVAILABLE",
         "checked_at": "2026-12-11T04:26:55Z",
@@ -6198,21 +6147,6 @@
           "target_duration": 6.0
         },
         "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "emisora-comunitaria-104-1-fm-co",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-11T04:25:21Z",
-        "level": 2,
-        "http_status": 404,
-        "latency_ms": 544,
-        "error": "HTTP 404 (stream not found)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261211T042441Z"
-        },
-        "method": "httpx",
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
@@ -9237,21 +9171,6 @@
         "http_status": 403,
         "latency_ms": 131,
         "error": "HTTP 403 forbidden (could be regional limits or access control)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261211T042441Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "mas-norte-tv-co",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-11T04:25:22Z",
-        "level": 2,
-        "http_status": 404,
-        "latency_ms": 126,
-        "error": "HTTP 404 (stream not found)",
         "media_readable": null,
         "details": {
           "run_id": "run-20261211T042441Z"

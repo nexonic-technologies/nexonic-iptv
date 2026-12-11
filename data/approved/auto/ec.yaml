@@ -1,6 +1,44 @@
 # Automatically admitted channels (scripts/expand_catalog.py). Published only after a successful live
 # check. Edit by moving a record to data/approved/<cc>.yaml (human-reviewed) or data/rejected/.
 channels:
+- id: sonovision-ec
+  name: Sonovision
+  alt_names:
+  - Sonovisión
+  broadcaster: Sonovision
+  country: ec
+  languages:
+  - es
+  categories:
+  - general
+  website: https://miasonovision.ec/
+  stream:
+    url: https://tv.miasonovision.ec/sonovision/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ec.m3u
+    evidence_url: https://miasonovision.ec/
+    evidence_summary: 'Automated owner-domain match: stream host tv.miasonovision.ec is on the broadcaster''s domain miasonovision.ec.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: Sonovision.ec@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-11'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-11'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: tv-legislativa-ec
   name: TV Legislativa
   alt_names: []
@@ -34,6 +72,45 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-17'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: utv-ec
+  name: UTV
+  alt_names:
+  - Televisión Universitaria
+  broadcaster: Universidad Técnica del Norte
+  country: ec
+  languages:
+  - es
+  categories:
+  - education
+  website: https://www.utn.edu.ec/
+  stream:
+    url: https://streaming.utn.edu.ec/hls/canal1.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ec.m3u
+    evidence_url: https://www.utn.edu.ec/
+    evidence_summary: 'Automated owner-domain match: stream host streaming.utn.edu.ec is on the broadcaster''s domain edu.ec.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: UTV.ec@SD
+  logo: null
+  geo:
+    restricted: true
+    regions:
+    - ec
+  is_nsfw: false
+  first_discovered: '2026-12-11'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-11'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

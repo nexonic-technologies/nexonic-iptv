@@ -39,3 +39,40 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: rioni-tv-2-ge
+  name: Rioni TV 2
+  alt_names: []
+  broadcaster: Rioni TV 2
+  country: ge
+  languages:
+  - ka
+  categories:
+  - general
+  website: https://www.rionitv.com/
+  stream:
+    url: https://video.rionitv.com/hls/live2/rioni2.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ge.m3u
+    evidence_url: https://www.rionitv.com/
+    evidence_summary: 'Automated owner-domain match: stream host video.rionitv.com is on the broadcaster''s domain rionitv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: RioniTV2.ge@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-11'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-11'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''

@@ -3,7 +3,7 @@
 - Run: `run-20261211T042441Z`
 - Started: 2026-12-11T04:24:41Z (UTC) · Finished: 2026-12-11T04:34:52Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 817
+- Channels checked: 813
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -13,9 +13,9 @@ Results describe reachability **from the checker's network location at that time
 | `GEO_RESTRICTED` | 61 |
 | `INVALID_STREAM` | 9 |
 | `TIMEOUT` | 29 |
-| `UNAVAILABLE` | 169 |
+| `UNAVAILABLE` | 167 |
 | `UNKNOWN` | 58 |
-| `VERIFIED_WORKING` | 489 |
+| `VERIFIED_WORKING` | 487 |
 
 | Channel | Status | Level | HTTP | Latency | Checked (UTC) | Note |
 |---|---|---:|---:|---:|---|---|
@@ -24,7 +24,6 @@ Results describe reachability **from the checker's network location at that time
 | 24 Horas Canarias | `UNKNOWN` | 2 | 403 | 24 ms | 2026-12-11T04:25:36Z | HTTP 403 forbidden (could be regional limits or access control) |
 | 24 Horas Catalunya | `UNKNOWN` | 2 | 403 | 19 ms | 2026-12-11T04:28:46Z | HTTP 403 forbidden (could be regional limits or access control) |
 | 247 Box TV | `VERIFIED_WORKING` | 5 | 200 | 443 ms | 2026-12-11T04:26:14Z |  |
-| 28 kanala | `VERIFIED_WORKING` | 5 | 200 | 629 ms | 2026-12-11T04:25:36Z |  |
 | 3.16 Channel | `VERIFIED_WORKING` | 5 | 200 | 466 ms | 2026-12-11T04:27:32Z |  |
 | 30A Georgia Hollywood Review | `VERIFIED_WORKING` | 5 | 200 | 553 ms | 2026-12-11T04:28:01Z | 720p |
 | 30A Investment Pitch | `VERIFIED_WORKING` | 5 | 200 | 472 ms | 2026-12-11T04:29:05Z | 720p |
@@ -176,7 +175,6 @@ Results describe reachability **from the checker's network location at that time
 | Canal 3 Arroyito | `VERIFIED_WORKING` | 5 | 200 | 677 ms | 2026-12-11T04:24:44Z |  |
 | Canal 5 TV Max | `VERIFIED_WORKING` | 5 | 200 | 425 ms | 2026-12-11T04:27:09Z |  |
 | Canal 51 | `UNKNOWN` | 2 | 403 | 242 ms | 2026-12-11T04:25:54Z | HTTP 403 forbidden (could be regional limits or access control) |
-| Canal 56 | `VERIFIED_WORKING` | 5 | 200 | 660 ms | 2026-12-11T04:25:41Z |  |
 | Canal Cvision | `UNAVAILABLE` | 1 | – | – | 2026-12-11T04:26:55Z | DNS resolution failed for stream.cvision.live: [Errno -2] Name or service not known |
 | Canal del Sol | `VERIFIED_WORKING` | 5 | 200 | 284 ms | 2026-12-11T04:25:32Z |  |
 | Canal Dos | `UNAVAILABLE` | 1 | – | – | 2026-12-11T04:25:21Z | DNS resolution failed for stream2.micanal2.tv: [Errno -2] Name or service not known |
@@ -294,7 +292,6 @@ Results describe reachability **from the checker's network location at that time
 | Elemental Channel | `VERIFIED_WORKING` | 5 | 200 | 742 ms | 2026-12-11T04:28:16Z |  |
 | Elyssa TV | `VERIFIED_WORKING` | 5 | 200 | 533 ms | 2026-12-11T04:27:38Z | 1080p |
 | EMI TV | `VERIFIED_WORKING` | 5 | 200 | 858 ms | 2026-12-11T04:27:11Z |  |
-| Emisora Comunitaria 104.1 FM | `UNAVAILABLE` | 2 | 404 | 544 ms | 2026-12-11T04:25:21Z | HTTP 404 (stream not found) |
 | Esport3 | `GEO_RESTRICTED` | 2 | 403 | 27 ms | 2026-12-11T04:29:26Z | HTTP 403 for a stream known or hinted to be region-limited |
 | ETV 2 | `VERIFIED_WORKING` | 5 | 200 | 873 ms | 2026-12-11T04:28:46Z |  |
 | ETV | `VERIFIED_WORKING` | 5 | 200 | 868 ms | 2026-12-11T04:25:35Z |  |
@@ -437,7 +434,6 @@ Results describe reachability **from the checker's network location at that time
 | Maah TV | `VERIFIED_WORKING` | 5 | 200 | 452 ms | 2026-12-11T04:26:53Z |  |
 | Maestrat TV | `UNKNOWN` | 2 | 403 | 41 ms | 2026-12-11T04:25:44Z | HTTP 403 forbidden (could be regional limits or access control) |
 | MagentaMusik 360 | `UNKNOWN` | 2 | 403 | 131 ms | 2026-12-11T04:25:27Z | HTTP 403 forbidden (could be regional limits or access control) |
-| Mas Norte TV | `UNAVAILABLE` | 2 | 404 | 126 ms | 2026-12-11T04:25:22Z | HTTP 404 (stream not found) |
 | Matele | `VERIFIED_WORKING` | 5 | 200 | 676 ms | 2026-12-11T04:24:52Z | 1080p |
 | Maxima TV | `UNAVAILABLE` | 2 | 404 | 219 ms | 2026-12-11T04:28:13Z | HTTP 404 (stream not found) |
 | MBC Brasil TV | `INVALID_STREAM` | 3 | 200 | 509 ms | 2026-12-11T04:25:04Z | manifest: body does not start with #EXTM3U |
@@ -843,18 +839,18 @@ Compared with the run at 2026-12-10T16:14:02Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 7 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 9 |
 | Newly quarantined | 7 |
 | Restored (verified again after quarantine) | 3 |
-| Removed from publication | 0 |
+| Removed from publication | 3 |
 
-Published 619 · verified playlist 545 · quarantined 161 · pending authorization 44 · integrity OK. Details: `reports/changes.md`.
+Published 616 · verified playlist 543 · quarantined 159 · pending authorization 44 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 619 (545 verified) · community 3916 verified / 432 untested · free VOD 6578 items.
+Tiers: official 616 (543 verified) · community 3916 verified / 432 untested · free VOD 6578 items.
 
 **Needs attention:**
 

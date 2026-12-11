@@ -4,62 +4,63 @@
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 619,
-    "verified_playlist": 545,
-    "excluded": 198,
+    "published": 616,
+    "verified_playlist": 543,
+    "excluded": 204,
     "pending_authorization": 44,
-    "quarantined": 161,
+    "quarantined": 159,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 7,
     "new_published": 0,
-    "updated": 0,
+    "updated": 1,
     "duplicates_removed": 0,
     "newly_failing": 9,
     "newly_quarantined": 7,
     "restored": 3,
-    "removed": 0
+    "removed": 3
   },
   "lifecycle_counts": {
     "intermittent": 127,
     "restricted": 42,
     "unknown": 10,
-    "unreachable": 19,
-    "working": 421
+    "unreachable": 18,
+    "working": 419
   },
   "latest_run": {
     "run_id": "run-20261211T042441Z",
     "started_at": "2026-12-11T04:24:41Z",
     "finished_at": "2026-12-11T04:34:52Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 817,
+    "checked": 813,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 61,
       "INVALID_STREAM": 9,
       "TIMEOUT": 29,
-      "UNAVAILABLE": 169,
+      "UNAVAILABLE": 167,
       "UNKNOWN": 58,
-      "VERIFIED_WORKING": 489
+      "VERIFIED_WORKING": 487
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 667,
+    "aggregator-host": 1106,
+    "already-curated": 571,
+    "closed": 94,
+    "duplicate-channel-in-other-source": 168,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1443,
+    "host-not-owned-by-broadcaster": 8783,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1105,
+    "no-database-entry": 2875,
+    "nsfw-or-blocklisted": 8,
+    "sanctions-exclusion": 558,
+    "streams": 22715,
+    "subscription-service": 123,
+    "url-policy": 5137
   },
   "integrity": {
     "ok": true,
@@ -73,9 +74,69 @@
     "7 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "galaxy-tv-ng",
+        "name": "Galaxy TV",
+        "country": "ng",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "ocionews-tv-es",
+        "name": "OcioNews TV",
+        "country": "es",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "oizmendi-telebista-es",
+        "name": "Oizmendi Telebista",
+        "country": "es",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "rioni-tv-2-ge",
+        "name": "Rioni TV 2",
+        "country": "ge",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "sonovision-ec",
+        "name": "Sonovision",
+        "country": "ec",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "telemotril-es",
+        "name": "Telemotril",
+        "country": "es",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "utv-ec",
+        "name": "UTV",
+        "country": "ec",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
-    "updated": [],
+    "updated": [
+      {
+        "id": "tito-tv-es",
+        "name": "Tito TV",
+        "country": "es",
+        "fields": [
+          "categories"
+        ],
+        "url_changed": false
+      }
+    ],
     "duplicates_removed": [],
     "newly_failing": [
       {
@@ -206,21 +267,37 @@
         "restored_at": "2026-12-11T04:28:06Z"
       }
     ],
-    "removed": []
+    "removed": [
+      {
+        "id": "28-kanala-es",
+        "name": "28 kanala",
+        "country": "es"
+      },
+      {
+        "id": "canal-56-es",
+        "name": "Canal 56",
+        "country": "es"
+      },
+      {
+        "id": "mas-norte-tv-co",
+        "name": "Mas Norte TV",
+        "country": "co"
+      }
+    ]
   },
   "truncated": {},
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 619,
-      "verified": 545,
-      "not_verified": 74,
-      "with_measured_quality": 546,
+      "published": 616,
+      "verified": 543,
+      "not_verified": 73,
+      "with_measured_quality": 544,
       "per_quality": {
         "1080p": 290,
         "4k": 1,
-        "720p": 182,
-        "sd": 73
+        "720p": 181,
+        "sd": 72
       }
     },
     "community": {

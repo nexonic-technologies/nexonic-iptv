@@ -10,19 +10,19 @@
 
 | Metric | Value |
 |---|---:|
-| Published channels | 619 |
-| In verified playlist | 545 |
-| Quarantined | 161 |
-| Excluded approved records | 198 |
+| Published channels | 616 |
+| In verified playlist | 543 |
+| Quarantined | 159 |
+| Excluded approved records | 204 |
 | Pending authorization | 44 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 7 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 9 |
 | Newly quarantined | 7 |
 | Restored (verified again after quarantine) | 3 |
-| Removed from publication | 0 |
+| Removed from publication | 3 |
 
 ## Tiers
 
@@ -30,7 +30,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
-| Official | 619 | 545 | 74 |
+| Official | 616 | 543 | 73 |
 | Community: verified | 3916 | 3916 | 0 |
 | Community: untested | 432 | 0 | 432 |
 | Free VOD (items) | 6578 | n/a | n/a |
@@ -44,8 +44,8 @@ Community catalogue: 7249 streams (built 2026-12-10T16:14:30Z); never checked: 0
 | intermittent | 127 |
 | restricted | 42 |
 | unknown | 10 |
-| unreachable | 19 |
-| working | 421 |
+| unreachable | 18 |
+| working | 419 |
 
 ## Integrity
 
@@ -63,23 +63,42 @@ Community catalogue: 7249 streams (built 2026-12-10T16:14:30Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 667 |
+| aggregator-host | 1106 |
+| already-curated | 571 |
+| closed | 94 |
+| duplicate-channel-in-other-source | 168 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1443 |
+| host-not-owned-by-broadcaster | 8783 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1105 |
+| no-database-entry | 2875 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 558 |
+| streams | 22715 |
+| subscription-service | 123 |
+| url-policy | 5137 |
+
+## New candidates discovered (not published) (7)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Galaxy TV (`galaxy-tv-ng`) | ng | record: approved, kind: awaiting-first-check |
+| OcioNews TV (`ocionews-tv-es`) | es | record: approved, kind: awaiting-first-check |
+| Oizmendi Telebista (`oizmendi-telebista-es`) | es | record: approved, kind: awaiting-first-check |
+| Rioni TV 2 (`rioni-tv-2-ge`) | ge | record: approved, kind: awaiting-first-check |
+| Sonovision (`sonovision-ec`) | ec | record: approved, kind: awaiting-first-check |
+| Telemotril (`telemotril-es`) | es | record: approved, kind: awaiting-first-check |
+| UTV (`utv-ec`) | ec | record: approved, kind: awaiting-first-check |
+
+## Channels updated (metadata or URL) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Tito TV (`tito-tv-es`) | es | fields: ['categories'], url_changed: False |
 
 ## Newly failing (9)
 
@@ -114,3 +133,11 @@ Community catalogue: 7249 streams (built 2026-12-10T16:14:30Z); never checked: 0
 | Das Erste (`das-erste`) | de | restored_at: 2026-12-11T04:28:22Z |
 | eldo.TV (`eldo-tv-lu`) | lu | restored_at: 2026-12-11T04:26:40Z |
 | LIVExLIVE (`livexlive-us`) | us | restored_at: 2026-12-11T04:28:06Z |
+
+## Removed from publication (3)
+
+| Channel | Country | Detail |
+|---|---|---|
+| 28 kanala (`28-kanala-es`) | es |  |
+| Canal 56 (`canal-56-es`) | es |  |
+| Mas Norte TV (`mas-norte-tv-co`) | co |  |
