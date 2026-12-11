@@ -1,5 +1,10 @@
 # Nexonic IPTV: free IPTV playlists of official live TV streams (M3U)
 
+<p align="center">
+  <a href="https://github.com/nexonic-technologies"><img src="https://img.shields.io/github/followers/nexonic-technologies?label=Follow%20Nexonic&style=social" alt="Follow Nexonic Technologies on GitHub"></a>
+  <a href="https://github.com/nexonic-technologies/nexonic-iptv"><img src="https://img.shields.io/github/stars/nexonic-technologies/nexonic-iptv?style=social" alt="Star Nexonic IPTV on GitHub"></a>
+</p>
+
 **Free-to-air IPTV and public live TV streams, organised by country, language and category, discovered automatically and verified three times a day.**
 
 [![CI](https://github.com/nexonic-technologies/nexonic-iptv/actions/workflows/ci.yml/badge.svg)](https://github.com/nexonic-technologies/nexonic-iptv/actions/workflows/ci.yml)
@@ -322,3 +327,7 @@ Common questions about cost, legality, verification and playback are answered in
 automatically verified.
 **Topics:** `iptv`, `m3u`, `m3u8`, `playlist`, `free-tv`, `live-tv`, `hls`, `iptv-playlist`, `open-data`,
 `github-actions`, `public-broadcasting`, `family-friendly`.
+
+---
+
+<p align="center"><sub>Made by <a href="https://nexonictechnologies.com">Nexonic Technologies</a> · <a href="https://github.com/nexonic-technologies"><b>Follow us on GitHub</b></a> for new releases · <a href="https://github.com/nexonic-technologies/nexonic-iptv">⭐ Star Nexonic IPTV</a> if it helps you</sub></p>
