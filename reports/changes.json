@@ -6,13 +6,13 @@
   "counts": {
     "published": 621,
     "verified_playlist": 542,
-    "excluded": 199,
+    "excluded": 200,
     "pending_authorization": 44,
     "quarantined": 166,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 1,
     "new_published": 0,
-    "updated": 0,
+    "updated": 1,
     "duplicates_removed": 0,
     "newly_failing": 6,
     "newly_quarantined": 4,
@@ -43,23 +43,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 668,
+    "aggregator-host": 1104,
+    "already-curated": 571,
+    "closed": 94,
+    "duplicate-channel-in-other-source": 167,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1440,
+    "host-not-owned-by-broadcaster": 8783,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1099,
+    "no-database-entry": 2868,
+    "nsfw-or-blocklisted": 8,
+    "sanctions-exclusion": 558,
+    "streams": 22709,
+    "subscription-service": 123,
+    "url-policy": 5149
   },
   "integrity": {
     "ok": true,
@@ -73,9 +74,27 @@
     "4 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "hlcg-dtv-kr",
+        "name": "HLCG-DTV",
+        "country": "kr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
-    "updated": [],
+    "updated": [
+      {
+        "id": "huelva-tv-es",
+        "name": "Huelva TV",
+        "country": "es",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      }
+    ],
     "duplicates_removed": [],
     "newly_failing": [
       {

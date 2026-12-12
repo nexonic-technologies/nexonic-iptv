@@ -270,6 +270,46 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: hlcg-dtv-kr
+  name: HLCG-DTV
+  alt_names:
+  - G1 TV
+  - G1방송 TV
+  - G1放送
+  broadcaster: G1 Broadcasting Corporation
+  country: kr
+  languages:
+  - ko
+  categories:
+  - general
+  website: https://www.g1tv.co.kr/
+  stream:
+    url: https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/kr.m3u
+    evidence_url: https://www.g1tv.co.kr/
+    evidence_summary: 'Automated owner-domain match: stream host media.g1tv.co.kr is on the broadcaster''s domain g1tv.co.kr.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: HLCGDTV.kr@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-12'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-12'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: hlcn-dtv-kr
   name: HLCN-DTV
   alt_names:

@@ -11962,7 +11962,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-12"
    }
   },
   {
@@ -34620,6 +34620,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "hlcg-dtv-kr",
+   "name": "HLCG-DTV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "hlcn-dtv-kr",
