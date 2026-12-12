@@ -55,6 +55,8 @@ https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 tvg-id="FilinfoTV.bf@SD" tvg-name="Filinfo TV" tvg-country="BF" tvg-language="French" tvg-logo="https://i.imgur.com/KG93Tvn.png" group-title="Burkina Faso" x-tier="community" x-status="verified" x-quality="720p",Filinfo TV
 https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="RTB.bf@SD" tvg-name="RTB" tvg-country="BF" tvg-language="French" tvg-logo="https://i.imgur.com/BFfLV0y.png" group-title="Burkina Faso" x-tier="community" x-status="verified" x-quality="sd",RTB
+https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8
 #EXTINF:-1 tvg-id="EdenTV.bj@SD" tvg-name="Eden TV" tvg-country="BJ" tvg-language="French" tvg-logo="https://i.imgur.com/4ClnG0x.png" group-title="Benin" x-tier="community" x-status="verified" x-quality="sd",Eden TV
 https://rtmp.edentv.bj/hls/stream.m3u8
 #EXTINF:-1 tvg-id="LeNouveauManagerTV.bj@SD" tvg-name="Le Nouveau Manager TV" tvg-country="BJ" tvg-language="French" tvg-logo="https://i.imgur.com/pEoOtEf.jpeg" group-title="Benin" x-tier="community" x-status="verified" x-quality="sd",Le Nouveau Manager TV
@@ -261,8 +263,12 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinaes-samsung
 https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceUrban.fr@SD" tvg-name="Trace Urban" tvg-country="FR" tvg-language="French;English;Portuguese" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="France" x-tier="community" x-status="verified" x-quality="1080p",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAlsace.fr@HD" tvg-name="TV Alsace" tvg-country="FR" tvg-language="French" tvg-logo="https://academie.kasumay.international/ico/radioalsace.png" group-title="France" x-tier="community" x-status="verified" x-quality="1080p",TV Alsace
+https://tvs.kasumay.international/hls/radioalsace.m3u8
 #EXTINF:-1 tvg-id="TVBreizh.fr@SD" tvg-name="TV Breizh" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/O8W4yhn.png" group-title="France" x-tier="community" x-status="verified" x-quality="720p",TV Breizh
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMulhouse.fr@HD" tvg-name="TV Mulhouse" tvg-country="FR" tvg-language="French" tvg-logo="https://academie.kasumay.international/ico/radiomulhouse.png" group-title="France" x-tier="community" x-status="verified" x-quality="1080p",TV Mulhouse
+https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-id="TV3V.fr@SD" tvg-name="TV3V" tvg-country="FR" tvg-language="French" tvg-logo="https://i.ibb.co/X2yd0zL/logo-tv3v.jpg" group-title="France" x-tier="community" x-status="verified" x-quality="720p",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
 #EXTINF:-1 tvg-id="TV5MONDEChefs.fr@SD" tvg-name="TV5MONDE Chefs" tvg-country="FR" tvg-language="French" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9adadebc-556e-4510-a632-ee532eb5863b/LOGO_PLEX_CHEFS_1500X1000_WHITE.png" group-title="France" x-tier="community" x-status="verified" x-quality="1080p",TV5MONDE Chefs
@@ -285,8 +291,6 @@ https://live.azenagroup.com/zenith/index.m3u8
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm06/manifest.m3u8
 #EXTINF:-1 tvg-id="CaviTV.gn@SD" tvg-name="Cavi TV" tvg-country="GN" tvg-language="French" tvg-logo="https://i.imgur.com/kwXzUwd.png" group-title="Guinea" x-tier="community" x-status="verified" x-quality="1080p",Cavi TV
 https://broadlio.com/hls/tv/cavi-tv.m3u8
-#EXTINF:-1 tvg-id="GuineeTV1.gn@SD" tvg-name="Guinee TV1" tvg-country="GN" tvg-language="French" tvg-logo="https://i.imgur.com/X1AUjHr.png" group-title="Guinea" x-tier="community" x-status="verified" x-quality="1080p",Guinee TV1
-https://playtv4k.live/live/gtv1/index.m3u8
 #EXTINF:-1 tvg-id="KabackTV.gn@SD" tvg-name="Kaback TV" tvg-country="GN" tvg-language="French" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="Guinea" x-tier="community" x-status="verified" x-quality="1080p",Kaback TV
 https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 tvg-id="KalacTV.gn@SD" tvg-name="Kalac TV" tvg-country="GN" tvg-language="French" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="Guinea" x-tier="community" x-status="verified" x-quality="1080p",Kalac TV
