@@ -1,5 +1,5 @@
 {
-  "reference_time": "2026-12-11T17:16:22Z",
+  "reference_time": "2026-12-12T04:18:28Z",
   "records": {
     "approved": 820,
     "pending": 44,
@@ -10,40 +10,40 @@
   "countries": 98,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 536,
+  "verified_playlist_channels": 542,
   "playlist_files": 547,
   "latest_run": {
-    "run_id": "run-20261211T170919Z",
-    "started_at": "2026-12-11T17:09:19Z",
-    "finished_at": "2026-12-11T17:16:22Z",
+    "run_id": "run-20261212T041136Z",
+    "started_at": "2026-12-12T04:11:36Z",
+    "finished_at": "2026-12-12T04:18:28Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 820,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 62,
+      "GEO_RESTRICTED": 60,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 29,
-      "UNAVAILABLE": 138,
-      "UNKNOWN": 61,
+      "TIMEOUT": 30,
+      "UNAVAILABLE": 143,
+      "UNKNOWN": 57,
       "VERIFIED_WORKING": 519
     }
   },
   "latest_run_status_counts": {
     "VERIFIED_WORKING": 519,
-    "UNAVAILABLE": 138,
-    "GEO_RESTRICTED": 62,
+    "UNAVAILABLE": 143,
+    "GEO_RESTRICTED": 60,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 29,
+    "TIMEOUT": 30,
     "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 61,
+    "UNKNOWN": 57,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 28,
+    "currently-failing": 23,
     "geo-restricted": 42,
-    "previously-working": 27,
+    "previously-working": 32,
     "unknown": 5,
     "verified-recently": 519
   },
@@ -867,14 +867,14 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 621,
-      "verified": 536,
-      "not_verified": 85,
+      "verified": 542,
+      "not_verified": 79,
       "with_measured_quality": 548,
       "per_quality": {
         "1080p": 292,
         "4k": 1,
-        "720p": 185,
-        "sd": 70
+        "720p": 183,
+        "sd": 72
       }
     },
     "community": {

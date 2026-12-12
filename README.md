@@ -169,13 +169,13 @@ channel data. Do not edit them by hand.
 | Channels in `all.m3u` | 4511 |
 | Countries | 160 |
 | Languages | 92 |
-| Working at the latest check (`verified.m3u`) | 4426 |
+| Working at the latest check (`verified.m3u`) | 4432 |
 | Waiting for a check (`playlists/community/untested.m3u`) | 432 |
 | Held back after a failed check (retried automatically) | 2916 |
 | Free movies and series (VOD) | 6898 |
 | Open media videos (documentaries, animation, science) | 3630 |
 | Free radio stations | 30000 |
-| Latest check (UTC) | 2026-12-11T17:26:47Z |
+| Latest check (UTC) | 2026-12-12T04:18:42Z |
 
 Every channel is checked automatically; a channel that stops working leaves the playlists until a later check succeeds, and a new one joins after its first successful check.
 
@@ -185,22 +185,22 @@ Every channel is checked automatically; a channel that stops working leaves the 
 
 | Change | Channels | Which |
 |---|---:|---|
-| New channels added | 5 | 🇳🇬 Galaxy TV, 🇪🇸 OcioNews TV, 🇪🇸 Oizmendi Telebista, 🇬🇪 Rioni TV 2, 🇪🇸 Telemotril |
-| Working again (back in the playlists) | 0 | - |
-| Stopped working (taken out until they recover) | 12 | 🇪🇸 Huelva TV, 🇷🇴 Kanal D, 🇳🇱 Qmusic, 🇦🇫 Shams TV, 🇨🇦 Stingray Classica, 🇨🇦 Stingray Naturescape, 🇨🇦 Stingray Nothin' But 90s, 🇨🇦 Stingray Smooth Jazz, 🇨🇦 Stingray Soul Storm, 🇨🇦 Stingray The Spa, 🇨🇦 Stingray Today's K-Pop, 🇨🇦 ZenLIFE by Stingray |
-| Removed for good | 3 | 🇪🇸 28 kanala, 🇪🇸 Canal 56, 🇨🇴 Mas Norte TV |
+| New channels added | 0 | - |
+| Working again (back in the playlists) | 9 | 🇨🇦 Stingray DJAZZ, 🇨🇦 Stingray Everything '80s, 🇨🇦 Stingray Hit List, 🇨🇦 Stingray Holidayscapes, 🇨🇦 Stingray Karaoke, 🇨🇦 Stingray Naturescape, 🇨🇦 Stingray Nothin' But 90s, 🇨🇦 Stingray Smooth Jazz, 🇹🇷 TRT World |
+| Stopped working (taken out until they recover) | 4 | 🇩🇪 BR Fernsehen, 🇩🇪 BR Fernsehen Süd, 🇵🇾 Farra Play, 🇮🇸 K100 |
+| Removed for good | 0 | - |
 
 **Last 7 days:**
 
 | Date | New | Working again | Stopped working | Official channels working |
 |---|---:|---:|---:|---:|
+| 2026-12-12 | 0 | 9 | 4 | 424 |
 | 2026-12-11 | 5 | 0 | 12 | 424 |
 | 2026-12-10 | 1 | 8 | 2 | 451 |
 | 2026-12-09 | 0 | 1 | 2 | 458 |
 | 2026-12-08 | 0 | 3 | 0 | 471 |
 | 2026-12-07 | 0 | 3 | 0 | 473 |
 | 2026-12-06 | 0 | 1 | 0 | 452 |
-| 2026-12-05 | 0 | 2 | 16 | 457 |
 
 New channels are found every day, every channel is checked three times a day, and channels that stop working leave the playlists automatically. Full details: [change report](reports/changes.md).
 
