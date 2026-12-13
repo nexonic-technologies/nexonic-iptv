@@ -3,7 +3,10 @@
 import datetime as dt
 import gzip
 
+import pytest
+
 from nexonic import finder, guide, m3u, openmedia, radio
+from nexonic.config import ConfigError
 from nexonic.extras_config import ExtrasConfig, GuideConfig, MediaConfig, RadioConfig, load_extras
 
 NOW = dt.datetime(2026, 11, 14, 12, tzinfo=dt.UTC)
@@ -127,6 +130,26 @@ def test_guide_merges_trims_and_keeps_first_owner(tmp_path):
 def test_guide_without_feeds_does_nothing(tmp_path):
     assert guide.build(GuideConfig(), {"a"}, out=tmp_path / "g.gz")["programmes"] == 0
     assert not (tmp_path / "g.gz").exists()
+
+
+def test_guide_header_prefers_own_guide_then_configured_url(tmp_path):
+    missing = tmp_path / "none.xml.gz"
+    assert guide.header_attrs("", path=missing) == {}
+    url = "https://epg.example/guide.xml.gz"
+    assert guide.header_attrs(url, path=missing) == {"url-tvg": url, "x-tvg-url": url}
+    own = tmp_path / "guide.xml.gz"
+    own.write_bytes(b"x")
+    assert guide.header_attrs(url, path=own)["url-tvg"] == guide.guide_url()
+
+
+def test_guide_epg_url_must_be_plain_https(tmp_path):
+    bad = tmp_path / "extras.toml"
+    bad.write_text('[guide]\nepg_url = "http://epg.example/g.xml"\n')
+    with pytest.raises(ConfigError):
+        load_extras(bad)
+    good = tmp_path / "ok.toml"
+    good.write_text('[guide]\nepg_url = "https://epg.example/g.xml"\n')
+    assert load_extras(good).guide.epg_url == "https://epg.example/g.xml"
 
 
 def test_source_finder_screen():

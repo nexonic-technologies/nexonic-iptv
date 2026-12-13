@@ -14,8 +14,8 @@
 | In verified playlist | 537 |
 | Quarantined | 175 |
 | Excluded approved records | 198 |
-| Pending authorization | 44 |
-| New candidates discovered (not published) | 0 |
+| Pending authorization | 45 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -80,6 +80,12 @@ Community catalogue: 7227 streams (built 2026-12-12T16:14:05Z); never checked: 0
 | streams | 21345 |
 | subscription-service | 101 |
 | url-policy | 4628 |
+
+## New candidates discovered (not published) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| NordTV24 (`nordtv24`) | de | record: pending |
 
 ## Newly failing (2)
 

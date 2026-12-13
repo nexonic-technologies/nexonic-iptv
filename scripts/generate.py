@@ -83,12 +83,18 @@ def build(root: Path) -> int:
     except (OSError, ValueError, yaml.YAMLError) as exc:
         print(f"ERROR data/community-exclusions.yaml: {exc}", file=sys.stderr)
         return 2
+    try:
+        logo_overrides = community.load_logo_overrides()
+    except (OSError, ValueError, yaml.YAMLError) as exc:
+        print(f"ERROR data/logo-overrides.yaml: {exc}", file=sys.stderr)
+        return 2
     cplan = community.plan_community(
         community.load_catalog(),
         community.load_history(),
         community.official_context(records),
         exclusions,
         cfg.community,
+        logo_overrides,
     )
     generate.extend(plan, "community", cplan.files, cplan.index, cplan.stats)
     generate.merge_main(plan, cplan.merge)

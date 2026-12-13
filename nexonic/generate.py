@@ -77,9 +77,7 @@ def _render(channels: list[Channel], group_fn, title: str) -> str:
         seen_ids.add(ch.id)
         seen_urls.add(u)
         entries.append(entry_for(ch, group_fn(ch)))
-    head = {"x-nexonic-playlist": title}
-    if guide.available():
-        head["x-tvg-url"] = guide.guide_url()
+    head = {"x-nexonic-playlist": title, **guide.header_attrs()}
     return m3u.render(entries, head)
 
 

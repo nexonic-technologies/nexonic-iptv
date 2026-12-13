@@ -35,7 +35,7 @@ from urllib.parse import urlsplit
 
 import yaml
 
-from . import lifecycle, m3u
+from . import guide, lifecycle, m3u
 from .checker import Limits, check_all
 from .config import CommunityConfig, DiscoveryConfig, QuarantineConfig, playlist_url
 from .dedup import fold_name, stream_key
@@ -65,6 +65,7 @@ STATE_DIR = ROOT / "state" / "community"
 CATALOG_FILE = STATE_DIR / "catalog.json"
 HISTORY_FILE = STATE_DIR / "history.json"
 EXCLUSIONS_FILE = DATA / "community-exclusions.yaml"
+LOGO_OVERRIDES_FILE = DATA / "logo-overrides.yaml"
 SCHEMA = 1
 COLUMNS = ["id", "ch", "fd", "name", "url", "cc", "lg", "ct", "q", "lo", "fl", "sr"]
 
@@ -198,6 +199,31 @@ def _as_list(raw, key: str) -> list[str]:
     if not isinstance(value, list) or not all(isinstance(x, str) for x in value):
         raise ValueError(f"{key} in the exclusions file must be a list of strings")
     return [x.strip() for x in value if x.strip()]
+
+
+def load_logo_overrides(path: Path | None = None) -> dict[str, str]:
+    """{iptv-org channel id: logo URL} from ``data/logo-overrides.yaml``; logos a broadcaster asked us to use.
+
+    Each entry is ``<channel id>: {url: <https logo>, source: <where the broadcaster asked>}``. A missing file means
+    no overrides. The list is maintainer-reviewed, so the stream host rules do not apply (a broadcaster may host its
+    logo on GitHub), but the URL must be a plain https address that is safe to write into an M3U attribute.
+    """
+    path = path or LOGO_OVERRIDES_FILE
+    if not path.exists():
+        return {}
+    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    if not isinstance(raw, dict):
+        raise ValueError("the logo overrides file must be a mapping")
+    out: dict[str, str] = {}
+    for cid, entry in raw.items():
+        if not isinstance(entry, dict) or set(entry) != {"url", "source"}:
+            raise ValueError(f"logo override {cid!r} needs exactly url and source")
+        url = str(entry["url"]).strip()
+        bad = len(url) > 300 or any(c.isspace() or ord(c) < 32 or c == '"' for c in url)
+        if bad or not url.startswith("https://") or not urlsplit(url).hostname:
+            raise ValueError(f"logo override {cid!r}: url must be a plain https address")
+        out[str(cid).partition("@")[0]] = url
+    return out
 
 
 def load_exclusions(path: Path | None = None) -> Exclusions:
@@ -957,6 +983,7 @@ def plan_community(
     official: OfficialContext,
     exclusions: Exclusions,
     cfg: CommunityConfig,
+    logo_overrides: dict[str, str] | None = None,
 ) -> CommunityPlan:
     """Playlists, index entries and statistics of the community tier, a pure function of its inputs."""
     plan = CommunityPlan()
@@ -964,6 +991,8 @@ def plan_community(
         return plan
     cn = countries()
     streams, removed = apply_tier_rules(catalog_streams(catalog), official, exclusions, cfg.allow_restream_hosts)
+    if logo_overrides:
+        streams = [s._replace(lo=logo_overrides[s.ch]) if s.ch in logo_overrides else s for s in streams]
     ref = reference_time(history)
     evaluated = evaluate_streams(streams, history, cfg, ref)
     published = [e for e in evaluated if e.state in ("verified", "untested")]
@@ -971,11 +1000,13 @@ def plan_community(
     verified = [e for e in published if e.state == "verified"]
     untested = [e for e in published if e.state == "untested"]
 
+    guide_head = guide.header_attrs()
+
     def add(rel: str, kind: str, key: str, name: str, evs: list[Evaluated], group_fn, label: str) -> None:
         if not evs:
             return
         entries = [_entry(e, group_fn(e), _bucket(e)) for e in evs]
-        plan.files[rel] = m3u.render(entries, {"x-nexonic-playlist": name, "x-nexonic-tier": label})
+        plan.files[rel] = m3u.render(entries, {"x-nexonic-playlist": name, "x-nexonic-tier": label, **guide_head})
         plan.index.append(
             {
                 "path": rel,

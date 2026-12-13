@@ -85,6 +85,8 @@ class GuideConfig:
     max_feed_mb: int = 200
     allowed_hosts: list = field(default_factory=list)
     feeds: list = field(default_factory=list)  # https XMLTV (.xml or .xml.gz) whose publisher allows reuse
+    # An outside XMLTV guide named in the playlist headers when Nexonic's own guide is not built (empty = none).
+    epg_url: str = ""
 
 
 @dataclass
@@ -117,6 +119,11 @@ def load_extras(path: Path | None = None) -> ExtrasConfig:
             raise ConfigError("[[media.searches]] entries need a non-empty q (and optionally genre)")
     if any(not str(f).startswith("https://") for f in cfg.guide.feeds):
         raise ConfigError("[guide] feeds must be https addresses")
+    epg = cfg.guide.epg_url
+    if not isinstance(epg, str) or (
+        epg and (not epg.startswith("https://") or any(c.isspace() or c == '"' for c in epg))
+    ):
+        raise ConfigError("[guide] epg_url must be empty or a plain https address")
     return cfg
 
 

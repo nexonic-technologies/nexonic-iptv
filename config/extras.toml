@@ -16,9 +16,12 @@ allowed_licences = ["pd", "cc0", "cc-by", "cc-by-sa"]
 
 # TV guide (nexonic/guide.py): add https XMLTV feeds whose publisher allows reuse, and their hosts. The guide is trimmed
 # to the published channels and served as playlists/guide.xml.gz; with no feeds no guide is built.
+# epg_url: an outside XMLTV guide (https) to name in every live TV playlist header (url-tvg / x-tvg-url) while no own
+# guide is built. Only use one whose publisher allows it. Empty = no guide link.
 [guide]
 enabled = true
 hours_ahead = 48
 hours_behind = 6
 allowed_hosts = []
 feeds = []
+epg_url = ""

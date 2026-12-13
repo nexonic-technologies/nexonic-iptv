@@ -151,8 +151,9 @@ the gateway reloads them by itself. Maintainers: the cloud setup is described in
   `playlists/radio/countries/<code>.m3u` one file per country. Refreshed every day.
 - **Open media:** `playlists/media/` holds free-licensed and public-domain films, documentaries, animation, science and
   history videos, one file per genre. Each entry names its licence and author.
-- **TV guide:** when guide feeds are set in `config/extras.toml`, `playlists/guide.xml.gz` is named in every playlist
-  header, so players fill their programme guide automatically.
+- **TV guide:** when guide feeds are set in `config/extras.toml`, `playlists/guide.xml.gz` is named in every live TV
+  playlist header (`url-tvg` and `x-tvg-url`), so players fill their programme guide automatically. Without feeds, an
+  outside XMLTV guide can be named instead with `[guide] epg_url`.
 - **All and Verified:** `all.m3u` holds every published channel. `verified.m3u` holds only channels that passed a
   real check in the last 48 hours and are not quarantined.
 

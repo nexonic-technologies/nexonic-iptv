@@ -847,7 +847,7 @@ Compared with the run at 2026-12-12T16:13:57Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -856,7 +856,7 @@ Compared with the run at 2026-12-12T16:13:57Z (UTC).
 | Restored (verified again after quarantine) | 1 |
 | Removed from publication | 0 |
 
-Published 623 · verified playlist 537 · quarantined 175 · pending authorization 44 · integrity OK. Details: `reports/changes.md`.
+Published 623 · verified playlist 537 · quarantined 175 · pending authorization 45 · integrity OK. Details: `reports/changes.md`.
 
 Tiers: official 623 (537 verified) · community 3841 verified / 427 untested · free VOD 7241 items.
 

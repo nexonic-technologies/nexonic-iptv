@@ -390,6 +390,43 @@ def test_exclusions_remove_streams_at_generation_time(sources):
     assert plan.stats["removed_at_generation"] == {"excluded-by-takedown-list": 1}
 
 
+def test_logo_overrides_replace_the_database_logo(sources, tmp_path):
+    sources.channels = [chan("A.de", "A TV"), chan("B.de", "B TV")]
+    sources.feeds = [feed("A.de"), feed("B.de")]
+    sources.files = {
+        "de.m3u": [extinf("A.de@SD", "A", "https://a.test/i.m3u8"), extinf("B.de@SD", "B", "https://b.test/i.m3u8")]
+    }
+    cat, _ = sources.build()
+    path = tmp_path / "logos.yaml"
+    path.write_text("A.de:\n  url: https://raw.githubusercontent.com/o/r/main/Logo%20A.png\n  source: issue 1\n")
+    overrides = c.load_logo_overrides(path)
+    plan = c.plan_community(cat, {}, c.OfficialContext(), c.Exclusions(), CommunityConfig(), overrides)
+    entries = m3u.parse(plan.files["playlists/community/untested.m3u"])
+    logos = {e.attrs["tvg-id"]: e.attrs.get("tvg-logo", "") for e in entries}
+    assert logos["A.de@SD"] == "https://raw.githubusercontent.com/o/r/main/Logo%20A.png"
+    assert logos["B.de@SD"] != logos["A.de@SD"]
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "A.de:\n  url: http://x.test/a.png\n  source: s\n",
+        'A.de:\n  url: https://x.test/a"b.png\n  source: s\n',
+        "A.de:\n  url: https://x.test/a.png\n",
+        "- A.de\n",
+    ],
+)
+def test_logo_overrides_reject_bad_entries(tmp_path, text):
+    path = tmp_path / "logos.yaml"
+    path.write_text(text)
+    with pytest.raises(ValueError):
+        c.load_logo_overrides(path)
+
+
+def test_shipped_logo_overrides_file_is_valid():
+    assert all(u.startswith("https://") for u in c.load_logo_overrides().values())
+
+
 # --------------------------------------------------------------------------------------------------------- rotation
 def stream(n, host="h%d.test", cc="de", **kw):
     host = host % n if "%d" in host else host
