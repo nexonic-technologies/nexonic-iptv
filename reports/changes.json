@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-12T16:13:57Z",
-  "baseline_reference_time": "2026-12-12T04:18:28Z",
+  "reference_time": "2026-12-13T03:01:24Z",
+  "baseline_reference_time": "2026-12-12T16:13:57Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 623,
-    "verified_playlist": 536,
+    "verified_playlist": 537,
     "excluded": 198,
     "pending_authorization": 44,
     "quarantined": 175,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 2,
-    "updated": 1,
+    "new_published": 0,
+    "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 8,
-    "newly_quarantined": 10,
+    "newly_failing": 2,
+    "newly_quarantined": 1,
     "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 104,
+    "intermittent": 105,
     "restricted": 42,
     "unknown": 10,
     "unreachable": 31,
-    "working": 436
+    "working": 435
   },
   "latest_run": {
-    "run_id": "run-20261212T160520Z",
-    "started_at": "2026-12-12T16:05:20Z",
-    "finished_at": "2026-12-12T16:13:57Z",
+    "run_id": "run-20261213T025453Z",
+    "started_at": "2026-12-13T02:54:53Z",
+    "finished_at": "2026-12-13T03:01:24Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 821,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 62,
-      "INVALID_STREAM": 10,
+      "GEO_RESTRICTED": 61,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 29,
-      "UNAVAILABLE": 141,
-      "UNKNOWN": 60,
-      "VERIFIED_WORKING": 517
+      "UNAVAILABLE": 149,
+      "UNKNOWN": 56,
+      "VERIFIED_WORKING": 515
     }
   },
   "discovery": {
@@ -70,160 +70,43 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "10 channel(s) newly quarantined (failing repeatedly)"
+    "1 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "hlcg-dtv-kr",
-        "name": "HLCG-DTV",
-        "country": "kr"
-      },
-      {
-        "id": "huelva-tv-es",
-        "name": "Huelva TV",
-        "country": "es"
-      }
-    ],
-    "updated": [
-      {
-        "id": "huelva-tv-es",
-        "name": "Huelva TV",
-        "country": "es",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      }
-    ],
+    "new_published": [],
+    "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
+        "id": "larivision-tv-do",
+        "name": "Larivision TV",
+        "country": "do",
         "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "ndr-fernsehen-de",
-        "name": "NDR Fernsehen",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "ndr-mecklenburg-vorpommern",
-        "name": "NDR Fernsehen Mecklenburg-Vorpommern",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "ndr-niedersachsen",
-        "name": "NDR Fernsehen Niedersachsen",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "ndr-schleswig-holstein",
-        "name": "NDR Fernsehen Schleswig-Holstein",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "error": "HTTP 530 (server error)"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
-        "since": "2026-12-12T16:08:57Z"
-      },
-      {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
-        "since": "2026-12-12T16:07:21Z"
-      },
-      {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "since": "2026-12-12T16:08:45Z"
-      },
-      {
-        "id": "ndr-fernsehen-de",
-        "name": "NDR Fernsehen",
-        "country": "de",
-        "since": "2026-12-12T16:06:08Z"
-      },
-      {
-        "id": "ndr-mecklenburg-vorpommern",
-        "name": "NDR Fernsehen Mecklenburg-Vorpommern",
-        "country": "de",
-        "since": "2026-12-12T16:09:21Z"
-      },
-      {
-        "id": "ndr-niedersachsen",
-        "name": "NDR Fernsehen Niedersachsen",
-        "country": "de",
-        "since": "2026-12-12T16:09:44Z"
-      },
-      {
-        "id": "ndr-schleswig-holstein",
-        "name": "NDR Fernsehen Schleswig-Holstein",
-        "country": "de",
-        "since": "2026-12-12T16:09:56Z"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "since": "2026-12-12T16:08:54Z"
-      },
-      {
-        "id": "sonovision-ec",
-        "name": "Sonovision",
-        "country": "ec",
-        "since": "2026-12-12T16:06:13Z"
-      },
-      {
-        "id": "utv-ec",
-        "name": "UTV",
-        "country": "ec",
-        "since": "2026-12-12T16:06:14Z"
+        "id": "larivision-tv-do",
+        "name": "Larivision TV",
+        "country": "do",
+        "since": "2026-12-13T02:55:41Z"
       }
     ],
     "restored": [
       {
-        "id": "huelva-tv-es",
-        "name": "Huelva TV",
-        "country": "es",
-        "restored_at": "2026-12-12T16:06:22Z"
+        "id": "stingray-classica-ca",
+        "name": "Stingray Classica",
+        "country": "ca",
+        "restored_at": "2026-12-13T02:55:19Z"
       }
     ],
     "removed": []
@@ -233,20 +116,20 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 623,
-      "verified": 536,
-      "not_verified": 87,
+      "verified": 537,
+      "not_verified": 86,
       "with_measured_quality": 550,
       "per_quality": {
-        "1080p": 295,
+        "1080p": 291,
         "4k": 1,
-        "720p": 185,
-        "sd": 69
+        "720p": 186,
+        "sd": 72
       }
     },
     "community": {
       "published": 4268,
-      "verified": 3842,
-      "untested": 426,
+      "verified": 3841,
+      "untested": 427,
       "held_back_after_failed_check": 2959,
       "never_checked": 0,
       "catalog_streams": 7227,
@@ -255,9 +138,9 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 647,
+        "intermittent": 646,
         "invalid": 1063,
-        "restricted": 213,
+        "restricted": 214,
         "unknown": 202,
         "unreachable": 1891,
         "working": 3211
