@@ -39,3 +39,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: quantum-sv
+  name: Quantum
+  alt_names: []
+  broadcaster: Jacqueline
+  country: sv
+  languages:
+  - es
+  categories:
+  - entertainment
+  - kids
+  - general
+  - series
+  website: https://tlmas.kift.live/quantum
+  stream:
+    url: https://cdn.kift.live/live/quantumtvla/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/sv.m3u
+    evidence_url: https://tlmas.kift.live/quantum
+    evidence_summary: 'Automated owner-domain match: stream host cdn.kift.live is on the broadcaster''s domain kift.live.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: Quantum.sv@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-13'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''

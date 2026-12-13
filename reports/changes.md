@@ -13,9 +13,9 @@
 | Published channels | 659 |
 | In verified playlist | 537 |
 | Quarantined | 175 |
-| Excluded approved records | 202 |
+| Excluded approved records | 207 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 5 |
 | New channels published | 36 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -63,23 +63,34 @@ Community catalogue: 7227 streams (built 2026-12-12T16:14:05Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 677 |
+| aggregator-host | 1104 |
+| already-curated | 565 |
+| closed | 95 |
+| duplicate-channel-in-other-source | 172 |
+| duplicate-of-existing | 3 |
+| excluded-category | 1449 |
+| host-not-owned-by-broadcaster | 8828 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1106 |
+| no-database-entry | 2830 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 559 |
+| streams | 22736 |
+| subscription-service | 123 |
+| url-policy | 5142 |
+
+## New candidates discovered (not published) (5)
+
+| Channel | Country | Detail |
+|---|---|---|
+| 28 Kanala Tolosa (`28-kanala-tolosa-es`) | es | record: approved, kind: awaiting-first-check |
+| 7 Info (`7-info-ci`) | ci | record: approved, kind: awaiting-first-check |
+| Canal 56 Castellon (`canal-56-castellon-es`) | es | record: approved, kind: awaiting-first-check |
+| HLKJ-DTV (`hlkj-dtv-kr`) | kr | record: approved, kind: awaiting-first-check |
+| Quantum (`quantum-sv`) | sv | record: approved, kind: awaiting-first-check |
 
 ## New channels published (36)
 

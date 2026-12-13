@@ -339,6 +339,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: power-love-tr
+  name: Power Love
+  alt_names: []
+  broadcaster: Power Love
+  country: tr
+  languages:
+  - tr
+  categories:
+  - music
+  website: https://www.powerapp.com.tr/radios/powerlove/
+  stream:
+    url: https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/tr.m3u
+    evidence_url: https://www.powerapp.com.tr/radios/powerlove/
+    evidence_summary: 'Automated owner-domain match: stream host livetv.powerapp.com.tr is on the broadcaster''s domain powerapp.com.tr.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: PowerLove.tr@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: power-tv-tr
   name: Power TV
   alt_names: []
@@ -787,42 +824,4 @@ channels:
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
-    rejection_reason: ''
-- id: power-love-tr
-  name: Power Love
-  alt_names: []
-  broadcaster: Power Love
-  country: tr
-  languages:
-  - tr
-  categories:
-  - music
-  website: https://www.powerapp.com.tr/radios/powerlove/
-  stream:
-    url: https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/tr.m3u
-    evidence_url: https://www.powerapp.com.tr/radios/powerlove/
-    evidence_summary: 'Automated owner-domain match: stream host livetv.powerapp.com.tr is on the broadcaster''s domain powerapp.com.tr.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: PowerLove.tr@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: Shahrukh Khalid
-    reviewed_at: '2026-12-13'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: 'Quarantine reviewed: name only matches the ambiguous term ''love''. The evidence page is a radio listing with
-      no video live page. Maintainer must confirm a free video stream is offered without login before approval.'
     rejection_reason: ''

@@ -6,11 +6,11 @@
   "counts": {
     "published": 659,
     "verified_playlist": 537,
-    "excluded": 202,
+    "excluded": 207,
     "pending_authorization": 5,
     "quarantined": 175,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 5,
     "new_published": 36,
     "updated": 0,
     "duplicates_removed": 0,
@@ -43,23 +43,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 677,
+    "aggregator-host": 1104,
+    "already-curated": 565,
+    "closed": 95,
+    "duplicate-channel-in-other-source": 172,
+    "duplicate-of-existing": 3,
+    "excluded-category": 1449,
+    "host-not-owned-by-broadcaster": 8828,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1106,
+    "no-database-entry": 2830,
+    "nsfw-or-blocklisted": 8,
+    "sanctions-exclusion": 559,
+    "streams": 22736,
+    "subscription-service": 123,
+    "url-policy": 5142
   },
   "integrity": {
     "ok": true,
@@ -73,7 +74,43 @@
     "1 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "28-kanala-tolosa-es",
+        "name": "28 Kanala Tolosa",
+        "country": "es",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "7-info-ci",
+        "name": "7 Info",
+        "country": "ci",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "canal-56-castellon-es",
+        "name": "Canal 56 Castellon",
+        "country": "es",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "hlkj-dtv-kr",
+        "name": "HLKJ-DTV",
+        "country": "kr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "quantum-sv",
+        "name": "Quantum",
+        "country": "sv",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [
       {
         "id": "abc-news-live",
