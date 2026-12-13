@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-13T15:12:49Z",
+  "reference_time": "2026-12-13T17:52:31Z",
   "records": {
     "approved": 866,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 664,
-  "excluded_approved": 202,
+  "published_channels": 678,
+  "excluded_approved": 188,
   "countries": 102,
   "languages": 67,
   "categories": 15,
-  "verified_playlist_channels": 555,
+  "verified_playlist_channels": 574,
   "playlist_files": 552,
   "latest_run": {
-    "run_id": "run-20261213T150136Z",
-    "started_at": "2026-12-13T15:01:36Z",
-    "finished_at": "2026-12-13T15:12:49Z",
+    "run_id": "run-20261213T174132Z",
+    "started_at": "2026-12-13T17:41:32Z",
+    "finished_at": "2026-12-13T17:52:31Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 866,
     "by_status": {
-      "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 63,
+      "AUTH_REQUIRED": 1,
+      "GEO_RESTRICTED": 66,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 38,
-      "UNAVAILABLE": 166,
-      "UNKNOWN": 59,
-      "VERIFIED_WORKING": 529
+      "TIMEOUT": 33,
+      "UNAVAILABLE": 150,
+      "UNKNOWN": 52,
+      "VERIFIED_WORKING": 555
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 529,
-    "UNAVAILABLE": 166,
-    "GEO_RESTRICTED": 63,
-    "AUTH_REQUIRED": 2,
+    "VERIFIED_WORKING": 555,
+    "UNAVAILABLE": 150,
+    "GEO_RESTRICTED": 66,
+    "AUTH_REQUIRED": 1,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 38,
+    "TIMEOUT": 33,
     "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 59,
+    "UNKNOWN": 52,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 48,
-    "geo-restricted": 46,
-    "previously-working": 35,
+    "currently-failing": 44,
+    "geo-restricted": 47,
+    "previously-working": 26,
     "unknown": 6,
-    "verified-recently": 529
+    "verified-recently": 555
   },
   "per_country": {
     "ae": {
@@ -76,7 +76,7 @@
     "at": {
       "name": "Austria",
       "flag": "🇦🇹",
-      "channels": 6
+      "channels": 5
     },
     "au": {
       "name": "Australia",
@@ -221,7 +221,7 @@
     "fr": {
       "name": "France",
       "flag": "🇫🇷",
-      "channels": 21
+      "channels": 22
     },
     "ge": {
       "name": "Georgia",
@@ -351,7 +351,7 @@
     "lu": {
       "name": "Luxembourg",
       "flag": "🇱🇺",
-      "channels": 6
+      "channels": 8
     },
     "lv": {
       "name": "Latvia",
@@ -416,7 +416,7 @@
     "nl": {
       "name": "Netherlands",
       "flag": "🇳🇱",
-      "channels": 10
+      "channels": 21
     },
     "no": {
       "name": "Norway",
@@ -516,7 +516,7 @@
     "tr": {
       "name": "Turkiye",
       "flag": "🇹🇷",
-      "channels": 33
+      "channels": 34
     },
     "tt": {
       "name": "Trinidad and Tobago",
@@ -642,7 +642,7 @@
     },
     "fr": {
       "name": "French",
-      "channels": 26
+      "channels": 28
     },
     "he": {
       "name": "Hebrew",
@@ -702,7 +702,7 @@
     },
     "lb": {
       "name": "Luxembourgish",
-      "channels": 4
+      "channels": 6
     },
     "lg": {
       "name": "Ganda",
@@ -734,7 +734,7 @@
     },
     "nl": {
       "name": "Dutch",
-      "channels": 10
+      "channels": 21
     },
     "no": {
       "name": "Norwegian",
@@ -806,7 +806,7 @@
     },
     "tr": {
       "name": "Turkish",
-      "channels": 29
+      "channels": 30
     },
     "uk": {
       "name": "Ukrainian",
@@ -848,11 +848,11 @@
     },
     "entertainment": {
       "name": "Entertainment",
-      "channels": 50
+      "channels": 51
     },
     "general": {
       "name": "General",
-      "channels": 254
+      "channels": 257
     },
     "kids": {
       "name": "Kids",
@@ -860,7 +860,7 @@
     },
     "legislative": {
       "name": "Legislative",
-      "channels": 27
+      "channels": 37
     },
     "lifestyle": {
       "name": "Lifestyle",
@@ -868,7 +868,7 @@
     },
     "movies": {
       "name": "Movies",
-      "channels": 33
+      "channels": 32
     },
     "music": {
       "name": "Music",
@@ -894,22 +894,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 664,
-      "verified": 555,
-      "not_verified": 109,
-      "with_measured_quality": 576,
+      "published": 678,
+      "verified": 574,
+      "not_verified": 104,
+      "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 312,
+        "1080p": 328,
         "4k": 1,
         "720p": 191,
         "sd": 72
       }
     },
     "community": {
-      "published": 4309,
-      "verified": 3882,
-      "untested": 427,
-      "held_back_after_failed_check": 2967,
+      "published": 4275,
+      "verified": 3845,
+      "untested": 430,
+      "held_back_after_failed_check": 3001,
       "never_checked": 0,
       "catalog_streams": 7276,
       "catalog_built_at": "2026-12-13T15:12:57Z",
@@ -917,11 +917,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 673,
-        "invalid": 1064,
-        "restricted": 215,
+        "intermittent": 636,
+        "invalid": 1066,
+        "restricted": 218,
         "unknown": 202,
-        "unreachable": 1897,
+        "unreachable": 1929,
         "working": 3225
       },
       "removed_at_generation": {},
@@ -929,17 +929,17 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 743
+          "streams": 739
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 563
+          "streams": 560
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 146
+          "streams": 145
         },
         {
           "code": "ru",
@@ -949,17 +949,17 @@
         {
           "code": "fr",
           "name": "France",
-          "streams": 122
+          "streams": 121
         },
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 121
+          "streams": 120
         },
         {
           "code": "cl",
           "name": "Chile",
-          "streams": 115
+          "streams": 113
         },
         {
           "code": "do",
@@ -967,14 +967,14 @@
           "streams": 101
         },
         {
-          "code": "de",
-          "name": "Germany",
-          "streams": 100
+          "code": "pe",
+          "name": "Peru",
+          "streams": 95
         },
         {
-          "code": "br",
-          "name": "Brazil",
-          "streams": 96
+          "code": "de",
+          "name": "Germany",
+          "streams": 94
         }
       ],
       "playlist_files": 1,

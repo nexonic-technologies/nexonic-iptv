@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-13T15:12:49Z",
-  "baseline_reference_time": "2026-12-13T03:01:24Z",
+  "reference_time": "2026-12-13T17:52:31Z",
+  "baseline_reference_time": "2026-12-13T15:12:49Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 664,
-    "verified_playlist": 555,
-    "excluded": 202,
+    "published": 678,
+    "verified_playlist": 574,
+    "excluded": 188,
     "pending_authorization": 5,
-    "quarantined": 186,
+    "quarantined": 179,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 7,
+    "new_candidates": 0,
+    "new_published": 12,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 23,
-    "newly_quarantined": 12,
-    "restored": 1,
+    "newly_failing": 2,
+    "newly_quarantined": 2,
+    "restored": 9,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 109,
-    "restricted": 46,
+    "intermittent": 121,
+    "restricted": 47,
     "unknown": 11,
-    "unreachable": 48,
-    "working": 450
+    "unreachable": 40,
+    "working": 459
   },
   "latest_run": {
-    "run_id": "run-20261213T150136Z",
-    "started_at": "2026-12-13T15:01:36Z",
-    "finished_at": "2026-12-13T15:12:49Z",
+    "run_id": "run-20261213T174132Z",
+    "started_at": "2026-12-13T17:41:32Z",
+    "finished_at": "2026-12-13T17:52:31Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 866,
     "by_status": {
-      "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 63,
+      "AUTH_REQUIRED": 1,
+      "GEO_RESTRICTED": 66,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 38,
-      "UNAVAILABLE": 166,
-      "UNKNOWN": 59,
-      "VERIFIED_WORKING": 529
+      "TIMEOUT": 33,
+      "UNAVAILABLE": 150,
+      "UNKNOWN": 52,
+      "VERIFIED_WORKING": 555
     }
   },
   "discovery": {
@@ -70,300 +70,158 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "12 channel(s) newly quarantined (failing repeatedly)"
+    "2 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
-      {
-        "id": "hlkj-dtv-kr",
-        "name": "HLKJ-DTV",
-        "country": "kr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      }
-    ],
+    "new_candidates": [],
     "new_published": [
       {
-        "id": "28-kanala-tolosa-es",
-        "name": "28 Kanala Tolosa",
-        "country": "es"
+        "id": "tv5-monde-fr",
+        "name": "TV5 Monde",
+        "country": "fr"
       },
       {
-        "id": "30a-we-love-cars-us",
-        "name": "30A We Love Cars",
-        "country": "us"
+        "id": "tweede-kamer-actualiteitenkanaal-nl",
+        "name": "Tweede Kamer: Actualiteitenkanaal",
+        "country": "nl"
       },
       {
-        "id": "7-info-ci",
-        "name": "7 Info",
-        "country": "ci"
+        "id": "tweede-kamer-aletta-jacobszaal-nl",
+        "name": "Tweede Kamer: Aletta Jacobszaal",
+        "country": "nl"
       },
       {
-        "id": "canal-56-castellon-es",
-        "name": "Canal 56 Castellon",
-        "country": "es"
+        "id": "tweede-kamer-enquetezaal-nl",
+        "name": "Tweede Kamer: Enquetezaal",
+        "country": "nl"
       },
       {
-        "id": "love-tv-mk",
-        "name": "Love TV",
-        "country": "mk"
+        "id": "tweede-kamer-groen-van-prinstererzaal-nl",
+        "name": "Tweede Kamer: Groen van Prinstererzaal",
+        "country": "nl"
       },
       {
-        "id": "power-love-tr",
-        "name": "Power Love",
-        "country": "tr"
+        "id": "tweede-kamer-klompezaal-nl",
+        "name": "Tweede Kamer: Klompezaal",
+        "country": "nl"
       },
       {
-        "id": "quantum-sv",
-        "name": "Quantum",
-        "country": "sv"
+        "id": "tweede-kamer-max-van-der-stoelzaal-nl",
+        "name": "Tweede Kamer: Max van der Stoelzaal",
+        "country": "nl"
+      },
+      {
+        "id": "tweede-kamer-plenaire-zaal-nl",
+        "name": "Tweede Kamer: Plenaire zaal",
+        "country": "nl"
+      },
+      {
+        "id": "tweede-kamer-suze-groenewegzaal-nl",
+        "name": "Tweede Kamer: Suze Groenewegzaal",
+        "country": "nl"
+      },
+      {
+        "id": "tweede-kamer-thorbeckezaal-nl",
+        "name": "Tweede Kamer: Thorbeckezaal",
+        "country": "nl"
+      },
+      {
+        "id": "tweede-kamer-troelstrazaal-nl",
+        "name": "Tweede Kamer: Troelstrazaal",
+        "country": "nl"
+      },
+      {
+        "id": "tweede-kamer-wttewaall-van-stoetwegenzaal-nl",
+        "name": "Tweede Kamer: Wttewaall van Stoetwegenzaal",
+        "country": "nl"
       }
     ],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "9-la-loma-tv-es",
-        "name": "9 la Loma TV",
-        "country": "es",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
-      },
-      {
-        "id": "abc-news-live",
-        "name": "ABC News Live",
-        "country": "us",
-        "state": "unreachable",
-        "error": "variant playlist: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "althingi-live",
-        "name": "Alþingi",
-        "country": "is",
-        "state": "unreachable",
-        "error": "DNS resolution failed for althingi-live.secure.footprint.net: [Errno -2] Name or service not known"
-      },
-      {
-        "id": "aragon-tv",
-        "name": "Aragón TV",
-        "country": "es",
-        "state": "unreachable",
-        "error": "DNS resolution failed for cartv.streaming.aranova.es: [Errno -2] Name or service not known"
-      },
-      {
-        "id": "cbs-news-24-7",
-        "name": "CBS News 24/7",
-        "country": "us",
-        "state": "unreachable",
-        "error": "HTTP 400"
-      },
-      {
-        "id": "chamber-tv",
-        "name": "Chamber TV",
-        "country": "lu",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "cpac",
-        "name": "CPAC (English)",
-        "country": "ca",
+        "id": "servustv",
+        "name": "ServusTV",
+        "country": "at",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "hlkj-dtv-kr",
-        "name": "HLKJ-DTV",
-        "country": "kr",
-        "state": "unreachable",
-        "error": "variant playlist: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "hoy-tv",
-        "name": "HOY TV",
-        "country": "hk",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "laura-dave-media-tv-cm",
-        "name": "Laura Dave Media TV",
-        "country": "cm",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "one-ard",
-        "name": "ONE",
+        "id": "zdf",
+        "name": "ZDF",
         "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-holidayscapes-ca",
-        "name": "Stingray Holidayscapes",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-karaoke-ca",
-        "name": "Stingray Karaoke",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-naturescape-ca",
-        "name": "Stingray Naturescape",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-nothin-but-90s-ca",
-        "name": "Stingray Nothin' But 90s",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-smooth-jazz-ca",
-        "name": "Stingray Smooth Jazz",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "trt-1",
-        "name": "TRT 1",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "segment: HTTP 400"
-      },
-      {
-        "id": "trt-avaz",
-        "name": "TRT Avaz",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "trt-eba-lise",
-        "name": "TRT EBA Lise",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "segment: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "trt-eba-ortaokul",
-        "name": "TRT EBA Ortaokul",
-        "country": "tr",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "abc-news-live",
-        "name": "ABC News Live",
+        "id": "9-la-loma-tv-es",
+        "name": "9 la Loma TV",
+        "country": "es",
+        "since": "2026-12-13T17:42:23Z"
+      },
+      {
+        "id": "servustv",
+        "name": "ServusTV",
+        "country": "at",
+        "since": "2026-12-13T17:41:32Z"
+      }
+    ],
+    "restored": [
+      {
+        "id": "ard-alpha-de",
+        "name": "ARD-alpha",
+        "country": "de",
+        "restored_at": "2026-12-13T17:42:15Z"
+      },
+      {
+        "id": "kanal-7",
+        "name": "Kanal 7",
+        "country": "tr",
+        "restored_at": "2026-12-13T17:45:18Z"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
         "country": "us",
-        "since": "2026-12-13T15:05:42Z"
+        "restored_at": "2026-12-13T17:44:40Z"
       },
       {
-        "id": "cbs-news-24-7",
-        "name": "CBS News 24/7",
-        "country": "us",
-        "since": "2026-12-13T15:05:42Z"
+        "id": "ndr-fernsehen-de",
+        "name": "NDR Fernsehen",
+        "country": "de",
+        "restored_at": "2026-12-13T17:42:16Z"
       },
       {
-        "id": "laura-dave-media-tv-cm",
-        "name": "Laura Dave Media TV",
-        "country": "cm",
-        "since": "2026-12-13T15:02:07Z"
+        "id": "rtl-tele-letzebuerg-lu",
+        "name": "RTL Tele Letzebuerg",
+        "country": "lu",
+        "restored_at": "2026-12-13T17:43:25Z"
       },
       {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "since": "2026-12-13T15:05:44Z"
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "restored_at": "2026-12-13T17:43:27Z"
       },
       {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "since": "2026-12-13T15:06:12Z"
+        "id": "rtl-zwee-lu",
+        "name": "RTL Zwee",
+        "country": "lu",
+        "restored_at": "2026-12-13T17:45:35Z"
       },
       {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "since": "2026-12-13T15:06:24Z"
-      },
-      {
-        "id": "stingray-holidayscapes-ca",
-        "name": "Stingray Holidayscapes",
-        "country": "ca",
-        "since": "2026-12-13T15:06:30Z"
-      },
-      {
-        "id": "stingray-karaoke-ca",
-        "name": "Stingray Karaoke",
-        "country": "ca",
-        "since": "2026-12-13T15:06:35Z"
-      },
-      {
-        "id": "stingray-naturescape-ca",
-        "name": "Stingray Naturescape",
-        "country": "ca",
-        "since": "2026-12-13T15:06:39Z"
-      },
-      {
-        "id": "stingray-nothin-but-90s-ca",
-        "name": "Stingray Nothin' But 90s",
-        "country": "ca",
-        "since": "2026-12-13T15:06:41Z"
-      },
-      {
-        "id": "stingray-smooth-jazz-ca",
-        "name": "Stingray Smooth Jazz",
-        "country": "ca",
-        "since": "2026-12-13T15:06:43Z"
+        "id": "star-channel-international",
+        "name": "Star Channel International",
+        "country": "gr",
+        "restored_at": "2026-12-13T17:45:01Z"
       },
       {
         "id": "trt-1",
         "name": "TRT 1",
         "country": "tr",
-        "since": "2026-12-13T15:05:36Z"
-      }
-    ],
-    "restored": [
-      {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
-        "restored_at": "2026-12-13T15:05:13Z"
+        "restored_at": "2026-12-13T17:45:17Z"
       }
     ],
     "removed": []
@@ -372,22 +230,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 664,
-      "verified": 555,
-      "not_verified": 109,
-      "with_measured_quality": 576,
+      "published": 678,
+      "verified": 574,
+      "not_verified": 104,
+      "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 312,
+        "1080p": 328,
         "4k": 1,
         "720p": 191,
         "sd": 72
       }
     },
     "community": {
-      "published": 4309,
-      "verified": 3882,
-      "untested": 427,
-      "held_back_after_failed_check": 2967,
+      "published": 4275,
+      "verified": 3845,
+      "untested": 430,
+      "held_back_after_failed_check": 3001,
       "never_checked": 0,
       "catalog_streams": 7276,
       "catalog_built_at": "2026-12-13T15:12:57Z",
@@ -395,11 +253,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 673,
-        "invalid": 1064,
-        "restricted": 215,
+        "intermittent": 636,
+        "invalid": 1066,
+        "restricted": 218,
         "unknown": 202,
-        "unreachable": 1897,
+        "unreachable": 1929,
         "working": 3225
       },
       "removed_at_generation": {},
@@ -407,17 +265,17 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 743
+          "streams": 739
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 563
+          "streams": 560
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 146
+          "streams": 145
         },
         {
           "code": "ru",
@@ -427,17 +285,17 @@
         {
           "code": "fr",
           "name": "France",
-          "streams": 122
+          "streams": 121
         },
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 121
+          "streams": 120
         },
         {
           "code": "cl",
           "name": "Chile",
-          "streams": 115
+          "streams": 113
         },
         {
           "code": "do",
@@ -445,14 +303,14 @@
           "streams": 101
         },
         {
-          "code": "de",
-          "name": "Germany",
-          "streams": 100
+          "code": "pe",
+          "name": "Peru",
+          "streams": 95
         },
         {
-          "code": "br",
-          "name": "Brazil",
-          "streams": 96
+          "code": "de",
+          "name": "Germany",
+          "streams": 94
         }
       ],
       "playlist_files": 1,
