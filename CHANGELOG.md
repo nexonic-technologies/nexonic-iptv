@@ -1,6 +1,12 @@
 # Changelog
 
 ## Unreleased
+- TV guide link in playlist headers: live TV playlists (official and community, all, verified, country, language,
+  category and quality files) now name the guide as both `url-tvg` and `x-tvg-url`, since players read one or the
+  other. A new `[guide] epg_url` setting in `config/extras.toml` names an outside XMLTV guide while no own guide is
+  built (empty by default).
+- Broadcaster logos: `data/logo-overrides.yaml` lets a broadcaster's own logo replace the iptv-org/database one in
+  the community tier. First entry: Alabbassia TV.
 - Free radio: working internet radio stations from an open, public-domain station directory, refreshed daily, in
   `playlists/radio/` (all stations and one file per country). Stations reported as not working are dropped each day.
 - Open media: free-licensed and public-domain videos (films, silent films, documentaries, animation, science and

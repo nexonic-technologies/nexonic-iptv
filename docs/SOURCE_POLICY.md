@@ -81,6 +81,8 @@ relaxation for any source.
 ## 5. Metadata
 - `tvg-id` values reuse iptv-org/database IDs (public domain) so players can match EPG guides.
 - Logos are **not** included unless the owner permits reuse; the field stays empty.
+- A broadcaster can ask for its own logo to be used in the community tier; it goes in `data/logo-overrides.yaml`
+  (iptv-org channel id, https URL and where the broadcaster asked) and replaces the iptv-org/database logo.
 - Unknown facts are written as `unknown`, never guessed.
 
 ## 6. Geographic restrictions

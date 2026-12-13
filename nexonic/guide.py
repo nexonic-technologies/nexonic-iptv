@@ -3,7 +3,7 @@
 Feeds come from ``[guide] feeds`` (https, hosts in ``allowed_hosts``) and should only be ones whose publisher allows
 reuse. Each feed is streamed and parsed without loading it whole; only ``<channel>`` and ``<programme>`` elements for
 published tvg-ids inside the time window are kept. The result is ``playlists/guide.xml.gz``, which the playlists
-name in their ``x-tvg-url`` header so players fill their guide automatically. A failed feed is skipped; when no
+name in their ``url-tvg`` / ``x-tvg-url`` header so players fill their guide automatically. A failed feed is skipped; when no
 feed works the previous guide stays until its programmes run out.
 """
 
@@ -18,7 +18,7 @@ from collections.abc import Callable
 from pathlib import Path
 
 from .config import DiscoveryConfig, playlist_url
-from .extras_config import GuideConfig
+from .extras_config import GuideConfig, load_extras
 from .fetch import FetchError, download
 from .records import ROOT
 from .timeutil import utc_now
@@ -137,3 +137,19 @@ def build(
 
 def available(path: Path | None = None) -> bool:
     return (path or GUIDE_FILE).exists()
+
+
+def header_attrs(epg_url: str | None = None, path: Path | None = None) -> dict[str, str]:
+    """Playlist header attributes naming the TV guide, or {} when there is none.
+
+    Nexonic's own merged guide wins; otherwise ``[guide] epg_url`` from ``config/extras.toml`` is used. Both the
+    ``url-tvg`` and ``x-tvg-url`` spellings are written because players differ in which one they read.
+    """
+    if available(path):
+        url = guide_url()
+    else:
+        if epg_url is None:
+            cfg = load_extras().guide
+            epg_url = cfg.epg_url if cfg.enabled else ""
+        url = epg_url
+    return {"url-tvg": url, "x-tvg-url": url} if url else {}
