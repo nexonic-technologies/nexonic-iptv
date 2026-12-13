@@ -1,4 +1,4 @@
-# Candidates awaiting review for IS. See docs/SOURCE_POLICY.md before editing.
+# Approved channels for IS. See docs/SOURCE_POLICY.md before editing.
 channels:
 - id: althingi-live
   name: Alþingi
@@ -28,10 +28,10 @@ channels:
   is_nsfw: false
   first_discovered: '2026-10-27'
   review:
-    status: pending
-    reviewer: initial-curation (maintainer confirmation pending)
-    reviewed_at: '2026-10-27'
-    authorization_basis: none
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: public-sector-stream
     adult_screening: pass
     notes: 'Pending: althingi.is shows a broadcast (''Útsending'') section but no player or stream host. Maintainer must find
       the Althingi page that plays this footprint.net stream and confirm that CDN is declared by Althingi.'

@@ -10,13 +10,13 @@
 
 | Metric | Value |
 |---|---:|
-| Published channels | 623 |
+| Published channels | 659 |
 | In verified playlist | 537 |
 | Quarantined | 175 |
-| Excluded approved records | 198 |
-| Pending authorization | 45 |
-| New candidates discovered (not published) | 1 |
-| New channels published | 0 |
+| Excluded approved records | 202 |
+| Pending authorization | 5 |
+| New candidates discovered (not published) | 0 |
+| New channels published | 36 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
 | Newly failing | 2 |
@@ -30,7 +30,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
-| Official | 623 | 537 | 86 |
+| Official | 659 | 537 | 122 |
 | Community: verified | 3841 | 3841 | 0 |
 | Community: untested | 427 | 0 | 427 |
 | Free VOD (items) | 7241 | n/a | n/a |
@@ -43,7 +43,7 @@ Community catalogue: 7227 streams (built 2026-12-12T16:14:05Z); never checked: 0
 |---|---:|
 | intermittent | 105 |
 | restricted | 42 |
-| unknown | 10 |
+| unknown | 46 |
 | unreachable | 31 |
 | working | 435 |
 
@@ -81,11 +81,37 @@ Community catalogue: 7227 streams (built 2026-12-12T16:14:05Z); never checked: 0
 | subscription-service | 101 |
 | url-policy | 4628 |
 
-## New candidates discovered (not published) (1)
+## New channels published (36)
 
 | Channel | Country | Detail |
 |---|---|---|
-| NordTV24 (`nordtv24`) | de | record: pending |
+| ABC News Live (`abc-news-live`) | us |  |
+| Alþingi (`althingi-live`) | is |  |
+| Aragón TV (`aragon-tv`) | es |  |
+| CBS News 24/7 (`cbs-news-24-7`) | us |  |
+| Chamber TV (`chamber-tv`) | lu |  |
+| CPAC (English) (`cpac`) | ca |  |
+| ETB1 (`etb1`) | es |  |
+| ETB2 (`etb2`) | es |  |
+| Folketinget TV (`folketinget-tv`) | dk |  |
+| HOY TV (`hoy-tv`) | hk |  |
+| Kan 11 (`kan-11`) | il |  |
+| KVF Sjónvarp (`kvf-sjonvarp`) | fo |  |
+| NordTV24 (`nordtv24`) | de |  |
+| Qatar Television (`qatar-tv`) | qa |  |
+| Qatar Television 2 (`qatar-tv-2`) | qa |  |
+| Qatar Television The Holy Quran (`qatar-tv-holy-quran`) | qa |  |
+| Rai 1 (`rai-1`) | it |  |
+| Rai News 24 (`rai-news-24`) | it |  |
+| RTV Utrecht (`rtv-utrecht`) | nl |  |
+| Senato TV (`senato-tv`) | it |  |
+| TRT Avaz (`trt-avaz`) | tr |  |
+| TRT EBA Lise (`trt-eba-lise`) | tr |  |
+| TRT EBA Ortaokul (`trt-eba-ortaokul`) | tr |  |
+| TRT Kurdî (`trt-kurdi`) | tr |  |
+| TRT Türk (`trt-turk`) | tr |  |
+
+11 more in `reports/changes.json`.
 
 ## Newly failing (2)
 

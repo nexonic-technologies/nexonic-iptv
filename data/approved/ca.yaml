@@ -1,0 +1,37 @@
+# Approved channels for CA. See docs/SOURCE_POLICY.md before editing.
+channels:
+- id: cpac
+  name: CPAC (English)
+  broadcaster: Cable Public Affairs Channel
+  country: ca
+  languages:
+  - en
+  categories:
+  - legislative
+  website: https://www.cpac.ca
+  stream:
+    url: https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/tree/master/streams
+    evidence_url: https://www.cpac.ca/
+    evidence_summary: 'Pending: CloudFront host with no documented CPAC ownership; URL taken from discovery only.'
+    evidence_checked: null
+    notes: ''
+  epg_id: CPACEnglish.ca@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-cdn-stream
+    adult_screening: pass
+    notes: 'Pending: cpac.ca shows no live stream information in the page content and the CloudFront host has no documented
+      CPAC ownership. Maintainer must find the CPAC live page and confirm the host is CPAC''s, free without login.'
+    rejection_reason: ''

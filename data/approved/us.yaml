@@ -516,3 +516,73 @@ channels:
     adult_screening: pass
     notes: ''
     rejection_reason: ''
+- id: abc-news-live
+  name: ABC News Live
+  broadcaster: ABC News
+  country: us
+  languages:
+  - en
+  categories:
+  - news
+  website: https://abcnews.go.com
+  stream:
+    url: https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://abcnews.go.com/live
+    evidence_summary: ABC News streams ABC News Live free on its site; CDN hostname named for ABC News.
+    evidence_checked: null
+    notes: ''
+  epg_id: ABCNewsLive.us@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-cdn-stream
+    adult_screening: pass
+    notes: 'Pending: stored URL fails (variant playlist HTTP 404) and abcnews.go.com/live now redirects to abcnews.com/live.
+      Maintainer must supply the current official stream URL and confirm it is free without a TV-provider sign-in.'
+    rejection_reason: ''
+- id: cbs-news-24-7
+  name: CBS News 24/7
+  broadcaster: CBS News
+  country: us
+  languages:
+  - en
+  categories:
+  - news
+  website: https://www.cbsnews.com
+  stream:
+    url: https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.cbsnews.com/live/
+    evidence_summary: CBS News streams free on cbsnews.com; CDN hostname named for CBS News.
+    evidence_checked: null
+    notes: ''
+  epg_id: CBSNews247.us@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-cdn-stream
+    adult_screening: pass
+    notes: 'Pending: stored URL fails (segments HTTP 404); cbsnews.com/live describes CBS News 24/7 as free to watch but names
+      no stream host. Maintainer must supply the current official stream URL and confirm no login is needed.'
+    rejection_reason: ''

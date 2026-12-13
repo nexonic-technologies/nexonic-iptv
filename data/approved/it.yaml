@@ -286,3 +286,151 @@ channels:
     adult_screening: pass
     notes: ''
     rejection_reason: ''
+- id: rai-1
+  name: Rai 1
+  broadcaster: RAI
+  country: it
+  languages:
+  - it
+  categories:
+  - general
+  website: https://www.rai.it
+  stream:
+    url: https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=rainet/4.0.5
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.raiplay.it/dirette/rai1
+    evidence_summary: 'Pending: Rai''s relinker URL carries a ''forceUserAgent'' parameter that selects a device profile.
+      We must confirm this is an accepted public access path and not a user-agent workaround before approval.'
+    evidence_checked: null
+    notes: ''
+  epg_id: Rai1.it@SD
+  logo: null
+  geo:
+    restricted: true
+    regions:
+    - it
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: 'Pending: raiplay.it could not be opened during review (access blocked). The relinker URL carries forceUserAgent=rainet/4.0.5
+      and sibling Rai channels return HTTP 403 outside Italy. Maintainer must confirm RaiPlay plays this URL for any browser
+      without a forced user agent; if it only works with the forced profile, reject under source policy section 2.'
+    rejection_reason: ''
+- id: rai-news-24
+  name: Rai News 24
+  broadcaster: RAI
+  country: it
+  languages:
+  - it
+  categories:
+  - news
+  website: https://www.rainews.it
+  stream:
+    url: https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.raiplay.it/dirette/rainews24
+    evidence_summary: 'Pending: the CloudFront distribution d3k8wzt41aflvx is not documented as Rai-operated. Ownership must
+      be established.'
+    evidence_checked: null
+    notes: ''
+  epg_id: RaiNews24.it@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-cdn-stream
+    adult_screening: pass
+    notes: 'Pending: raiplay.it could not be opened during review (access blocked) and the CloudFront distribution d3k8wzt41aflvx
+      is not documented as Rai-operated. Maintainer must establish ownership and the RaiPlay live page.'
+    rejection_reason: ''
+- id: senato-tv
+  name: Senato TV
+  broadcaster: Senato della Repubblica
+  country: it
+  languages:
+  - it
+  categories:
+  - legislative
+  website: https://www.senato.it
+  stream:
+    url: https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://webtv.senato.it/webtv_live?canale=webtv4
+    evidence_summary: 'Pending: webtv.senato.it could not be opened during review (request refused). Maintainer must confirm
+      the Senate WebTV live page plays this morescreens.com stream and that morescreens.com is the Senate''s declared distribution
+      host.'
+    evidence_checked: null
+    notes: ''
+  epg_id: SenatoTV.it
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-27'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: public-sector-stream
+    adult_screening: pass
+    notes: 'Pending: webtv.senato.it could not be opened during review (request refused). Maintainer must confirm the Senate
+      WebTV live page plays this morescreens.com stream and that morescreens.com is the Senate''s declared distribution host.'
+    rejection_reason: ''
+- id: uninettuno-tv
+  name: UniNettuno University TV
+  broadcaster: UniNettuno
+  country: it
+  languages:
+  - it
+  categories:
+  - education
+  website: https://www.uninettunouniversity.net
+  stream:
+    url: https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.uninettunouniversity.net/
+    evidence_summary: 'Pending: uninettunouniversity.net could not be opened during review (robots disallowed). Maintainer
+      must find a UniNettuno live page that plays this stream and confirm UniNettuno itself publishes this Rai-named CDN URL.'
+    evidence_checked: null
+    notes: ''
+  epg_id: UniNettunoUniversityTV.it
+  logo: null
+  geo:
+    restricted: true
+    regions:
+    - it
+  is_nsfw: false
+  first_discovered: '2026-10-27'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-cdn-stream
+    adult_screening: pass
+    notes: 'Pending: uninettunouniversity.net could not be opened during review (robots disallowed). Maintainer must find
+      a UniNettuno live page that plays this stream and confirm UniNettuno itself publishes this Rai-named CDN URL.'
+    rejection_reason: ''

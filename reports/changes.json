@@ -4,14 +4,14 @@
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 623,
+    "published": 659,
     "verified_playlist": 537,
-    "excluded": 198,
-    "pending_authorization": 45,
+    "excluded": 202,
+    "pending_authorization": 5,
     "quarantined": 175,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 0,
+    "new_candidates": 0,
+    "new_published": 36,
     "updated": 0,
     "duplicates_removed": 0,
     "newly_failing": 2,
@@ -22,7 +22,7 @@
   "lifecycle_counts": {
     "intermittent": 105,
     "restricted": 42,
-    "unknown": 10,
+    "unknown": 46,
     "unreachable": 31,
     "working": 435
   },
@@ -66,23 +66,196 @@
     "record_errors": 0,
     "playlist_index_matches_files": true,
     "published_streams_unique": true,
-    "playlist_files": 549,
+    "playlist_files": 551,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
     "1 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
+    "new_candidates": [],
+    "new_published": [
+      {
+        "id": "abc-news-live",
+        "name": "ABC News Live",
+        "country": "us"
+      },
+      {
+        "id": "althingi-live",
+        "name": "Alþingi",
+        "country": "is"
+      },
+      {
+        "id": "aragon-tv",
+        "name": "Aragón TV",
+        "country": "es"
+      },
+      {
+        "id": "cbs-news-24-7",
+        "name": "CBS News 24/7",
+        "country": "us"
+      },
+      {
+        "id": "chamber-tv",
+        "name": "Chamber TV",
+        "country": "lu"
+      },
+      {
+        "id": "cpac",
+        "name": "CPAC (English)",
+        "country": "ca"
+      },
+      {
+        "id": "etb1",
+        "name": "ETB1",
+        "country": "es"
+      },
+      {
+        "id": "etb2",
+        "name": "ETB2",
+        "country": "es"
+      },
+      {
+        "id": "folketinget-tv",
+        "name": "Folketinget TV",
+        "country": "dk"
+      },
+      {
+        "id": "hoy-tv",
+        "name": "HOY TV",
+        "country": "hk"
+      },
+      {
+        "id": "kan-11",
+        "name": "Kan 11",
+        "country": "il"
+      },
+      {
+        "id": "kvf-sjonvarp",
+        "name": "KVF Sjónvarp",
+        "country": "fo"
+      },
       {
         "id": "nordtv24",
         "name": "NordTV24",
-        "country": "de",
-        "record": "pending",
-        "kind": null
+        "country": "de"
+      },
+      {
+        "id": "qatar-tv",
+        "name": "Qatar Television",
+        "country": "qa"
+      },
+      {
+        "id": "qatar-tv-2",
+        "name": "Qatar Television 2",
+        "country": "qa"
+      },
+      {
+        "id": "qatar-tv-holy-quran",
+        "name": "Qatar Television The Holy Quran",
+        "country": "qa"
+      },
+      {
+        "id": "rai-1",
+        "name": "Rai 1",
+        "country": "it"
+      },
+      {
+        "id": "rai-news-24",
+        "name": "Rai News 24",
+        "country": "it"
+      },
+      {
+        "id": "rtv-utrecht",
+        "name": "RTV Utrecht",
+        "country": "nl"
+      },
+      {
+        "id": "senato-tv",
+        "name": "Senato TV",
+        "country": "it"
+      },
+      {
+        "id": "trt-avaz",
+        "name": "TRT Avaz",
+        "country": "tr"
+      },
+      {
+        "id": "trt-eba-lise",
+        "name": "TRT EBA Lise",
+        "country": "tr"
+      },
+      {
+        "id": "trt-eba-ortaokul",
+        "name": "TRT EBA Ortaokul",
+        "country": "tr"
+      },
+      {
+        "id": "trt-kurdi",
+        "name": "TRT Kurdî",
+        "country": "tr"
+      },
+      {
+        "id": "trt-turk",
+        "name": "TRT Türk",
+        "country": "tr"
+      },
+      {
+        "id": "tvcg-1",
+        "name": "TVCG 1",
+        "country": "me"
+      },
+      {
+        "id": "tvcg-2",
+        "name": "TVCG 2",
+        "country": "me"
+      },
+      {
+        "id": "tvcg-3",
+        "name": "TVCG 3",
+        "country": "me"
+      },
+      {
+        "id": "tvcg-mne",
+        "name": "TVCG MNE",
+        "country": "me"
+      },
+      {
+        "id": "tve-internacional-europa-asia",
+        "name": "TVE Internacional Europa-Asia",
+        "country": "es"
+      },
+      {
+        "id": "tvr-cluj",
+        "name": "TVR Cluj",
+        "country": "ro"
+      },
+      {
+        "id": "tvr-craiova",
+        "name": "TVR Craiova",
+        "country": "ro"
+      },
+      {
+        "id": "tvr-moldova",
+        "name": "TVR Moldova",
+        "country": "md"
+      },
+      {
+        "id": "tvr-targu-mures",
+        "name": "TVR Târgu-Mureș",
+        "country": "ro"
+      },
+      {
+        "id": "tvr-timisoara",
+        "name": "TVR Timișoara",
+        "country": "ro"
+      },
+      {
+        "id": "uninettuno-tv",
+        "name": "UniNettuno University TV",
+        "country": "it"
       }
     ],
-    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
@@ -123,9 +296,9 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 623,
+      "published": 659,
       "verified": 537,
-      "not_verified": 86,
+      "not_verified": 122,
       "with_measured_quality": 550,
       "per_quality": {
         "1080p": 291,

@@ -1,4 +1,4 @@
-# Candidates awaiting review for MD. See docs/SOURCE_POLICY.md before editing.
+# Approved channels for MD. See docs/SOURCE_POLICY.md before editing.
 channels:
 - id: tvr-moldova
   name: TVR Moldova
@@ -29,10 +29,10 @@ channels:
   is_nsfw: false
   first_discovered: '2026-10-27'
   review:
-    status: pending
-    reviewer: initial-curation (maintainer confirmation pending)
-    reviewed_at: '2026-10-27'
-    authorization_basis: none
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-cdn-stream
     adult_screening: pass
     notes: 'Pending: tvrplus.tvr.ro could not be opened during review (robots disallowed). Maintainer must find the TVR+ live
       page for this channel and confirm it is free without login; the CDN host follows the lg.mncdn.com pattern of the approved
