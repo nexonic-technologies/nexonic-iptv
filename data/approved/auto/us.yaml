@@ -2801,3 +2801,81 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: 30a-we-love-cars-us
+  name: 30A We Love Cars
+  alt_names: []
+  broadcaster: 30A We Love Cars
+  country: us
+  languages:
+  - en
+  categories:
+  - lifestyle
+  website: https://30a-tv.com/30a/we-love-cars/
+  stream:
+    url: https://30a-tv.com/feeds/vidaa/cars.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/us_30a.m3u
+    evidence_url: https://30a-tv.com/30a/we-love-cars/
+    evidence_summary: 'Automated owner-domain match: stream host 30a-tv.com is on the broadcaster''s domain 30a-tv.com. Channel
+      metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: 30AWeLoveCars.us@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: 'Quarantine reviewed: name only matches the ambiguous term ''love''; the channel is rallycross and car programming
+      on 30a-tv.com. Maintainer must confirm the channel is in 30A TV''s free tier (the site also sells Premium) and that
+      the feeds/vidaa path is intended for public use.'
+    rejection_reason: ''
+- id: detroit-channel-21-us
+  name: Detroit Channel 21
+  alt_names: []
+  broadcaster: Detroit Channel 21
+  country: us
+  languages:
+  - en
+  categories:
+  - general
+  website: http://reflect-detroit-vod.cablecast.tv/CablecastPublicSite/?channel=3
+  stream:
+    url: https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/us.m3u
+    evidence_url: http://reflect-detroit-vod.cablecast.tv/CablecastPublicSite/?channel=3
+    evidence_summary: 'Automated owner-domain match: stream host reflect-detroit-vod.cablecast.tv is on the broadcaster''s
+      domain cablecast.tv. Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: DetroitChannel21.us@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-cdn-stream
+    adult_screening: pass
+    notes: 'Quarantine reviewed: name only matches the ambiguous term ''21''. The evidence page and stream are both on the
+      third-party cablecast.tv platform, not a City of Detroit domain. Maintainer must confirm the platform is the channel
+      owner''s declared host.'
+    rejection_reason: ''

@@ -3216,6 +3216,60 @@
    }
   },
   {
+   "id": "cpac",
+   "name": "CPAC (English)",
+   "broadcaster": "Cable Public Affairs Channel",
+   "country": "ca",
+   "country_name": "Canada",
+   "flag": "🇨🇦",
+   "languages": [
+    "en"
+   ],
+   "language_names": [
+    "English"
+   ],
+   "categories": [
+    "legislative"
+   ],
+   "website": "https://www.cpac.ca",
+   "stream_url": "https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8",
+   "protocol": "hls",
+   "epg_id": "CPACEnglish.ca@SD",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.cpac.ca/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/iptv-org/iptv/tree/master/streams",
+    "evidence_url": "https://www.cpac.ca/",
+    "evidence_summary": "Pending: CloudFront host with no documented CPAC ownership; URL taken from discovery only.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-17",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "doyel-tv-ca",
    "name": "Doyel TV",
    "broadcaster": "Doyel TV",
@@ -7306,6 +7360,61 @@
    }
   },
   {
+   "id": "nordtv24",
+   "name": "NordTV24",
+   "broadcaster": "NordTV24",
+   "country": "de",
+   "country_name": "Germany",
+   "flag": "🇩🇪",
+   "languages": [
+    "de"
+   ],
+   "language_names": [
+    "German"
+   ],
+   "categories": [
+    "general",
+    "news"
+   ],
+   "website": "https://mvstream.nordtv24.eu/livestream/",
+   "stream_url": "https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8",
+   "protocol": "hls",
+   "epg_id": null,
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://mvstream.nordtv24.eu/livestream/",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/nexonic-technologies/nexonic-iptv/issues/46",
+    "evidence_url": "https://mvstream.nordtv24.eu/livestream/",
+    "evidence_summary": "Pending: suggested by the broadcaster in issue #46. The stream host live.nordtv24.eu is on the broadcaster's own domain. Maintainer must open the live page, confirm it plays this stream free without login, then approve with basis official-broadcaster-stream.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-12-13",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "nrwision-de",
    "name": "NRWision",
    "broadcaster": "NRWision",
@@ -8135,6 +8244,60 @@
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-cdn-stream",
     "reviewed_at": "2026-10-17"
+   }
+  },
+  {
+   "id": "folketinget-tv",
+   "name": "Folketinget TV",
+   "broadcaster": "Folketinget",
+   "country": "dk",
+   "country_name": "Denmark",
+   "flag": "🇩🇰",
+   "languages": [
+    "da"
+   ],
+   "language_names": [
+    "Danish"
+   ],
+   "categories": [
+    "legislative"
+   ],
+   "website": "https://www.ft.dk",
+   "stream_url": "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVfromtheDanishParliament.dk",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.ft.dk/da/aktuelt/tv-fra-folketinget/tv_kanalen_folketinget",
+   "authorization_basis": "public-sector-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.ft.dk/da/aktuelt/tv-fra-folketinget/tv_kanalen_folketinget",
+    "evidence_summary": "Pending: the ft.dk live TV page could not be opened during review (request refused). Maintainer must open it, confirm it plays this Kaltura stream (partner 2158211, entry 1_24gfa7qq), that the Kaltura account is the Folketing's own, and that no login is needed.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "public-sector-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -9231,6 +9394,60 @@
    }
   },
   {
+   "id": "aragon-tv",
+   "name": "Aragón TV",
+   "broadcaster": "Corporación Aragonesa de Radio y Televisión",
+   "country": "es",
+   "country_name": "Spain",
+   "flag": "🇪🇸",
+   "languages": [
+    "es"
+   ],
+   "language_names": [
+    "Spanish"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.cartv.es",
+   "stream_url": "https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8",
+   "protocol": "hls",
+   "epg_id": "AragonTV.es",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.cartv.es/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.cartv.es/",
+    "evidence_summary": "Pending: cartv.es redirects to aragonplay.es/cartv, which links a Directos page (https://www.aragonplay.es/directos); neither page showed the stream host or access terms. Maintainer must confirm the live page is free without login and that aranova.es is the declared CDN.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "atlantico-television-es",
    "name": "Atlantico Television",
    "broadcaster": "Grupo Plató del Atlántico",
@@ -9723,6 +9940,114 @@
     "first_discovered": "2026-10-17",
     "authorization_basis": "public-sector-stream",
     "reviewed_at": "2026-10-17"
+   }
+  },
+  {
+   "id": "etb1",
+   "name": "ETB1",
+   "broadcaster": "EITB",
+   "country": "es",
+   "country_name": "Spain",
+   "flag": "🇪🇸",
+   "languages": [
+    "eu"
+   ],
+   "language_names": [
+    "Basque"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.eitb.eus",
+   "stream_url": "https://multimedia.eitb.eus/live-content/etb1hd-hls/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "ETB1.es",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.eitb.eus/es/television/",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.eitb.eus/es/television/",
+    "evidence_summary": "Pending: eitb.eus lists ETB1 On (https://etbon.eus/ch/etb-1on) as the live page, but it is script-driven and shows no access terms. Maintainer must confirm ETB ON plays this multimedia.eitb.eus stream free, without login, tokens or geo limits.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "etb2",
+   "name": "ETB2",
+   "broadcaster": "EITB",
+   "country": "es",
+   "country_name": "Spain",
+   "flag": "🇪🇸",
+   "languages": [
+    "es"
+   ],
+   "language_names": [
+    "Spanish"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.eitb.eus",
+   "stream_url": "https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "ETB2.es",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.eitb.eus/es/television/",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.eitb.eus/es/television/",
+    "evidence_summary": "Pending: eitb.eus lists ETB2 On (https://etbon.eus/ch/etb-2on) as the live page, but it is script-driven and shows no access terms. Maintainer must confirm ETB ON plays this multimedia.eitb.eus stream free, without login, tokens or geo limits.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -10495,6 +10820,60 @@
    }
   },
   {
+   "id": "tve-internacional-europa-asia",
+   "name": "TVE Internacional Europa-Asia",
+   "broadcaster": "RTVE",
+   "country": "es",
+   "country_name": "Spain",
+   "flag": "🇪🇸",
+   "languages": [
+    "es"
+   ],
+   "language_names": [
+    "Spanish"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.rtve.es",
+   "stream_url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8",
+   "protocol": "hls",
+   "epg_id": null,
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.rtve.es/play/",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.rtve.es/play/",
+    "evidence_summary": "Pending: rtve.es/play could not be opened during review (access blocked). Maintainer must confirm the exact RTVE Play live page for TVE Internacional Europa-Asia and that it plays this rtve.es stream free, without login or token.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "tve-star-es",
    "name": "TVE Star",
    "broadcaster": "RTVE",
@@ -10934,6 +11313,60 @@
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-cdn-stream",
     "reviewed_at": "2026-10-17"
+   }
+  },
+  {
+   "id": "kvf-sjonvarp",
+   "name": "KVF Sjónvarp",
+   "broadcaster": "Kringvarp Føroya",
+   "country": "fo",
+   "country_name": "Faroe Islands",
+   "flag": "🇫🇴",
+   "languages": [
+    "fo"
+   ],
+   "language_names": [
+    "Faroese"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://kvf.fo",
+   "stream_url": "https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": null,
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://kvf.fo/live/1",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://kvf.fo/live/1",
+    "evidence_summary": "Pending: kvf.fo/live/1 (Beinleiðis sjónvarp) is the live TV page and shows no login text, but its player source was not visible. Maintainer must confirm it plays this stream, which is on the 'uttanlands' (abroad) playlist, and that it is free for viewers outside the Faroe Islands.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -12564,6 +12997,62 @@
    }
   },
   {
+   "id": "hoy-tv",
+   "name": "HOY TV",
+   "broadcaster": "Hong Kong Television Network",
+   "country": "hk",
+   "country_name": "Hong Kong",
+   "flag": "🇭🇰",
+   "languages": [
+    "zh"
+   ],
+   "language_names": [
+    "Chinese"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://hoy.tv",
+   "stream_url": "https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8",
+   "protocol": "hls",
+   "epg_id": null,
+   "geo_restricted": true,
+   "geo_regions": [
+    "hk"
+   ],
+   "evidence_url": "https://hoy.tv/",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://hoy.tv/",
+    "evidence_summary": "Pending: hoy.tv confirms free-to-air HOY channels 77 and 78 but exposes no live player page and no hoytv-live-stream.hoy.tv reference. Maintainer must find the HOY page that plays this stream (ch78) and confirm it is free without login.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "rthk-tv-31",
    "name": "RTHK TV 31",
    "broadcaster": "Radio Television Hong Kong",
@@ -13373,6 +13862,60 @@
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-10-17"
+   }
+  },
+  {
+   "id": "kan-11",
+   "name": "Kan 11",
+   "broadcaster": "Kan",
+   "country": "il",
+   "country_name": "Israel",
+   "flag": "🇮🇱",
+   "languages": [
+    "he"
+   ],
+   "language_names": [
+    "Hebrew"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.kan.org.il",
+   "stream_url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "Kan11.il",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.kan.org.il/live/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.kan.org.il/live/",
+    "evidence_summary": "Pending: the kan.org.il live page could not be opened during review (request refused). Maintainer must confirm it plays this stream, that medonecdn.net is Kan's declared CDN, and whether it is limited to Israel.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -15226,6 +15769,60 @@
    }
   },
   {
+   "id": "althingi-live",
+   "name": "Alþingi",
+   "broadcaster": "Alþingi",
+   "country": "is",
+   "country_name": "Iceland",
+   "flag": "🇮🇸",
+   "languages": [
+    "is"
+   ],
+   "language_names": [
+    "Icelandic"
+   ],
+   "categories": [
+    "legislative"
+   ],
+   "website": "https://www.althingi.is",
+   "stream_url": "https://althingi-live.secure.footprint.net/althingi/live/index.m3u8",
+   "protocol": "hls",
+   "epg_id": "Althingi.is",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.althingi.is/",
+   "authorization_basis": "public-sector-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.althingi.is/",
+    "evidence_summary": "Pending: althingi.is shows a broadcast ('Útsending') section but no player or stream host. Maintainer must find the Althingi page that plays this footprint.net stream and confirm that CDN is declared by Althingi.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "public-sector-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "k100-is",
    "name": "K100",
    "broadcaster": "Morgunblaðið",
@@ -15496,6 +16093,62 @@
    }
   },
   {
+   "id": "rai-1",
+   "name": "Rai 1",
+   "broadcaster": "RAI",
+   "country": "it",
+   "country_name": "Italy",
+   "flag": "🇮🇹",
+   "languages": [
+    "it"
+   ],
+   "language_names": [
+    "Italian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.rai.it",
+   "stream_url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=rainet/4.0.5",
+   "protocol": "hls",
+   "epg_id": "Rai1.it@SD",
+   "geo_restricted": true,
+   "geo_regions": [
+    "it"
+   ],
+   "evidence_url": "https://www.raiplay.it/dirette/rai1",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.raiplay.it/dirette/rai1",
+    "evidence_summary": "Pending: Rai's relinker URL carries a 'forceUserAgent' parameter that selects a device profile. We must confirm this is an accepted public access path and not a user-agent workaround before approval.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-17",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "rai-2",
    "name": "Rai 2",
    "broadcaster": "RAI",
@@ -15661,6 +16314,60 @@
     "first_discovered": "2026-10-27",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-10-27"
+   }
+  },
+  {
+   "id": "rai-news-24",
+   "name": "Rai News 24",
+   "broadcaster": "RAI",
+   "country": "it",
+   "country_name": "Italy",
+   "flag": "🇮🇹",
+   "languages": [
+    "it"
+   ],
+   "language_names": [
+    "Italian"
+   ],
+   "categories": [
+    "news"
+   ],
+   "website": "https://www.rainews.it",
+   "stream_url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
+   "protocol": "hls",
+   "epg_id": "RaiNews24.it@SD",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.raiplay.it/dirette/rainews24",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.raiplay.it/dirette/rainews24",
+    "evidence_summary": "Pending: the CloudFront distribution d3k8wzt41aflvx is not documented as Rai-operated. Ownership must be established.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-17",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -15885,6 +16592,60 @@
     "first_discovered": "2026-10-27",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-10-27"
+   }
+  },
+  {
+   "id": "senato-tv",
+   "name": "Senato TV",
+   "broadcaster": "Senato della Repubblica",
+   "country": "it",
+   "country_name": "Italy",
+   "flag": "🇮🇹",
+   "languages": [
+    "it"
+   ],
+   "language_names": [
+    "Italian"
+   ],
+   "categories": [
+    "legislative"
+   ],
+   "website": "https://www.senato.it",
+   "stream_url": "https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "SenatoTV.it",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://webtv.senato.it/webtv_live?canale=webtv4",
+   "authorization_basis": "public-sector-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://webtv.senato.it/webtv_live?canale=webtv4",
+    "evidence_summary": "Pending: webtv.senato.it could not be opened during review (request refused). Maintainer must confirm the Senate WebTV live page plays this morescreens.com stream and that morescreens.com is the Senate's declared distribution host.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "public-sector-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -16155,6 +16916,62 @@
     "first_discovered": "2026-10-27",
     "authorization_basis": "official-cdn-stream",
     "reviewed_at": "2026-10-27"
+   }
+  },
+  {
+   "id": "uninettuno-tv",
+   "name": "UniNettuno University TV",
+   "broadcaster": "UniNettuno",
+   "country": "it",
+   "country_name": "Italy",
+   "flag": "🇮🇹",
+   "languages": [
+    "it"
+   ],
+   "language_names": [
+    "Italian"
+   ],
+   "categories": [
+    "education"
+   ],
+   "website": "https://www.uninettunouniversity.net",
+   "stream_url": "https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "UniNettunoUniversityTV.it",
+   "geo_restricted": true,
+   "geo_regions": [
+    "it"
+   ],
+   "evidence_url": "https://www.uninettunouniversity.net/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.uninettunouniversity.net/",
+    "evidence_summary": "Pending: uninettunouniversity.net could not be opened during review (robots disallowed). Maintainer must find a UniNettuno live page that plays this stream and confirm UniNettuno itself publishes this Rai-named CDN URL.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -17951,6 +18768,62 @@
    }
   },
   {
+   "id": "chamber-tv",
+   "name": "Chamber TV",
+   "broadcaster": "Chambre des Députés",
+   "country": "lu",
+   "country_name": "Luxembourg",
+   "flag": "🇱🇺",
+   "languages": [
+    "lb",
+    "fr"
+   ],
+   "language_names": [
+    "Luxembourgish",
+    "French"
+   ],
+   "categories": [
+    "legislative"
+   ],
+   "website": "https://www.chd.lu",
+   "stream_url": "https://media02.webtvlive.eu/chd-edge/_definst_/smil:chamber_tv_hd.smil/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "ChamberTV.lu",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.chd.lu/",
+   "authorization_basis": "public-sector-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.chd.lu/",
+    "evidence_summary": "Pending: chd.lu could not be opened during review (robots disallowed). Maintainer must find the chd.lu page that plays this stream and confirm webtvlive.eu is the Chamber's declared platform.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "public-sector-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "eldo-tv-lu",
    "name": "eldo.TV",
    "broadcaster": "eldo.TV",
@@ -18820,6 +19693,60 @@
    }
   },
   {
+   "id": "tvr-moldova",
+   "name": "TVR Moldova",
+   "broadcaster": "Televiziunea Română",
+   "country": "md",
+   "country_name": "Moldova",
+   "flag": "🇲🇩",
+   "languages": [
+    "ro"
+   ],
+   "language_names": [
+    "Romanian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.tvr.ro",
+   "stream_url": "https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVRMoldova.md",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tvr.ro/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tvr.ro/",
+    "evidence_summary": "Pending: tvrplus.tvr.ro could not be opened during review (robots disallowed). Maintainer must find the TVR+ live page for this channel and confirm it is free without login; the CDN host follows the lg.mncdn.com pattern of the approved TVR 1-3 records.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "unu-tv-md",
    "name": "UNU TV",
    "broadcaster": "Independent Trust Media SRL",
@@ -18925,6 +19852,228 @@
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-10-17"
+   }
+  },
+  {
+   "id": "tvcg-1",
+   "name": "TVCG 1",
+   "broadcaster": "Radio i Televizija Crne Gore",
+   "country": "me",
+   "country_name": "Montenegro",
+   "flag": "🇲🇪",
+   "languages": [
+    "sr"
+   ],
+   "language_names": [
+    "Serbian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.rtcg.me",
+   "stream_url": "https://rtcg-live-open-geo.morescreens.com/RTCG_1_001/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVCG1.me",
+   "geo_restricted": true,
+   "geo_regions": [
+    "me"
+   ],
+   "evidence_url": "https://rtcg.me/tv/gledaj-tvcg-1.html",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://rtcg.me/tv/gledaj-tvcg-1.html",
+    "evidence_summary": "Pending: rtcg.me/tv/gledaj-tvcg-1.html links its player at https://rtcg.spectar.tv/tvcg1.html, not to the morescreens.com host stored here. Maintainer must confirm the rtcg-live-open morescreens.com path is an RTCG-declared stream, that it is free without login, and whether it is geo-limited.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "tvcg-2",
+   "name": "TVCG 2",
+   "broadcaster": "Radio i Televizija Crne Gore",
+   "country": "me",
+   "country_name": "Montenegro",
+   "flag": "🇲🇪",
+   "languages": [
+    "sr"
+   ],
+   "language_names": [
+    "Serbian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.rtcg.me",
+   "stream_url": "https://rtcg-live-open-geo.morescreens.com/RTCG_1_002/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVCG2.me",
+   "geo_restricted": true,
+   "geo_regions": [
+    "me"
+   ],
+   "evidence_url": "https://rtcg.me/tv/gledaj-tvcg-2.html",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://rtcg.me/tv/gledaj-tvcg-2.html",
+    "evidence_summary": "Pending: rtcg.me/tv/gledaj-tvcg-2.html links its player at https://rtcg.spectar.tv/tvcg2.html, not to the morescreens.com host stored here. Maintainer must confirm the rtcg-live-open morescreens.com path is an RTCG-declared stream, that it is free without login, and whether it is geo-limited.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "tvcg-3",
+   "name": "TVCG 3",
+   "broadcaster": "Radio i Televizija Crne Gore",
+   "country": "me",
+   "country_name": "Montenegro",
+   "flag": "🇲🇪",
+   "languages": [
+    "sr"
+   ],
+   "language_names": [
+    "Serbian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.rtcg.me",
+   "stream_url": "https://rtcg-live-open-geo.morescreens.com/RTCG_1_003/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVCG3.me",
+   "geo_restricted": true,
+   "geo_regions": [
+    "me"
+   ],
+   "evidence_url": "https://rtcg.me/tv/gledaj-tvcg3.html",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://rtcg.me/tv/gledaj-tvcg3.html",
+    "evidence_summary": "Pending: rtcg.me/tv/gledaj-tvcg3.html links its player at https://rtcg.spectar.tv/tvcg3.html, not to the morescreens.com host stored here. Maintainer must confirm the rtcg-live-open morescreens.com path is an RTCG-declared stream, that it is free without login, and whether it is geo-limited.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "tvcg-mne",
+   "name": "TVCG MNE",
+   "broadcaster": "Radio i Televizija Crne Gore",
+   "country": "me",
+   "country_name": "Montenegro",
+   "flag": "🇲🇪",
+   "languages": [
+    "sr"
+   ],
+   "language_names": [
+    "Serbian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.rtcg.me",
+   "stream_url": "https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVCGMNE.me",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://rtcg.me/tv/gledaj-tvcgmne.html",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://rtcg.me/tv/gledaj-tvcgmne.html",
+    "evidence_summary": "Pending: rtcg.me/tv/gledaj-tvcgmne.html links its player at https://rtcg.spectar.tv/tvcgmne.html, not to the morescreens.com host stored here. Maintainer must confirm the rtcg-live-open morescreens.com path is an RTCG-declared stream, that it is free without login, and whether it is geo-limited.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -20445,6 +21594,61 @@
    }
   },
   {
+   "id": "rtv-utrecht",
+   "name": "RTV Utrecht",
+   "broadcaster": "RTV Utrecht",
+   "country": "nl",
+   "country_name": "Netherlands",
+   "flag": "🇳🇱",
+   "languages": [
+    "nl"
+   ],
+   "language_names": [
+    "Dutch"
+   ],
+   "categories": [
+    "general",
+    "news"
+   ],
+   "website": "https://www.rtvutrecht.nl",
+   "stream_url": "http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8",
+   "protocol": "hls",
+   "epg_id": "RTVUtrecht.nl",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.rtvutrecht.nl/tv-radio",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.rtvutrecht.nl/tv-radio",
+    "evidence_summary": "Pending: rtvutrecht.nl/tv-radio could not be opened during review (robots disallowed) and the stored stream URL is plain http. Maintainer must confirm the TV live page, a working https endpoint, and that no login is needed.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "tv-rain-nl",
    "name": "TV Rain",
    "broadcaster": "TVR Studios B.V.",
@@ -21854,6 +23058,168 @@
    }
   },
   {
+   "id": "qatar-tv",
+   "name": "Qatar Television",
+   "broadcaster": "Qatar Media Corporation",
+   "country": "qa",
+   "country_name": "Qatar",
+   "flag": "🇶🇦",
+   "languages": [
+    "ar"
+   ],
+   "language_names": [
+    "Arabic"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.qmc.qa",
+   "stream_url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "QatarTelevision.qa@SD",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.qmc.qa/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/iptv-org/iptv/tree/master/streams",
+    "evidence_url": "https://www.qmc.qa/",
+    "evidence_summary": "Pending: need an official page on a QMC domain that plays this stream.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-17",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "qatar-tv-2",
+   "name": "Qatar Television 2",
+   "broadcaster": "Qatar Media Corporation",
+   "country": "qa",
+   "country_name": "Qatar",
+   "flag": "🇶🇦",
+   "languages": [
+    "ar"
+   ],
+   "language_names": [
+    "Arabic"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.qmc.qa",
+   "stream_url": "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "QatarTelevision2.qa",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.qmc.qa/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.qmc.qa/",
+    "evidence_summary": "Pending: no page on a QMC domain that plays this stream was found during review; QMC distributes through its own app. Maintainer must find an official QMC web page offering this channel free without login (same open question as Qatar Television).",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "qatar-tv-holy-quran",
+   "name": "Qatar Television The Holy Quran",
+   "broadcaster": "Qatar Media Corporation",
+   "country": "qa",
+   "country_name": "Qatar",
+   "flag": "🇶🇦",
+   "languages": [
+    "ar"
+   ],
+   "language_names": [
+    "Arabic"
+   ],
+   "categories": [
+    "culture"
+   ],
+   "website": "https://www.qmc.qa",
+   "stream_url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8",
+   "protocol": "hls",
+   "epg_id": null,
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.qmc.qa/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.qmc.qa/",
+    "evidence_summary": "Pending: no page on a QMC domain that plays this stream was found during review; QMC distributes through its own app. Maintainer must find an official QMC web page offering this channel free without login (same open question as Qatar Television).",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "atomic-academy-tv",
    "name": "Atomic Academy TV",
    "broadcaster": "Atomic Media Advertising (Atomic TV / NACO Network)",
@@ -22886,6 +24252,114 @@
    }
   },
   {
+   "id": "tvr-cluj",
+   "name": "TVR Cluj",
+   "broadcaster": "Televiziunea Română",
+   "country": "ro",
+   "country_name": "Romania",
+   "flag": "🇷🇴",
+   "languages": [
+    "ro"
+   ],
+   "language_names": [
+    "Romanian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.tvr.ro",
+   "stream_url": "https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVRCluj.ro",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tvr.ro/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tvr.ro/",
+    "evidence_summary": "Pending: tvrplus.tvr.ro could not be opened during review (robots disallowed). Maintainer must find the TVR+ live page for this channel and confirm it is free without login; the CDN host follows the lg.mncdn.com pattern of the approved TVR 1-3 records.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "tvr-craiova",
+   "name": "TVR Craiova",
+   "broadcaster": "Televiziunea Română",
+   "country": "ro",
+   "country_name": "Romania",
+   "flag": "🇷🇴",
+   "languages": [
+    "ro"
+   ],
+   "language_names": [
+    "Romanian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.tvr.ro",
+   "stream_url": "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVRCraiova.ro",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tvr.ro/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tvr.ro/",
+    "evidence_summary": "Pending: tvrplus.tvr.ro could not be opened during review (robots disallowed). Maintainer must find the TVR+ live page for this channel and confirm it is free without login; the CDN host follows the lg.mncdn.com pattern of the approved TVR 1-3 records.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "tvr-info",
    "name": "TVR Info",
    "broadcaster": "Televiziunea Română",
@@ -22993,6 +24467,114 @@
     "first_discovered": "2026-10-27",
     "authorization_basis": "official-cdn-stream",
     "reviewed_at": "2026-10-27"
+   }
+  },
+  {
+   "id": "tvr-timisoara",
+   "name": "TVR Timișoara",
+   "broadcaster": "Televiziunea Română",
+   "country": "ro",
+   "country_name": "Romania",
+   "flag": "🇷🇴",
+   "languages": [
+    "ro"
+   ],
+   "language_names": [
+    "Romanian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.tvr.ro",
+   "stream_url": "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVRTimisoara.ro",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tvr.ro/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tvr.ro/",
+    "evidence_summary": "Pending: tvrplus.tvr.ro could not be opened during review (robots disallowed). Maintainer must find the TVR+ live page for this channel and confirm it is free without login; the CDN host follows the lg.mncdn.com pattern of the approved TVR 1-3 records.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "tvr-targu-mures",
+   "name": "TVR Târgu-Mureș",
+   "broadcaster": "Televiziunea Română",
+   "country": "ro",
+   "country_name": "Romania",
+   "flag": "🇷🇴",
+   "languages": [
+    "ro"
+   ],
+   "language_names": [
+    "Romanian"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.tvr.ro",
+   "stream_url": "https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8",
+   "protocol": "hls",
+   "epg_id": "TVRTarguMures.ro",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tvr.ro/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tvr.ro/",
+    "evidence_summary": "Pending: tvrplus.tvr.ro could not be opened during review (robots disallowed). Maintainer must find the TVR+ live page for this channel and confirm it is free without login; the CDN host follows the lg.mncdn.com pattern of the approved TVR 1-3 records.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -28340,6 +29922,168 @@
    }
   },
   {
+   "id": "trt-avaz",
+   "name": "TRT Avaz",
+   "broadcaster": "TRT",
+   "country": "tr",
+   "country_name": "Turkiye",
+   "flag": "🇹🇷",
+   "languages": [
+    "tr"
+   ],
+   "language_names": [
+    "Turkish"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.trt.net.tr",
+   "stream_url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "TRTAvaz.tr",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tabii.com/tr/live-tv",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tabii.com/tr/live-tv",
+    "evidence_summary": "Pending: tabii.com live TV needs a free account (e-mail sign-up) according to press coverage, which conflicts with the no-login rule, and trthaber.com/canli-yayin-izle.html lists only TRT Haber. Maintainer must find a login-free TRT page that plays this channel; the same question applies to approved TRT records that cite tabii.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "trt-eba-lise",
+   "name": "TRT EBA Lise",
+   "broadcaster": "TRT",
+   "country": "tr",
+   "country_name": "Turkiye",
+   "flag": "🇹🇷",
+   "languages": [
+    "tr"
+   ],
+   "language_names": [
+    "Turkish"
+   ],
+   "categories": [
+    "education"
+   ],
+   "website": "https://www.trt.net.tr",
+   "stream_url": "https://tv-e-okul02.medya.trt.com.tr/master.m3u8",
+   "protocol": "hls",
+   "epg_id": null,
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tabii.com/tr/live-tv",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tabii.com/tr/live-tv",
+    "evidence_summary": "Pending: the sibling TRT EBA Ilkokul stream on the same host family fails with HTTP 404 in CI checks, and press coverage names trtizle.com, not tabii.com, as the viewing site. Maintainer must confirm a login-free official page plays this channel and that it is currently live.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
+   "id": "trt-eba-ortaokul",
+   "name": "TRT EBA Ortaokul",
+   "broadcaster": "TRT",
+   "country": "tr",
+   "country_name": "Turkiye",
+   "flag": "🇹🇷",
+   "languages": [
+    "tr"
+   ],
+   "language_names": [
+    "Turkish"
+   ],
+   "categories": [
+    "education"
+   ],
+   "website": "https://www.trt.net.tr",
+   "stream_url": "https://tv-e-okul01.medya.trt.com.tr/master.m3u8",
+   "protocol": "hls",
+   "epg_id": null,
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tabii.com/tr/live-tv",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tabii.com/tr/live-tv",
+    "evidence_summary": "Pending: the sibling TRT EBA Ilkokul stream on the same host family fails with HTTP 404 in CI checks, and press coverage names trtizle.com, not tabii.com, as the viewing site. Maintainer must confirm a login-free official page plays this channel and that it is currently live.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "trt-haber",
    "name": "TRT Haber",
    "broadcaster": "TRT",
@@ -28391,6 +30135,62 @@
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-10-17"
+   }
+  },
+  {
+   "id": "trt-kurdi",
+   "name": "TRT Kurdî",
+   "broadcaster": "TRT",
+   "country": "tr",
+   "country_name": "Turkiye",
+   "flag": "🇹🇷",
+   "languages": [
+    "ku",
+    "tr"
+   ],
+   "language_names": [
+    "Kurdish",
+    "Turkish"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.trt.net.tr",
+   "stream_url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "TRTKurdi.tr",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tabii.com/tr/live-tv",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tabii.com/tr/live-tv",
+    "evidence_summary": "Pending: tabii.com live TV needs a free account (e-mail sign-up) according to press coverage, which conflicts with the no-login rule, and trthaber.com/canli-yayin-izle.html lists only TRT Haber. Maintainer must find a login-free TRT page that plays this channel; the same question applies to approved TRT records that cite tabii.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -28501,6 +30301,60 @@
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-10-17"
+   }
+  },
+  {
+   "id": "trt-turk",
+   "name": "TRT Türk",
+   "broadcaster": "TRT",
+   "country": "tr",
+   "country_name": "Turkiye",
+   "flag": "🇹🇷",
+   "languages": [
+    "tr"
+   ],
+   "language_names": [
+    "Turkish"
+   ],
+   "categories": [
+    "general"
+   ],
+   "website": "https://www.trt.net.tr",
+   "stream_url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "TRTTurk.tr",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.tabii.com/tr/live-tv",
+   "authorization_basis": "official-broadcaster-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "not-tested",
+    "last_checked": null,
+    "last_success": null,
+    "last_status": "NOT_TESTED",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": null,
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.tabii.com/tr/live-tv",
+    "evidence_summary": "Pending: tabii.com live TV needs a free account (e-mail sign-up) according to press coverage, which conflicts with the no-login rule, and trthaber.com/canli-yayin-izle.html lists only TRT Haber. Maintainer must find a login-free TRT page that plays this channel; the same question applies to approved TRT records that cite tabii.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-27",
+    "authorization_basis": "official-broadcaster-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -30095,6 +31949,60 @@
    }
   },
   {
+   "id": "abc-news-live",
+   "name": "ABC News Live",
+   "broadcaster": "ABC News",
+   "country": "us",
+   "country_name": "United States",
+   "flag": "🇺🇸",
+   "languages": [
+    "en"
+   ],
+   "language_names": [
+    "English"
+   ],
+   "categories": [
+    "news"
+   ],
+   "website": "https://abcnews.go.com",
+   "stream_url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "ABCNewsLive.us@SD",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://abcnews.go.com/live",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "currently-failing",
+    "last_checked": "2026-10-17T10:36:06Z",
+    "last_success": null,
+    "last_status": "UNAVAILABLE",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": "2026-10-17T10:36:06Z",
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://abcnews.go.com/live",
+    "evidence_summary": "ABC News streams ABC News Live free on its site; CDN hostname named for ABC News.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-17",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
+   }
+  },
+  {
    "id": "atlas-us",
    "name": "Atlas",
    "broadcaster": "Whiplash",
@@ -30527,6 +32435,60 @@
     "first_discovered": "2026-12-04",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "cbs-news-24-7",
+   "name": "CBS News 24/7",
+   "broadcaster": "CBS News",
+   "country": "us",
+   "country_name": "United States",
+   "flag": "🇺🇸",
+   "languages": [
+    "en"
+   ],
+   "language_names": [
+    "English"
+   ],
+   "categories": [
+    "news"
+   ],
+   "website": "https://www.cbsnews.com",
+   "stream_url": "https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8",
+   "protocol": "hls",
+   "epg_id": "CBSNews247.us@SD",
+   "geo_restricted": "unknown",
+   "geo_regions": [],
+   "evidence_url": "https://www.cbsnews.com/live/",
+   "authorization_basis": "official-cdn-stream",
+   "admission": "curated",
+   "in_verified_playlist": false,
+   "quality": null,
+   "health": {
+    "score": null,
+    "grade": "NOT ENOUGH DATA",
+    "display_status": "currently-failing",
+    "last_checked": "2026-10-17T10:36:07Z",
+    "last_success": null,
+    "last_status": "UNAVAILABLE",
+    "checks_in_window": 0,
+    "success_rate": null,
+    "median_latency_ms": null
+   },
+   "lifecycle": "unknown",
+   "quarantined": false,
+   "restored_at": null,
+   "last_validated": "2026-10-17T10:36:07Z",
+   "last_metadata_update": "2026-12-13",
+   "provenance": {
+    "source_reference": "https://github.com/Free-TV/IPTV/tree/master/lists",
+    "evidence_url": "https://www.cbsnews.com/live/",
+    "evidence_summary": "CBS News streams free on cbsnews.com; CDN hostname named for CBS News.",
+    "evidence_checked": null,
+    "discovery_method": "manual",
+    "first_discovered": "2026-10-17",
+    "authorization_basis": "official-cdn-stream",
+    "reviewed_at": "2026-12-13"
    }
   },
   {
@@ -34810,6 +36772,14 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "love-tv-mk",
+   "name": "Love TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "m-net-hd-mk",
    "name": "M-Net HD",
    "reasons": [
@@ -35274,6 +37244,14 @@
    "lifecycle": "restricted"
   },
   {
+   "id": "power-love-tr",
+   "name": "Power Love",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "sports-tv-tr",
    "name": "Sports TV",
    "reasons": [
@@ -35386,6 +37364,14 @@
    "lifecycle": "unreachable"
   },
   {
+   "id": "30a-we-love-cars-us",
+   "name": "30A We Love Cars",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "batv-us",
    "name": "BATV",
    "reasons": [
@@ -35440,6 +37426,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "detroit-channel-21-us",
+   "name": "Detroit Channel 21",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "hctv-educational-access-channel",

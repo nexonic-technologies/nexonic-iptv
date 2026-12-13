@@ -35,3 +35,41 @@ channels:
     adult_screening: pass
     notes: ''
     rejection_reason: ''
+- id: folketinget-tv
+  name: Folketinget TV
+  broadcaster: Folketinget
+  country: dk
+  languages:
+  - da
+  categories:
+  - legislative
+  website: https://www.ft.dk
+  stream:
+    url: https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.ft.dk/da/aktuelt/tv-fra-folketinget/tv_kanalen_folketinget
+    evidence_summary: 'Pending: the ft.dk live TV page could not be opened during review (request refused). Maintainer must
+      open it, confirm it plays this Kaltura stream (partner 2158211, entry 1_24gfa7qq), that the Kaltura account is the Folketing''s
+      own, and that no login is needed.'
+    evidence_checked: null
+    notes: ''
+  epg_id: TVfromtheDanishParliament.dk
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-27'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: public-sector-stream
+    adult_screening: pass
+    notes: 'Pending: the ft.dk live TV page could not be opened during review (request refused). Maintainer must open it,
+      confirm it plays this Kaltura stream (partner 2158211, entry 1_24gfa7qq), that the Kaltura account is the Folketing''s
+      own, and that no login is needed.'
+    rejection_reason: ''

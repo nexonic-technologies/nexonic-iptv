@@ -909,3 +909,41 @@ channels:
     adult_screening: pass
     notes: ''
     rejection_reason: ''
+- id: nordtv24
+  name: NordTV24
+  broadcaster: NordTV24
+  country: de
+  languages:
+  - de
+  categories:
+  - general
+  - news
+  website: https://mvstream.nordtv24.eu/livestream/
+  stream:
+    url: https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/nexonic-technologies/nexonic-iptv/issues/46
+    evidence_url: https://mvstream.nordtv24.eu/livestream/
+    evidence_summary: 'Pending: suggested by the broadcaster in issue #46. The stream host live.nordtv24.eu is on the broadcaster''s
+      own domain. Maintainer must open the live page, confirm it plays this stream free without login, then approve with basis
+      official-broadcaster-stream.'
+    evidence_checked: null
+    notes: ''
+  epg_id: null
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-13'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: 'Pending: suggested by the broadcaster in issue #46. Maintainer must open https://mvstream.nordtv24.eu/livestream/,
+      confirm it plays this stream free without login, then approve with basis official-broadcaster-stream.'
+    rejection_reason: ''

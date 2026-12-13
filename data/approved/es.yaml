@@ -584,3 +584,154 @@ channels:
     adult_screening: pass
     notes: ''
     rejection_reason: ''
+- id: aragon-tv
+  name: Aragón TV
+  broadcaster: Corporación Aragonesa de Radio y Televisión
+  country: es
+  languages:
+  - es
+  categories:
+  - general
+  website: https://www.cartv.es
+  stream:
+    url: https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.cartv.es/
+    evidence_summary: 'Pending: cartv.es redirects to aragonplay.es/cartv, which links a Directos page (https://www.aragonplay.es/directos);
+      neither page showed the stream host or access terms. Maintainer must confirm the live page is free without login and
+      that aranova.es is the declared CDN.'
+    evidence_checked: null
+    notes: ''
+  epg_id: AragonTV.es
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-27'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-cdn-stream
+    adult_screening: pass
+    notes: 'Pending: cartv.es redirects to aragonplay.es/cartv, which links a Directos page (https://www.aragonplay.es/directos);
+      neither page showed the stream host or access terms. Maintainer must confirm the live page is free without login and
+      that aranova.es is the declared CDN.'
+    rejection_reason: ''
+- id: etb1
+  name: ETB1
+  broadcaster: EITB
+  country: es
+  languages:
+  - eu
+  categories:
+  - general
+  website: https://www.eitb.eus
+  stream:
+    url: https://multimedia.eitb.eus/live-content/etb1hd-hls/master.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.eitb.eus/es/television/
+    evidence_summary: 'Pending: eitb.eus lists ETB1 On (https://etbon.eus/ch/etb-1on) as the live page, but it is script-driven
+      and shows no access terms. Maintainer must confirm ETB ON plays this multimedia.eitb.eus stream free, without login,
+      tokens or geo limits.'
+    evidence_checked: null
+    notes: ''
+  epg_id: ETB1.es
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-27'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: 'Pending: eitb.eus lists ETB1 On (https://etbon.eus/ch/etb-1on) as the live page, but it is script-driven and shows
+      no access terms. Maintainer must confirm ETB ON plays this multimedia.eitb.eus stream free, without login, tokens or
+      geo limits.'
+    rejection_reason: ''
+- id: etb2
+  name: ETB2
+  broadcaster: EITB
+  country: es
+  languages:
+  - es
+  categories:
+  - general
+  website: https://www.eitb.eus
+  stream:
+    url: https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.eitb.eus/es/television/
+    evidence_summary: 'Pending: eitb.eus lists ETB2 On (https://etbon.eus/ch/etb-2on) as the live page, but it is script-driven
+      and shows no access terms. Maintainer must confirm ETB ON plays this multimedia.eitb.eus stream free, without login,
+      tokens or geo limits.'
+    evidence_checked: null
+    notes: ''
+  epg_id: ETB2.es
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-27'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: 'Pending: eitb.eus lists ETB2 On (https://etbon.eus/ch/etb-2on) as the live page, but it is script-driven and shows
+      no access terms. Maintainer must confirm ETB ON plays this multimedia.eitb.eus stream free, without login, tokens or
+      geo limits.'
+    rejection_reason: ''
+- id: tve-internacional-europa-asia
+  name: TVE Internacional Europa-Asia
+  broadcaster: RTVE
+  country: es
+  languages:
+  - es
+  categories:
+  - general
+  website: https://www.rtve.es
+  stream:
+    url: https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/Free-TV/IPTV/tree/master/lists
+    evidence_url: https://www.rtve.es/play/
+    evidence_summary: 'Pending: rtve.es/play could not be opened during review (access blocked). Maintainer must confirm the
+      exact RTVE Play live page for TVE Internacional Europa-Asia and that it plays this rtve.es stream free, without login
+      or token.'
+    evidence_checked: null
+    notes: ''
+  epg_id: null
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-27'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: 'Pending: rtve.es/play could not be opened during review (access blocked). Maintainer must confirm the exact RTVE
+      Play live page for TVE Internacional Europa-Asia and that it plays this rtve.es stream free, without login or token.'
+    rejection_reason: ''

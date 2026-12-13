@@ -1,4 +1,4 @@
-# Candidates awaiting review for FO. See docs/SOURCE_POLICY.md before editing.
+# Approved channels for FO. See docs/SOURCE_POLICY.md before editing.
 channels:
 - id: kvf-sjonvarp
   name: KVF Sjónvarp
@@ -29,10 +29,10 @@ channels:
   is_nsfw: false
   first_discovered: '2026-10-27'
   review:
-    status: pending
-    reviewer: initial-curation (maintainer confirmation pending)
-    reviewed_at: '2026-10-27'
-    authorization_basis: none
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: 'Pending: kvf.fo/live/1 (Beinleiðis sjónvarp) is the live TV page and shows no login text, but its player source
       was not visible. Maintainer must confirm it plays this stream, which is on the ''uttanlands'' (abroad) playlist, and

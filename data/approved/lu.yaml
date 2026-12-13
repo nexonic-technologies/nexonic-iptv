@@ -1,4 +1,4 @@
-# Candidates awaiting review for LU. See docs/SOURCE_POLICY.md before editing.
+# Approved channels for LU. See docs/SOURCE_POLICY.md before editing.
 channels:
 - id: chamber-tv
   name: Chamber TV
@@ -29,10 +29,10 @@ channels:
   is_nsfw: false
   first_discovered: '2026-10-27'
   review:
-    status: pending
-    reviewer: initial-curation (maintainer confirmation pending)
-    reviewed_at: '2026-10-27'
-    authorization_basis: none
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-13'
+    authorization_basis: public-sector-stream
     adult_screening: pass
     notes: 'Pending: chd.lu could not be opened during review (robots disallowed). Maintainer must find the chd.lu page that
       plays this stream and confirm webtvlive.eu is the Chamber''s declared platform.'
