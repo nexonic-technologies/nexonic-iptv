@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-13T17:52:31Z",
+  "reference_time": "2026-12-14T08:46:33Z",
   "records": {
     "approved": 866,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 678,
-  "excluded_approved": 188,
+  "published_channels": 679,
+  "excluded_approved": 187,
   "countries": 102,
   "languages": 67,
   "categories": 15,
-  "verified_playlist_channels": 574,
+  "verified_playlist_channels": 580,
   "playlist_files": 552,
   "latest_run": {
-    "run_id": "run-20261213T174132Z",
-    "started_at": "2026-12-13T17:41:32Z",
-    "finished_at": "2026-12-13T17:52:31Z",
+    "run_id": "run-20261214T083618Z",
+    "started_at": "2026-12-14T08:36:18Z",
+    "finished_at": "2026-12-14T08:46:33Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 866,
     "by_status": {
-      "AUTH_REQUIRED": 1,
+      "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 66,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 33,
-      "UNAVAILABLE": 150,
-      "UNKNOWN": 52,
-      "VERIFIED_WORKING": 555
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 37,
+      "UNAVAILABLE": 143,
+      "UNKNOWN": 55,
+      "VERIFIED_WORKING": 553
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 555,
-    "UNAVAILABLE": 150,
+    "VERIFIED_WORKING": 553,
+    "UNAVAILABLE": 143,
     "GEO_RESTRICTED": 66,
-    "AUTH_REQUIRED": 1,
+    "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 33,
-    "INVALID_STREAM": 9,
+    "TIMEOUT": 37,
+    "INVALID_STREAM": 10,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 52,
+    "UNKNOWN": 55,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 44,
-    "geo-restricted": 47,
-    "previously-working": 26,
+    "currently-failing": 28,
+    "geo-restricted": 46,
+    "previously-working": 46,
     "unknown": 6,
-    "verified-recently": 555
+    "verified-recently": 553
   },
   "per_country": {
     "ae": {
@@ -326,7 +326,7 @@
     "kr": {
       "name": "South Korea",
       "flag": "🇰🇷",
-      "channels": 17
+      "channels": 18
     },
     "kz": {
       "name": "Kazakhstan",
@@ -694,7 +694,7 @@
     },
     "ko": {
       "name": "Korean",
-      "channels": 17
+      "channels": 18
     },
     "ku": {
       "name": "Kurdish",
@@ -852,7 +852,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 257
+      "channels": 258
     },
     "kids": {
       "name": "Kids",
@@ -894,22 +894,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 678,
-      "verified": 574,
-      "not_verified": 104,
+      "published": 679,
+      "verified": 580,
+      "not_verified": 99,
       "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 328,
+        "1080p": 325,
         "4k": 1,
-        "720p": 191,
-        "sd": 72
+        "720p": 195,
+        "sd": 71
       }
     },
     "community": {
-      "published": 4275,
-      "verified": 3845,
-      "untested": 430,
-      "held_back_after_failed_check": 3001,
+      "published": 4269,
+      "verified": 3838,
+      "untested": 431,
+      "held_back_after_failed_check": 3007,
       "never_checked": 0,
       "catalog_streams": 7276,
       "catalog_built_at": "2026-12-13T15:12:57Z",
@@ -917,11 +917,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 636,
+        "intermittent": 630,
         "invalid": 1066,
         "restricted": 218,
         "unknown": 202,
-        "unreachable": 1929,
+        "unreachable": 1935,
         "working": 3225
       },
       "removed_at_generation": {},
@@ -929,7 +929,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 739
+          "streams": 737
         },
         {
           "code": "in",
@@ -954,7 +954,7 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 120
+          "streams": 119
         },
         {
           "code": "cl",

@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-13T17:52:31Z",
-  "baseline_reference_time": "2026-12-13T15:12:49Z",
+  "reference_time": "2026-12-14T08:46:33Z",
+  "baseline_reference_time": "2026-12-13T17:52:31Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 678,
-    "verified_playlist": 574,
-    "excluded": 188,
+    "published": 679,
+    "verified_playlist": 580,
+    "excluded": 187,
     "pending_authorization": 5,
-    "quarantined": 179,
+    "quarantined": 173,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 12,
+    "new_published": 1,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 2,
-    "newly_quarantined": 2,
-    "restored": 9,
+    "newly_failing": 4,
+    "newly_quarantined": 8,
+    "restored": 14,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 121,
+    "intermittent": 141,
     "restricted": 47,
     "unknown": 11,
-    "unreachable": 40,
-    "working": 459
+    "unreachable": 28,
+    "working": 452
   },
   "latest_run": {
-    "run_id": "run-20261213T174132Z",
-    "started_at": "2026-12-13T17:41:32Z",
-    "finished_at": "2026-12-13T17:52:31Z",
+    "run_id": "run-20261214T083618Z",
+    "started_at": "2026-12-14T08:36:18Z",
+    "finished_at": "2026-12-14T08:46:33Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 866,
     "by_status": {
-      "AUTH_REQUIRED": 1,
+      "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 66,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 33,
-      "UNAVAILABLE": 150,
-      "UNKNOWN": 52,
-      "VERIFIED_WORKING": 555
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 37,
+      "UNAVAILABLE": 143,
+      "UNKNOWN": 55,
+      "VERIFIED_WORKING": 553
     }
   },
   "discovery": {
@@ -70,158 +70,183 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "2 channel(s) newly quarantined (failing repeatedly)"
+    "8 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
     "new_published": [
       {
-        "id": "tv5-monde-fr",
-        "name": "TV5 Monde",
-        "country": "fr"
-      },
-      {
-        "id": "tweede-kamer-actualiteitenkanaal-nl",
-        "name": "Tweede Kamer: Actualiteitenkanaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-aletta-jacobszaal-nl",
-        "name": "Tweede Kamer: Aletta Jacobszaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-enquetezaal-nl",
-        "name": "Tweede Kamer: Enquetezaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-groen-van-prinstererzaal-nl",
-        "name": "Tweede Kamer: Groen van Prinstererzaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-klompezaal-nl",
-        "name": "Tweede Kamer: Klompezaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-max-van-der-stoelzaal-nl",
-        "name": "Tweede Kamer: Max van der Stoelzaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-plenaire-zaal-nl",
-        "name": "Tweede Kamer: Plenaire zaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-suze-groenewegzaal-nl",
-        "name": "Tweede Kamer: Suze Groenewegzaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-thorbeckezaal-nl",
-        "name": "Tweede Kamer: Thorbeckezaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-troelstrazaal-nl",
-        "name": "Tweede Kamer: Troelstrazaal",
-        "country": "nl"
-      },
-      {
-        "id": "tweede-kamer-wttewaall-van-stoetwegenzaal-nl",
-        "name": "Tweede Kamer: Wttewaall van Stoetwegenzaal",
-        "country": "nl"
+        "id": "hlkj-dtv-kr",
+        "name": "HLKJ-DTV",
+        "country": "kr"
       }
     ],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "servustv",
-        "name": "ServusTV",
-        "country": "at",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "zdf",
-        "name": "ZDF",
-        "country": "de",
+        "id": "hktv-us",
+        "name": "HKTV",
+        "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "le-figaro-tv-ile-de-france-fr",
+        "name": "Le Figaro TV Ile-de-France",
+        "country": "fr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError"
+      },
+      {
+        "id": "rtv-novi-pazar-rs",
+        "name": "RTV Novi Pazar",
+        "country": "rs",
+        "state": "unreachable",
+        "error": "no response within 10s"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "9-la-loma-tv-es",
-        "name": "9 la Loma TV",
-        "country": "es",
-        "since": "2026-12-13T17:42:23Z"
+        "id": "althingi-live",
+        "name": "Alþingi",
+        "country": "is",
+        "since": "2026-12-14T08:40:32Z"
       },
       {
-        "id": "servustv",
-        "name": "ServusTV",
-        "country": "at",
-        "since": "2026-12-13T17:41:32Z"
+        "id": "aragon-tv",
+        "name": "Aragón TV",
+        "country": "es",
+        "since": "2026-12-14T08:40:24Z"
+      },
+      {
+        "id": "chamber-tv",
+        "name": "Chamber TV",
+        "country": "lu",
+        "since": "2026-12-14T08:40:35Z"
+      },
+      {
+        "id": "cpac",
+        "name": "CPAC (English)",
+        "country": "ca",
+        "since": "2026-12-14T08:40:16Z"
+      },
+      {
+        "id": "le-figaro-tv-ile-de-france-fr",
+        "name": "Le Figaro TV Ile-de-France",
+        "country": "fr",
+        "since": "2026-12-14T08:37:36Z"
+      },
+      {
+        "id": "rtv-novi-pazar-rs",
+        "name": "RTV Novi Pazar",
+        "country": "rs",
+        "since": "2026-12-14T08:39:11Z"
+      },
+      {
+        "id": "trt-avaz",
+        "name": "TRT Avaz",
+        "country": "tr",
+        "since": "2026-12-14T08:40:49Z"
+      },
+      {
+        "id": "trt-eba-lise",
+        "name": "TRT EBA Lise",
+        "country": "tr",
+        "since": "2026-12-14T08:40:50Z"
       }
     ],
     "restored": [
       {
-        "id": "ard-alpha-de",
-        "name": "ARD-alpha",
-        "country": "de",
-        "restored_at": "2026-12-13T17:42:15Z"
-      },
-      {
-        "id": "kanal-7",
-        "name": "Kanal 7",
-        "country": "tr",
-        "restored_at": "2026-12-13T17:45:18Z"
-      },
-      {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "restored_at": "2026-12-13T17:44:40Z"
-      },
-      {
-        "id": "ndr-fernsehen-de",
-        "name": "NDR Fernsehen",
-        "country": "de",
-        "restored_at": "2026-12-13T17:42:16Z"
-      },
-      {
-        "id": "rtl-tele-letzebuerg-lu",
-        "name": "RTL Tele Letzebuerg",
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
         "country": "lu",
-        "restored_at": "2026-12-13T17:43:25Z"
+        "restored_at": "2026-12-14T08:38:32Z"
       },
       {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
-        "restored_at": "2026-12-13T17:43:27Z"
+        "id": "laura-dave-media-tv-cm",
+        "name": "Laura Dave Media TV",
+        "country": "cm",
+        "restored_at": "2026-12-14T08:36:54Z"
       },
       {
-        "id": "rtl-zwee-lu",
-        "name": "RTL Zwee",
-        "country": "lu",
-        "restored_at": "2026-12-13T17:45:35Z"
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:40:55Z"
       },
       {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "restored_at": "2026-12-13T17:45:01Z"
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:41:25Z"
       },
       {
-        "id": "trt-1",
-        "name": "TRT 1",
-        "country": "tr",
-        "restored_at": "2026-12-13T17:45:17Z"
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:41:38Z"
+      },
+      {
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:41:45Z"
+      },
+      {
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:41:52Z"
+      },
+      {
+        "id": "stingray-naturescape-ca",
+        "name": "Stingray Naturescape",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:41:56Z"
+      },
+      {
+        "id": "stingray-nothin-but-90s-ca",
+        "name": "Stingray Nothin' But 90s",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:41:59Z"
+      },
+      {
+        "id": "stingray-smooth-jazz-ca",
+        "name": "Stingray Smooth Jazz",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:42:02Z"
+      },
+      {
+        "id": "stingray-soul-storm-ca",
+        "name": "Stingray Soul Storm",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:42:06Z"
+      },
+      {
+        "id": "stingray-the-spa-ca",
+        "name": "Stingray The Spa",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:42:09Z"
+      },
+      {
+        "id": "stingray-today-s-k-pop-ca",
+        "name": "Stingray Today's K-Pop",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:42:12Z"
+      },
+      {
+        "id": "zenlife-by-stingray-ca",
+        "name": "ZenLIFE by Stingray",
+        "country": "ca",
+        "restored_at": "2026-12-14T08:42:16Z"
       }
     ],
     "removed": []
@@ -230,22 +255,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 678,
-      "verified": 574,
-      "not_verified": 104,
+      "published": 679,
+      "verified": 580,
+      "not_verified": 99,
       "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 328,
+        "1080p": 325,
         "4k": 1,
-        "720p": 191,
-        "sd": 72
+        "720p": 195,
+        "sd": 71
       }
     },
     "community": {
-      "published": 4275,
-      "verified": 3845,
-      "untested": 430,
-      "held_back_after_failed_check": 3001,
+      "published": 4269,
+      "verified": 3838,
+      "untested": 431,
+      "held_back_after_failed_check": 3007,
       "never_checked": 0,
       "catalog_streams": 7276,
       "catalog_built_at": "2026-12-13T15:12:57Z",
@@ -253,11 +278,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 636,
+        "intermittent": 630,
         "invalid": 1066,
         "restricted": 218,
         "unknown": 202,
-        "unreachable": 1929,
+        "unreachable": 1935,
         "working": 3225
       },
       "removed_at_generation": {},
@@ -265,7 +290,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 739
+          "streams": 737
         },
         {
           "code": "in",
@@ -290,7 +315,7 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 120
+          "streams": 119
         },
         {
           "code": "cl",
