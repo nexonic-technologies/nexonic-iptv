@@ -13,9 +13,9 @@
 | Published channels | 679 |
 | In verified playlist | 580 |
 | Quarantined | 173 |
-| Excluded approved records | 187 |
+| Excluded approved records | 188 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 1 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -63,23 +63,30 @@ Community catalogue: 7276 streams (built 2026-12-13T15:12:57Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 678 |
+| aggregator-host | 1104 |
+| already-curated | 569 |
+| closed | 96 |
+| duplicate-channel-in-other-source | 175 |
+| duplicate-of-existing | 3 |
+| excluded-category | 1453 |
+| host-not-owned-by-broadcaster | 8872 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1103 |
+| no-database-entry | 2831 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 556 |
+| streams | 22784 |
+| subscription-service | 123 |
+| url-policy | 5138 |
+
+## New candidates discovered (not published) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| LibelulaChile TV (`libelulachile-tv-cl`) | cl | record: approved, kind: awaiting-first-check |
 
 ## New channels published (1)
 
