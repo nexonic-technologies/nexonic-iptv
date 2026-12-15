@@ -13,9 +13,9 @@
 | Published channels | 679 |
 | In verified playlist | 574 |
 | Quarantined | 178 |
-| Excluded approved records | 188 |
+| Excluded approved records | 189 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -63,23 +63,30 @@ Community catalogue: 7302 streams (built 2026-12-14T16:32:26Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 679 |
+| aggregator-host | 1109 |
+| already-curated | 580 |
+| closed | 97 |
+| duplicate-channel-in-other-source | 174 |
+| duplicate-of-existing | 3 |
+| excluded-category | 1453 |
+| host-not-owned-by-broadcaster | 9009 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1105 |
+| no-database-entry | 2832 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 556 |
+| streams | 22950 |
+| subscription-service | 123 |
+| url-policy | 5147 |
+
+## New candidates discovered (not published) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Hype Radio TV (`hype-radio-tv-cw`) | cw | record: approved, kind: awaiting-first-check |
 
 ## Newly failing (10)
 
