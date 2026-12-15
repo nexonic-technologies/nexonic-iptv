@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-14T16:32:20Z",
-  "baseline_reference_time": "2026-12-14T08:46:33Z",
+  "reference_time": "2026-12-15T08:48:59Z",
+  "baseline_reference_time": "2026-12-14T16:32:20Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 679,
-    "verified_playlist": 582,
+    "verified_playlist": 574,
     "excluded": 188,
     "pending_authorization": 5,
-    "quarantined": 172,
+    "quarantined": 178,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 1,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 3,
-    "newly_quarantined": 3,
+    "newly_failing": 10,
+    "newly_quarantined": 9,
     "restored": 3,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 144,
-    "restricted": 46,
+    "intermittent": 153,
+    "restricted": 47,
     "unknown": 13,
-    "unreachable": 27,
-    "working": 449
+    "unreachable": 32,
+    "working": 434
   },
   "latest_run": {
-    "run_id": "run-20261214T162230Z",
-    "started_at": "2026-12-14T16:22:30Z",
-    "finished_at": "2026-12-14T16:32:20Z",
+    "run_id": "run-20261215T084005Z",
+    "started_at": "2026-12-15T08:40:05Z",
+    "finished_at": "2026-12-15T08:48:59Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 867,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 66,
-      "INVALID_STREAM": 11,
+      "GEO_RESTRICTED": 65,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 32,
       "UNAVAILABLE": 157,
-      "UNKNOWN": 60,
-      "VERIFIED_WORKING": 539
+      "UNKNOWN": 61,
+      "VERIFIED_WORKING": 541
     }
   },
   "discovery": {
@@ -70,80 +70,159 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "3 channel(s) newly quarantined (failing repeatedly)"
+    "9 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "libelulachile-tv-cl",
-        "name": "LibelulaChile TV",
-        "country": "cl"
-      }
-    ],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
+        "id": "ard-alpha-de",
+        "name": "ARD-alpha",
         "country": "de",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "trt-haber",
-        "name": "TRT Haber",
-        "country": "tr",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "trt-world",
-        "name": "TRT World",
-        "country": "tr",
+        "id": "fun-vision",
+        "name": "Fun Vision",
+        "country": "be",
+        "state": "unreachable",
+        "error": "variant playlist: HTTP 404 (stream not found)"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "ndr-fernsehen-de",
+        "name": "NDR Fernsehen",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "oizmendi-telebista-es",
+        "name": "Oizmendi Telebista",
+        "country": "es",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "one-ard",
+        "name": "ONE",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rtl-tele-letzebuerg-lu",
+        "name": "RTL Tele Letzebuerg",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rtl-zwee-lu",
+        "name": "RTL Zwee",
+        "country": "lu",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
+        "id": "ard-alpha-de",
+        "name": "ARD-alpha",
         "country": "de",
-        "since": "2026-12-14T16:26:12Z"
+        "since": "2026-12-15T08:40:55Z"
+      },
+      {
+        "id": "fun-vision",
+        "name": "Fun Vision",
+        "country": "be",
+        "since": "2026-12-15T08:43:53Z"
+      },
+      {
+        "id": "kanal-7",
+        "name": "Kanal 7",
+        "country": "tr",
+        "since": "2026-12-15T08:44:28Z"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "since": "2026-12-15T08:43:46Z"
+      },
+      {
+        "id": "ndr-fernsehen-de",
+        "name": "NDR Fernsehen",
+        "country": "de",
+        "since": "2026-12-15T08:40:56Z"
+      },
+      {
+        "id": "oizmendi-telebista-es",
+        "name": "Oizmendi Telebista",
+        "country": "es",
+        "since": "2026-12-15T08:41:18Z"
+      },
+      {
+        "id": "rtl-tele-letzebuerg-lu",
+        "name": "RTL Tele Letzebuerg",
+        "country": "lu",
+        "since": "2026-12-15T08:42:18Z"
+      },
+      {
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "since": "2026-12-15T08:42:18Z"
+      },
+      {
+        "id": "rtl-zwee-lu",
+        "name": "RTL Zwee",
+        "country": "lu",
+        "since": "2026-12-15T08:44:45Z"
+      }
+    ],
+    "restored": [
+      {
+        "id": "qmusic-nl",
+        "name": "Qmusic",
+        "country": "nl",
+        "restored_at": "2026-12-15T08:42:33Z"
+      },
+      {
+        "id": "senal-colombia",
+        "name": "Señal Colombia",
+        "country": "co",
+        "restored_at": "2026-12-15T08:43:55Z"
       },
       {
         "id": "trt-haber",
         "name": "TRT Haber",
         "country": "tr",
-        "since": "2026-12-14T16:26:35Z"
-      },
-      {
-        "id": "trt-world",
-        "name": "TRT World",
-        "country": "tr",
-        "since": "2026-12-14T16:26:34Z"
-      }
-    ],
-    "restored": [
-      {
-        "id": "farra-play-py",
-        "name": "Farra Play",
-        "country": "py",
-        "restored_at": "2026-12-14T16:25:03Z"
-      },
-      {
-        "id": "le-figaro-tv-ile-de-france-fr",
-        "name": "Le Figaro TV Ile-de-France",
-        "country": "fr",
-        "restored_at": "2026-12-14T16:23:44Z"
-      },
-      {
-        "id": "nopola-news-fi",
-        "name": "Nopola News",
-        "country": "fi",
-        "restored_at": "2026-12-14T16:23:42Z"
+        "restored_at": "2026-12-15T08:44:25Z"
       }
     ],
     "removed": []
@@ -153,21 +232,21 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 679,
-      "verified": 582,
-      "not_verified": 97,
+      "verified": 574,
+      "not_verified": 105,
       "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 326,
+        "1080p": 325,
         "4k": 1,
-        "720p": 192,
-        "sd": 73
+        "720p": 196,
+        "sd": 70
       }
     },
     "community": {
-      "published": 4284,
-      "verified": 3861,
-      "untested": 423,
-      "held_back_after_failed_check": 3018,
+      "published": 4276,
+      "verified": 3854,
+      "untested": 422,
+      "held_back_after_failed_check": 3026,
       "never_checked": 0,
       "catalog_streams": 7302,
       "catalog_built_at": "2026-12-14T16:32:26Z",
@@ -175,11 +254,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 663,
-        "invalid": 1066,
-        "restricted": 204,
+        "intermittent": 657,
+        "invalid": 1067,
+        "restricted": 202,
         "unknown": 202,
-        "unreachable": 1946,
+        "unreachable": 1953,
         "working": 3221
       },
       "removed_at_generation": {},
@@ -192,12 +271,12 @@
         {
           "code": "in",
           "name": "India",
-          "streams": 560
+          "streams": 556
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 145
+          "streams": 144
         },
         {
           "code": "ru",
