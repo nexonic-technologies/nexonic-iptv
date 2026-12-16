@@ -1,8 +1,6 @@
 #EXTM3U x-nexonic-playlist="Movies"
 #EXTINF:-1 tvg-id="AlternaTV.ar@SD" tvg-name="AlternaTV" tvg-country="AR" tvg-language="Spanish" group-title="Argentina",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
-#EXTINF:-1 tvg-id="ServusTV.at@SD" tvg-name="ServusTV" tvg-country="AT" tvg-language="German" group-title="Austria",ServusTV
-https://stv-live.akamaized.net/hls/live/2031011/lingeoSTVATwebPri/master.m3u8
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-name="Harbin Movie Channel" tvg-country="CN" tvg-language="Chinese" group-title="China",Harbin Movie Channel
 https://stream.hrbtv.net/yspd/playlist.m3u8
 #EXTINF:-1 tvg-id="ZDFneo.de@SD" tvg-name="ZDFneo" tvg-country="DE" tvg-language="German" group-title="Germany",ZDFneo
@@ -65,12 +63,16 @@ https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #EXTINF:-1 tvg-id="WhiplashCinema.us@SD" tvg-name="Whiplash Cinema" tvg-country="US" tvg-language="English" group-title="United States",Whiplash Cinema
 https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
-#EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-name="Cinema 1" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="sd",Cinema 1
+#EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-name="Cinema 1" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",Cinema 1
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
-#EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="sd",Cinema 2
+#EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",Cinema 2
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 tvg-id="MBCBollywood.ae@SD" tvg-name="MBC Bollywood" tvg-country="AE" tvg-language="English;Hindi;Arabic" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-name="OSN Movies Action" tvg-country="AE" tvg-language="English" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",OSN Movies Action
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-name="OSN Movies Hollywood" tvg-country="AE" tvg-language="English" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",OSN Movies Hollywood
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",Star Movies Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar@Panregional" tvg-name="Film & Arts" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ukdmEKD.png" group-title="Argentina" x-tier="community" x-status="verified" x-quality="1080p",Film & Arts
@@ -247,6 +249,8 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 #EXTINF:-1 tvg-id="HBO.ro@SD" tvg-name="HBO" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Romania" x-tier="community" x-status="verified" x-quality="sd",HBO
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
+#EXTINF:-1 tvg-id="HBO3.ro@SD" tvg-name="HBO 3" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="Romania" x-tier="community" x-status="verified" x-quality="sd",HBO 3
+https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8
 #EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" tvg-name="SkyShowtime 1" tvg-country="RO" tvg-language="English;Romanian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626" group-title="Romania" x-tier="community" x-status="verified" x-quality="1080p",SkyShowtime 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
 #EXTINF:-1 tvg-id="CityEdenKinoAction.ru@HD" tvg-name="City Eden KinoAction" tvg-country="RU" tvg-language="Russian" tvg-logo="https://i.imgur.com/uuzuvD0.png" group-title="Russia" x-tier="community" x-status="verified" x-quality="1080p",City Eden KinoAction
@@ -295,8 +299,6 @@ https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
 https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 #EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-name="Novosilky TV" tvg-country="UA" tvg-language="Russian" tvg-logo="https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg" group-title="Ukraine" x-tier="community" x-status="verified" x-quality="720p",Novosilky TV
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
-#EXTINF:-1 tvg-id="NollyAfrica.uk@SD" tvg-name="Nolly Africa" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/IxtGpti.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="1080p",Nolly Africa
-https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8
 #EXTINF:-1 tvg-id="ABNBibleMoviesChannel.us@SD" tvg-name="ABN Bible Movies Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/NCqZdaL.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",ABN Bible Movies Channel
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us@Panregional" tvg-name="AMC Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",AMC Latin America
@@ -375,7 +377,9 @@ https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="TCM.us@West" tvg-name="TCM (West)" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",TCM (West)
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="TVSDriveInMovie.us@SD" tvg-name="TVS Drive In Movie" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/OR9APjb.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",TVS Drive In Movie
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-name="TCM Middle East" tvg-country="US" tvg-language="English" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",TCM Middle East
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 tvg-id="TVSDriveInMovie.us@SD" tvg-name="TVS Drive In Movie" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/OR9APjb.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",TVS Drive In Movie
 https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us@Panregional" tvg-name="Warner Channel" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Warner Channel
 https://cdnbarinas.tvzamora.com/warner/index.m3u8
