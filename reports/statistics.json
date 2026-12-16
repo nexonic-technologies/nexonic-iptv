@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-16T05:11:22Z",
+  "reference_time": "2026-12-16T13:04:19Z",
   "records": {
     "approved": 868,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 673,
-  "excluded_approved": 195,
+  "published_channels": 674,
+  "excluded_approved": 194,
   "countries": 102,
   "languages": 67,
   "categories": 15,
-  "verified_playlist_channels": 581,
+  "verified_playlist_channels": 575,
   "playlist_files": 554,
   "latest_run": {
-    "run_id": "run-20261216T050151Z",
-    "started_at": "2026-12-16T05:01:51Z",
-    "finished_at": "2026-12-16T05:11:22Z",
+    "run_id": "run-20261216T125408Z",
+    "started_at": "2026-12-16T12:54:08Z",
+    "finished_at": "2026-12-16T13:04:19Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 65,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 31,
-      "UNAVAILABLE": 140,
+      "GEO_RESTRICTED": 67,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 30,
+      "UNAVAILABLE": 156,
       "UNKNOWN": 64,
-      "VERIFIED_WORKING": 557
+      "VERIFIED_WORKING": 539
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 557,
-    "UNAVAILABLE": 140,
-    "GEO_RESTRICTED": 65,
+    "VERIFIED_WORKING": 539,
+    "UNAVAILABLE": 156,
+    "GEO_RESTRICTED": 67,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 31,
-    "INVALID_STREAM": 9,
+    "TIMEOUT": 30,
+    "INVALID_STREAM": 10,
     "UNSUPPORTED": 0,
     "UNKNOWN": 64,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 20,
-    "geo-restricted": 45,
-    "previously-working": 45,
+    "currently-failing": 24,
+    "geo-restricted": 47,
+    "previously-working": 58,
     "unknown": 6,
-    "verified-recently": 557
+    "verified-recently": 539
   },
   "per_country": {
     "ae": {
@@ -76,7 +76,7 @@
     "at": {
       "name": "Austria",
       "flag": "🇦🇹",
-      "channels": 4
+      "channels": 5
     },
     "au": {
       "name": "Australia",
@@ -606,7 +606,7 @@
     },
     "de": {
       "name": "German",
-      "channels": 38
+      "channels": 39
     },
     "el": {
       "name": "Greek",
@@ -852,7 +852,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 257
+      "channels": 258
     },
     "kids": {
       "name": "Kids",
@@ -868,7 +868,7 @@
     },
     "movies": {
       "name": "Movies",
-      "channels": 32
+      "channels": 33
     },
     "music": {
       "name": "Music",
@@ -894,15 +894,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 673,
-      "verified": 581,
-      "not_verified": 92,
+      "published": 674,
+      "verified": 575,
+      "not_verified": 99,
       "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 319,
         "4k": 1,
-        "720p": 197,
-        "sd": 64
+        "720p": 201,
+        "sd": 65
       }
     },
     "community": {

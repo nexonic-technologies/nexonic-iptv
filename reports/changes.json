@@ -1,66 +1,65 @@
 {
-  "reference_time": "2026-12-16T05:11:22Z",
-  "baseline_reference_time": "2026-12-15T21:03:12Z",
+  "reference_time": "2026-12-16T13:04:19Z",
+  "baseline_reference_time": "2026-12-16T05:11:22Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 673,
-    "verified_playlist": 581,
-    "excluded": 195,
+    "published": 674,
+    "verified_playlist": 575,
+    "excluded": 194,
     "pending_authorization": 5,
-    "quarantined": 172,
+    "quarantined": 176,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 4,
-    "newly_quarantined": 4,
-    "restored": 11,
+    "newly_failing": 7,
+    "newly_quarantined": 7,
+    "restored": 2,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 163,
-    "restricted": 46,
+    "intermittent": 162,
+    "restricted": 48,
     "unknown": 13,
-    "unreachable": 19,
-    "working": 432
+    "unreachable": 23,
+    "working": 428
   },
   "latest_run": {
-    "run_id": "run-20261216T050151Z",
-    "started_at": "2026-12-16T05:01:51Z",
-    "finished_at": "2026-12-16T05:11:22Z",
+    "run_id": "run-20261216T125408Z",
+    "started_at": "2026-12-16T12:54:08Z",
+    "finished_at": "2026-12-16T13:04:19Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 65,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 31,
-      "UNAVAILABLE": 140,
+      "GEO_RESTRICTED": 67,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 30,
+      "UNAVAILABLE": 156,
       "UNKNOWN": 64,
-      "VERIFIED_WORKING": 557
+      "VERIFIED_WORKING": 539
     }
   },
   "discovery": {
-    "admitted": 679,
-    "aggregator-host": 1109,
-    "already-curated": 579,
-    "closed": 97,
-    "duplicate-channel-in-other-source": 172,
-    "duplicate-of-existing": 3,
-    "excluded-category": 1449,
-    "host-not-owned-by-broadcaster": 8996,
-    "language-not-supported": 4,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1105,
-    "no-database-entry": 2832,
-    "nsfw-or-blocklisted": 9,
-    "sanctions-exclusion": 559,
-    "streams": 22870,
-    "subscription-service": 123,
-    "url-policy": 5083
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -71,7 +70,7 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "4 channel(s) newly quarantined (failing repeatedly)"
+    "7 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
@@ -80,126 +79,111 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
+        "id": "cool-tv-mk",
+        "name": "Cool TV",
+        "country": "mk",
         "state": "unreachable",
-        "error": "connection error: ConnectError"
+        "error": "HTTP 404 (stream not found)"
       },
       {
-        "id": "kan-11",
-        "name": "Kan 11",
-        "country": "il",
+        "id": "folk-tv-mk",
+        "name": "Folk TV",
+        "country": "mk",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "jazz-tv-mk",
+        "name": "Jazz TV",
+        "country": "mk",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "love-tv-mk",
+        "name": "Love TV",
+        "country": "mk",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "qtv-gambia-gm",
+        "name": "QTV Gambia",
+        "country": "gm",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "rock-tv-mk",
+        "name": "Rock TV",
+        "country": "mk",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "trt-haber",
+        "name": "TRT Haber",
+        "country": "tr",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "t5-satelital-ar",
-        "name": "T5 Satelital",
-        "country": "ar",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "since": "2026-12-16T05:04:15Z"
+        "id": "cool-tv-mk",
+        "name": "Cool TV",
+        "country": "mk",
+        "since": "2026-12-16T12:56:20Z"
       },
       {
-        "id": "hoy-tv",
-        "name": "HOY TV",
-        "country": "hk",
-        "since": "2026-12-16T05:05:37Z"
+        "id": "folk-tv-mk",
+        "name": "Folk TV",
+        "country": "mk",
+        "since": "2026-12-16T12:58:32Z"
       },
       {
-        "id": "kan-11",
-        "name": "Kan 11",
-        "country": "il",
-        "since": "2026-12-16T05:05:37Z"
+        "id": "jazz-tv-mk",
+        "name": "Jazz TV",
+        "country": "mk",
+        "since": "2026-12-16T12:58:52Z"
       },
       {
-        "id": "t5-satelital-ar",
-        "name": "T5 Satelital",
-        "country": "ar",
-        "since": "2026-12-16T05:01:54Z"
+        "id": "love-tv-mk",
+        "name": "Love TV",
+        "country": "mk",
+        "since": "2026-12-16T12:59:03Z"
+      },
+      {
+        "id": "qtv-gambia-gm",
+        "name": "QTV Gambia",
+        "country": "gm",
+        "since": "2026-12-16T12:55:26Z"
+      },
+      {
+        "id": "rock-tv-mk",
+        "name": "Rock TV",
+        "country": "mk",
+        "since": "2026-12-16T12:59:16Z"
+      },
+      {
+        "id": "trt-haber",
+        "name": "TRT Haber",
+        "country": "tr",
+        "since": "2026-12-16T12:58:12Z"
       }
     ],
     "restored": [
       {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
-        "restored_at": "2026-12-16T05:03:52Z"
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "restored_at": "2026-12-16T12:56:33Z"
       },
       {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "restored_at": "2026-12-16T05:05:17Z"
-      },
-      {
-        "id": "ndr-fernsehen-de",
-        "name": "NDR Fernsehen",
-        "country": "de",
-        "restored_at": "2026-12-16T05:02:39Z"
-      },
-      {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
-        "restored_at": "2026-12-16T05:03:55Z"
-      },
-      {
-        "id": "rtv-novi-pazar-rs",
-        "name": "RTV Novi Pazar",
-        "country": "rs",
-        "restored_at": "2026-12-16T05:04:31Z"
-      },
-      {
-        "id": "stingray-classica-ca",
-        "name": "Stingray Classica",
-        "country": "ca",
-        "restored_at": "2026-12-16T05:02:15Z"
-      },
-      {
-        "id": "stingray-smooth-jazz-ca",
-        "name": "Stingray Smooth Jazz",
-        "country": "ca",
-        "restored_at": "2026-12-16T05:07:05Z"
-      },
-      {
-        "id": "stingray-soul-storm-ca",
-        "name": "Stingray Soul Storm",
-        "country": "ca",
-        "restored_at": "2026-12-16T05:07:09Z"
-      },
-      {
-        "id": "stingray-the-spa-ca",
-        "name": "Stingray The Spa",
-        "country": "ca",
-        "restored_at": "2026-12-16T05:07:12Z"
-      },
-      {
-        "id": "stingray-today-s-k-pop-ca",
-        "name": "Stingray Today's K-Pop",
-        "country": "ca",
-        "restored_at": "2026-12-16T05:07:15Z"
-      },
-      {
-        "id": "zenlife-by-stingray-ca",
-        "name": "ZenLIFE by Stingray",
-        "country": "ca",
-        "restored_at": "2026-12-16T05:07:19Z"
+        "id": "k100-is",
+        "name": "K100",
+        "country": "is",
+        "restored_at": "2026-12-16T12:55:52Z"
       }
     ],
     "removed": []
@@ -208,15 +192,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 673,
-      "verified": 581,
-      "not_verified": 92,
+      "published": 674,
+      "verified": 575,
+      "not_verified": 99,
       "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 319,
         "4k": 1,
-        "720p": 197,
-        "sd": 64
+        "720p": 201,
+        "sd": 65
       }
     },
     "community": {
