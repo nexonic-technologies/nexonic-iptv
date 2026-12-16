@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-15T21:03:12Z",
+  "reference_time": "2026-12-16T05:11:22Z",
   "records": {
     "approved": 868,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 680,
-  "excluded_approved": 188,
+  "published_channels": 673,
+  "excluded_approved": 195,
   "countries": 102,
   "languages": 67,
   "categories": 15,
-  "verified_playlist_channels": 572,
+  "verified_playlist_channels": 581,
   "playlist_files": 554,
   "latest_run": {
-    "run_id": "run-20261215T205413Z",
-    "started_at": "2026-12-15T20:54:13Z",
-    "finished_at": "2026-12-15T21:03:12Z",
+    "run_id": "run-20261216T050151Z",
+    "started_at": "2026-12-16T05:01:51Z",
+    "finished_at": "2026-12-16T05:11:22Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 64,
-      "INVALID_STREAM": 10,
+      "GEO_RESTRICTED": 65,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 31,
-      "UNAVAILABLE": 161,
-      "UNKNOWN": 60,
-      "VERIFIED_WORKING": 540
+      "UNAVAILABLE": 140,
+      "UNKNOWN": 64,
+      "VERIFIED_WORKING": 557
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 540,
-    "UNAVAILABLE": 161,
-    "GEO_RESTRICTED": 64,
+    "VERIFIED_WORKING": 557,
+    "UNAVAILABLE": 140,
+    "GEO_RESTRICTED": 65,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
     "TIMEOUT": 31,
-    "INVALID_STREAM": 10,
+    "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 60,
+    "UNKNOWN": 64,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 36,
-    "geo-restricted": 44,
-    "previously-working": 54,
+    "currently-failing": 20,
+    "geo-restricted": 45,
+    "previously-working": 45,
     "unknown": 6,
-    "verified-recently": 540
+    "verified-recently": 557
   },
   "per_country": {
     "ae": {
@@ -76,7 +76,7 @@
     "at": {
       "name": "Austria",
       "flag": "🇦🇹",
-      "channels": 5
+      "channels": 4
     },
     "au": {
       "name": "Australia",
@@ -356,7 +356,7 @@
     "lv": {
       "name": "Latvia",
       "flag": "🇱🇻",
-      "channels": 2
+      "channels": 1
     },
     "mc": {
       "name": "Monaco",
@@ -541,7 +541,7 @@
     "us": {
       "name": "United States",
       "flag": "🇺🇸",
-      "channels": 71
+      "channels": 66
     },
     "ve": {
       "name": "Venezuela",
@@ -614,7 +614,7 @@
     },
     "en": {
       "name": "English",
-      "channels": 155
+      "channels": 149
     },
     "es": {
       "name": "Spanish",
@@ -714,7 +714,7 @@
     },
     "lv": {
       "name": "Latvian",
-      "channels": 2
+      "channels": 1
     },
     "mk": {
       "name": "Macedonian",
@@ -848,15 +848,15 @@
     },
     "entertainment": {
       "name": "Entertainment",
-      "channels": 51
+      "channels": 50
     },
     "general": {
       "name": "General",
-      "channels": 258
+      "channels": 257
     },
     "kids": {
       "name": "Kids",
-      "channels": 26
+      "channels": 25
     },
     "legislative": {
       "name": "Legislative",
@@ -864,7 +864,7 @@
     },
     "lifestyle": {
       "name": "Lifestyle",
-      "channels": 20
+      "channels": 18
     },
     "movies": {
       "name": "Movies",
@@ -872,11 +872,11 @@
     },
     "music": {
       "name": "Music",
-      "channels": 83
+      "channels": 80
     },
     "news": {
       "name": "News",
-      "channels": 116
+      "channels": 115
     },
     "series": {
       "name": "Series",
@@ -884,7 +884,7 @@
     },
     "sports": {
       "name": "Sports",
-      "channels": 13
+      "channels": 12
     },
     "weather": {
       "name": "Weather",
@@ -894,22 +894,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 680,
-      "verified": 572,
-      "not_verified": 108,
-      "with_measured_quality": 593,
+      "published": 673,
+      "verified": 581,
+      "not_verified": 92,
+      "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 327,
+        "1080p": 324,
         "4k": 1,
-        "720p": 196,
-        "sd": 69
+        "720p": 197,
+        "sd": 64
       }
     },
     "community": {
-      "published": 4290,
-      "verified": 3867,
-      "untested": 423,
-      "held_back_after_failed_check": 3093,
+      "published": 4289,
+      "verified": 3864,
+      "untested": 425,
+      "held_back_after_failed_check": 3094,
       "never_checked": 0,
       "catalog_streams": 7383,
       "catalog_built_at": "2026-12-15T21:03:28Z",
@@ -917,11 +917,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 593,
+        "intermittent": 591,
         "invalid": 1067,
-        "restricted": 193,
+        "restricted": 194,
         "unknown": 199,
-        "unreachable": 2020,
+        "unreachable": 2021,
         "working": 3311
       },
       "removed_at_generation": {},
@@ -972,8 +972,8 @@
           "streams": 94
         },
         {
-          "code": "es",
-          "name": "Spain",
+          "code": "pe",
+          "name": "Peru",
           "streams": 94
         }
       ],

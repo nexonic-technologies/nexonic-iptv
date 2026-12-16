@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-15T21:03:12Z",
-  "baseline_reference_time": "2026-12-15T08:48:59Z",
+  "reference_time": "2026-12-16T05:11:22Z",
+  "baseline_reference_time": "2026-12-15T21:03:12Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 680,
-    "verified_playlist": 572,
-    "excluded": 188,
+    "published": 673,
+    "verified_playlist": 581,
+    "excluded": 195,
     "pending_authorization": 5,
-    "quarantined": 179,
+    "quarantined": 172,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 1,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 10,
-    "newly_quarantined": 8,
-    "restored": 7,
+    "newly_failing": 4,
+    "newly_quarantined": 4,
+    "restored": 11,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 153,
-    "restricted": 45,
+    "intermittent": 163,
+    "restricted": 46,
     "unknown": 13,
-    "unreachable": 35,
-    "working": 434
+    "unreachable": 19,
+    "working": 432
   },
   "latest_run": {
-    "run_id": "run-20261215T205413Z",
-    "started_at": "2026-12-15T20:54:13Z",
-    "finished_at": "2026-12-15T21:03:12Z",
+    "run_id": "run-20261216T050151Z",
+    "started_at": "2026-12-16T05:01:51Z",
+    "finished_at": "2026-12-16T05:11:22Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 64,
-      "INVALID_STREAM": 10,
+      "GEO_RESTRICTED": 65,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 31,
-      "UNAVAILABLE": 161,
-      "UNKNOWN": 60,
-      "VERIFIED_WORKING": 540
+      "UNAVAILABLE": 140,
+      "UNKNOWN": 64,
+      "VERIFIED_WORKING": 557
     }
   },
   "discovery": {
@@ -70,183 +70,135 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "8 channel(s) newly quarantined (failing repeatedly)"
+    "4 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "hype-radio-tv-cw",
-        "name": "Hype Radio TV",
-        "country": "cw"
-      }
-    ],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "state": "unreachable",
+        "error": "connection error: ConnectError"
+      },
+      {
+        "id": "kan-11",
+        "name": "Kan 11",
+        "country": "il",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "one-ard",
+        "name": "ONE",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "t5-satelital-ar",
+        "name": "T5 Satelital",
+        "country": "ar",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
+      }
+    ],
+    "newly_quarantined": [
+      {
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "since": "2026-12-16T05:04:15Z"
       },
       {
         "id": "hoy-tv",
         "name": "HOY TV",
         "country": "hk",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "since": "2026-12-16T05:05:37Z"
       },
       {
-        "id": "phoenix",
-        "name": "phoenix",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "id": "kan-11",
+        "name": "Kan 11",
+        "country": "il",
+        "since": "2026-12-16T05:05:37Z"
       },
       {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-classica-ca",
-        "name": "Stingray Classica",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-smooth-jazz-ca",
-        "name": "Stingray Smooth Jazz",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-soul-storm-ca",
-        "name": "Stingray Soul Storm",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-the-spa-ca",
-        "name": "Stingray The Spa",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "stingray-today-s-k-pop-ca",
-        "name": "Stingray Today's K-Pop",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "zenlife-by-stingray-ca",
-        "name": "ZenLIFE by Stingray",
-        "country": "ca",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      }
-    ],
-    "newly_quarantined": [
-      {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
-        "since": "2026-12-15T20:56:10Z"
-      },
-      {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "since": "2026-12-15T20:57:46Z"
-      },
-      {
-        "id": "stingray-classica-ca",
-        "name": "Stingray Classica",
-        "country": "ca",
-        "since": "2026-12-15T20:54:35Z"
-      },
-      {
-        "id": "stingray-smooth-jazz-ca",
-        "name": "Stingray Smooth Jazz",
-        "country": "ca",
-        "since": "2026-12-15T20:59:05Z"
-      },
-      {
-        "id": "stingray-soul-storm-ca",
-        "name": "Stingray Soul Storm",
-        "country": "ca",
-        "since": "2026-12-15T20:59:07Z"
-      },
-      {
-        "id": "stingray-the-spa-ca",
-        "name": "Stingray The Spa",
-        "country": "ca",
-        "since": "2026-12-15T20:59:09Z"
-      },
-      {
-        "id": "stingray-today-s-k-pop-ca",
-        "name": "Stingray Today's K-Pop",
-        "country": "ca",
-        "since": "2026-12-15T20:59:11Z"
-      },
-      {
-        "id": "zenlife-by-stingray-ca",
-        "name": "ZenLIFE by Stingray",
-        "country": "ca",
-        "since": "2026-12-15T20:59:13Z"
+        "id": "t5-satelital-ar",
+        "name": "T5 Satelital",
+        "country": "ar",
+        "since": "2026-12-16T05:01:54Z"
       }
     ],
     "restored": [
       {
-        "id": "ard-alpha-de",
-        "name": "ARD-alpha",
-        "country": "de",
-        "restored_at": "2026-12-15T20:54:55Z"
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "restored_at": "2026-12-16T05:03:52Z"
       },
       {
-        "id": "br-fernsehen-de",
-        "name": "BR Fernsehen",
-        "country": "de",
-        "restored_at": "2026-12-15T20:58:11Z"
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "restored_at": "2026-12-16T05:05:17Z"
       },
       {
-        "id": "br-fernsehen-sued",
-        "name": "BR Fernsehen Süd",
+        "id": "ndr-fernsehen-de",
+        "name": "NDR Fernsehen",
         "country": "de",
-        "restored_at": "2026-12-15T20:58:38Z"
+        "restored_at": "2026-12-16T05:02:39Z"
       },
       {
-        "id": "ndr-mecklenburg-vorpommern",
-        "name": "NDR Fernsehen Mecklenburg-Vorpommern",
-        "country": "de",
-        "restored_at": "2026-12-15T20:58:11Z"
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "restored_at": "2026-12-16T05:03:55Z"
       },
       {
-        "id": "ndr-niedersachsen",
-        "name": "NDR Fernsehen Niedersachsen",
-        "country": "de",
-        "restored_at": "2026-12-15T20:58:37Z"
+        "id": "rtv-novi-pazar-rs",
+        "name": "RTV Novi Pazar",
+        "country": "rs",
+        "restored_at": "2026-12-16T05:04:31Z"
       },
       {
-        "id": "ndr-schleswig-holstein",
-        "name": "NDR Fernsehen Schleswig-Holstein",
-        "country": "de",
-        "restored_at": "2026-12-15T20:58:49Z"
+        "id": "stingray-classica-ca",
+        "name": "Stingray Classica",
+        "country": "ca",
+        "restored_at": "2026-12-16T05:02:15Z"
       },
       {
-        "id": "trt-world",
-        "name": "TRT World",
-        "country": "tr",
-        "restored_at": "2026-12-15T20:58:01Z"
+        "id": "stingray-smooth-jazz-ca",
+        "name": "Stingray Smooth Jazz",
+        "country": "ca",
+        "restored_at": "2026-12-16T05:07:05Z"
+      },
+      {
+        "id": "stingray-soul-storm-ca",
+        "name": "Stingray Soul Storm",
+        "country": "ca",
+        "restored_at": "2026-12-16T05:07:09Z"
+      },
+      {
+        "id": "stingray-the-spa-ca",
+        "name": "Stingray The Spa",
+        "country": "ca",
+        "restored_at": "2026-12-16T05:07:12Z"
+      },
+      {
+        "id": "stingray-today-s-k-pop-ca",
+        "name": "Stingray Today's K-Pop",
+        "country": "ca",
+        "restored_at": "2026-12-16T05:07:15Z"
+      },
+      {
+        "id": "zenlife-by-stingray-ca",
+        "name": "ZenLIFE by Stingray",
+        "country": "ca",
+        "restored_at": "2026-12-16T05:07:19Z"
       }
     ],
     "removed": []
@@ -255,22 +207,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 680,
-      "verified": 572,
-      "not_verified": 108,
-      "with_measured_quality": 593,
+      "published": 673,
+      "verified": 581,
+      "not_verified": 92,
+      "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 327,
+        "1080p": 324,
         "4k": 1,
-        "720p": 196,
-        "sd": 69
+        "720p": 197,
+        "sd": 64
       }
     },
     "community": {
-      "published": 4290,
-      "verified": 3867,
-      "untested": 423,
-      "held_back_after_failed_check": 3093,
+      "published": 4289,
+      "verified": 3864,
+      "untested": 425,
+      "held_back_after_failed_check": 3094,
       "never_checked": 0,
       "catalog_streams": 7383,
       "catalog_built_at": "2026-12-15T21:03:28Z",
@@ -278,11 +230,11 @@
       "countries": 159,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 593,
+        "intermittent": 591,
         "invalid": 1067,
-        "restricted": 193,
+        "restricted": 194,
         "unknown": 199,
-        "unreachable": 2020,
+        "unreachable": 2021,
         "working": 3311
       },
       "removed_at_generation": {},
@@ -333,8 +285,8 @@
           "streams": 94
         },
         {
-          "code": "es",
-          "name": "Spain",
+          "code": "pe",
+          "name": "Peru",
           "streams": 94
         }
       ],
