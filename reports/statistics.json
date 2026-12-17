@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-17T09:58:32Z",
+  "reference_time": "2026-12-17T17:22:26Z",
   "records": {
     "approved": 869,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 677,
-  "excluded_approved": 192,
+  "published_channels": 676,
+  "excluded_approved": 193,
   "countries": 102,
   "languages": 66,
   "categories": 15,
-  "verified_playlist_channels": 579,
-  "playlist_files": 555,
+  "verified_playlist_channels": 580,
+  "playlist_files": 554,
   "latest_run": {
-    "run_id": "run-20261217T094949Z",
-    "started_at": "2026-12-17T09:49:49Z",
-    "finished_at": "2026-12-17T09:58:32Z",
+    "run_id": "run-20261217T171326Z",
+    "started_at": "2026-12-17T17:13:26Z",
+    "finished_at": "2026-12-17T17:22:26Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 869,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 67,
+      "GEO_RESTRICTED": 65,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 35,
-      "UNAVAILABLE": 150,
-      "UNKNOWN": 62,
-      "VERIFIED_WORKING": 544
+      "TIMEOUT": 34,
+      "UNAVAILABLE": 152,
+      "UNKNOWN": 60,
+      "VERIFIED_WORKING": 547
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 544,
-    "UNAVAILABLE": 150,
-    "GEO_RESTRICTED": 67,
+    "VERIFIED_WORKING": 547,
+    "UNAVAILABLE": 152,
+    "GEO_RESTRICTED": 65,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 35,
+    "TIMEOUT": 34,
     "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 62,
+    "UNKNOWN": 60,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 24,
-    "geo-restricted": 46,
-    "previously-working": 57,
+    "currently-failing": 28,
+    "geo-restricted": 45,
+    "previously-working": 50,
     "unknown": 6,
-    "verified-recently": 544
+    "verified-recently": 547
   },
   "per_country": {
     "ae": {
@@ -181,7 +181,7 @@
     "de": {
       "name": "Germany",
       "flag": "🇩🇪",
-      "channels": 35
+      "channels": 34
     },
     "dk": {
       "name": "Denmark",
@@ -602,7 +602,7 @@
     },
     "de": {
       "name": "German",
-      "channels": 40
+      "channels": 39
     },
     "el": {
       "name": "Greek",
@@ -848,7 +848,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 258
+      "channels": 257
     },
     "kids": {
       "name": "Kids",
@@ -890,49 +890,47 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 677,
-      "verified": 579,
-      "not_verified": 98,
+      "published": 676,
+      "verified": 580,
+      "not_verified": 96,
       "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 321,
         "4k": 1,
-        "720p": 195,
-        "sd": 70
+        "720p": 197,
+        "sd": 71
       }
     },
     "community": {
-      "published": 4297,
-      "verified": 3868,
-      "untested": 429,
-      "held_back_after_failed_check": 3113,
+      "published": 4293,
+      "verified": 3871,
+      "untested": 422,
+      "held_back_after_failed_check": 3132,
       "never_checked": 0,
-      "catalog_streams": 7412,
-      "catalog_built_at": "2026-12-16T20:29:22Z",
+      "catalog_streams": 7425,
+      "catalog_built_at": "2026-12-17T17:22:32Z",
       "verified_days": 7,
       "countries": 160,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 623,
+        "intermittent": 653,
         "invalid": 1058,
         "restricted": 193,
         "unknown": 207,
-        "unreachable": 2045,
-        "working": 3284
+        "unreachable": 2064,
+        "working": 3250
       },
-      "removed_at_generation": {
-        "official-duplicate": 2
-      },
+      "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 722
+          "streams": 721
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 554
+          "streams": 553
         },
         {
           "code": "it",
@@ -942,12 +940,12 @@
         {
           "code": "ru",
           "name": "Russia",
-          "streams": 135
+          "streams": 134
         },
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 124
+          "streams": 123
         },
         {
           "code": "fr",
@@ -957,7 +955,7 @@
         {
           "code": "cl",
           "name": "Chile",
-          "streams": 111
+          "streams": 110
         },
         {
           "code": "tr",
@@ -977,62 +975,62 @@
       ],
       "playlist_files": 1,
       "build_report": {
-        "read": 22807,
+        "read": 22922,
         "after": {
-          "has-database-entry": 19977,
-          "not-nsfw-or-blocklisted": 19968,
-          "not-closed": 19874,
-          "no-special-headers": 18632,
-          "url-policy": 13798,
-          "hls-or-dash": 13794,
-          "policy-exclusions": 13270,
-          "adult-screening-pass": 12917,
-          "community-exclusions": 12917
+          "has-database-entry": 20090,
+          "not-nsfw-or-blocklisted": 20081,
+          "not-closed": 19988,
+          "no-special-headers": 18748,
+          "url-policy": 13866,
+          "hls-or-dash": 13862,
+          "policy-exclusions": 13338,
+          "adult-screening-pass": 12982,
+          "community-exclusions": 12982
         },
         "dropped": {
-          "adult-screening-quarantine": 297,
+          "adult-screening-quarantine": 300,
           "adult-screening-reject": 56,
-          "closed": 94,
-          "needs-special-headers": 1242,
-          "no-database-entry": 2830,
+          "closed": 93,
+          "needs-special-headers": 1240,
+          "no-database-entry": 2832,
           "not-hls-or-dash": 4,
           "nsfw-or-blocklisted": 9,
           "policy-exclusion": 524,
           "url-policy-ip-host": 971,
           "url-policy-other": 2,
-          "url-policy-port": 3498,
+          "url-policy-port": 3543,
           "url-policy-restream-or-dynamic-dns": 72,
           "url-policy-scheme": 40,
-          "url-policy-token": 251
+          "url-policy-token": 254
         },
         "sources": {
           "ipmx": 18,
-          "iptv-com": 1226,
+          "iptv-com": 1233,
           "iptv-ecuador": 36,
           "iptv-m3u-tr": 288,
-          "iptv-org": 19032,
+          "iptv-org": 19079,
           "iptv-spain": 68,
-          "listalibre": 1464,
+          "listalibre": 1525,
           "m3upt": 550,
           "openiptvitaly": 125
         },
         "deduplicated": {
-          "duplicate-channel": 2482,
-          "duplicate-url": 1464,
-          "official-duplicate-channel": 529,
+          "duplicate-channel": 2500,
+          "duplicate-url": 1492,
+          "official-duplicate-channel": 531,
           "official-duplicate-name": 13,
-          "official-duplicate-stream": 1017
+          "official-duplicate-stream": 1021
         },
-        "catalog": 7412,
+        "catalog": 7425,
         "per_country": {
-          "us": 1689,
+          "us": 1691,
           "in": 692,
           "de": 337,
           "se": 260,
-          "it": 202,
-          "uk": 202,
+          "uk": 203,
+          "it": 201,
+          "br": 194,
           "ru": 190,
-          "br": 189,
           "tr": 162,
           "fr": 155,
           "es": 142,
@@ -1044,16 +1042,16 @@
           "pe": 115,
           "ar": 99,
           "vn": 95,
-          "ro": 85,
+          "ro": 84,
           "ua": 74,
           "co": 71,
-          "cn": 68,
+          "cn": 69,
           "pl": 67,
+          "sa": 54,
           "bo": 53,
           "il": 52,
           "id": 51,
-          "ve": 51,
-          "sa": 50,
+          "ve": 50,
           "iq": 48,
           "hn": 46,
           "ae": 44,
@@ -1097,9 +1095,9 @@
           "jo": 13,
           "mm": 13,
           "tj": 13,
+          "dz": 12,
           "sn": 12,
           "by": 11,
-          "dz": 11,
           "ge": 11,
           "gh": 11,
           "kw": 11,
@@ -1137,6 +1135,7 @@
           "mz": 6,
           "sx": 6,
           "tz": 6,
+          "ye": 6,
           "bf": 5,
           "bh": 5,
           "bj": 5,
@@ -1153,7 +1152,6 @@
           "rw": 4,
           "tt": 4,
           "uz": 4,
-          "ye": 4,
           "ao": 3,
           "cw": 3,
           "et": 3,
@@ -1199,55 +1197,55 @@
       }
     },
     "vod": {
-      "items": 8643,
-      "movies": 7558,
-      "series_items": 1085,
-      "cached_items": 11346,
+      "items": 9037,
+      "movies": 7935,
+      "series_items": 1102,
+      "cached_items": 11345,
       "not_published": {
-        "no-playable-file": 219,
-        "no-playable-file-yet": 2484
+        "no-playable-file": 224,
+        "no-playable-file-yet": 2084
       },
       "by_licence": {
-        "CC BY 2.0": 10,
+        "CC BY 2.0": 12,
         "CC BY 2.5": 19,
         "CC BY 3.0": 459,
-        "CC BY 4.0": 116,
-        "CC BY-NC 2.0": 7,
+        "CC BY 4.0": 123,
+        "CC BY-NC 2.0": 8,
         "CC BY-NC 2.5": 5,
         "CC BY-NC 3.0": 26,
-        "CC BY-NC 4.0": 59,
+        "CC BY-NC 4.0": 63,
         "CC BY-NC-ND 2.0": 31,
         "CC BY-NC-ND 2.1": 1,
-        "CC BY-NC-ND 2.5": 111,
+        "CC BY-NC-ND 2.5": 112,
         "CC BY-NC-ND 3.0": 276,
-        "CC BY-NC-ND 4.0": 316,
+        "CC BY-NC-ND 4.0": 324,
         "CC BY-NC-SA 2.0": 30,
-        "CC BY-NC-SA 2.5": 53,
+        "CC BY-NC-SA 2.5": 54,
         "CC BY-NC-SA 3.0": 76,
-        "CC BY-NC-SA 4.0": 133,
+        "CC BY-NC-SA 4.0": 135,
         "CC BY-ND 2.0": 3,
         "CC BY-ND 2.5": 9,
         "CC BY-ND 3.0": 46,
-        "CC BY-ND 4.0": 142,
+        "CC BY-ND 4.0": 155,
         "CC BY-SA 2.0": 4,
         "CC BY-SA 2.5": 12,
         "CC BY-SA 3.0": 62,
-        "CC BY-SA 4.0": 9,
-        "CC0 1.0": 760,
-        "Public Domain Mark 1.0": 5840,
+        "CC BY-SA 4.0": 13,
+        "CC0 1.0": 772,
+        "Public Domain Mark 1.0": 6179,
         "Public domain (rights statement)": 28
       },
       "by_collection": {
-        "Comedy_Films": 172,
-        "Film_Noir": 138,
+        "Comedy_Films": 176,
+        "Film_Noir": 146,
         "SciFi_Horror": 128,
-        "animationandcartoons": 801,
+        "animationandcartoons": 818,
         "classic_cartoons": 6,
-        "classic_tv": 1085,
-        "feature_films": 3969,
+        "classic_tv": 1102,
+        "feature_films": 4253,
         "prelinger": 49,
-        "short_films": 1953,
-        "silent_films": 342
+        "short_films": 2016,
+        "silent_films": 343
       },
       "playlist_files": 35,
       "search": {
@@ -1256,7 +1254,7 @@
         "searched_pages": 0,
         "seen": 0
       },
-      "last_run": "2026-12-16T20:40:19Z"
+      "last_run": "2026-12-17T17:33:51Z"
     }
   }
 }
