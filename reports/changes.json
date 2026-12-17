@@ -1,66 +1,65 @@
 {
-  "reference_time": "2026-12-16T20:29:11Z",
-  "baseline_reference_time": "2026-12-16T13:04:19Z",
+  "reference_time": "2026-12-17T07:53:47Z",
+  "baseline_reference_time": "2026-12-16T20:29:11Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 675,
-    "verified_playlist": 584,
-    "excluded": 194,
+    "published": 676,
+    "verified_playlist": 580,
+    "excluded": 193,
     "pending_authorization": 5,
-    "quarantined": 173,
+    "quarantined": 176,
     "duplicates_excluded_total": 0,
-    "new_candidates": 2,
-    "new_published": 2,
+    "new_candidates": 1,
+    "new_published": 1,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 13,
-    "newly_quarantined": 3,
-    "restored": 5,
+    "newly_failing": 5,
+    "newly_quarantined": 5,
+    "restored": 2,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 178,
-    "restricted": 38,
+    "intermittent": 177,
+    "restricted": 46,
     "unknown": 9,
-    "unreachable": 27,
-    "working": 423
+    "unreachable": 23,
+    "working": 421
   },
   "latest_run": {
-    "run_id": "run-20261216T201814Z",
-    "started_at": "2026-12-16T20:18:14Z",
-    "finished_at": "2026-12-16T20:29:11Z",
+    "run_id": "run-20261217T074641Z",
+    "started_at": "2026-12-17T07:46:41Z",
+    "finished_at": "2026-12-17T07:53:47Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 867,
+    "checked": 869,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 54,
-      "INVALID_STREAM": 15,
-      "TIMEOUT": 38,
-      "UNAVAILABLE": 166,
-      "UNKNOWN": 52,
-      "VERIFIED_WORKING": 540
+      "GEO_RESTRICTED": 68,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 29,
+      "UNAVAILABLE": 149,
+      "UNKNOWN": 61,
+      "VERIFIED_WORKING": 550
     }
   },
   "discovery": {
-    "admitted": 680,
-    "aggregator-host": 1110,
-    "already-curated": 579,
-    "closed": 92,
-    "duplicate-channel-in-other-source": 173,
-    "duplicate-of-existing": 3,
-    "excluded-category": 1454,
-    "host-not-owned-by-broadcaster": 9042,
-    "language-not-supported": 4,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1100,
-    "no-database-entry": 2832,
-    "nsfw-or-blocklisted": 9,
-    "sanctions-exclusion": 559,
-    "streams": 22916,
-    "subscription-service": 123,
-    "url-policy": 5086
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -71,7 +70,7 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "3 channel(s) newly quarantined (failing repeatedly)"
+    "5 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [
@@ -81,172 +80,98 @@
         "country": "it",
         "record": "approved",
         "kind": "awaiting-first-check"
-      },
-      {
-        "id": "radio-italia-tv-it",
-        "name": "Radio Italia TV",
-        "country": "it",
-        "record": "approved",
-        "kind": "awaiting-first-check"
       }
     ],
     "new_published": [
       {
-        "id": "detroit-channel-21-us",
-        "name": "Detroit Channel 21",
-        "country": "us"
-      },
-      {
-        "id": "sonovision-ec",
-        "name": "Sonovision",
-        "country": "ec"
+        "id": "radio-italia-tv-it",
+        "name": "Radio Italia TV",
+        "country": "it"
       }
     ],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "3sat",
-        "name": "3sat",
-        "country": "de",
+        "id": "hlcg-dtv-kr",
+        "name": "HLCG-DTV",
+        "country": "kr",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "ktv-ug",
+        "name": "KTV",
+        "country": "ug",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "arte-de",
-        "name": "ARTE (Deutsch)",
-        "country": "de",
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "channel-7-th",
-        "name": "Channel 7",
-        "country": "th",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "mdr-sachsen",
-        "name": "MDR Sachsen",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "mdr-sachsen-anhalt",
-        "name": "MDR Sachsen-Anhalt",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "rbb-berlin",
-        "name": "rbb Fernsehen Berlin",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "ru-tv-kids-ru",
-        "name": "RU.TV Kids",
-        "country": "ru",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "s4c",
-        "name": "S4C",
-        "country": "uk",
-        "state": "unreachable",
-        "error": "variant playlist: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "servustv",
-        "name": "ServusTV",
-        "country": "at",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "swr-baden-wuerttemberg",
-        "name": "SWR Fernsehen Baden-Württemberg",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "swr-rheinland-pfalz",
-        "name": "SWR Fernsehen Rheinland-Pfalz",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "zdf",
-        "name": "ZDF",
-        "country": "de",
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "ru-tv-kids-ru",
-        "name": "RU.TV Kids",
-        "country": "ru",
-        "since": "2026-12-16T20:20:54Z"
+        "id": "hlcg-dtv-kr",
+        "name": "HLCG-DTV",
+        "country": "kr",
+        "since": "2026-12-17T07:48:32Z"
       },
       {
-        "id": "s4c",
-        "name": "S4C",
-        "country": "uk",
-        "since": "2026-12-16T20:22:27Z"
+        "id": "ktv-ug",
+        "name": "KTV",
+        "country": "ug",
+        "since": "2026-12-17T07:49:56Z"
       },
       {
-        "id": "servustv",
-        "name": "ServusTV",
-        "country": "at",
-        "since": "2026-12-16T20:18:14Z"
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "since": "2026-12-17T07:50:06Z"
+      },
+      {
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "since": "2026-12-17T07:48:47Z"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
+        "since": "2026-12-17T07:50:43Z"
       }
     ],
     "restored": [
       {
-        "id": "finest-tv-de",
-        "name": "Finest TV",
+        "id": "das-erste",
+        "name": "Das Erste",
         "country": "de",
-        "restored_at": "2026-12-16T20:19:02Z"
+        "restored_at": "2026-12-17T07:50:20Z"
       },
       {
-        "id": "oizmendi-telebista-es",
-        "name": "Oizmendi Telebista",
-        "country": "es",
-        "restored_at": "2026-12-16T20:19:21Z"
-      },
-      {
-        "id": "sonovision-ec",
-        "name": "Sonovision",
-        "country": "ec",
-        "restored_at": "2026-12-16T20:19:09Z"
-      },
-      {
-        "id": "t5-satelital-ar",
-        "name": "T5 Satelital",
-        "country": "ar",
-        "restored_at": "2026-12-16T20:18:19Z"
-      },
-      {
-        "id": "trt-haber",
-        "name": "TRT Haber",
-        "country": "tr",
-        "restored_at": "2026-12-16T20:22:23Z"
+        "id": "larivision-tv-do",
+        "name": "Larivision TV",
+        "country": "do",
+        "restored_at": "2026-12-17T07:47:35Z"
       }
     ],
     "removed": []
@@ -255,21 +180,21 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 675,
-      "verified": 584,
-      "not_verified": 91,
-      "with_measured_quality": 589,
+      "published": 676,
+      "verified": 580,
+      "not_verified": 96,
+      "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 321,
+        "1080p": 322,
         "4k": 1,
-        "720p": 199,
-        "sd": 68
+        "720p": 197,
+        "sd": 70
       }
     },
     "community": {
       "published": 4300,
-      "verified": 3870,
-      "untested": 430,
+      "verified": 3871,
+      "untested": 429,
       "held_back_after_failed_check": 3110,
       "never_checked": 0,
       "catalog_streams": 7412,
@@ -278,12 +203,12 @@
       "countries": 160,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 645,
+        "intermittent": 626,
         "invalid": 1057,
-        "restricted": 194,
+        "restricted": 193,
         "unknown": 207,
         "unreachable": 2043,
-        "working": 3264
+        "working": 3284
       },
       "removed_at_generation": {
         "official-duplicate": 2
