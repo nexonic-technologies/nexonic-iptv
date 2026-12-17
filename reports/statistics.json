@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-17T07:53:47Z",
+  "reference_time": "2026-12-17T09:58:32Z",
   "records": {
     "approved": 869,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 676,
-  "excluded_approved": 193,
+  "published_channels": 677,
+  "excluded_approved": 192,
   "countries": 102,
   "languages": 66,
   "categories": 15,
-  "verified_playlist_channels": 580,
+  "verified_playlist_channels": 579,
   "playlist_files": 555,
   "latest_run": {
-    "run_id": "run-20261217T074641Z",
-    "started_at": "2026-12-17T07:46:41Z",
-    "finished_at": "2026-12-17T07:53:47Z",
+    "run_id": "run-20261217T094949Z",
+    "started_at": "2026-12-17T09:49:49Z",
+    "finished_at": "2026-12-17T09:58:32Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 869,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 68,
-      "INVALID_STREAM": 10,
-      "TIMEOUT": 29,
-      "UNAVAILABLE": 149,
-      "UNKNOWN": 61,
-      "VERIFIED_WORKING": 550
+      "GEO_RESTRICTED": 67,
+      "INVALID_STREAM": 9,
+      "TIMEOUT": 35,
+      "UNAVAILABLE": 150,
+      "UNKNOWN": 62,
+      "VERIFIED_WORKING": 544
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 550,
-    "UNAVAILABLE": 149,
-    "GEO_RESTRICTED": 68,
+    "VERIFIED_WORKING": 544,
+    "UNAVAILABLE": 150,
+    "GEO_RESTRICTED": 67,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 29,
-    "INVALID_STREAM": 10,
+    "TIMEOUT": 35,
+    "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 61,
+    "UNKNOWN": 62,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
     "currently-failing": 24,
-    "geo-restricted": 45,
-    "previously-working": 51,
+    "geo-restricted": 46,
+    "previously-working": 57,
     "unknown": 6,
-    "verified-recently": 550
+    "verified-recently": 544
   },
   "per_country": {
     "ae": {
@@ -181,7 +181,7 @@
     "de": {
       "name": "Germany",
       "flag": "🇩🇪",
-      "channels": 34
+      "channels": 35
     },
     "dk": {
       "name": "Denmark",
@@ -441,7 +441,7 @@
     "pl": {
       "name": "Poland",
       "flag": "🇵🇱",
-      "channels": 6
+      "channels": 7
     },
     "ps": {
       "name": "Palestine",
@@ -461,7 +461,7 @@
     "ro": {
       "name": "Romania",
       "flag": "🇷🇴",
-      "channels": 25
+      "channels": 24
     },
     "rs": {
       "name": "Serbia",
@@ -602,7 +602,7 @@
     },
     "de": {
       "name": "German",
-      "channels": 39
+      "channels": 40
     },
     "el": {
       "name": "Greek",
@@ -746,7 +746,7 @@
     },
     "pl": {
       "name": "Polish",
-      "channels": 6
+      "channels": 7
     },
     "ps": {
       "name": "Pashto",
@@ -758,7 +758,7 @@
     },
     "ro": {
       "name": "Romanian",
-      "channels": 35
+      "channels": 34
     },
     "ru": {
       "name": "Russian",
@@ -844,7 +844,7 @@
     },
     "entertainment": {
       "name": "Entertainment",
-      "channels": 50
+      "channels": 51
     },
     "general": {
       "name": "General",
@@ -890,22 +890,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 676,
-      "verified": 580,
-      "not_verified": 96,
+      "published": 677,
+      "verified": 579,
+      "not_verified": 98,
       "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 322,
+        "1080p": 324,
         "4k": 1,
-        "720p": 197,
+        "720p": 195,
         "sd": 70
       }
     },
     "community": {
-      "published": 4300,
-      "verified": 3871,
+      "published": 4297,
+      "verified": 3868,
       "untested": 429,
-      "held_back_after_failed_check": 3110,
+      "held_back_after_failed_check": 3113,
       "never_checked": 0,
       "catalog_streams": 7412,
       "catalog_built_at": "2026-12-16T20:29:22Z",
@@ -913,11 +913,11 @@
       "countries": 160,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 626,
-        "invalid": 1057,
+        "intermittent": 623,
+        "invalid": 1058,
         "restricted": 193,
         "unknown": 207,
-        "unreachable": 2043,
+        "unreachable": 2045,
         "working": 3284
       },
       "removed_at_generation": {
@@ -927,7 +927,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 724
+          "streams": 722
         },
         {
           "code": "in",
