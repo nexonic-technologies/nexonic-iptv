@@ -1,12 +1,12 @@
 {
   "reference_time": "2026-12-16T20:29:11Z",
   "records": {
-    "approved": 868,
+    "approved": 869,
     "pending": 5,
     "rejected": 16
   },
   "published_channels": 675,
-  "excluded_approved": 193,
+  "excluded_approved": 194,
   "countries": 102,
   "languages": 66,
   "categories": 15,
@@ -17,20 +17,20 @@
     "started_at": "2026-12-16T20:18:14Z",
     "finished_at": "2026-12-16T20:29:11Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 867,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 54,
       "INVALID_STREAM": 15,
       "TIMEOUT": 38,
-      "UNAVAILABLE": 167,
+      "UNAVAILABLE": 166,
       "UNKNOWN": 52,
       "VERIFIED_WORKING": 540
     }
   },
   "latest_run_status_counts": {
     "VERIFIED_WORKING": 540,
-    "UNAVAILABLE": 167,
+    "UNAVAILABLE": 166,
     "GEO_RESTRICTED": 54,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
@@ -902,9 +902,9 @@
       }
     },
     "community": {
-      "published": 4302,
-      "verified": 3871,
-      "untested": 431,
+      "published": 4300,
+      "verified": 3870,
+      "untested": 430,
       "held_back_after_failed_check": 3110,
       "never_checked": 0,
       "catalog_streams": 7412,
@@ -915,12 +915,14 @@
       "lifecycle": {
         "intermittent": 645,
         "invalid": 1057,
-        "restricted": 195,
+        "restricted": 194,
         "unknown": 207,
         "unreachable": 2043,
-        "working": 3265
+        "working": 3264
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 2
+      },
       "top_countries": [
         {
           "code": "us",
@@ -935,7 +937,7 @@
         {
           "code": "it",
           "name": "Italy",
-          "streams": 151
+          "streams": 149
         },
         {
           "code": "ru",

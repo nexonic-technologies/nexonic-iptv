@@ -4,13 +4,13 @@
     "started_at": "2026-12-16T20:18:14Z",
     "finished_at": "2026-12-16T20:29:11Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 867,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 54,
       "INVALID_STREAM": 15,
       "TIMEOUT": 38,
-      "UNAVAILABLE": 167,
+      "UNAVAILABLE": 166,
       "UNKNOWN": 52,
       "VERIFIED_WORKING": 540
     },
@@ -7789,21 +7789,6 @@
         "channel_id": "hctv-educational-access-channel",
         "status": "UNAVAILABLE",
         "checked_at": "2026-12-16T20:22:28Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "connection error: ConnectError: All connection attempts failed",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261216T201814Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "hebei-tv-cn",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-16T20:18:54Z",
         "level": 2,
         "http_status": null,
         "latency_ms": null,

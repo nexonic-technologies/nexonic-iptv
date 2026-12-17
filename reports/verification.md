@@ -3,7 +3,7 @@
 - Run: `run-20261216T201814Z`
 - Started: 2026-12-16T20:18:14Z (UTC) · Finished: 2026-12-16T20:29:11Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 868
+- Channels checked: 867
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -13,7 +13,7 @@ Results describe reachability **from the checker's network location at that time
 | `GEO_RESTRICTED` | 54 |
 | `INVALID_STREAM` | 15 |
 | `TIMEOUT` | 38 |
-| `UNAVAILABLE` | 167 |
+| `UNAVAILABLE` | 166 |
 | `UNKNOWN` | 52 |
 | `VERIFIED_WORKING` | 540 |
 
@@ -357,7 +357,6 @@ Results describe reachability **from the checker's network location at that time
 | Harbin Movie Channel | `VERIFIED_WORKING` | 5 | 200 | 824 ms | 2026-12-16T20:22:33Z |  |
 | HC2 TV | `UNAVAILABLE` | 1 | – | – | 2026-12-16T20:18:30Z | DNS resolution failed for stream.hc2tv.bj: [Errno -2] Name or service not known |
 | HCTV Educational Access Channel | `UNAVAILABLE` | 2 | – | – | 2026-12-16T20:22:28Z | connection error: ConnectError: All connection attempts failed |
-| Hebei TV | `UNAVAILABLE` | 2 | – | – | 2026-12-16T20:18:54Z | connection error: ConnectError: All connection attempts failed |
 | HKTV | `INVALID_STREAM` | 3 | 200 | 161 ms | 2026-12-16T20:21:45Z | manifest: body does not start with #EXTM3U |
 | HLAJ-DTV | `UNAVAILABLE` | 2 | 404 | 724 ms | 2026-12-16T20:20:04Z | HTTP 404 (stream not found) |
 | HLAN-DTV | `VERIFIED_WORKING` | 5 | 200 | 738 ms | 2026-12-16T20:20:04Z | 1080p |
@@ -894,7 +893,7 @@ Compared with the run at 2026-12-16T13:04:19Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 2 |
 | New channels published | 2 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -903,9 +902,9 @@ Compared with the run at 2026-12-16T13:04:19Z (UTC).
 | Restored (verified again after quarantine) | 5 |
 | Removed from publication | 0 |
 
-Published 675 · verified playlist 584 · quarantined 174 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
+Published 675 · verified playlist 584 · quarantined 173 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 675 (584 verified) · community 3871 verified / 431 untested · free VOD 8643 items.
+Tiers: official 675 (584 verified) · community 3870 verified / 430 untested · free VOD 8643 items.
 
 **Needs attention:**
 

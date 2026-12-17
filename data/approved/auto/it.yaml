@@ -233,6 +233,44 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: la5-it
+  name: La5
+  alt_names: []
+  broadcaster: MFE - MediaForEurope
+  country: it
+  languages:
+  - it
+  categories:
+  - entertainment
+  website: https://www.mediasetplay.mediaset.it/la5
+  stream:
+    url: https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/it.m3u
+    evidence_url: https://www.mediasetplay.mediaset.it/la5
+    evidence_summary: 'Automated owner-domain match: stream host live02-seg.msf.cdn.mediaset.net (mediaset.net) shares the
+      broadcaster''s domain name ''mediaset'' (mediaset.it). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: La5.it@SD
+  logo: null
+  geo:
+    restricted: true
+    regions:
+    - it
+  is_nsfw: false
+  first_discovered: '2026-12-17'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-17'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: peer-tv-alto-adige-it
   name: Peer TV Alto Adige
   alt_names:
@@ -344,6 +382,43 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-17'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: radio-italia-tv-it
+  name: Radio Italia TV
+  alt_names: []
+  broadcaster: Radio Italia Group
+  country: it
+  languages:
+  - it
+  categories:
+  - music
+  website: https://www.radioitalia.it/info/radio-italia-tv
+  stream:
+    url: https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/it.m3u
+    evidence_url: https://www.radioitalia.it/info/radio-italia-tv
+    evidence_summary: 'Automated owner-domain match: CDN hostname radioitaliatv.akamaized.net is named for the broadcaster''s
+      domain ''radioitalia'' (radioitalia.it). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: RadioItaliaTV.it@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-17'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-17'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

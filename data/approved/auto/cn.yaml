@@ -491,44 +491,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: hebei-tv-cn
-  name: Hebei TV
-  alt_names:
-  - 河北电视台
-  broadcaster: Hebei TV
-  country: cn
-  languages:
-  - zh
-  categories:
-  - general
-  website: http://www.hebtv.com.cn/
-  stream:
-    url: https://event.pull.hebtv.com/live/live101.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u
-    evidence_url: http://www.hebtv.com.cn/
-    evidence_summary: 'Automated owner-domain match: stream host event.pull.hebtv.com (hebtv.com) shares the broadcaster''s
-      domain name ''hebtv'' (hebtv.com.cn). Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: HebeiTV.cn@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: hunan-tv-cn
   name: Hunan TV
   alt_names: []

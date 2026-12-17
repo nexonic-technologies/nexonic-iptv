@@ -12,10 +12,10 @@
 |---|---:|
 | Published channels | 675 |
 | In verified playlist | 584 |
-| Quarantined | 174 |
-| Excluded approved records | 193 |
+| Quarantined | 173 |
+| Excluded approved records | 194 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 2 |
 | New channels published | 2 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -31,8 +31,8 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 675 | 584 | 91 |
-| Community: verified | 3871 | 3871 | 0 |
-| Community: untested | 431 | 0 | 431 |
+| Community: verified | 3870 | 3870 | 0 |
+| Community: untested | 430 | 0 | 430 |
 | Free VOD (items) | 8643 | n/a | n/a |
 
 Community catalogue: 7412 streams (built 2026-12-16T20:29:22Z); never checked: 0; held back after a failed check: 3110; verified means worked at the latest check within 7 days.
@@ -63,23 +63,31 @@ Community catalogue: 7412 streams (built 2026-12-16T20:29:22Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 680 |
+| aggregator-host | 1110 |
+| already-curated | 579 |
+| closed | 92 |
+| duplicate-channel-in-other-source | 173 |
+| duplicate-of-existing | 3 |
+| excluded-category | 1454 |
+| host-not-owned-by-broadcaster | 9042 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1100 |
+| no-database-entry | 2832 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 559 |
+| streams | 22916 |
+| subscription-service | 123 |
+| url-policy | 5086 |
+
+## New candidates discovered (not published) (2)
+
+| Channel | Country | Detail |
+|---|---|---|
+| La5 (`la5-it`) | it | record: approved, kind: awaiting-first-check |
+| Radio Italia TV (`radio-italia-tv-it`) | it | record: approved, kind: awaiting-first-check |
 
 ## New channels published (2)
 
