@@ -5,8 +5,6 @@ https://tv2-stream.rtnb.bi/hls/master.m3u8
 https://tv1-stream.rtnb.bi/hls/master.m3u8
 #EXTINF:-1 tvg-id="CTV.bo@SD" tvg-name="CTV" tvg-country="BO" tvg-language="Spanish" group-title="Bolivia",CTV
 https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8
-#EXTINF:-1 tvg-id="ElementalChannel.br@SD" tvg-name="Elemental Channel" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil",Elemental Channel
-https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br@SD" tvg-name="TV Cultura" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="CityNewsEdmonton.ca@SD" tvg-name="CityNews Edmonton" tvg-country="CA" tvg-language="English" group-title="Canada",CityNews Edmonton
@@ -25,6 +23,8 @@ https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-id="BonceTV.cw@SD" tvg-name="Bonce TV" tvg-country="CW" tvg-language="Dutch" group-title="Curacao",Bonce TV
 https://seswa.bonce.tv/hls/bonceswa.m3u8
+#EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-name="Elektrika TV" tvg-country="CZ" tvg-language="Czech" group-title="Czech Republic",Elektrika TV
+https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="FinestTV.de@SD" tvg-name="Finest TV" tvg-country="DE" tvg-language="German;Turkish" group-title="Germany",Finest TV
 https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-name="Sonovision" tvg-country="EC" tvg-language="Spanish" group-title="Ecuador",Sonovision
@@ -99,14 +99,6 @@ https://netstreaming.eu/hd1.m3u8
 https://live.intermediatv.ro/ram/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPiKanal.rs@SD" tvg-name="TV Pi Kanal" tvg-country="RS" tvg-language="Serbian" group-title="Serbia",TV Pi Kanal
 https://stream.pikanal.rs/pikanal/pgm.m3u8
-#EXTINF:-1 tvg-id="ANTENNAAmoral.ru@HD" tvg-name="ANTENNA Amoral" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Amoral
-https://live.antenna-tv.com/amoral/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru@HD" tvg-name="ANTENNA China & Hong Kong" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA China & Hong Kong
-https://live.antenna-tv.com/kitay/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru@HD" tvg-name="ANTENNA German Cinema" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA German Cinema
-https://live.antenna-tv.com/nemeckoe/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHorrorComedy.ru@HD" tvg-name="ANTENNA Horror Comedy" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Horror Comedy
-https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
 #EXTINF:-1 tvg-id="DanceHits80.ru@SD" tvg-name="DanceHits80" tvg-country="RU" tvg-language="English;Russian" group-title="Russia",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="Istoki.ru@SD" tvg-name="Istoki" tvg-country="RU" tvg-language="Russian" group-title="Russia",Istoki

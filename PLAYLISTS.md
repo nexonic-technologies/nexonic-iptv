@@ -4,7 +4,7 @@
 
 Paste any URL below into VLC, Kodi or another IPTV player. Counts come from the generated files. Three tiers are published and never mixed; read [docs/TIERS.md](docs/TIERS.md) for what each one promises.
 
-Freshness reference (latest verification run): **2026-12-17T17:22:26Z**
+Freshness reference (latest verification run): **2026-12-17T22:56:15Z**
 
 ## Main
 
@@ -16,7 +16,7 @@ Freshness reference (latest verification run): **2026-12-17T17:22:26Z**
 
 | Playlist | Channels | URL |
 |---|---:|---|
-| Nexonic Verified (working in the last 48 h) | 4451 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u` |
+| Nexonic Verified (working in the last 48 h) | 4447 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u` |
 
 ## By country
 
@@ -309,10 +309,10 @@ Official channels grouped by the resolution the checker measured (best variant o
 
 | Playlist | Channels | URL |
 |---|---:|---|
-| Measured 1080p | 2166 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u` |
+| Measured 1080p | 2174 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u` |
 | Measured 4K / 2160p | 2 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/4k.m3u` |
-| Measured 720p | 1576 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/720p.m3u` |
-| Measured SD (below 720p) | 717 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/sd.m3u` |
+| Measured 720p | 1572 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/720p.m3u` |
+| Measured SD (below 720p) | 713 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/sd.m3u` |
 
 ## Community tier
 

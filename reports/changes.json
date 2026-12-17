@@ -1,11 +1,11 @@
 {
-  "reference_time": "2026-12-17T17:22:26Z",
-  "baseline_reference_time": "2026-12-17T09:58:32Z",
+  "reference_time": "2026-12-17T22:56:15Z",
+  "baseline_reference_time": "2026-12-17T17:22:26Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 676,
-    "verified_playlist": 580,
+    "verified_playlist": 576,
     "excluded": 193,
     "pending_authorization": 5,
     "quarantined": 174,
@@ -14,31 +14,31 @@
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 2,
-    "newly_quarantined": 1,
-    "restored": 2,
+    "newly_failing": 1,
+    "newly_quarantined": 0,
+    "restored": 0,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 176,
-    "restricted": 46,
+    "intermittent": 177,
+    "restricted": 45,
     "unknown": 9,
-    "unreachable": 21,
-    "working": 424
+    "unreachable": 22,
+    "working": 423
   },
   "latest_run": {
-    "run_id": "run-20261217T171326Z",
-    "started_at": "2026-12-17T17:13:26Z",
-    "finished_at": "2026-12-17T17:22:26Z",
+    "run_id": "run-20261217T224900Z",
+    "started_at": "2026-12-17T22:49:00Z",
+    "finished_at": "2026-12-17T22:56:15Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 869,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 65,
+      "GEO_RESTRICTED": 66,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 34,
+      "TIMEOUT": 29,
       "UNAVAILABLE": 152,
-      "UNKNOWN": 60,
+      "UNKNOWN": 64,
       "VERIFIED_WORKING": 547
     }
   },
@@ -69,9 +69,7 @@
     "playlist_files": 554,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [
-    "1 channel(s) newly quarantined (failing repeatedly)"
-  ],
+  "attention": [],
   "lists": {
     "new_candidates": [],
     "new_published": [],
@@ -79,42 +77,15 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "channel-7-th",
-        "name": "Channel 7",
-        "country": "th",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "zdf",
-        "name": "ZDF",
-        "country": "de",
+        "id": "hoy-tv",
+        "name": "HOY TV",
+        "country": "hk",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
-    "newly_quarantined": [
-      {
-        "id": "zdf",
-        "name": "ZDF",
-        "country": "de",
-        "since": "2026-12-17T17:17:25Z"
-      }
-    ],
-    "restored": [
-      {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
-        "restored_at": "2026-12-17T17:15:35Z"
-      },
-      {
-        "id": "world-channel",
-        "name": "World Channel",
-        "country": "us",
-        "restored_at": "2026-12-17T17:17:57Z"
-      }
-    ],
+    "newly_quarantined": [],
+    "restored": [],
     "removed": []
   },
   "truncated": {},
@@ -122,14 +93,14 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 676,
-      "verified": 580,
-      "not_verified": 96,
+      "verified": 576,
+      "not_verified": 100,
       "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 321,
+        "1080p": 329,
         "4k": 1,
-        "720p": 197,
-        "sd": 71
+        "720p": 193,
+        "sd": 67
       }
     },
     "community": {

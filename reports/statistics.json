@@ -1,5 +1,5 @@
 {
-  "reference_time": "2026-12-17T17:22:26Z",
+  "reference_time": "2026-12-17T22:56:15Z",
   "records": {
     "approved": 869,
     "pending": 5,
@@ -10,39 +10,39 @@
   "countries": 102,
   "languages": 66,
   "categories": 15,
-  "verified_playlist_channels": 580,
+  "verified_playlist_channels": 576,
   "playlist_files": 554,
   "latest_run": {
-    "run_id": "run-20261217T171326Z",
-    "started_at": "2026-12-17T17:13:26Z",
-    "finished_at": "2026-12-17T17:22:26Z",
+    "run_id": "run-20261217T224900Z",
+    "started_at": "2026-12-17T22:49:00Z",
+    "finished_at": "2026-12-17T22:56:15Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 869,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 65,
+      "GEO_RESTRICTED": 66,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 34,
+      "TIMEOUT": 29,
       "UNAVAILABLE": 152,
-      "UNKNOWN": 60,
+      "UNKNOWN": 64,
       "VERIFIED_WORKING": 547
     }
   },
   "latest_run_status_counts": {
     "VERIFIED_WORKING": 547,
     "UNAVAILABLE": 152,
-    "GEO_RESTRICTED": 65,
+    "GEO_RESTRICTED": 66,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 34,
+    "TIMEOUT": 29,
     "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 60,
+    "UNKNOWN": 64,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 28,
-    "geo-restricted": 45,
+    "currently-failing": 29,
+    "geo-restricted": 44,
     "previously-working": 50,
     "unknown": 6,
     "verified-recently": 547
@@ -891,14 +891,14 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 676,
-      "verified": 580,
-      "not_verified": 96,
+      "verified": 576,
+      "not_verified": 100,
       "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 321,
+        "1080p": 329,
         "4k": 1,
-        "720p": 197,
-        "sd": 71
+        "720p": 193,
+        "sd": 67
       }
     },
     "community": {
