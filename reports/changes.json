@@ -1,14 +1,14 @@
 {
-  "reference_time": "2026-12-18T16:55:17Z",
-  "baseline_reference_time": "2026-12-18T09:44:42Z",
+  "reference_time": "2026-12-18T22:56:26Z",
+  "baseline_reference_time": "2026-12-18T16:55:17Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 677,
-    "verified_playlist": 588,
+    "verified_playlist": 582,
     "excluded": 191,
     "pending_authorization": 5,
-    "quarantined": 172,
+    "quarantined": 171,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
@@ -16,30 +16,30 @@
     "duplicates_removed": 0,
     "newly_failing": 0,
     "newly_quarantined": 0,
-    "restored": 2,
+    "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 161,
+    "intermittent": 163,
     "restricted": 46,
     "unknown": 9,
-    "unreachable": 21,
-    "working": 440
+    "unreachable": 20,
+    "working": 439
   },
   "latest_run": {
-    "run_id": "run-20261218T164741Z",
-    "started_at": "2026-12-18T16:47:41Z",
-    "finished_at": "2026-12-18T16:55:17Z",
+    "run_id": "run-20261218T224735Z",
+    "started_at": "2026-12-18T22:47:35Z",
+    "finished_at": "2026-12-18T22:56:26Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 68,
-      "INVALID_STREAM": 12,
-      "TIMEOUT": 36,
-      "UNAVAILABLE": 147,
-      "UNKNOWN": 49,
-      "VERIFIED_WORKING": 554
+      "GEO_RESTRICTED": 71,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 35,
+      "UNAVAILABLE": 160,
+      "UNKNOWN": 59,
+      "VERIFIED_WORKING": 531
     }
   },
   "discovery": {
@@ -79,16 +79,10 @@
     "newly_quarantined": [],
     "restored": [
       {
-        "id": "maxima-tv-ve",
-        "name": "Maxima TV",
-        "country": "ve",
-        "restored_at": "2026-12-18T16:51:14Z"
-      },
-      {
-        "id": "mercurio-noticias-ar",
-        "name": "Mercurio Noticias",
-        "country": "ar",
-        "restored_at": "2026-12-18T16:47:45Z"
+        "id": "topestrada-tv-mk",
+        "name": "TopEstrada TV",
+        "country": "mk",
+        "restored_at": "2026-12-18T22:49:54Z"
       }
     ],
     "removed": []
@@ -98,33 +92,33 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 677,
-      "verified": 588,
-      "not_verified": 89,
+      "verified": 582,
+      "not_verified": 95,
       "with_measured_quality": 591,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 323,
         "4k": 1,
-        "720p": 196,
+        "720p": 197,
         "sd": 70
       }
     },
     "community": {
-      "published": 4342,
-      "verified": 3918,
+      "published": 4318,
+      "verified": 3894,
       "untested": 424,
-      "held_back_after_failed_check": 3115,
+      "held_back_after_failed_check": 3139,
       "never_checked": 0,
       "catalog_streams": 7457,
       "catalog_built_at": "2026-12-18T16:55:32Z",
       "verified_days": 7,
-      "countries": 160,
+      "countries": 161,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 657,
-        "invalid": 1059,
+        "intermittent": 633,
+        "invalid": 1061,
         "restricted": 185,
         "unknown": 206,
-        "unreachable": 2052,
+        "unreachable": 2074,
         "working": 3298
       },
       "removed_at_generation": {},
@@ -132,22 +126,17 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 724
+          "streams": 721
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 553
+          "streams": 552
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 149
-        },
-        {
-          "code": "ru",
-          "name": "Russia",
-          "streams": 134
+          "streams": 148
         },
         {
           "code": "fr",
@@ -158,6 +147,11 @@
           "code": "uk",
           "name": "United Kingdom",
           "streams": 123
+        },
+        {
+          "code": "ru",
+          "name": "Russia",
+          "streams": 116
         },
         {
           "code": "cl",
