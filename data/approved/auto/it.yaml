@@ -13,14 +13,14 @@ channels:
   - entertainment
   website: https://www.mediasetplay.mediaset.it/20mediaset
   stream:
-    url: https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(lb)/index.m3u8
+    url: https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/it.m3u
     evidence_url: https://www.mediasetplay.mediaset.it/20mediaset
-    evidence_summary: 'Automated owner-domain match: CDN hostname live3-mediaset-it.akamaized.net is named for the broadcaster''s
-      domain ''mediaset'' (mediaset.it). Channel metadata from iptv-org/database.'
+    evidence_summary: 'Automated owner-domain match: stream host live02-seg.msf.cdn.mediaset.net (mediaset.net) shares the
+      broadcaster''s domain name ''mediaset'' (mediaset.it). Channel metadata from iptv-org/database.'
     evidence_checked: null
     notes: ''
     method: automated-domain-match
@@ -35,7 +35,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-18'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -740,14 +740,14 @@ channels:
   - series
   website: http://www.mediaset.it/topcrime/
   stream:
-    url: https://live3-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8
+    url: https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/it.m3u
     evidence_url: http://www.mediaset.it/topcrime/
-    evidence_summary: 'Automated owner-domain match: CDN hostname live3-mediaset-it.akamaized.net is named for the broadcaster''s
-      domain ''mediaset'' (mediaset.it). Channel metadata from iptv-org/database.'
+    evidence_summary: 'Automated owner-domain match: stream host live02-seg.msf.cdn.mediaset.net (mediaset.net) shares the
+      broadcaster''s domain name ''mediaset'' (mediaset.it). Channel metadata from iptv-org/database.'
     evidence_checked: null
     notes: ''
     method: automated-domain-match
@@ -762,7 +762,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-18'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

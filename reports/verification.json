@@ -4,12 +4,12 @@
     "started_at": "2026-12-17T22:49:00Z",
     "finished_at": "2026-12-17T22:56:15Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 869,
+    "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 66,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 29,
+      "TIMEOUT": 28,
       "UNAVAILABLE": 152,
       "UNKNOWN": 64,
       "VERIFIED_WORKING": 547
@@ -19203,21 +19203,6 @@
           "variants": 1
         },
         "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "zas-tv-do",
-        "status": "TIMEOUT",
-        "checked_at": "2026-12-17T22:49:48Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "no response within 10s",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261217T224900Z"
-        },
-        "method": "httpx",
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {

@@ -12,12 +12,12 @@
 |---|---:|
 | Published channels | 676 |
 | In verified playlist | 576 |
-| Quarantined | 174 |
-| Excluded approved records | 193 |
+| Quarantined | 173 |
+| Excluded approved records | 192 |
 | Pending authorization | 5 |
 | New candidates discovered (not published) | 0 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 2 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 0 |
@@ -63,23 +63,31 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 679 |
+| aggregator-host | 1080 |
+| already-curated | 583 |
+| closed | 89 |
+| duplicate-channel-in-other-source | 175 |
+| duplicate-of-existing | 3 |
+| excluded-category | 1452 |
+| host-not-owned-by-broadcaster | 9083 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1102 |
+| no-database-entry | 2811 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 566 |
+| streams | 22908 |
+| subscription-service | 123 |
+| url-policy | 5079 |
+
+## Channels updated (metadata or URL) (2)
+
+| Channel | Country | Detail |
+|---|---|---|
+| 20 (`20-it`) | it | fields: ['stream_url'], url_changed: True |
+| Top Crime (`top-crime-it`) | it | fields: ['stream_url'], url_changed: True |
 
 ## Newly failing (1)
 

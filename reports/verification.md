@@ -3,7 +3,7 @@
 - Run: `run-20261217T224900Z`
 - Started: 2026-12-17T22:49:00Z (UTC) · Finished: 2026-12-17T22:56:15Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 869
+- Channels checked: 868
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -12,7 +12,7 @@ Results describe reachability **from the checker's network location at that time
 | `AUTH_REQUIRED` | 2 |
 | `GEO_RESTRICTED` | 66 |
 | `INVALID_STREAM` | 9 |
-| `TIMEOUT` | 29 |
+| `TIMEOUT` | 28 |
 | `UNAVAILABLE` | 152 |
 | `UNKNOWN` | 64 |
 | `VERIFIED_WORKING` | 547 |
@@ -877,7 +877,6 @@ Results describe reachability **from the checker's network location at that time
 | Yuma Channel 73 | `VERIFIED_WORKING` | 5 | 200 | 21 ms | 2026-12-17T22:53:43Z | 1080p |
 | Z | `UNAVAILABLE` | 2 | – | – | 2026-12-17T22:51:57Z | connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed |
 | Zarok TV | `VERIFIED_WORKING` | 5 | 200 | 416 ms | 2026-12-17T22:51:52Z | 1080p |
-| ZAS TV | `TIMEOUT` | 2 | – | – | 2026-12-17T22:49:48Z | no response within 10s |
 | ZB Cartoon | `VERIFIED_WORKING` | 5 | 200 | 924 ms | 2026-12-17T22:50:24Z | 1080p |
 | ZB Cinema | `VERIFIED_WORKING` | 5 | 200 | 955 ms | 2026-12-17T22:52:54Z | 1080p |
 | ZB Music | `VERIFIED_WORKING` | 5 | 200 | 952 ms | 2026-12-17T22:53:19Z | 1080p |
@@ -897,13 +896,13 @@ Compared with the run at 2026-12-17T17:22:26Z (UTC).
 |---|---:|
 | New candidates discovered (not published) | 0 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 2 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 0 |
 | Restored (verified again after quarantine) | 0 |
 | Removed from publication | 0 |
 
-Published 676 · verified playlist 576 · quarantined 174 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
+Published 676 · verified playlist 576 · quarantined 173 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
 Tiers: official 676 (576 verified) · community 3871 verified / 422 untested · free VOD 9037 items.
