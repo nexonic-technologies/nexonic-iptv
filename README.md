@@ -170,13 +170,13 @@ channel data. Do not edit them by hand.
 | Channels in `all.m3u` | 4547 |
 | Countries | 162 |
 | Languages | 92 |
-| Working at the latest check (`verified.m3u`) | 4450 |
+| Working at the latest check (`verified.m3u`) | 4455 |
 | Waiting for a check (`playlists/community/untested.m3u`) | 422 |
 | Held back after a failed check (retried automatically) | 3132 |
 | Free movies and series (VOD) | 9037 |
 | Open media videos (documentaries, animation, science) | 3760 |
 | Free radio stations | 30000 |
-| Latest check (UTC) | 2026-12-18T07:20:34Z |
+| Latest check (UTC) | 2026-12-18T09:45:00Z |
 
 Every channel is checked automatically; a channel that stops working leaves the playlists until a later check succeeds, and a new one joins after its first successful check.
 
@@ -187,15 +187,15 @@ Every channel is checked automatically; a channel that stops working leaves the 
 | Change | Channels | Which |
 |---|---:|---|
 | New channels added | 0 | - |
-| Working again (back in the playlists) | 3 | 🇺🇸 LIVExLIVE, 🇱🇺 RTL Web Radio TV, 🇬🇷 Star Channel International |
-| Stopped working (taken out until they recover) | 4 | 🇵🇪 America Internacional, 🇩🇪 Finest TV, 🇧🇦 RTV Zenica, 🇲🇰 TopEstrada TV |
+| Working again (back in the playlists) | 1 | 🇩🇪 Finest TV |
+| Stopped working (taken out until they recover) | 1 | 🇦🇷 Mercurio Noticias |
 | Removed for good | 0 | - |
 
 **Last 7 days:**
 
 | Date | New | Working again | Stopped working | Official channels working |
 |---|---:|---:|---:|---:|
-| 2026-12-18 | 0 | 3 | 4 | 447 |
+| 2026-12-18 | 0 | 1 | 1 | 443 |
 | 2026-12-17 | 0 | 0 | 0 | 423 |
 | 2026-12-16 | 2 | 5 | 3 | 423 |
 | 2026-12-15 | 1 | 7 | 8 | 434 |

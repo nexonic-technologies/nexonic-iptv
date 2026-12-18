@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-18T07:20:05Z",
-  "baseline_reference_time": "2026-12-17T22:56:15Z",
+  "reference_time": "2026-12-18T09:44:42Z",
+  "baseline_reference_time": "2026-12-18T07:20:05Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 676,
-    "verified_playlist": 579,
+    "verified_playlist": 584,
     "excluded": 192,
     "pending_authorization": 5,
     "quarantined": 174,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
-    "updated": 2,
+    "updated": 0,
     "duplicates_removed": 0,
     "newly_failing": 4,
-    "newly_quarantined": 4,
-    "restored": 3,
+    "newly_quarantined": 1,
+    "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 153,
-    "restricted": 44,
+    "intermittent": 156,
+    "restricted": 46,
     "unknown": 9,
-    "unreachable": 23,
-    "working": 447
+    "unreachable": 22,
+    "working": 443
   },
   "latest_run": {
-    "run_id": "run-20261218T071231Z",
-    "started_at": "2026-12-18T07:12:31Z",
-    "finished_at": "2026-12-18T07:20:05Z",
+    "run_id": "run-20261218T093643Z",
+    "started_at": "2026-12-18T09:36:43Z",
+    "finished_at": "2026-12-18T09:44:42Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 68,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 30,
-      "UNAVAILABLE": 134,
-      "UNKNOWN": 66,
-      "VERIFIED_WORKING": 559
+      "GEO_RESTRICTED": 67,
+      "INVALID_STREAM": 15,
+      "TIMEOUT": 38,
+      "UNAVAILABLE": 152,
+      "UNKNOWN": 51,
+      "VERIFIED_WORKING": 543
     }
   },
   "discovery": {
@@ -70,106 +70,57 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "4 channel(s) newly quarantined (failing repeatedly)"
+    "1 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
     "new_published": [],
-    "updated": [
-      {
-        "id": "20-it",
-        "name": "20",
-        "country": "it",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      },
-      {
-        "id": "top-crime-it",
-        "name": "Top Crime",
-        "country": "it",
-        "fields": [
-          "stream_url"
-        ],
-        "url_changed": true
-      }
-    ],
+    "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
-        "error": "connection error: ConnectError"
+        "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "finest-tv-de",
-        "name": "Finest TV",
-        "country": "de",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "rtv-zenica-ba",
-        "name": "RTV Zenica",
-        "country": "ba",
+        "id": "mercurio-noticias-ar",
+        "name": "Mercurio Noticias",
+        "country": "ar",
         "state": "unreachable",
         "error": "HTTP 404 (stream not found)"
       },
       {
-        "id": "topestrada-tv-mk",
-        "name": "TopEstrada TV",
-        "country": "mk",
+        "id": "s4c",
+        "name": "S4C",
+        "country": "uk",
         "state": "unreachable",
-        "error": "no response within 10s"
+        "error": "variant playlist: HTTP 404 (stream not found)"
+      },
+      {
+        "id": "servustv",
+        "name": "ServusTV",
+        "country": "at",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "since": "2026-12-18T07:14:51Z"
-      },
-      {
-        "id": "finest-tv-de",
-        "name": "Finest TV",
-        "country": "de",
-        "since": "2026-12-18T07:13:16Z"
-      },
-      {
-        "id": "rtv-zenica-ba",
-        "name": "RTV Zenica",
-        "country": "ba",
-        "since": "2026-12-18T07:12:39Z"
-      },
-      {
-        "id": "topestrada-tv-mk",
-        "name": "TopEstrada TV",
-        "country": "mk",
-        "since": "2026-12-18T07:14:40Z"
+        "id": "mercurio-noticias-ar",
+        "name": "Mercurio Noticias",
+        "country": "ar",
+        "since": "2026-12-18T09:36:47Z"
       }
     ],
     "restored": [
       {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "restored_at": "2026-12-18T07:15:49Z"
-      },
-      {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
-        "restored_at": "2026-12-18T07:14:32Z"
-      },
-      {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
-        "restored_at": "2026-12-18T07:16:09Z"
+        "id": "finest-tv-de",
+        "name": "Finest TV",
+        "country": "de",
+        "restored_at": "2026-12-18T09:37:31Z"
       }
     ],
     "removed": []
@@ -179,14 +130,14 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 676,
-      "verified": 579,
-      "not_verified": 97,
+      "verified": 584,
+      "not_verified": 92,
       "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 322,
+        "1080p": 328,
         "4k": 1,
-        "720p": 199,
-        "sd": 68
+        "720p": 196,
+        "sd": 65
       }
     },
     "community": {
