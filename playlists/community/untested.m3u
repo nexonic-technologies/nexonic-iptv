@@ -56,7 +56,7 @@ https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="Eurocom.bg@SD" tvg-name="Eurocom" tvg-country="BG" tvg-language="Bulgarian" group-title="Untested | Bulgaria" x-tier="community" x-status="untested" x-quality="sd",Eurocom
 https://live.ecomservice.bg/hls/stream.m3u8
 #EXTINF:-1 tvg-id="BeninTVJunior.bj@SD" tvg-name="Benin TV Junior" tvg-country="BJ" tvg-language="French" tvg-logo="https://i.imgur.com/bWxjtuJ.png" group-title="Untested | Benin" x-tier="community" x-status="untested" x-quality="720p",Benin TV Junior
-https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
+https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal14ValleAltoTelevision.bo@SD" tvg-name="Canal 14 Valle Alto Television" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/I1eVjLs.jpeg" group-title="Untested | Bolivia" x-tier="community" x-status="untested" x-quality="720p",Canal 14 Valle Alto Television
 https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="Band Sports" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="1080p",Band Sports
@@ -85,8 +85,6 @@ https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8
 https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAssembleiaPiaui.br@SD" tvg-name="TV Assembleia Piaui" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/eMguSjM.png" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="sd",TV Assembleia Piaui
 https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-name="TV Brasil Oeste" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/noqGfuy.png" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="1080p",TV Brasil Oeste
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVEncontrodasAguas.br@SD" tvg-name="TV Encontro das Aguas" tvg-country="BR" tvg-language="Portuguese" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="sd",TV Encontro das Aguas
 https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVProfissao.br@SD" tvg-name="TV Profissao" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/c33suOT.png" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="sd",TV Profissao
@@ -197,8 +195,8 @@ https://barinaslive1.boldmss.com/RCN/RCN.isml/RCN.m3u8
 https://mdstrm.com/live-stream-playlist/6952e02d19eabace52e2885f.m3u8
 #EXTINF:-1 tvg-id="OndambientalTV.co@SD" tvg-name="Ondambiental TV" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/u5804Au.jpg" group-title="Untested | Colombia" x-tier="community" x-status="untested" x-quality="sd",Ondambiental TV
 https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8
-#EXTINF:-1 tvg-id="VMLatino.cr@SD" tvg-name="VM Latino" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Dvo1b82.png" group-title="Untested | Costa Rica" x-tier="community" x-status="untested" x-quality="720p",VM Latino
-https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8
+#EXTINF:-1 tvg-id="SOYPlanchaTV.cr@SD" tvg-name="SOY Plancha TV" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg" group-title="Untested | Costa Rica" x-tier="community" x-status="untested" x-quality="720p",SOY Plancha TV
+https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
 #EXTINF:-1 tvg-id="RIK1.cy@SD" tvg-name="RIK 1" tvg-country="CY" tvg-language="Greek" tvg-logo="https://i.imgur.com/31eq4lS.png" group-title="Untested | Cyprus" x-tier="community" x-status="untested" x-quality="sd",RIK 1
 https://l6.cloudskep.com/rikct/rik1/playlist.m3u8
 #EXTINF:-1 tvg-id="RIK2.cy@SD" tvg-name="RIK 2" tvg-country="CY" tvg-language="Greek" tvg-logo="https://i.imgur.com/EZUDmtI.png" group-title="Untested | Cyprus" x-tier="community" x-status="untested" x-quality="sd",RIK 2
@@ -215,22 +213,14 @@ https://ma.anixa.tv/clips/stream/aristo/index.m3u8
 https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8
 #EXTINF:-1 tvg-id="labor14.de@HD" tvg-name="labor14" tvg-country="DE" tvg-language="German" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="sd",labor14
 https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="MDRFernsehen.de@Sachsen" tvg-name="MDR Fernsehen" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="1080p",MDR Fernsehen
-https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8
-#EXTINF:-1 tvg-id="MDRFernsehen.de@SachsenAnhalt" tvg-name="MDR Fernsehen (Sachsen Anhalt)" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="1080p",MDR Fernsehen (Sachsen Anhalt)
-https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
 #EXTINF:-1 tvg-id="OKKaiserslautern.de@SD" tvg-name="OK Kaiserslautern" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/MRrETTh.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",OK Kaiserslautern
 https://s.ok54.de/abr_okkl/webstream/playlist.m3u8
 #EXTINF:-1 tvg-id="OKRheinMain.de@SD" tvg-name="OK Rhein-Main" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/XsmPI4N.jpg" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="sd",OK Rhein-Main
 https://s.ok54.de/mok-rm/mok-rm/playlist.m3u8
 #EXTINF:-1 tvg-id="OK4.de@SD" tvg-name="OK4" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/cUlMOlt.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",OK4
 https://s.ok54.de/abr_ok4/live/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioBremenFernsehen.de@SD" tvg-name="Radio Bremen Fernsehen" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="1080p",Radio Bremen Fernsehen
-https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
 #EXTINF:-1 tvg-id="RocklandTV.de@SD" tvg-name="Rockland TV" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/6ve1FTN.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="sd",Rockland TV
 https://live.creacast.com/rockland-radio/smil:rockland-radio.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Unserding.de@SD" tvg-name="Unserding" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/4j4MZTT.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Unserding
-https://srde.akamaized.net/hls/live/2031842/visualradio-unserding/index.m3u8
 #EXTINF:-1 tvg-id="DR2.dk@SD" tvg-name="DR2" tvg-country="DK" tvg-language="Danish" tvg-logo="https://i.imgur.com/7bYtukP.png" group-title="Untested | Denmark" x-tier="community" x-status="untested" x-quality="1080p",DR2
 https://drlivedr2hls.akamaized.net/hls/live/2113623/drlivedr2/master.m3u8
 #EXTINF:-1 tvg-id="CNA.dz@SD" tvg-name="CNA" tvg-country="DZ" tvg-language="Arabic;French" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="Untested | Algeria" x-tier="community" x-status="untested" x-quality="sd",CNA
@@ -243,8 +233,6 @@ https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=
 https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/fd4ab346-b4e3-4628-abf0-b5a1bc192428.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec@SD" tvg-name="Teleamazonas (Quito)" tvg-country="EC" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" group-title="Untested | Ecuador" x-tier="community" x-status="untested" x-quality="1080p",Teleamazonas (Quito)
 https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/playlist.m3u8
-#EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-name="NogoumFMTV" tvg-country="EG" tvg-language="Arabic" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Untested | Egypt" x-tier="community" x-status="untested" x-quality="sd",NogoumFMTV
-https://nogoumtv.nrpstream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Beteve.es@SD" tvg-name="Beteve" tvg-country="ES" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png" group-title="Untested | Spain" x-tier="community" x-status="untested" x-quality="1080p",Beteve
 https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 #EXTINF:-1 tvg-id="Historia.es@HD" tvg-name="Historia" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="Untested | Spain" x-tier="community" x-status="untested" x-quality="1080p",Historia
@@ -337,6 +325,8 @@ https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8
 https://mumt03.tangotv.in/Dsly5z3HAWAKENINGTV/index.m3u8
 #EXTINF:-1 tvg-id="B4UBhojpuri.in@Plus" tvg-name="B4U Bhojpuri (Plus)" tvg-country="IN" tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",B4U Bhojpuri (Plus)
 https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
+#EXTINF:-1 tvg-id="BTTV.in@SD" tvg-name="BT TV" tvg-country="IN" tvg-language="English" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="720p",BT TV
+https://feeds.intoday.in/bttv/itgd.m3u8
 #EXTINF:-1 tvg-id="DharsanTV.in@SD" tvg-name="Dharsan TV" tvg-country="IN" tvg-language="Tamil" tvg-logo="https://play-lh.googleusercontent.com/brn76ZzRlqS8ylZVVcc5ZFWcqUp36iJ82WyzwiQ8-Nqi_8pIZZ_gsMCXNn6YiLhOEQ" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="720p",Dharsan TV
 https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8
 #EXTINF:-1 tvg-id="FaktMarathi.in@SD" tvg-name="Fakt Marathi" tvg-country="IN" tvg-language="Marathi" tvg-logo="https://dtil.tmsimg.com/assets/s143038_ld_h15_aa.png?lock=720x540" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="720p",Fakt Marathi
@@ -619,8 +609,12 @@ https://cdn-01.bonus-tv.ru/u/playlist.m3u8
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaEnglish.sa@SD" tvg-name="Al Arabiya English" tvg-country="SA" tvg-language="English" tvg-logo="https://english.alarabiya.net/.resources/aa-fe-templating/webresources/dist/assets/gfx/logo/en-night-logo.svg" group-title="Untested | Saudi Arabia" x-tier="community" x-status="untested" x-quality="1080p",Al Arabiya English
 https://shls-live-enc.edgenextcdn.net/out/v1/07a6ab2d57b2453a91bbdd2d46b5865a/index.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" tvg-name="Al Quran Al Kareem TV" tvg-country="SA" tvg-language="Arabic" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" group-title="Untested | Saudi Arabia" x-tier="community" x-status="untested" x-quality="1080p",Al Quran Al Kareem TV
+https://m3u8-byte.alwaysdata.net/live/7.m3u8
 #EXTINF:-1 tvg-id="Kunskapskanalen.se@HD" tvg-name="Kunskapskanalen" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Kunskapskanalen_2017.svg/960px-Kunskapskanalen_2017.svg.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="1080p",Kunskapskanalen
 https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-id="CNBCAsia.sg@HD" tvg-name="CNBC Asia" tvg-country="SG" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/CNBC_2025.svg" group-title="Untested | Singapore" x-tier="community" x-status="untested" x-quality="1080p",CNBC Asia
+https://freem3u.xyz/api/live/play.m3u8?vid=9855
 #EXTINF:-1 tvg-id="TVRaj.sk@SD" tvg-name="TV Raj" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://i.imgur.com/CGckMyx.png" group-title="Untested | Slovakia" x-tier="community" x-status="untested" x-quality="720p",TV Raj
 https://ottst05.flexitv.sk/2827-tv-pc.m3u8
 #EXTINF:-1 tvg-id="TVOCanal23.sv@SD" tvg-name="TVO Canal 23" tvg-country="SV" tvg-language="Spanish" tvg-logo="https://i.imgur.com/nsXXEUZ.png" group-title="Untested | El Salvador" x-tier="community" x-status="untested" x-quality="720p",TVO Canal 23
@@ -773,14 +767,8 @@ https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/h
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="SimayeAzadi.uk@SD" tvg-name="Simaye Azadi" tvg-country="UK" tvg-language="Persian" tvg-logo="https://i.imgur.com/yXcczMq.png" group-title="Untested | United Kingdom" x-tier="community" x-status="untested" x-quality="1080p",Simaye Azadi
 https://simaytv.akamaized.net/hls/live/2043550/simayhls/index.m3u8
-#EXTINF:-1 tvg-id="ARTNTV.us@SD" tvg-name="ARTN TV" tvg-country="US" tvg-language="Russian;Armenian" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",ARTN TV
-https://streamer1.connectto.com/ARTN_mobile/index.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.us@Portugal" tvg-name="AXN White (Portugal)" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",AXN White (Portugal)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a
-#EXTINF:-1 tvg-id="CMAC1.us@SD" tvg-name="CMAC 1" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/PYhdQy9.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",CMAC 1
-https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="CMAC3.us@SD" tvg-name="CMAC 3" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/ToZzguz.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",CMAC 3
-https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8
 #EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-name="ESPN 7 Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",ESPN 7 Latin America
 https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 #EXTINF:-1 tvg-id="EstrellaGames.us@SD" tvg-name="Estrella Games" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Z52nEnH.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Estrella Games
@@ -795,6 +783,8 @@ https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1
 https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",National Geographic Latin America
 https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8
+#EXTINF:-1 tvg-id="NBATV.us@SD" tvg-name="NBA TV" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",NBA TV
+http://rezofoot.tv/NBATV/index.m3u8
 #EXTINF:-1 tvg-id="Newsy.us@SD" tvg-name="Newsy" tvg-country="US" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Newsy_2021.svg/960px-Newsy_2021.svg.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Newsy
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
 #EXTINF:-1 tvg-id="PTLTVNetwork.us@SD" tvg-name="PTL TV Network" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/EhISpCd.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",PTL TV Network
@@ -829,12 +819,26 @@ https://fl.biztv.media/MiMiTV_720/playlist.m3u8
 https://stmv1.srvstm.com/tnovideo1/tnovideo1/playlist.m3u8
 #EXTINF:-1 tvg-id="TorococoTV.ve@SD" tvg-name="Torococo TV" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png" group-title="Untested | Venezuela" x-tier="community" x-status="untested" x-quality="720p",Torococo TV
 https://us.streaminghd.cl/torococotelevision/video.m3u8
-#EXTINF:-1 tvg-id="TVes.ve@SD" tvg-name="TVes" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/QX5DVUB.png" group-title="Untested | Venezuela" x-tier="community" x-status="untested" x-quality="1080p",TVes
-https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8
 #EXTINF:-1 tvg-id="Venevision.ve@SD" tvg-name="Venevision" tvg-country="VE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="Untested | Venezuela" x-tier="community" x-status="untested" x-quality="sd",Venevision
 https://venevision-ioriver-cdn.encoders.immergo.tv/3/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="DongNaiTV2.vn@SD" tvg-name="Dong Nai TV 2" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://i.imgur.com/tNKPSkO.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",Dong Nai TV 2
+https://freem3u.xyz/api/live/play.m3u8?vid=255
 #EXTINF:-1 tvg-id="DongThapTV.vn@SD" tvg-name="Dong Thap TV" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://i.ibb.co/XFX7yw0/logo2-1.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="720p",Dong Thap TV
 https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
+#EXTINF:-1 tvg-id="HiTV.vn@SD" tvg-name="HiTV" tvg-country="VN" tvg-language="Vietnamese" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",HiTV
+https://freem3u.xyz/api/live/play.m3u8?vid=32
+#EXTINF:-1 tvg-id="HTV1.vn@SD" tvg-name="HTV1" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",HTV1
+https://freem3u.xyz/api/live/play.m3u8?vid=190
+#EXTINF:-1 tvg-id="HTV2.vn@HD" tvg-name="HTV2" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",HTV2
+https://freem3u.xyz/api/live/play.m3u8?vid=191
+#EXTINF:-1 tvg-id="HTV3.vn@SD" tvg-name="HTV3" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",HTV3
+https://freem3u.xyz/api/live/play.m3u8?vid=192
+#EXTINF:-1 tvg-id="HTV4.vn@HD" tvg-name="HTV4" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",HTV4
+https://freem3u.xyz/api/live/play.m3u8?vid=9
+#EXTINF:-1 tvg-id="HTVCPlus.vn@SD" tvg-name="HTVC Plus" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://i.ibb.co/BVckCtnc/IMG-2902.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",HTVC Plus
+https://freem3u.xyz/api/live/play.m3u8?vid=132
+#EXTINF:-1 tvg-id="ONO2TV.vn@SD" tvg-name="ON O2TV" tvg-country="VN" tvg-language="Vietnamese" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",ON O2TV
+https://freem3u.xyz/api/live/play.m3u8?vid=136
 #EXTINF:-1 tvg-id="VinhLongTV2.vn@SD" tvg-name="Vinh Long TV 2" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://i.imgur.com/iluoazf.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",Vinh Long TV 2
 https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="SABC1.za@SD" tvg-name="SABC 1" tvg-country="ZA" tvg-language="English" tvg-logo="https://i.imgur.com/G8OXWe4.png" group-title="Untested | South Africa" x-tier="community" x-status="untested" x-quality="720p",SABC 1
