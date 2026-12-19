@@ -229,7 +229,7 @@ https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-id="CanalI.ve@SD" tvg-name="Canal I" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela",Canal I
 https://streaming.canal-i.com/canal-i/live/master.m3u8
-#EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-name="Al Safwa" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="sd",Al Safwa
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-name="Al Safwa" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",Al Safwa
 http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 #EXTINF:-1 tvg-id="AlYaumTV.ae@SD" tvg-name="Al Yaum TV" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/rBixF3P.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",Al Yaum TV
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
@@ -277,7 +277,7 @@ https://live.tcm10.com.br/tcm10hd/stream.m3u8
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBrusque.br@SD" tvg-name="TV Brusque" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/J2EAZPS.png" group-title="Brazil" x-tier="community" x-status="verified" x-quality="720p",TV Brusque
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
-#EXTINF:-1 tvg-id="TVideoNews.br@SD" tvg-name="TVideoNews" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/vstHOYx.png" group-title="Brazil" x-tier="community" x-status="verified" x-quality="sd",TVideoNews
+#EXTINF:-1 tvg-id="TVideoNews.br@SD" tvg-name="TVideoNews" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/vstHOYx.png" group-title="Brazil" x-tier="community" x-status="verified" x-quality="1080p",TVideoNews
 https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 #EXTINF:-1 tvg-id="VEJAPlusTV.br@HD" tvg-name="VEJA+ TV" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/n0pxHo4.png" group-title="Brazil" x-tier="community" x-status="verified" x-quality="1080p",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
@@ -329,6 +329,8 @@ https://edge.essastream.com/noticias16/playlist.m3u8
 https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RNN.do@SD" tvg-name="RNN" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/12Z9qPw.png" group-title="Dominican Republic" x-tier="community" x-status="verified" x-quality="1080p",RNN
 https://live.obitv.com.do/canal27.m3u8
+#EXTINF:-1 tvg-id="RNN.do@DOS" tvg-name="RNN (DOS)" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/12Z9qPw.png" group-title="Dominican Republic" x-tier="community" x-status="verified" x-quality="1080p",RNN (DOS)
+https://live.obitv.com.do/canal67.m3u8
 #EXTINF:-1 tvg-id="TelenewsTV.do@SD" tvg-name="Telenews TV" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3878-294x165-FFFFFF.jpg" group-title="Dominican Republic" x-tier="community" x-status="verified" x-quality="1080p",Telenews TV
 https://stream1.28tv.online/TeleNewsCanal40/index.m3u8
 #EXTINF:-1 tvg-id="TelevisiondelEste.do@SD" tvg-name="Television del Este" tvg-country="DO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/mmjbcGr.png" group-title="Dominican Republic" x-tier="community" x-status="verified" x-quality="1080p",Television del Este
@@ -431,7 +433,7 @@ https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
 https://mumt05.tangotv.in/87NeALx2ABPMAJHA/index.m3u8
 #EXTINF:-1 tvg-id="ABPSanjha.in@SD" tvg-name="ABP Sanjha" tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABP_Sanjha.png" group-title="India" x-tier="community" x-status="verified" x-quality="720p",ABP Sanjha
 https://mumt04.tangotv.in/m18aqlK4ABPSANJHA/index.m3u8
-#EXTINF:-1 tvg-id="AkhonKolkata.in@SD" tvg-name="Akhon Kolkata" tvg-country="IN" tvg-language="Bengali" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Akhon Kolkata
+#EXTINF:-1 tvg-id="AkhonKolkata.in@SD" tvg-name="Akhon Kolkata" tvg-country="IN" tvg-language="Bengali" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png" group-title="India" x-tier="community" x-status="verified" x-quality="1080p",Akhon Kolkata
 https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 #EXTINF:-1 tvg-id="AnandaBarta.in@SD" tvg-name="Ananda Barta" tvg-country="IN" tvg-language="Bengali" tvg-logo="https://i.imgur.com/yWo4RaV.jpeg" group-title="India" x-tier="community" x-status="verified" x-quality="720p",Ananda Barta
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
@@ -469,6 +471,8 @@ https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
 https://samitaorigin.tangotv.in/BRKNEWS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="BSTV.in@SD" tvg-name="BSTV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png" group-title="India" x-tier="community" x-status="verified" x-quality="720p",BSTV
 https://zkpywwqbybeg-hls-live.5centscdn.com/bstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BTTV.in@SD" tvg-name="BT TV" tvg-country="IN" tvg-language="English" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png" group-title="India" x-tier="community" x-status="verified" x-quality="720p",BT TV
+https://feeds.intoday.in/bttv/itgd.m3u8
 #EXTINF:-1 tvg-id="C10.in@SD" tvg-name="C-10" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://papaji.freetvindia.com/media/channels/C-10.png" group-title="India" x-tier="community" x-status="verified" x-quality="720p",C-10
 https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ChardiklaGurbaaniTV.in@SD" tvg-name="Chardikla Gurbaani TV" tvg-country="IN" tvg-language="Punjabi" tvg-logo="https://i.imgur.com/NXD8CPq.png" group-title="India" x-tier="community" x-status="verified" x-quality="1080p",Chardikla Gurbaani TV
@@ -587,7 +591,7 @@ https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlis
 https://streams.tangotv.in/MHONENEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MunsifTV.in@SD" tvg-name="Munsif TV" tvg-country="IN" tvg-language="Urdu" tvg-logo="https://i.imgur.com/FQLqnE8.png" group-title="India" x-tier="community" x-status="verified" x-quality="720p",Munsif TV
 https://stream.ottlive.co.in/munsiftv/index.m3u8
-#EXTINF:-1 tvg-id="NationNews.in@SD" tvg-name="Nation News" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png" group-title="India" x-tier="community" x-status="verified" x-quality="1080p",Nation News
+#EXTINF:-1 tvg-id="NationNews.in@SD" tvg-name="Nation News" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png" group-title="India" x-tier="community" x-status="verified" x-quality="720p",Nation News
 https://server.playontv.in/nationnews/index.m3u8
 #EXTINF:-1 tvg-id="NDTV.in@SD" tvg-name="NDTV" tvg-country="IN" tvg-language="English" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ndtv-logo-new.svg/1280px-Ndtv-logo-new.svg.png" group-title="India" x-tier="community" x-status="verified" x-quality="720p",NDTV
 https://yupprestreamliveus.akamaized.net/v1/vglive-sk-401405/0194a671d8dd1ebd416a3e0a8a4524/0194a67abb941ebd47043cd206ba4f/main.m3u8
@@ -915,8 +919,6 @@ https://live.paltodaytv.com/paltv/live/playlist.m3u8
 https://a24-live.argosworkspace.com/a24/index.m3u8
 #EXTINF:-1 tvg-id="MegaTV.py@SD" tvg-name="Mega TV" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/CaA7l86.png" group-title="Paraguay" x-tier="community" x-status="verified" x-quality="1080p",Mega TV
 https://www.desde-paraguay.com/mega.m3u8
-#EXTINF:-1 tvg-id="NPY.py@SD" tvg-name="NPY" tvg-country="PY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/pUEkaiW.png" group-title="Paraguay" x-tier="community" x-status="verified" x-quality="1080p",NPY
-https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="AlArabyTV.qa@SD" tvg-name="Al Araby TV" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/YMqWEe4.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="1080p",Al Araby TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5616
 #EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-name="Al Jazeera Mubasher 24" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/DfJI4t5.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="1080p",Al Jazeera Mubasher 24
@@ -1059,6 +1061,8 @@ https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us@Europe" tvg-name="CNN International" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/dfxefQw.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",CNN International
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us@MENA" tvg-name="CNN International (MENA)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/dfxefQw.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",CNN International (MENA)
+http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us@NorthAmerica" tvg-name="CNN International (North America)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/dfxefQw.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",CNN International (North America)
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us@South" tvg-name="E! Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",E! Latin America
