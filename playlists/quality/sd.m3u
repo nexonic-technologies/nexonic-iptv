@@ -25,8 +25,6 @@ http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
 #EXTINF:-1 tvg-id="BonceTV.cw@SD" tvg-name="Bonce TV" tvg-country="CW" tvg-language="Dutch" group-title="Curacao",Bonce TV
 https://seswa.bonce.tv/hls/bonceswa.m3u8
-#EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-name="Elektrika TV" tvg-country="CZ" tvg-language="Czech" group-title="Czech Republic",Elektrika TV
-https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="FinestTV.de@SD" tvg-name="Finest TV" tvg-country="DE" tvg-language="German;Turkish" group-title="Germany",Finest TV
 https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-name="Sonovision" tvg-country="EC" tvg-language="Spanish" group-title="Ecuador",Sonovision
@@ -101,6 +99,8 @@ https://netstreaming.eu/hd1.m3u8
 https://live.intermediatv.ro/ram/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPiKanal.rs@SD" tvg-name="TV Pi Kanal" tvg-country="RS" tvg-language="Serbian" group-title="Serbia",TV Pi Kanal
 https://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 tvg-id="ANTENNAWar.ru@HD" tvg-name="ANTENNA War" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA War
+https://live.antenna-tv.com/voennye/index.m3u8
 #EXTINF:-1 tvg-id="DanceHits80.ru@SD" tvg-name="DanceHits80" tvg-country="RU" tvg-language="English;Russian" group-title="Russia",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="Istoki.ru@SD" tvg-name="Istoki" tvg-country="RU" tvg-language="Russian" group-title="Russia",Istoki
@@ -123,6 +123,8 @@ https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
 http://ftp.orbita.dn.ua/hls/orbita.m3u8
 #EXTINF:-1 tvg-id="TelekanalRAI.ua@SD" tvg-name="Telekanal RAI" tvg-country="UA" tvg-language="Ukrainian" group-title="Ukraine",Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
+#EXTINF:-1 tvg-id="AnandTV.uk@SD" tvg-name="Anand TV" tvg-country="UK" tvg-language="Malayalam" group-title="United Kingdom",Anand TV
+https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8
 #EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" tvg-name="iHypnosis TV" tvg-country="UK" tvg-language="English;Czech" group-title="United Kingdom",iHypnosis TV
 https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-id="CTNCourtFeed.us@SD" tvg-name="CT-N Court Feed" tvg-country="US" tvg-language="English" group-title="United States",CT-N Court Feed
@@ -139,6 +141,8 @@ https://live.ntdtv.com/cnlive900/playlist.m3u8
 https://maximatv.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/rOvgTZf.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="sd",Cinema 2
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD" tvg-name="MBC 3" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="sd",MBC 3
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
 #EXTINF:-1 tvg-id="DunyaNawTV.af@SD" tvg-name="Dunya Naw TV" tvg-country="AF" tvg-logo="https://i.ibb.co/nQkLgyn/dunya-naw-tv.png" group-title="Afghanistan" x-tier="community" x-status="verified" x-quality="sd",Dunya Naw TV
 https://dunyanhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ZjarrTV.al@SD" tvg-name="Zjarr TV" tvg-country="AL" tvg-language="Albanian" tvg-logo="https://i.imgur.com/hNuWZWe.png" group-title="Albania" x-tier="community" x-status="verified" x-quality="sd",Zjarr TV
@@ -357,8 +361,6 @@ https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 https://cdnbarinas.tvzamora.com/citytv/index.m3u8
 #EXTINF:-1 tvg-id="MarsellaTV.co@SD" tvg-name="Marsella TV" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/wwYOa00.png" group-title="Colombia" x-tier="community" x-status="verified" x-quality="sd",Marsella TV
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
-#EXTINF:-1 tvg-id="PancheTelevision.co@SD" tvg-name="Panche Television" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BJVlOVA.jpeg" group-title="Colombia" x-tier="community" x-status="verified" x-quality="sd",Panche Television
-https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8
 #EXTINF:-1 tvg-id="SatelCanal4.co@SD" tvg-name="Satel Canal 4" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/DCBjzd6.png" group-title="Colombia" x-tier="community" x-status="verified" x-quality="sd",Satel Canal 4
 https://server.asilivehd.com/live/canal4tv.m3u8
 #EXTINF:-1 tvg-id="SoonaTV.co@SD" tvg-name="Soona TV" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg" group-title="Colombia" x-tier="community" x-status="verified" x-quality="sd",Soona TV
@@ -543,8 +545,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playl
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="M6International.fr@SD" tvg-name="M6 International" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/67KIo8a.png" group-title="France" x-tier="community" x-status="verified" x-quality="sd",M6 International
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-name="MCM Top" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="France" x-tier="community" x-status="verified" x-quality="sd",MCM Top
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="PersianaComedy.fr@SD" tvg-name="Persiana Comedy" tvg-country="FR" tvg-language="Persian" tvg-logo="https://i.imgur.com/DBZ3Pi5.png" group-title="France" x-tier="community" x-status="verified" x-quality="sd",Persiana Comedy
 https://comedyhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaFamily.fr@SD" tvg-name="Persiana Family" tvg-country="FR" tvg-language="Persian" tvg-logo="https://i.imgur.com/lMZsuWi.png" group-title="France" x-tier="community" x-status="verified" x-quality="sd",Persiana Family
@@ -627,8 +627,6 @@ https://cdn.pishow.tv/ott/live/453/master.m3u8
 https://cdn.pishow.tv/ott/live/961/master.m3u8
 #EXTINF:-1 tvg-id="ArputharYesuTV.in@SD" tvg-name="Arputhar Yesu TV" tvg-country="IN" tvg-language="Tamil" tvg-logo="https://arputharyesutv.net/wp-content/uploads/2022/07/AR-LOGO-PNG.png" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Arputhar Yesu TV
 https://account33.livebox.co.in/jesushelpshls/live.m3u8
-#EXTINF:-1 tvg-id="AsianetMovies.in@SD" tvg-name="Asianet Movies" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Asianet Movies
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="BhakthiTV.in@SD" tvg-name="Bhakthi TV" tvg-country="IN" tvg-language="Telugu" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Bhakthi TV
 https://cdn.pishow.tv/ott/live/397/master.m3u8
 #EXTINF:-1 tvg-id="CalvaryTV.in@SD" tvg-name="Calvary TV" tvg-country="IN" tvg-language="Telugu" tvg-logo="https://i.imgur.com/BvQzwSp.png" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Calvary TV
@@ -733,8 +731,6 @@ https://cdn.pishow.tv/ott/live/1011/master.m3u8
 https://cdn.pishow.tv/ott/live/1013/master.m3u8
 #EXTINF:-1 tvg-id="MediaOne.in@SD" tvg-name="Media One" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://dtil.tmsimg.com/assets/s143345_ld_h15_aa.png?lock=720x540" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Media One
 https://cdn.pishow.tv/ott/live/1481/master.m3u8
-#EXTINF:-1 tvg-id="MediaVisionLiveTV.in@SD" tvg-name="Media Vision Live TV" tvg-country="IN" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Media Vision Live TV
-https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
 #EXTINF:-1 tvg-id="MediavisionTV.in@SD" tvg-name="Mediavision TV" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://iptv.mediavisionlive.in/image/Media-Vision-TV.png" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Mediavision TV
 https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8
 #EXTINF:-1 tvg-id="MeiAlaiTV.in@SD" tvg-name="Mei Alai TV" tvg-country="IN" tvg-language="Tamil" tvg-logo="https://www.meialai.com/assets/meialai-DBaBUZTH.png" group-title="India" x-tier="community" x-status="verified" x-quality="sd",Mei Alai TV
@@ -1049,6 +1045,8 @@ https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
 #EXTINF:-1 tvg-id="beINSportsEnglish2.qa@SD" tvg-name="beIN Sports English 2" tvg-country="QA" tvg-language="English" tvg-logo="https://i.imgur.com/dWNbCyx.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="sd",beIN Sports English 2
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD" tvg-name="beIN Sports Xtra 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="sd",beIN Sports Xtra 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="AgroTV.ro@SD" tvg-name="Agro TV" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/S7X1PiC.png" group-title="Romania" x-tier="community" x-status="verified" x-quality="sd",Agro TV
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
 #EXTINF:-1 tvg-id="ASTV.ro@SD" tvg-name="AS TV" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320" group-title="Romania" x-tier="community" x-status="verified" x-quality="sd",AS TV
@@ -1293,8 +1291,6 @@ https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3
 https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
 #EXTINF:-1 tvg-id="AmuTV.us@SD" tvg-name="Amu TV" tvg-country="US" tvg-language="Pashto" tvg-logo="https://i.imgur.com/KXdvPum.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Amu TV
 https://jmc-live.ercdn.net/amutv/amutv.m3u8
-#EXTINF:-1 tvg-id="ATL26.us@SD" tvg-name="ATL 26" tvg-country="US" tvg-language="English;Spanish" tvg-logo="https://i.imgur.com/s4fqNMt.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",ATL 26
-https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8
 #EXTINF:-1 tvg-id="AWEPlus.us@KPVMLD" tvg-name="AWE Plus (KPVM-LD)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/hL8i7Ar.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",AWE Plus (KPVM-LD)
 https://2-fss-2.streamhoster.com/pl_120/206858-4404552-1/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-name="beIN SPORTS XTRA" tvg-country="US" tvg-language="English" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",beIN SPORTS XTRA
@@ -1313,8 +1309,6 @@ http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch3/video.m3u8
 #EXTINF:-1 tvg-id="DiscoveryFamily.us@East" tvg-name="Discovery Family" tvg-country="US" tvg-language="English" tvg-logo="https://i.ibb.co/CK3VrYmc/IMG-2812.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Discovery Family
 https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
-#EXTINF:-1 tvg-id="FGTV.us@SD" tvg-name="FGTV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/RXFmzVY.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",FGTV
-https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8
 #EXTINF:-1 tvg-id="GiggleMug.us@SD" tvg-name="Giggle Mug" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/NbNHJXo.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Giggle Mug
 https://tvsen6.aynaott.com/ytv/index.m3u8
 #EXTINF:-1 tvg-id="GuangdongTVAmerica.us@SD" tvg-name="Guangdong TV America" tvg-country="US" tvg-language="Chinese" tvg-logo="https://i.imgur.com/7J4qGjA.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Guangdong TV America
@@ -1335,8 +1329,6 @@ https://2-fss-1.streamhoster.com/pl_122/200226-1427780-1/playlist.m3u8
 https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 #EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Mexico" tvg-name="Lifetime Latin America (Mexico)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Lifetime Latin America (Mexico)
 https://streaming.onnethn.com/LIFETIME/index.m3u8
-#EXTINF:-1 tvg-id="MagnificentMoviesNetwork.us@SD" tvg-name="Magnificent Movies Network" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/CXjo8kn.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Magnificent Movies Network
-https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8
 #EXTINF:-1 tvg-id="Maxcine.us@HD" tvg-name="Maxcine" tvg-country="US" tvg-language="Spanish" tvg-logo="https://gia.tv/streams/pptv/208138.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Maxcine
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
 #EXTINF:-1 tvg-id="Maxcine2.us@HD" tvg-name="Maxcine 2" tvg-country="US" tvg-language="Spanish" tvg-logo="https://gia.tv/streams/pptv/209163.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Maxcine 2

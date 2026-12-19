@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-19T16:04:20Z",
-  "baseline_reference_time": "2026-12-19T09:21:21Z",
+  "reference_time": "2026-12-19T22:16:49Z",
+  "baseline_reference_time": "2026-12-19T16:04:20Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 678,
-    "verified_playlist": 576,
+    "verified_playlist": 575,
     "excluded": 190,
     "pending_authorization": 5,
-    "quarantined": 178,
+    "quarantined": 177,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
     "newly_failing": 1,
-    "newly_quarantined": 0,
-    "restored": 15,
+    "newly_quarantined": 1,
+    "restored": 2,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 162,
+    "intermittent": 170,
     "restricted": 46,
     "unknown": 9,
-    "unreachable": 28,
-    "working": 433
+    "unreachable": 26,
+    "working": 427
   },
   "latest_run": {
-    "run_id": "run-20261219T155438Z",
-    "started_at": "2026-12-19T15:54:38Z",
-    "finished_at": "2026-12-19T16:04:20Z",
+    "run_id": "run-20261219T220841Z",
+    "started_at": "2026-12-19T22:08:41Z",
+    "finished_at": "2026-12-19T22:16:49Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 68,
-      "INVALID_STREAM": 10,
-      "TIMEOUT": 33,
-      "UNAVAILABLE": 152,
-      "UNKNOWN": 57,
-      "VERIFIED_WORKING": 546
+      "INVALID_STREAM": 9,
+      "TIMEOUT": 35,
+      "UNAVAILABLE": 154,
+      "UNKNOWN": 60,
+      "VERIFIED_WORKING": 540
     }
   },
   "discovery": {
@@ -69,7 +69,9 @@
     "playlist_files": 555,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [],
+  "attention": [
+    "1 channel(s) newly quarantined (failing repeatedly)"
+  ],
   "lists": {
     "new_candidates": [],
     "new_published": [],
@@ -77,104 +79,33 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "channel-7-th",
-        "name": "Channel 7",
-        "country": "th",
+        "id": "9-la-loma-tv-es",
+        "name": "9 la Loma TV",
+        "country": "es",
         "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "error": "HTTP 404 (stream not found)"
       }
     ],
-    "newly_quarantined": [],
+    "newly_quarantined": [
+      {
+        "id": "9-la-loma-tv-es",
+        "name": "9 la Loma TV",
+        "country": "es",
+        "since": "2026-12-19T22:09:41Z"
+      }
+    ],
     "restored": [
       {
-        "id": "pbs-us",
-        "name": "PBS",
-        "country": "us",
-        "restored_at": "2026-12-19T15:58:14Z"
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "restored_at": "2026-12-19T22:12:38Z"
       },
       {
-        "id": "stingray-classica-ca",
-        "name": "Stingray Classica",
-        "country": "ca",
-        "restored_at": "2026-12-19T15:55:07Z"
-      },
-      {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "restored_at": "2026-12-19T15:59:02Z"
-      },
-      {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "restored_at": "2026-12-19T15:59:31Z"
-      },
-      {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "restored_at": "2026-12-19T15:59:43Z"
-      },
-      {
-        "id": "stingray-holidayscapes-ca",
-        "name": "Stingray Holidayscapes",
-        "country": "ca",
-        "restored_at": "2026-12-19T15:59:49Z"
-      },
-      {
-        "id": "stingray-karaoke-ca",
-        "name": "Stingray Karaoke",
-        "country": "ca",
-        "restored_at": "2026-12-19T15:59:57Z"
-      },
-      {
-        "id": "stingray-naturescape-ca",
-        "name": "Stingray Naturescape",
-        "country": "ca",
-        "restored_at": "2026-12-19T16:00:01Z"
-      },
-      {
-        "id": "stingray-nothin-but-90s-ca",
-        "name": "Stingray Nothin' But 90s",
-        "country": "ca",
-        "restored_at": "2026-12-19T16:00:04Z"
-      },
-      {
-        "id": "stingray-smooth-jazz-ca",
-        "name": "Stingray Smooth Jazz",
-        "country": "ca",
-        "restored_at": "2026-12-19T16:00:07Z"
-      },
-      {
-        "id": "stingray-soul-storm-ca",
-        "name": "Stingray Soul Storm",
-        "country": "ca",
-        "restored_at": "2026-12-19T16:00:10Z"
-      },
-      {
-        "id": "stingray-the-spa-ca",
-        "name": "Stingray The Spa",
-        "country": "ca",
-        "restored_at": "2026-12-19T16:00:13Z"
-      },
-      {
-        "id": "stingray-today-s-k-pop-ca",
-        "name": "Stingray Today's K-Pop",
-        "country": "ca",
-        "restored_at": "2026-12-19T16:00:17Z"
-      },
-      {
-        "id": "trt-world",
-        "name": "TRT World",
-        "country": "tr",
-        "restored_at": "2026-12-19T15:58:52Z"
-      },
-      {
-        "id": "zenlife-by-stingray-ca",
-        "name": "ZenLIFE by Stingray",
-        "country": "ca",
-        "restored_at": "2026-12-19T16:00:20Z"
+        "id": "hlaj-dtv-kr",
+        "name": "HLAJ-DTV",
+        "country": "kr",
+        "restored_at": "2026-12-19T22:10:38Z"
       }
     ],
     "removed": []
@@ -184,21 +115,21 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 678,
-      "verified": 576,
-      "not_verified": 102,
+      "verified": 575,
+      "not_verified": 103,
       "with_measured_quality": 591,
       "per_quality": {
-        "1080p": 333,
+        "1080p": 327,
         "4k": 1,
-        "720p": 188,
-        "sd": 69
+        "720p": 193,
+        "sd": 70
       }
     },
     "community": {
-      "published": 4458,
-      "verified": 4033,
-      "untested": 425,
-      "held_back_after_failed_check": 3011,
+      "published": 4427,
+      "verified": 3996,
+      "untested": 431,
+      "held_back_after_failed_check": 3042,
       "never_checked": 0,
       "catalog_streams": 7469,
       "catalog_built_at": "2026-12-19T16:04:26Z",
@@ -206,24 +137,24 @@
       "countries": 161,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 659,
-        "invalid": 960,
-        "restricted": 193,
-        "unknown": 308,
-        "unreachable": 1950,
-        "working": 3399
+        "intermittent": 621,
+        "invalid": 1055,
+        "restricted": 194,
+        "unknown": 211,
+        "unreachable": 1988,
+        "working": 3400
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 756
+          "streams": 747
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 563
+          "streams": 553
         },
         {
           "code": "it",
@@ -233,7 +164,7 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 132
+          "streams": 133
         },
         {
           "code": "fr",
@@ -243,7 +174,7 @@
         {
           "code": "ru",
           "name": "Russia",
-          "streams": 116
+          "streams": 115
         },
         {
           "code": "cl",

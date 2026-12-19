@@ -869,7 +869,9 @@
    "reference_time": "2026-12-18T22:56:26Z"
   },
   {
-   "attention": [],
+   "attention": [
+    "1 channel(s) newly quarantined (failing repeatedly)"
+   ],
    "counts": {
     "duplicates_excluded_total": 0,
     "duplicates_removed": 0,
@@ -877,25 +879,25 @@
     "new_candidates": 0,
     "new_published": 0,
     "newly_failing": 1,
-    "newly_quarantined": 0,
+    "newly_quarantined": 1,
     "pending_authorization": 5,
     "published": 678,
-    "quarantined": 178,
+    "quarantined": 177,
     "removed": 0,
-    "restored": 15,
+    "restored": 2,
     "updated": 0,
-    "verified_playlist": 576
+    "verified_playlist": 575
    },
    "date": "2026-12-19",
    "integrity_ok": true,
    "lifecycle_counts": {
-    "intermittent": 162,
+    "intermittent": 170,
     "restricted": 46,
     "unknown": 9,
-    "unreachable": 28,
-    "working": 433
+    "unreachable": 26,
+    "working": 427
    },
-   "reference_time": "2026-12-19T16:04:20Z"
+   "reference_time": "2026-12-19T22:16:49Z"
   }
  ],
  "schema": 1
