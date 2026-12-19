@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-18T22:56:26Z",
+  "reference_time": "2026-12-19T07:07:00Z",
   "records": {
     "approved": 868,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 677,
-  "excluded_approved": 191,
+  "published_channels": 678,
+  "excluded_approved": 190,
   "countries": 102,
   "languages": 66,
   "categories": 15,
-  "verified_playlist_channels": 582,
+  "verified_playlist_channels": 566,
   "playlist_files": 553,
   "latest_run": {
-    "run_id": "run-20261218T224735Z",
-    "started_at": "2026-12-18T22:47:35Z",
-    "finished_at": "2026-12-18T22:56:26Z",
+    "run_id": "run-20261219T065833Z",
+    "started_at": "2026-12-19T06:58:33Z",
+    "finished_at": "2026-12-19T07:07:00Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 867,
+    "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 71,
-      "INVALID_STREAM": 10,
+      "GEO_RESTRICTED": 67,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 35,
-      "UNAVAILABLE": 159,
-      "UNKNOWN": 59,
-      "VERIFIED_WORKING": 531
+      "UNAVAILABLE": 165,
+      "UNKNOWN": 63,
+      "VERIFIED_WORKING": 527
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 531,
-    "UNAVAILABLE": 159,
-    "GEO_RESTRICTED": 71,
+    "VERIFIED_WORKING": 527,
+    "UNAVAILABLE": 165,
+    "GEO_RESTRICTED": 67,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
     "TIMEOUT": 35,
-    "INVALID_STREAM": 10,
+    "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 59,
+    "UNKNOWN": 63,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 40,
-    "geo-restricted": 45,
-    "previously-working": 55,
+    "currently-failing": 38,
+    "geo-restricted": 44,
+    "previously-working": 63,
     "unknown": 6,
-    "verified-recently": 531
+    "verified-recently": 527
   },
   "per_country": {
     "ae": {
@@ -191,7 +191,7 @@
     "do": {
       "name": "Dominican Republic",
       "flag": "🇩🇴",
-      "channels": 5
+      "channels": 6
     },
     "ec": {
       "name": "Ecuador",
@@ -614,7 +614,7 @@
     },
     "es": {
       "name": "Spanish",
-      "channels": 88
+      "channels": 89
     },
     "et": {
       "name": "Estonian",
@@ -848,7 +848,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 256
+      "channels": 257
     },
     "kids": {
       "name": "Kids",
@@ -890,22 +890,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 677,
-      "verified": 582,
-      "not_verified": 95,
-      "with_measured_quality": 591,
+      "published": 678,
+      "verified": 566,
+      "not_verified": 112,
+      "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 323,
+        "1080p": 325,
         "4k": 1,
-        "720p": 197,
-        "sd": 70
+        "720p": 195,
+        "sd": 71
       }
     },
     "community": {
-      "published": 4318,
-      "verified": 3894,
-      "untested": 424,
-      "held_back_after_failed_check": 3139,
+      "published": 4417,
+      "verified": 3971,
+      "untested": 446,
+      "held_back_after_failed_check": 3040,
       "never_checked": 0,
       "catalog_streams": 7457,
       "catalog_built_at": "2026-12-18T16:55:32Z",
@@ -913,39 +913,39 @@
       "countries": 161,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 633,
-        "invalid": 1061,
-        "restricted": 185,
-        "unknown": 206,
-        "unreachable": 2074,
-        "working": 3298
+        "intermittent": 632,
+        "invalid": 1056,
+        "restricted": 192,
+        "unknown": 221,
+        "unreachable": 1980,
+        "working": 3376
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 721
+          "streams": 753
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 552
+          "streams": 560
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 148
-        },
-        {
-          "code": "fr",
-          "name": "France",
-          "streams": 123
+          "streams": 152
         },
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 123
+          "streams": 126
+        },
+        {
+          "code": "fr",
+          "name": "France",
+          "streams": 124
         },
         {
           "code": "ru",
@@ -960,16 +960,16 @@
         {
           "code": "do",
           "name": "Dominican Republic",
-          "streams": 102
+          "streams": 103
         },
         {
           "code": "tr",
           "name": "Turkiye",
-          "streams": 101
+          "streams": 103
         },
         {
-          "code": "pe",
-          "name": "Peru",
+          "code": "de",
+          "name": "Germany",
           "streams": 94
         }
       ],

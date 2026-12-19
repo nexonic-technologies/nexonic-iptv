@@ -1,66 +1,65 @@
 {
-  "reference_time": "2026-12-18T22:56:26Z",
-  "baseline_reference_time": "2026-12-18T16:55:17Z",
+  "reference_time": "2026-12-19T07:07:00Z",
+  "baseline_reference_time": "2026-12-18T22:56:26Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 677,
-    "verified_playlist": 582,
-    "excluded": 191,
+    "published": 678,
+    "verified_playlist": 566,
+    "excluded": 190,
     "pending_authorization": 5,
-    "quarantined": 170,
+    "quarantined": 187,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 0,
+    "new_candidates": 0,
+    "new_published": 1,
     "updated": 1,
     "duplicates_removed": 0,
-    "newly_failing": 0,
-    "newly_quarantined": 0,
+    "newly_failing": 21,
+    "newly_quarantined": 18,
     "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 163,
-    "restricted": 46,
+    "intermittent": 151,
+    "restricted": 45,
     "unknown": 9,
-    "unreachable": 20,
-    "working": 439
+    "unreachable": 37,
+    "working": 436
   },
   "latest_run": {
-    "run_id": "run-20261218T224735Z",
-    "started_at": "2026-12-18T22:47:35Z",
-    "finished_at": "2026-12-18T22:56:26Z",
+    "run_id": "run-20261219T065833Z",
+    "started_at": "2026-12-19T06:58:33Z",
+    "finished_at": "2026-12-19T07:07:00Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 867,
+    "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 71,
-      "INVALID_STREAM": 10,
+      "GEO_RESTRICTED": 67,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 35,
-      "UNAVAILABLE": 159,
-      "UNKNOWN": 59,
-      "VERIFIED_WORKING": 531
+      "UNAVAILABLE": 165,
+      "UNKNOWN": 63,
+      "VERIFIED_WORKING": 527
     }
   },
   "discovery": {
-    "admitted": 679,
-    "aggregator-host": 1079,
-    "already-curated": 589,
-    "closed": 87,
-    "duplicate-channel-in-other-source": 181,
-    "duplicate-of-existing": 3,
-    "excluded-category": 1436,
-    "host-not-owned-by-broadcaster": 9139,
-    "language-not-supported": 4,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1096,
-    "no-database-entry": 2824,
-    "nsfw-or-blocklisted": 9,
-    "sanctions-exclusion": 568,
-    "streams": 22866,
-    "subscription-service": 121,
-    "url-policy": 4980
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -70,18 +69,18 @@
     "playlist_files": 553,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [],
+  "attention": [
+    "18 channel(s) newly quarantined (failing repeatedly)"
+  ],
   "lists": {
-    "new_candidates": [
+    "new_candidates": [],
+    "new_published": [
       {
         "id": "luna-tv-canal-53-do",
         "name": "Luna TV Canal 53",
-        "country": "do",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "do"
       }
     ],
-    "new_published": [],
     "updated": [
       {
         "id": "savoir-media-ca",
@@ -94,14 +93,271 @@
       }
     ],
     "duplicates_removed": [],
-    "newly_failing": [],
-    "newly_quarantined": [],
+    "newly_failing": [
+      {
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "finest-tv-de",
+        "name": "Finest TV",
+        "country": "de",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "gillette-public-access-television-channel-189-us",
+        "name": "Gillette Public Access Television Channel 189",
+        "country": "us",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "gillette-public-access-television-channel-190-us",
+        "name": "Gillette Public Access Television Channel 190",
+        "country": "us",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "gillette-public-access-television-channel-192-us",
+        "name": "Gillette Public Access Television Channel 192",
+        "country": "us",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "hktv-us",
+        "name": "HKTV",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "hlaj-dtv-kr",
+        "name": "HLAJ-DTV",
+        "country": "kr",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "ndr-fernsehen-de",
+        "name": "NDR Fernsehen",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "one-ard",
+        "name": "ONE",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rai-news-24",
+        "name": "Rai News 24",
+        "country": "it",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rtl-gold-lu",
+        "name": "RTL Gold",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rtv-utrecht",
+        "name": "RTV Utrecht",
+        "country": "nl",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "star-channel-international",
+        "name": "Star Channel International",
+        "country": "gr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stou-channel-th",
+        "name": "STOU Channel",
+        "country": "th",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
+      },
+      {
+        "id": "today-radio-lu",
+        "name": "Today Radio",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "trt-eba-ortaokul",
+        "name": "TRT EBA Ortaokul",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      }
+    ],
+    "newly_quarantined": [
+      {
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "since": "2026-12-19T07:02:28Z"
+      },
+      {
+        "id": "finest-tv-de",
+        "name": "Finest TV",
+        "country": "de",
+        "since": "2026-12-19T06:59:23Z"
+      },
+      {
+        "id": "gillette-public-access-television-channel-189-us",
+        "name": "Gillette Public Access Television Channel 189",
+        "country": "us",
+        "since": "2026-12-19T07:02:10Z"
+      },
+      {
+        "id": "gillette-public-access-television-channel-190-us",
+        "name": "Gillette Public Access Television Channel 190",
+        "country": "us",
+        "since": "2026-12-19T07:03:24Z"
+      },
+      {
+        "id": "gillette-public-access-television-channel-192-us",
+        "name": "Gillette Public Access Television Channel 192",
+        "country": "us",
+        "since": "2026-12-19T07:03:51Z"
+      },
+      {
+        "id": "hlaj-dtv-kr",
+        "name": "HLAJ-DTV",
+        "country": "kr",
+        "since": "2026-12-19T07:00:33Z"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "since": "2026-12-19T07:02:12Z"
+      },
+      {
+        "id": "ndr-fernsehen-de",
+        "name": "NDR Fernsehen",
+        "country": "de",
+        "since": "2026-12-19T06:59:24Z"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "since": "2026-12-19T07:02:13Z"
+      },
+      {
+        "id": "rai-news-24",
+        "name": "Rai News 24",
+        "country": "it",
+        "since": "2026-12-19T07:02:38Z"
+      },
+      {
+        "id": "rtl-gold-lu",
+        "name": "RTL Gold",
+        "country": "lu",
+        "since": "2026-12-19T07:00:45Z"
+      },
+      {
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "since": "2026-12-19T07:00:46Z"
+      },
+      {
+        "id": "rtv-utrecht",
+        "name": "RTV Utrecht",
+        "country": "nl",
+        "since": "2026-12-19T07:02:44Z"
+      },
+      {
+        "id": "star-channel-international",
+        "name": "Star Channel International",
+        "country": "gr",
+        "since": "2026-12-19T07:02:34Z"
+      },
+      {
+        "id": "stou-channel-th",
+        "name": "STOU Channel",
+        "country": "th",
+        "since": "2026-12-19T07:01:42Z"
+      },
+      {
+        "id": "today-radio-lu",
+        "name": "Today Radio",
+        "country": "lu",
+        "since": "2026-12-19T07:03:11Z"
+      },
+      {
+        "id": "trt-eba-ortaokul",
+        "name": "TRT EBA Ortaokul",
+        "country": "tr",
+        "since": "2026-12-19T07:02:55Z"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
+        "since": "2026-12-19T07:02:52Z"
+      }
+    ],
     "restored": [
       {
-        "id": "topestrada-tv-mk",
-        "name": "TopEstrada TV",
-        "country": "mk",
-        "restored_at": "2026-12-18T22:49:54Z"
+        "id": "hlcg-dtv-kr",
+        "name": "HLCG-DTV",
+        "country": "kr",
+        "restored_at": "2026-12-19T07:00:33Z"
       }
     ],
     "removed": []
@@ -110,22 +366,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 677,
-      "verified": 582,
-      "not_verified": 95,
-      "with_measured_quality": 591,
+      "published": 678,
+      "verified": 566,
+      "not_verified": 112,
+      "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 323,
+        "1080p": 325,
         "4k": 1,
-        "720p": 197,
-        "sd": 70
+        "720p": 195,
+        "sd": 71
       }
     },
     "community": {
-      "published": 4318,
-      "verified": 3894,
-      "untested": 424,
-      "held_back_after_failed_check": 3139,
+      "published": 4417,
+      "verified": 3971,
+      "untested": 446,
+      "held_back_after_failed_check": 3040,
       "never_checked": 0,
       "catalog_streams": 7457,
       "catalog_built_at": "2026-12-18T16:55:32Z",
@@ -133,39 +389,39 @@
       "countries": 161,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 633,
-        "invalid": 1061,
-        "restricted": 185,
-        "unknown": 206,
-        "unreachable": 2074,
-        "working": 3298
+        "intermittent": 632,
+        "invalid": 1056,
+        "restricted": 192,
+        "unknown": 221,
+        "unreachable": 1980,
+        "working": 3376
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 721
+          "streams": 753
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 552
+          "streams": 560
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 148
-        },
-        {
-          "code": "fr",
-          "name": "France",
-          "streams": 123
+          "streams": 152
         },
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 123
+          "streams": 126
+        },
+        {
+          "code": "fr",
+          "name": "France",
+          "streams": 124
         },
         {
           "code": "ru",
@@ -180,16 +436,16 @@
         {
           "code": "do",
           "name": "Dominican Republic",
-          "streams": 102
+          "streams": 103
         },
         {
           "code": "tr",
           "name": "Turkiye",
-          "streams": 101
+          "streams": 103
         },
         {
-          "code": "pe",
-          "name": "Peru",
+          "code": "de",
+          "name": "Germany",
           "streams": 94
         }
       ],
