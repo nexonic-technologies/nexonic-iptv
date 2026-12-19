@@ -14,6 +14,11 @@ The Cloudflare account is linked to this GitHub repository (`nexonic-technologie
 changes `cloud/` deploys again by itself; channel updates need no deployment, because the Worker reads the latest
 files from the website. Keep "Protect with Cloudflare Access" off, or apps cannot log in.
 
+Builds for pull request branches are switched off (Settings > Builds > Previews Base > "Builds for Preview branches").
+They ran `npx wrangler preview` from the repository root instead of `/cloud`, never found this configuration and
+failed on every pull request, and the Worker has preview URLs disabled, so they produced nothing to open. If you turn
+them back on, set their root directory to `/cloud` and add an empty `[previews]` table to `wrangler.toml`.
+
 ## Settings
 
 `wrangler.toml` holds the public login (`XTREAM_USER`, `XTREAM_PASSWORD`) and the address of the website that serves
