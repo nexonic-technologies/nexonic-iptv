@@ -4,13 +4,13 @@
     "started_at": "2026-12-18T22:47:35Z",
     "finished_at": "2026-12-18T22:56:26Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 867,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 71,
       "INVALID_STREAM": 10,
       "TIMEOUT": 35,
-      "UNAVAILABLE": 160,
+      "UNAVAILABLE": 159,
       "UNKNOWN": 59,
       "VERIFIED_WORKING": 531
     },
@@ -18328,21 +18328,6 @@
           "variants": 1
         },
         "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "vh010-us",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-18T22:53:05Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "connection error: ConnectError: All connection attempts failed",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261218T224735Z"
-        },
-        "method": "httpx",
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {

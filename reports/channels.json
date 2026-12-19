@@ -3337,7 +3337,7 @@
     "French"
    ],
    "categories": [
-    "general"
+    "education"
    ],
    "website": "https://savoir.media/",
    "stream_url": "https://hls.savoir.media/live/stream.m3u8",
@@ -3365,7 +3365,7 @@
    "quarantined": false,
    "restored_at": null,
    "last_validated": "2026-12-18T22:48:03Z",
-   "last_metadata_update": "2026-10-17",
+   "last_metadata_update": "2026-12-18",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/ca.m3u",
     "evidence_url": "https://savoir.media/",
@@ -3374,7 +3374,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-19"
    }
   },
   {
@@ -37163,6 +37163,14 @@
    "lifecycle": "restricted"
   },
   {
+   "id": "luna-tv-canal-53-do",
+   "name": "Luna TV Canal 53",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "utv-ec",
    "name": "UTV",
    "reasons": [
@@ -38373,14 +38381,6 @@
   {
    "id": "tbcn-us",
    "name": "TBCN",
-   "reasons": [
-    "stale: failed its last 3+ checks and has not worked for 7+ days"
-   ],
-   "lifecycle": "unreachable"
-  },
-  {
-   "id": "vh010-us",
-   "name": "VH010",
    "reasons": [
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],

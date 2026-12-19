@@ -289,9 +289,9 @@ Freshness reference (latest verification run): **2026-12-18T22:56:26Z**
 | Business | 34 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/business.m3u` |
 | Culture | 560 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/culture.m3u` |
 | Documentary | 54 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/documentary.m3u` |
-| Education | 98 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/education.m3u` |
+| Education | 99 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/education.m3u` |
 | Entertainment | 413 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/entertainment.m3u` |
-| General | 1797 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/general.m3u` |
+| General | 1796 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/general.m3u` |
 | Kids | 137 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/kids.m3u` |
 | Legislative | 83 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/legislative.m3u` |
 | Lifestyle | 201 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/lifestyle.m3u` |

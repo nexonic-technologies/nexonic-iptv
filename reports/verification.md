@@ -3,7 +3,7 @@
 - Run: `run-20261218T224735Z`
 - Started: 2026-12-18T22:47:35Z (UTC) · Finished: 2026-12-18T22:56:26Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 868
+- Channels checked: 867
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -13,7 +13,7 @@ Results describe reachability **from the checker's network location at that time
 | `GEO_RESTRICTED` | 71 |
 | `INVALID_STREAM` | 10 |
 | `TIMEOUT` | 35 |
-| `UNAVAILABLE` | 160 |
+| `UNAVAILABLE` | 159 |
 | `UNKNOWN` | 59 |
 | `VERIFIED_WORKING` | 531 |
 
@@ -846,7 +846,6 @@ Results describe reachability **from the checker's network location at that time
 | Vantage Music | `VERIFIED_WORKING` | 5 | 200 | 483 ms | 2026-12-18T22:52:45Z |  |
 | Vantage Rock | `VERIFIED_WORKING` | 5 | 200 | 475 ms | 2026-12-18T22:52:59Z | 720p |
 | Ventdelnord TV | `VERIFIED_WORKING` | 5 | 200 | 1102 ms | 2026-12-18T22:48:47Z |  |
-| VH010 | `UNAVAILABLE` | 2 | – | – | 2026-12-18T22:53:05Z | connection error: ConnectError: All connection attempts failed |
 | Vidusdaugavas Televizija | `UNAVAILABLE` | 2 | 404 | 1114 ms | 2026-12-18T22:49:47Z | HTTP 404 (stream not found) |
 | Visir | `VERIFIED_WORKING` | 5 | 200 | 888 ms | 2026-12-18T22:49:25Z | 1080p |
 | Vistaar News | `UNAVAILABLE` | 2 | 404 | 747 ms | 2026-12-18T22:49:12Z | HTTP 404 (stream not found) |
@@ -894,15 +893,15 @@ Compared with the run at 2026-12-18T16:55:17Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 0 |
 | Newly quarantined | 0 |
 | Restored (verified again after quarantine) | 1 |
 | Removed from publication | 0 |
 
-Published 677 · verified playlist 582 · quarantined 171 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
+Published 677 · verified playlist 582 · quarantined 170 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
 Tiers: official 677 (582 verified) · community 3894 verified / 424 untested · free VOD 9430 items.

@@ -8,11 +8,11 @@
     "verified_playlist": 582,
     "excluded": 191,
     "pending_authorization": 5,
-    "quarantined": 171,
+    "quarantined": 170,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 1,
     "new_published": 0,
-    "updated": 0,
+    "updated": 1,
     "duplicates_removed": 0,
     "newly_failing": 0,
     "newly_quarantined": 0,
@@ -31,35 +31,36 @@
     "started_at": "2026-12-18T22:47:35Z",
     "finished_at": "2026-12-18T22:56:26Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 867,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 71,
       "INVALID_STREAM": 10,
       "TIMEOUT": 35,
-      "UNAVAILABLE": 160,
+      "UNAVAILABLE": 159,
       "UNKNOWN": 59,
       "VERIFIED_WORKING": 531
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 679,
+    "aggregator-host": 1079,
+    "already-curated": 589,
+    "closed": 87,
+    "duplicate-channel-in-other-source": 181,
+    "duplicate-of-existing": 3,
+    "excluded-category": 1436,
+    "host-not-owned-by-broadcaster": 9139,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1096,
+    "no-database-entry": 2824,
+    "nsfw-or-blocklisted": 9,
+    "sanctions-exclusion": 568,
+    "streams": 22866,
+    "subscription-service": 121,
+    "url-policy": 4980
   },
   "integrity": {
     "ok": true,
@@ -71,9 +72,27 @@
   },
   "attention": [],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "luna-tv-canal-53-do",
+        "name": "Luna TV Canal 53",
+        "country": "do",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
-    "updated": [],
+    "updated": [
+      {
+        "id": "savoir-media-ca",
+        "name": "Savoir media",
+        "country": "ca",
+        "fields": [
+          "categories"
+        ],
+        "url_changed": false
+      }
+    ],
     "duplicates_removed": [],
     "newly_failing": [],
     "newly_quarantined": [],

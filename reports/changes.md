@@ -12,12 +12,12 @@
 |---|---:|
 | Published channels | 677 |
 | In verified playlist | 582 |
-| Quarantined | 171 |
+| Quarantined | 170 |
 | Excluded approved records | 191 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 0 |
 | Newly quarantined | 0 |
@@ -63,23 +63,36 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 679 |
+| aggregator-host | 1079 |
+| already-curated | 589 |
+| closed | 87 |
+| duplicate-channel-in-other-source | 181 |
+| duplicate-of-existing | 3 |
+| excluded-category | 1436 |
+| host-not-owned-by-broadcaster | 9139 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1096 |
+| no-database-entry | 2824 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 568 |
+| streams | 22866 |
+| subscription-service | 121 |
+| url-policy | 4980 |
+
+## New candidates discovered (not published) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Luna TV Canal 53 (`luna-tv-canal-53-do`) | do | record: approved, kind: awaiting-first-check |
+
+## Channels updated (metadata or URL) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Savoir media (`savoir-media-ca`) | ca | fields: ['categories'], url_changed: False |
 
 ## Restored (verified again after quarantine) (1)
 
