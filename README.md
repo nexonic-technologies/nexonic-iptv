@@ -170,13 +170,13 @@ channel data. Do not edit them by hand.
 | Channels in `all.m3u` | 4649 |
 | Countries | 162 |
 | Languages | 92 |
-| Working at the latest check (`verified.m3u`) | 4537 |
+| Working at the latest check (`verified.m3u`) | 4531 |
 | Waiting for a check (`playlists/community/untested.m3u`) | 446 |
 | Held back after a failed check (retried automatically) | 3040 |
 | Free movies and series (VOD) | 9430 |
 | Open media videos (documentaries, animation, science) | 3760 |
 | Free radio stations | 30000 |
-| Latest check (UTC) | 2026-12-19T07:10:26Z |
+| Latest check (UTC) | 2026-12-19T09:21:21Z |
 
 Every channel is checked automatically; a channel that stops working leaves the playlists until a later check succeeds, and a new one joins after its first successful check.
 
@@ -186,16 +186,16 @@ Every channel is checked automatically; a channel that stops working leaves the 
 
 | Change | Channels | Which |
 |---|---:|---|
-| New channels added | 1 | 🇩🇴 Luna TV Canal 53 |
-| Working again (back in the playlists) | 1 | 🇰🇷 HLCG-DTV |
-| Stopped working (taken out until they recover) | 18 | 🇩🇪 Das Erste, 🇩🇪 Finest TV, 🇺🇸 Gillette Public Access Television Channel 189, 🇺🇸 Gillette Public Access Television Channel 190, 🇺🇸 Gillette Public Access Television Channel 192, 🇰🇷 HLAJ-DTV, 🇺🇸 LIVExLIVE, 🇩🇪 NDR Fernsehen, 🇺🇸 PBS, 🇮🇹 Rai News 24, 🇱🇺 RTL Gold, 🇱🇺 RTL Web Radio TV and 6 more |
+| New channels added | 0 | - |
+| Working again (back in the playlists) | 9 | 🇵🇪 America Internacional, 🇩🇪 Finest TV, 🇩🇪 NDR Fernsehen, 🇮🇹 Rai News 24, 🇱🇺 RTL Gold, 🇳🇱 RTV Utrecht, 🇬🇷 Star Channel International, 🇱🇺 Today Radio, 🇹🇷 TRT EBA Ortaokul |
+| Stopped working (taken out until they recover) | 15 | 🇨🇴 Kalu TV, 🇪🇨 Sonovision, 🇨🇦 Stingray Classica, 🇨🇦 Stingray DJAZZ, 🇨🇦 Stingray Everything '80s, 🇨🇦 Stingray Hit List, 🇨🇦 Stingray Holidayscapes, 🇨🇦 Stingray Karaoke, 🇨🇦 Stingray Naturescape, 🇨🇦 Stingray Nothin' But 90s, 🇨🇦 Stingray Smooth Jazz, 🇨🇦 Stingray Soul Storm and 3 more |
 | Removed for good | 0 | - |
 
 **Last 7 days:**
 
 | Date | New | Working again | Stopped working | Official channels working |
 |---|---:|---:|---:|---:|
-| 2026-12-19 | 1 | 1 | 18 | 436 |
+| 2026-12-19 | 0 | 9 | 15 | 435 |
 | 2026-12-18 | 0 | 1 | 0 | 439 |
 | 2026-12-17 | 0 | 0 | 0 | 423 |
 | 2026-12-16 | 2 | 5 | 3 | 423 |

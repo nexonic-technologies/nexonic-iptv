@@ -1,5 +1,5 @@
 {
-  "reference_time": "2026-12-19T07:07:00Z",
+  "reference_time": "2026-12-19T09:21:21Z",
   "records": {
     "approved": 868,
     "pending": 5,
@@ -10,42 +10,42 @@
   "countries": 102,
   "languages": 66,
   "categories": 15,
-  "verified_playlist_channels": 566,
+  "verified_playlist_channels": 560,
   "playlist_files": 553,
   "latest_run": {
-    "run_id": "run-20261219T065833Z",
-    "started_at": "2026-12-19T06:58:33Z",
-    "finished_at": "2026-12-19T07:07:00Z",
+    "run_id": "run-20261219T091252Z",
+    "started_at": "2026-12-19T09:12:52Z",
+    "finished_at": "2026-12-19T09:21:21Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 67,
+      "GEO_RESTRICTED": 69,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 35,
-      "UNAVAILABLE": 165,
+      "TIMEOUT": 32,
+      "UNAVAILABLE": 149,
       "UNKNOWN": 63,
-      "VERIFIED_WORKING": 527
+      "VERIFIED_WORKING": 544
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 527,
-    "UNAVAILABLE": 165,
-    "GEO_RESTRICTED": 67,
+    "VERIFIED_WORKING": 544,
+    "UNAVAILABLE": 149,
+    "GEO_RESTRICTED": 69,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 35,
+    "TIMEOUT": 32,
     "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
     "UNKNOWN": 63,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 38,
-    "geo-restricted": 44,
-    "previously-working": 63,
+    "currently-failing": 44,
+    "geo-restricted": 45,
+    "previously-working": 39,
     "unknown": 6,
-    "verified-recently": 527
+    "verified-recently": 544
   },
   "per_country": {
     "ae": {
@@ -891,14 +891,14 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 678,
-      "verified": 566,
-      "not_verified": 112,
+      "verified": 560,
+      "not_verified": 118,
       "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 325,
+        "1080p": 327,
         "4k": 1,
         "720p": 195,
-        "sd": 71
+        "sd": 69
       }
     },
     "community": {

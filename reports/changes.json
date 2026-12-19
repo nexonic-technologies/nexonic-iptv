@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-19T07:07:00Z",
-  "baseline_reference_time": "2026-12-18T22:56:26Z",
+  "reference_time": "2026-12-19T09:21:21Z",
+  "baseline_reference_time": "2026-12-19T07:07:00Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 678,
-    "verified_playlist": 566,
+    "verified_playlist": 560,
     "excluded": 190,
     "pending_authorization": 5,
-    "quarantined": 187,
+    "quarantined": 193,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 1,
-    "updated": 1,
+    "new_published": 0,
+    "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 21,
-    "newly_quarantined": 18,
-    "restored": 1,
+    "newly_failing": 15,
+    "newly_quarantined": 15,
+    "restored": 9,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 151,
-    "restricted": 45,
+    "intermittent": 145,
+    "restricted": 46,
     "unknown": 9,
-    "unreachable": 37,
-    "working": 436
+    "unreachable": 43,
+    "working": 435
   },
   "latest_run": {
-    "run_id": "run-20261219T065833Z",
-    "started_at": "2026-12-19T06:58:33Z",
-    "finished_at": "2026-12-19T07:07:00Z",
+    "run_id": "run-20261219T091252Z",
+    "started_at": "2026-12-19T09:12:52Z",
+    "finished_at": "2026-12-19T09:21:21Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 67,
+      "GEO_RESTRICTED": 69,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 35,
-      "UNAVAILABLE": 165,
+      "TIMEOUT": 32,
+      "UNAVAILABLE": 149,
       "UNKNOWN": 63,
-      "VERIFIED_WORKING": 527
+      "VERIFIED_WORKING": 544
     }
   },
   "discovery": {
@@ -70,294 +70,266 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "18 channel(s) newly quarantined (failing repeatedly)"
+    "15 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "luna-tv-canal-53-do",
-        "name": "Luna TV Canal 53",
-        "country": "do"
-      }
-    ],
-    "updated": [
-      {
-        "id": "savoir-media-ca",
-        "name": "Savoir media",
-        "country": "ca",
-        "fields": [
-          "categories"
-        ],
-        "url_changed": false
-      }
-    ],
+    "new_published": [],
+    "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "channel-7-th",
-        "name": "Channel 7",
-        "country": "th",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "finest-tv-de",
-        "name": "Finest TV",
-        "country": "de",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "gillette-public-access-television-channel-189-us",
-        "name": "Gillette Public Access Television Channel 189",
-        "country": "us",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "gillette-public-access-television-channel-190-us",
-        "name": "Gillette Public Access Television Channel 190",
-        "country": "us",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "gillette-public-access-television-channel-192-us",
-        "name": "Gillette Public Access Television Channel 192",
-        "country": "us",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "hktv-us",
-        "name": "HKTV",
-        "country": "us",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "hlaj-dtv-kr",
-        "name": "HLAJ-DTV",
-        "country": "kr",
+        "id": "kalu-tv-co",
+        "name": "Kalu TV",
+        "country": "co",
         "state": "unreachable",
         "error": "HTTP 404 (stream not found)"
       },
       {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
+        "id": "sonovision-ec",
+        "name": "Sonovision",
+        "country": "ec",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "stingray-classica-ca",
+        "name": "Stingray Classica",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "ndr-fernsehen-de",
-        "name": "NDR Fernsehen",
-        "country": "de",
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "pbs-us",
-        "name": "PBS",
-        "country": "us",
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "rai-news-24",
-        "name": "Rai News 24",
-        "country": "it",
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "rtl-gold-lu",
-        "name": "RTL Gold",
-        "country": "lu",
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
+        "id": "stingray-naturescape-ca",
+        "name": "Stingray Naturescape",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "rtv-utrecht",
-        "name": "RTV Utrecht",
-        "country": "nl",
+        "id": "stingray-nothin-but-90s-ca",
+        "name": "Stingray Nothin' But 90s",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "star-channel-international",
-        "name": "Star Channel International",
-        "country": "gr",
+        "id": "stingray-smooth-jazz-ca",
+        "name": "Stingray Smooth Jazz",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "stou-channel-th",
-        "name": "STOU Channel",
-        "country": "th",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
-      },
-      {
-        "id": "today-radio-lu",
-        "name": "Today Radio",
-        "country": "lu",
+        "id": "stingray-soul-storm-ca",
+        "name": "Stingray Soul Storm",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "trt-eba-ortaokul",
-        "name": "TRT EBA Ortaokul",
-        "country": "tr",
+        "id": "stingray-the-spa-ca",
+        "name": "Stingray The Spa",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "trt-world",
-        "name": "TRT World",
-        "country": "tr",
+        "id": "stingray-today-s-k-pop-ca",
+        "name": "Stingray Today's K-Pop",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "zenlife-by-stingray-ca",
+        "name": "ZenLIFE by Stingray",
+        "country": "ca",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
-        "since": "2026-12-19T07:02:28Z"
+        "id": "kalu-tv-co",
+        "name": "Kalu TV",
+        "country": "co",
+        "since": "2026-12-19T09:13:34Z"
+      },
+      {
+        "id": "sonovision-ec",
+        "name": "Sonovision",
+        "country": "ec",
+        "since": "2026-12-19T09:13:47Z"
+      },
+      {
+        "id": "stingray-classica-ca",
+        "name": "Stingray Classica",
+        "country": "ca",
+        "since": "2026-12-19T09:13:19Z"
+      },
+      {
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
+        "since": "2026-12-19T09:17:05Z"
+      },
+      {
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
+        "since": "2026-12-19T09:17:31Z"
+      },
+      {
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "since": "2026-12-19T09:17:44Z"
+      },
+      {
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
+        "since": "2026-12-19T09:17:52Z"
+      },
+      {
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
+        "since": "2026-12-19T09:17:56Z"
+      },
+      {
+        "id": "stingray-naturescape-ca",
+        "name": "Stingray Naturescape",
+        "country": "ca",
+        "since": "2026-12-19T09:18:01Z"
+      },
+      {
+        "id": "stingray-nothin-but-90s-ca",
+        "name": "Stingray Nothin' But 90s",
+        "country": "ca",
+        "since": "2026-12-19T09:18:03Z"
+      },
+      {
+        "id": "stingray-smooth-jazz-ca",
+        "name": "Stingray Smooth Jazz",
+        "country": "ca",
+        "since": "2026-12-19T09:18:05Z"
+      },
+      {
+        "id": "stingray-soul-storm-ca",
+        "name": "Stingray Soul Storm",
+        "country": "ca",
+        "since": "2026-12-19T09:18:06Z"
+      },
+      {
+        "id": "stingray-the-spa-ca",
+        "name": "Stingray The Spa",
+        "country": "ca",
+        "since": "2026-12-19T09:18:08Z"
+      },
+      {
+        "id": "stingray-today-s-k-pop-ca",
+        "name": "Stingray Today's K-Pop",
+        "country": "ca",
+        "since": "2026-12-19T09:18:10Z"
+      },
+      {
+        "id": "zenlife-by-stingray-ca",
+        "name": "ZenLIFE by Stingray",
+        "country": "ca",
+        "since": "2026-12-19T09:18:12Z"
+      }
+    ],
+    "restored": [
+      {
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "restored_at": "2026-12-19T09:15:16Z"
       },
       {
         "id": "finest-tv-de",
         "name": "Finest TV",
         "country": "de",
-        "since": "2026-12-19T06:59:23Z"
-      },
-      {
-        "id": "gillette-public-access-television-channel-189-us",
-        "name": "Gillette Public Access Television Channel 189",
-        "country": "us",
-        "since": "2026-12-19T07:02:10Z"
-      },
-      {
-        "id": "gillette-public-access-television-channel-190-us",
-        "name": "Gillette Public Access Television Channel 190",
-        "country": "us",
-        "since": "2026-12-19T07:03:24Z"
-      },
-      {
-        "id": "gillette-public-access-television-channel-192-us",
-        "name": "Gillette Public Access Television Channel 192",
-        "country": "us",
-        "since": "2026-12-19T07:03:51Z"
-      },
-      {
-        "id": "hlaj-dtv-kr",
-        "name": "HLAJ-DTV",
-        "country": "kr",
-        "since": "2026-12-19T07:00:33Z"
-      },
-      {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
-        "country": "us",
-        "since": "2026-12-19T07:02:12Z"
+        "restored_at": "2026-12-19T09:13:43Z"
       },
       {
         "id": "ndr-fernsehen-de",
         "name": "NDR Fernsehen",
         "country": "de",
-        "since": "2026-12-19T06:59:24Z"
-      },
-      {
-        "id": "pbs-us",
-        "name": "PBS",
-        "country": "us",
-        "since": "2026-12-19T07:02:13Z"
+        "restored_at": "2026-12-19T09:13:44Z"
       },
       {
         "id": "rai-news-24",
         "name": "Rai News 24",
         "country": "it",
-        "since": "2026-12-19T07:02:38Z"
+        "restored_at": "2026-12-19T09:16:42Z"
       },
       {
         "id": "rtl-gold-lu",
         "name": "RTL Gold",
         "country": "lu",
-        "since": "2026-12-19T07:00:45Z"
-      },
-      {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
-        "since": "2026-12-19T07:00:46Z"
+        "restored_at": "2026-12-19T09:14:57Z"
       },
       {
         "id": "rtv-utrecht",
         "name": "RTV Utrecht",
         "country": "nl",
-        "since": "2026-12-19T07:02:44Z"
+        "restored_at": "2026-12-19T09:16:49Z"
       },
       {
         "id": "star-channel-international",
         "name": "Star Channel International",
         "country": "gr",
-        "since": "2026-12-19T07:02:34Z"
-      },
-      {
-        "id": "stou-channel-th",
-        "name": "STOU Channel",
-        "country": "th",
-        "since": "2026-12-19T07:01:42Z"
+        "restored_at": "2026-12-19T09:16:38Z"
       },
       {
         "id": "today-radio-lu",
         "name": "Today Radio",
         "country": "lu",
-        "since": "2026-12-19T07:03:11Z"
+        "restored_at": "2026-12-19T09:17:15Z"
       },
       {
         "id": "trt-eba-ortaokul",
         "name": "TRT EBA Ortaokul",
         "country": "tr",
-        "since": "2026-12-19T07:02:55Z"
-      },
-      {
-        "id": "trt-world",
-        "name": "TRT World",
-        "country": "tr",
-        "since": "2026-12-19T07:02:52Z"
-      }
-    ],
-    "restored": [
-      {
-        "id": "hlcg-dtv-kr",
-        "name": "HLCG-DTV",
-        "country": "kr",
-        "restored_at": "2026-12-19T07:00:33Z"
+        "restored_at": "2026-12-19T09:16:59Z"
       }
     ],
     "removed": []
@@ -367,14 +339,14 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 678,
-      "verified": 566,
-      "not_verified": 112,
+      "verified": 560,
+      "not_verified": 118,
       "with_measured_quality": 592,
       "per_quality": {
-        "1080p": 325,
+        "1080p": 327,
         "4k": 1,
         "720p": 195,
-        "sd": 71
+        "sd": 69
       }
     },
     "community": {
