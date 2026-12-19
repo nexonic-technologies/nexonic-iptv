@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from . import m3u
 from .config import DiscoveryConfig, playlist_url
@@ -71,13 +71,29 @@ def station_ok(s: dict, cfg: RadioConfig) -> str | None:
     return None
 
 
+TRACKING = ("utm_", "fbclid", "gclid", "mc_cid", "mc_eid")
+
+
+def strip_tracking(url: str) -> str:
+    """The address without click-tracking query parameters (utm_*, fbclid, ...); the stream itself is unchanged."""
+    url = url.strip()
+    parts = urlsplit(url)
+    if not parts.query:
+        return url
+    pairs = parse_qsl(parts.query, keep_blank_values=True)
+    kept = [(k, v) for k, v in pairs if not k.lower().startswith(TRACKING)]
+    if len(kept) == len(pairs):
+        return url
+    return urlunsplit(parts._replace(query=urlencode(kept)))
+
+
 def _logo(url: str) -> str:
     """The station logo, or "" when it is not https or carries a key or token."""
     url = url.strip()
     if not url.startswith("https://") or " " in url:
         return ""
     try:
-        return "" if _token_reason(urlsplit(url), True) else url
+        return "" if _token_reason(urlsplit(url), True) else strip_tracking(url)
     except ValueError:
         return ""
 
@@ -88,7 +104,7 @@ def row_of(s: dict) -> list:
     return [
         s.get("stationuuid", ""),
         " ".join((s.get("name") or "").split())[:120],
-        (s.get("url_resolved") or s.get("url") or "").strip(),
+        strip_tracking(s.get("url_resolved") or s.get("url") or ""),
         (s.get("countrycode") or "").upper()[:2],
         lang[:40],
         tags,
