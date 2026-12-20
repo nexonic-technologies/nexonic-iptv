@@ -161,3 +161,12 @@ def test_source_finder_screen():
 
 def test_shipped_extras_file_equals_the_defaults():
     assert load_extras() == ExtrasConfig()
+
+
+def test_radio_drops_click_tracking_from_addresses():
+    clean = "https://strm.example.fm/baroque_mobile_mp3"
+    assert radio.strip_tracking(clean + "?utm_source=chatgpt.com") == clean
+    assert radio.strip_tracking(clean + "?id=7&utm_medium=x&fbclid=y") == clean + "?id=7"
+    assert radio.strip_tracking(clean + "?id=7") == clean + "?id=7"
+    row = radio.row_of({"stationuuid": "a", "name": "A", "url_resolved": clean + "?utm_source=chatgpt.com"})
+    assert row[2] == clean
