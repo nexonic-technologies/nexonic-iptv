@@ -239,6 +239,8 @@ https://tv.huachotv.com/stream.m3u8
 https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DunyaNews.pk@SD" tvg-name="Dunya News" tvg-country="PK" tvg-language="Urdu" group-title="Pakistan",Dunya News
 https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ATMRozrywka.pl@HD" tvg-name="ATM Rozrywka" tvg-country="PL" tvg-language="Polish" group-title="Poland",ATM Rozrywka
+https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
 #EXTINF:-1 tvg-id="Euronews.pl@FAST" tvg-name="Euronews" tvg-country="PL" tvg-language="Polish" group-title="Poland",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 #EXTINF:-1 tvg-id="Nanduti.py@SD" tvg-name="Nanduti" tvg-country="PY" tvg-language="Spanish" group-title="Paraguay",Nanduti
@@ -251,30 +253,22 @@ https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8
 https://live.tele7music.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" tvg-name="TDI Radio TV" tvg-country="RS" tvg-language="Serbian" group-title="Serbia",TDI Radio TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
-#EXTINF:-1 tvg-id="ANTENNAAdventure.ru@HD" tvg-name="ANTENNA Adventure" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Adventure
-https://live.antenna-tv.com/priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAAmoral.ru@HD" tvg-name="ANTENNA Amoral" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Amoral
-https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAActionComedy.ru@HD" tvg-name="ANTENNA Action Comedy" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Action Comedy
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAComedy.ru@HD" tvg-name="ANTENNA Comedy" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Comedy
 https://live.antenna-tv.com/komedii/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNADetective.ru@HD" tvg-name="ANTENNA Detective" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Detective
-https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNACrime.ru@HD" tvg-name="ANTENNA Crime" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Crime
+https://live.antenna-tv.com/kriminal-film/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru@HD" tvg-name="ANTENNA Disaster Movies" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Disaster Movies
 https://live.antenna-tv.com/katastrofy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru@HD" tvg-name="ANTENNA Epics & Legends" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Epics & Legends
-https://live.antenna-tv.com/epos/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAFantasy.ru@HD" tvg-name="ANTENNA Fantasy" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Fantasy
-https://live.antenna-tv.com/fentezi/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru@HD" tvg-name="ANTENNA History Movies" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA History Movies
-https://live.antenna-tv.com/istoriya/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHorror.ru@HD" tvg-name="ANTENNA Horror" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Horror
-https://live.antenna-tv.com/uzhasy/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru@HD" tvg-name="ANTENNA Korean Cinema" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Korean Cinema
-https://live.antenna-tv.com/koreyskoe/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAMonstersZombies.ru@HD" tvg-name="ANTENNA Monsters & Zombies" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Monsters & Zombies
-https://live.antenna-tv.com/monstry/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNANewReleases.ru@HD" tvg-name="ANTENNA New Releases" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA New Releases
-https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAFamily.ru@HD" tvg-name="ANTENNA Family" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Family
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru@HD" tvg-name="ANTENNA German Cinema" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA German Cinema
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru@HD" tvg-name="ANTENNA Hollywood Classics" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Hollywood Classics
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKids.ru@HD" tvg-name="ANTENNA Kids" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWesterns.ru@HD" tvg-name="ANTENNA Westerns" tvg-country="RU" tvg-language="Russian" group-title="Russia",ANTENNA Westerns
 https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 tvg-id="GovoritMoskva.ru@SD" tvg-name="Govorit Moskva" tvg-country="RU" tvg-language="Russian" group-title="Russia",Govorit Moskva
@@ -393,12 +387,12 @@ https://live.canthotv.vn/live/tv/chunklist.m3u8
 https://streaming.thainguyentv.vn/hls/livestream.m3u8
 #EXTINF:-1 tvg-id="AjmanTV.ae@SD" tvg-name="Ajman TV" tvg-country="AE" tvg-language="Arabic;English" tvg-logo="https://i.imgur.com/hVNIwgE.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",Ajman TV
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-name="Fatafeat" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",Fatafeat
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-name="MBC+ Variety" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",MBC+ Variety
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 #EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",OSN Family
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
-#EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-name="OSN Yahala" tvg-country="AE" tvg-language="Arabic;Turkish" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",OSN Yahala
-http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
-#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae@SD" tvg-name="OSN Yahala Bil Arabi" tvg-country="AE" tvg-language="Arabic;Turkish" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",OSN Yahala Bil Arabi
-http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",Star Movies Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="EslahTV.af@SD" tvg-name="Eslah TV" tvg-country="AF" tvg-language="Pashto" tvg-logo="https://i.imgur.com/To7VnsA.png" group-title="Afghanistan" x-tier="community" x-status="verified" x-quality="720p",Eslah TV
@@ -1881,8 +1875,6 @@ https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playli
 https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8
 #EXTINF:-1 tvg-id="MedjugorjeItaliaTV.it@SD" tvg-name="Medjugorje Italia TV" tvg-country="IT" tvg-language="Italian" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",Medjugorje Italia TV
 https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-id="MinformoTV.it@SD" tvg-name="Minformo TV" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9Oq6fLw.png" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",Minformo TV
-https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-name="Nautical Channel" tvg-country="IT" tvg-language="English;Italian;French" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",Nautical Channel
 https://streams2.sofast.tv/vglive-sk-231198/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.it@SD" tvg-name="Nickelodeon" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",Nickelodeon
@@ -1893,8 +1885,6 @@ https://585b674743bbb.streamlock.net/9006/9006/master.m3u8
 https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-name="Prima Free" tvg-country="IT" tvg-language="Italian" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",Prima Free
 https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
-#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-name="Prima TV" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/HE9c8Sk.png" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",Prima TV
-https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="QuartoCanaleFlegreo.it@SD" tvg-name="Quarto Canale Flegreo" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/XfNSWp0.png" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",Quarto Canale Flegreo
 https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="QVC.it@SD" tvg-name="QVC" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",QVC
@@ -1975,10 +1965,6 @@ https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 #EXTINF:-1 tvg-id="MorningCloudTV.ke@SD" tvg-name="Morning Cloud TV" tvg-country="KE" tvg-language="English" tvg-logo="https://i.imgur.com/Lxfd2ip.png" group-title="Kenya" x-tier="community" x-status="verified" x-quality="720p",Morning Cloud TV
 https://livecdn.live247stream.com/mc/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-name="Bayon TV" tvg-country="KH" tvg-language="Khmer" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" group-title="Cambodia" x-tier="community" x-status="verified" x-quality="720p",Bayon TV
-https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BTVNews.kh@SD" tvg-name="BTV News" tvg-country="KH" tvg-language="Khmer" tvg-logo="https://i.imgur.com/sUHiRj3.png" group-title="Cambodia" x-tier="community" x-status="verified" x-quality="720p",BTV News
-https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVK.kh@SD" tvg-name="TVK" tvg-country="KH" tvg-language="Khmer" tvg-logo="https://i.imgur.com/5hPxjcl.png" group-title="Cambodia" x-tier="community" x-status="verified" x-quality="720p",TVK
 https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVK2.kh@SD" tvg-name="TVK 2" tvg-country="KH" tvg-language="Khmer" tvg-logo="https://i.imgur.com/L36ptO2.png" group-title="Cambodia" x-tier="community" x-status="verified" x-quality="720p",TVK 2
@@ -2057,8 +2043,6 @@ https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
 https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-name="CineLatino" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="Mexico" x-tier="community" x-status="verified" x-quality="720p",CineLatino
 https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
-#EXTINF:-1 tvg-id="ExpresaTV.mx@SD" tvg-name="Expresa TV" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/kFVVGrg.png" group-title="Mexico" x-tier="community" x-status="verified" x-quality="720p",Expresa TV
-https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-name="Golden" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="Mexico" x-tier="community" x-status="verified" x-quality="720p",Golden
 https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 #EXTINF:-1 tvg-id="History.mx@SD" tvg-name="History" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Mexico" x-tier="community" x-status="verified" x-quality="720p",History
@@ -2263,8 +2247,6 @@ https://jstre.am/live/jsl:nX5eC7gQvZb.m3u8
 https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
 #EXTINF:-1 tvg-id="SMNI.ph@SD" tvg-name="SMNI" tvg-country="PH" tvg-language="Tagalog" tvg-logo="https://i.imgur.com/9QhVnqY.jpg" group-title="Philippines" x-tier="community" x-status="verified" x-quality="720p",SMNI
 https://stream.kdlc.click/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="HumTV.pk@HD" tvg-name="Hum TV" tvg-country="PK" tvg-language="Urdu" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/Hum_TV_2013.png" group-title="Pakistan" x-tier="community" x-status="verified" x-quality="720p",Hum TV
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="JeremiahTV.pk@SD" tvg-name="Jeremiah TV" tvg-country="PK" tvg-language="Urdu" group-title="Pakistan" x-tier="community" x-status="verified" x-quality="720p",Jeremiah TV
 https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
 #EXTINF:-1 tvg-id="JooMusic.pk@SD" tvg-name="JooMusic" tvg-country="PK" tvg-language="Urdu;English" tvg-logo="https://i.imgur.com/KHuKQQL.png" group-title="Pakistan" x-tier="community" x-status="verified" x-quality="720p",JooMusic
@@ -2331,6 +2313,32 @@ https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8
 https://tv.mitvparaguay.com/hls?id=trece&type=hls
 #EXTINF:-1 tvg-id="AlkassSHOOF2.qa@SD" tvg-name="Alkass SHOOF 2" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",Alkass SHOOF 2
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1 tvg-id="Baraem.qa@SD" tvg-name="Baraem" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/7woV4Cz.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",Baraem
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
+#EXTINF:-1 tvg-id="beINDrama1.qa@SD" tvg-name="beIN Drama 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/d6AGFro.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Drama 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINGourmet.qa@SD" tvg-name="beIN Gourmet" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/Iqvl7GS.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Gourmet
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-name="beIN Movies 1 Premiere" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/SmAq8yM.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Movies 1 Premiere
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-name="beIN Movies 2 Action" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jMGd93V.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Movies 2 Action
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-name="beIN Movies 3 Drama" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Movies 3 Drama
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" tvg-name="beIN Movies 4 Family" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/CjFA3mj.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Movies 4 Family
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#EXTINF:-1 tvg-id="beINSeries1.qa@SD" tvg-name="beIN Series 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/nCkbPOD.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Series 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINSeries2.qa@SD" tvg-name="beIN Series 2" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/c0B8bmf.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Series 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+#EXTINF:-1 tvg-id="beINSports.qa@MENA" tvg-name="beIN Sports" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports1.qa@MENA" tvg-name="beIN Sports 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa@MENA" tvg-name="beIN Sports 2" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports 2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa@MENA" tvg-name="beIN Sports 3" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports 3
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports4.qa@MENA" tvg-name="beIN Sports 4" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports 4
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports5.qa@MENA" tvg-name="beIN Sports 5" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports 5
@@ -2341,12 +2349,22 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports8.qa@MENA" tvg-name="beIN Sports 8" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports 8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-#EXTINF:-1 tvg-id="beINSportsEnglish1.qa@SD" tvg-name="beIN Sports English 1" tvg-country="QA" tvg-language="English" tvg-logo="https://i.imgur.com/uqVwDrB.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports English 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports9.qa@MENA" tvg-name="beIN Sports 9" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports 9
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD" tvg-name="beIN Sports Xtra 1" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports Xtra 1
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra4.qa@SD" tvg-name="beIN Sports Xtra 4" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports Xtra 4
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra5.qa@SD" tvg-name="beIN Sports Xtra 5" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports Xtra 5
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra7.qa@SD" tvg-name="beIN Sports Xtra 7" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports Xtra 7
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra8.qa@SD" tvg-name="beIN Sports Xtra 8" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports Xtra 8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsXtra9.qa@SD" tvg-name="beIN Sports Xtra 9" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",beIN Sports Xtra 9
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+#EXTINF:-1 tvg-id="JeemTV.qa@SD" tvg-name="JeemTV" tvg-country="QA" tvg-language="Arabic" tvg-logo="https://i.imgur.com/dvCrNQ8.png" group-title="Qatar" x-tier="community" x-status="verified" x-quality="720p",JeemTV
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
 #EXTINF:-1 tvg-id="AlephBusiness.ro@SD" tvg-name="Aleph Business" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/IqvZBeo.png" group-title="Romania" x-tier="community" x-status="verified" x-quality="720p",Aleph Business
 https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AlephNews.ro@SD" tvg-name="Aleph News" tvg-country="RO" tvg-language="Romanian" tvg-logo="https://i.imgur.com/qPRQZMI.png" group-title="Romania" x-tier="community" x-status="verified" x-quality="720p",Aleph News
@@ -2627,8 +2645,6 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="NASHEMusic.ua@SD" tvg-name="NASHE Music" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/ienkbOc.png" group-title="Ukraine" x-tier="community" x-status="verified" x-quality="720p",NASHE Music
 https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-name="Novosilky TV" tvg-country="UA" tvg-language="Russian" tvg-logo="https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg" group-title="Ukraine" x-tier="community" x-status="verified" x-quality="720p",Novosilky TV
-https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 tvg-id="NTN.ua@SD" tvg-name="NTN" tvg-country="UA" tvg-language="Ukrainian" tvg-logo="https://i.imgur.com/AmyCNJv.png" group-title="Ukraine" x-tier="community" x-status="verified" x-quality="720p",NTN
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="RadaTV.ua@SD" tvg-name="Rada TV" tvg-country="UA" tvg-language="Russian;English;Ukrainian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" group-title="Ukraine" x-tier="community" x-status="verified" x-quality="720p",Rada TV
@@ -2643,6 +2659,10 @@ https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8
 https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Spain" tvg-name="AMC Europe (Spain)" tvg-country="UK" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",AMC Europe (Spain)
 http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@SD" tvg-name="Animal Planet Europe" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",Animal Planet Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@MENA" tvg-name="BabyTV (MENA)" tvg-country="UK" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",BabyTV (MENA)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk@UKHD" tvg-name="BBC News (UK HD)" tvg-country="UK" tvg-language="English" tvg-logo="https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",BBC News (UK HD)
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCNewsPashto.uk@HD" tvg-name="BBC News Pashto" tvg-country="UK" tvg-language="Pashto;Turkmen" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/pashto/images/metadata/poster-1024x576.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",BBC News Pashto
@@ -2653,6 +2673,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/mobile_wifi_main_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="BBCTwo.uk@HD" tvg-name="BBC Two" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",BBC Two
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-name="Cartoon Network MENA" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",Cartoon Network MENA
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-name="Cartoonito MENA" tvg-country="UK" tvg-language="English;Arabic;Greek" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",Cartoonito MENA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-id="CNBCEurope.uk@SD" tvg-name="CNBC Europe" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/CNBC_2025.svg" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",CNBC Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@Italy" tvg-name="FIFA+ (Italy)" tvg-country="UK" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",FIFA+ (Italy)
@@ -2669,6 +2693,10 @@ https://ibc.massstream.net/IBC2/index.m3u8
 https://ibc.massstream.net/IBC/index.m3u8
 #EXTINF:-1 tvg-id="KanshiTV.uk@SD" tvg-name="Kanshi TV" tvg-country="UK" tvg-language="Hindi" tvg-logo="https://i.imgur.com/w6uXMrK.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",Kanshi TV
 https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk@SD" tvg-name="National Geographic Middle East" tvg-country="UK" tvg-language="English;Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",National Geographic Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk@SD" tvg-name="National Geographic Wild Middle East" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",National Geographic Wild Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 tvg-id="NewMediaTV.uk@SD" tvg-name="New Media TV" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/oKPQX1q.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",New Media TV
 https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NoorTV.uk@SD" tvg-name="Noor TV" tvg-country="UK" tvg-language="Urdu;English" tvg-logo="https://i.imgur.com/DlKgIuQ.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",Noor TV
@@ -2683,6 +2711,8 @@ https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/pl
 https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
 #EXTINF:-1 tvg-id="TraceUK.uk@HD" tvg-name="Trace UK" tvg-country="UK" tvg-language="English" tvg-logo="https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",Trace UK
 https://d2l4tng0wskzvn.cloudfront.net/Trace_GB.m3u8
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk@SD" tvg-name="Travel Channel EMEA" tvg-country="UK" tvg-language="English;Czech;Bulgarian;Hungarian;Greek;Russian;Ukrainian" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="United Kingdom" x-tier="community" x-status="verified" x-quality="720p",Travel Channel EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 #EXTINF:-1 tvg-id="24HourFreeMovies.us@SD" tvg-name="24 Hour Free Movies" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",24 Hour Free Movies
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us@SD" tvg-name="30A Darcizzle Offshore" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/Q4l2uao.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",30A Darcizzle Offshore
@@ -2737,6 +2767,8 @@ https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
 https://5aafcc5de91f1.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlwaysFunnyVideos.us@SD" tvg-name="Always Funny Videos" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/vfdN5Xl.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Always Funny Videos
 https://linear-12.frequency.stream/mt/vizio/12/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericasVoiceNews.us@SD" tvg-name="America's Voice News" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/C4w0eYC.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",America's Voice News
+https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
 #EXTINF:-1 tvg-id="AMP1.us@SD" tvg-name="AMP 1" tvg-country="US" tvg-language="English;Spanish" tvg-logo="https://i.imgur.com/3ZhrthD.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",AMP 1
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch1/video.m3u8
 #EXTINF:-1 tvg-id="AMP2.us@SD" tvg-name="AMP 2" tvg-country="US" tvg-language="English;Spanish" tvg-logo="https://i.imgur.com/nfur3FR.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",AMP 2
@@ -2849,6 +2881,8 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
 https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="FilAmTVNetwork.us@HD" tvg-name="FilAmTV Network" tvg-country="US" tvg-language="English;Tagalog" tvg-logo="https://i.imgur.com/nRiApdI.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",FilAmTV Network
 https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us@SD" tvg-name="Food Network EMEA" tvg-country="US" tvg-language="English;Czech;Bulgarian;Portuguese;Hungarian;Russian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Food Network EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-name="Food Network Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Food Network Latin America
 https://cdnbarinas.tvzamora.com/food_network/index.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KBSI" tvg-name="Fox (KBSI)" tvg-country="US" tvg-language="English" tvg-logo="https://farm8.staticflickr.com/7915/46516027895_d72f7ee41f_n.jpg" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Fox (KBSI)
@@ -2881,6 +2915,8 @@ https://livestream.telvue.com/nashuanh3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pla
 https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="HBCUGOSports.us@SD" tvg-name="HBCU-GO Sports" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",HBCU-GO Sports
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="HGTVArabia.us@SD" tvg-name="HGTV Arabia" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/xJ0f09L.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",HGTV Arabia
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
 #EXTINF:-1 tvg-id="HmongStarTV.us@SD" tvg-name="Hmong Star TV" tvg-country="US" tvg-language="Vietnamese" tvg-logo="https://i.imgur.com/dRsacao.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Hmong Star TV
 https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HmongTVNetwork.us@SD" tvg-name="Hmong TV Network" tvg-country="US" tvg-language="Vietnamese" tvg-logo="https://yt3.googleusercontent.com/aj3kdBQTgfxP-bDnleou4m1ykjPRFexvfTZZuvWlNc75Hn9-NTqXYEdEJ_KOcTSsbKj24K1B9BM=s512-c-k-c0x00ffffff-no-rj" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Hmong TV Network
@@ -2905,6 +2941,8 @@ https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
 #EXTINF:-1 tvg-id="INSP.us@SD" tvg-name="INSP" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/YgOC51j.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",INSP
 https://a-cdn.klowdtv.com/live2/insp_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-name="Investigation Discovery Europe" tvg-country="US" tvg-language="English;Turkish;Bulgarian;Hungarian;Czech;Russian;Arabic;Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Investigation Discovery Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-id="IranNationalRevolutionTV.us@HD" tvg-name="Iran National Revolution TV" tvg-country="US" tvg-language="Persian" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Iran National Revolution TV
 https://hls.irannrtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="JBS.us@SD" tvg-name="JBS" tvg-country="US" tvg-language="English" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lDWY-W9dD7UvLlp1NuWLJs1wV6t_KjeOT-1iVVIGuLZ8U=s512-c-k-c0x00ffffff-no-rj" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",JBS
@@ -3107,6 +3145,10 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
 https://5bf8041cb3fed.streamlock.net/Tevevida/Tevevida/.m3u8
 #EXTINF:-1 tvg-id="TGJunior.us@SD" tvg-name="TG Junior" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/aqane40.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",TG Junior
 https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
+#EXTINF:-1 tvg-id="TheChallenge.us@CA" tvg-name="The Challenge (CA)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/MIXPSvC.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",The Challenge (CA)
+https://jmp2.uk/plu-64f8a22a3efb510008245df0.m3u8
+#EXTINF:-1 tvg-id="TheFilipinoChannelMiddleEast.us@SD" tvg-name="The Filipino Channel Middle East" tvg-country="US" tvg-language="Tagalog;English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",The Filipino Channel Middle East
+http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 #EXTINF:-1 tvg-id="TheMontereyChannel.us@SD" tvg-name="The Monterey Channel" tvg-country="US" tvg-language="English;Spanish" tvg-logo="https://i.imgur.com/400m3ow.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",The Monterey Channel
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch3/video.m3u8
 #EXTINF:-1 tvg-id="ThePeninsulaChannel.us@SD" tvg-name="The Peninsula Channel" tvg-country="US" tvg-language="English;Spanish" tvg-logo="https://i.imgur.com/Ybp6YKD.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",The Peninsula Channel
@@ -3115,8 +3157,6 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch5/video.m3u8
 https://the-pet-collective-international-in.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@Italy" tvg-name="The Pet Collective (Italy)" tvg-country="US" tvg-language="Italian" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",The Pet Collective (Italy)
 https://the-pet-collective-international-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ThePetCollective.us@UK" tvg-name="The Pet Collective (UK)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",The Pet Collective (UK)
-https://the-pet-collective-international-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheYoungTurks.us@SD" tvg-name="The Young Turks" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/XDNXJCl.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",The Young Turks
 https://tyt-samsungus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="theDoveTV.us@SD" tvg-name="theDove TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/ULtuRsj.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",theDove TV
@@ -3125,6 +3165,8 @@ https://thedovetv.bozztv.com/thedovetv/thedovetv/index.m3u8
 https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TinTV.us@SD" tvg-name="Tin TV" tvg-country="US" tvg-language="Persian" tvg-logo="https://i.imgur.com/hMqGs94.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Tin TV
 https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
+#EXTINF:-1 tvg-id="TLCArabia.us@SD" tvg-name="TLC Arabia" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/qcbUHtX.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",TLC Arabia
+http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
 #EXTINF:-1 tvg-id="TLNMediaChicago.us@SD" tvg-name="TLN Media Chicago" tvg-country="US" tvg-language="English" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",TLN Media Chicago
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/cb165faa-41c9-42ad-83ee-ad5ca9fb927c.m3u8
 #EXTINF:-1 tvg-id="TLNMediaSanFrancisco.us@SD" tvg-name="TLN Media San Francisco" tvg-country="US" tvg-language="English" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",TLN Media San Francisco
@@ -3167,8 +3209,6 @@ https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
 https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="UCTV.us@SD" tvg-name="UCTV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/ehMz9T5.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",UCTV
 https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="UndercoverBossGlobal.us@UK" tvg-name="Undercover Boss Global" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/O9lwu23.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Undercover Boss Global
-https://all3media-international-undercoverboss-1-nz.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Mexico" tvg-name="Universal TV Latin America (Mexico)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Universal TV Latin America (Mexico)
 https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="VBSTV.us@SD" tvg-name="VBS TV" tvg-country="US" tvg-language="Vietnamese" tvg-logo="https://i.imgur.com/kKGIAgv.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",VBS TV

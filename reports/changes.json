@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-20T16:18:16Z",
-  "baseline_reference_time": "2026-12-20T09:31:31Z",
+  "reference_time": "2026-12-20T22:30:29Z",
+  "baseline_reference_time": "2026-12-20T16:18:16Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 671,
-    "verified_playlist": 572,
-    "excluded": 191,
+    "published": 667,
+    "verified_playlist": 573,
+    "excluded": 195,
     "pending_authorization": 5,
-    "quarantined": 179,
+    "quarantined": 178,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 3,
+    "newly_failing": 2,
     "newly_quarantined": 0,
-    "restored": 7,
+    "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 168,
-    "restricted": 45,
-    "unknown": 8,
-    "unreachable": 25,
-    "working": 425
+    "intermittent": 166,
+    "restricted": 44,
+    "unknown": 19,
+    "unreachable": 21,
+    "working": 417
   },
   "latest_run": {
-    "run_id": "run-20261220T160927Z",
-    "started_at": "2026-12-20T16:09:27Z",
-    "finished_at": "2026-12-20T16:18:16Z",
+    "run_id": "run-20261220T222336Z",
+    "started_at": "2026-12-20T22:23:36Z",
+    "finished_at": "2026-12-20T22:30:29Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 862,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 69,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 32,
-      "UNAVAILABLE": 159,
-      "UNKNOWN": 57,
-      "VERIFIED_WORKING": 534
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 31,
+      "UNAVAILABLE": 156,
+      "UNKNOWN": 54,
+      "VERIFIED_WORKING": 540
     }
   },
   "discovery": {
@@ -77,23 +77,16 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "9-la-loma-tv-es",
-        "name": "9 la Loma TV",
-        "country": "es",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
-      },
-      {
-        "id": "channel-7-th",
-        "name": "Channel 7",
-        "country": "th",
+        "id": "hktv-us",
+        "name": "HKTV",
+        "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
+        "id": "hoy-tv",
+        "name": "HOY TV",
+        "country": "hk",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
@@ -101,46 +94,10 @@
     "newly_quarantined": [],
     "restored": [
       {
-        "id": "br-fernsehen-de",
-        "name": "BR Fernsehen",
-        "country": "de",
-        "restored_at": "2026-12-20T16:14:02Z"
-      },
-      {
-        "id": "br-fernsehen-sued",
-        "name": "BR Fernsehen Süd",
-        "country": "de",
-        "restored_at": "2026-12-20T16:14:32Z"
-      },
-      {
-        "id": "canal-5-tv-max-py",
-        "name": "Canal 5 TV Max",
-        "country": "py",
-        "restored_at": "2026-12-20T16:12:03Z"
-      },
-      {
-        "id": "qmusic-nl",
-        "name": "Qmusic",
-        "country": "nl",
-        "restored_at": "2026-12-20T16:11:50Z"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "restored_at": "2026-12-20T16:13:23Z"
-      },
-      {
-        "id": "trt-1",
-        "name": "TRT 1",
-        "country": "tr",
-        "restored_at": "2026-12-20T16:13:52Z"
-      },
-      {
-        "id": "trt-eba-ortaokul",
-        "name": "TRT EBA Ortaokul",
-        "country": "tr",
-        "restored_at": "2026-12-20T16:13:56Z"
+        "id": "maxima-tv-ve",
+        "name": "Maxima TV",
+        "country": "ve",
+        "restored_at": "2026-12-20T22:26:49Z"
       }
     ],
     "removed": []
@@ -149,22 +106,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 671,
-      "verified": 572,
-      "not_verified": 99,
-      "with_measured_quality": 591,
+      "published": 667,
+      "verified": 573,
+      "not_verified": 94,
+      "with_measured_quality": 587,
       "per_quality": {
-        "1080p": 325,
+        "1080p": 324,
         "4k": 1,
-        "720p": 196,
+        "720p": 193,
         "sd": 69
       }
     },
     "community": {
-      "published": 4426,
-      "verified": 4039,
-      "untested": 387,
-      "held_back_after_failed_check": 3052,
+      "published": 4410,
+      "verified": 4019,
+      "untested": 391,
+      "held_back_after_failed_check": 3068,
       "never_checked": 0,
       "catalog_streams": 7478,
       "catalog_built_at": "2026-12-20T16:18:25Z",
@@ -172,29 +129,29 @@
       "countries": 162,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 649,
-        "invalid": 966,
-        "restricted": 186,
-        "unknown": 263,
-        "unreachable": 1999,
-        "working": 3415
+        "intermittent": 630,
+        "invalid": 1052,
+        "restricted": 187,
+        "unknown": 175,
+        "unreachable": 2020,
+        "working": 3414
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 737
+          "streams": 732
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 552
+          "streams": 550
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 168
+          "streams": 167
         },
         {
           "code": "fr",
@@ -227,9 +184,9 @@
           "streams": 103
         },
         {
-          "code": "es",
-          "name": "Spain",
-          "streams": 95
+          "code": "pe",
+          "name": "Peru",
+          "streams": 94
         }
       ],
       "playlist_files": 1,
