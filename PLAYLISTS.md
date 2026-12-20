@@ -409,7 +409,7 @@ Working internet radio stations, refreshed daily.
 
 | Playlist | Items | URL |
 |---|---:|---|
-| Free radio: all stations | 30000 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/all.m3u` |
+| Free radio: all stations | 29998 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/all.m3u` |
 
 ## Free radio by country
 
@@ -439,7 +439,7 @@ Working internet radio stations, refreshed daily.
 | Free radio: Bahrain | 16 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/bh.m3u` |
 | Free radio: Burundi | 7 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/bi.m3u` |
 | Free radio: Benin | 11 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/bj.m3u` |
-| Free radio: Bermuda | 7 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/bm.m3u` |
+| Free radio: Bermuda | 6 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/bm.m3u` |
 | Free radio: Brunei | 3 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/bn.m3u` |
 | Free radio: Bolivia | 97 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/bo.m3u` |
 | Free radio: Bonaire | 8 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/bq.m3u` |
@@ -454,7 +454,7 @@ Working internet radio stations, refreshed daily.
 | Free radio: Democratic Republic of the Congo | 23 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/cd.m3u` |
 | Free radio: Central African Republic | 3 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/cf.m3u` |
 | Free radio: Republic of the Congo | 5 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/cg.m3u` |
-| Free radio: Switzerland | 353 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/ch.m3u` |
+| Free radio: Switzerland | 352 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/ch.m3u` |
 | Free radio: Ivory Coast | 28 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/ci.m3u` |
 | Free radio: Cook Islands | 1 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/ck.m3u` |
 | Free radio: Chile | 220 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/cl.m3u` |

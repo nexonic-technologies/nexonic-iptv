@@ -175,7 +175,7 @@ channel data. Do not edit them by hand.
 | Held back after a failed check (retried automatically) | 3042 |
 | Free movies and series (VOD) | 9613 |
 | Open media videos (documentaries, animation, science) | 3760 |
-| Free radio stations | 30000 |
+| Free radio stations | 29998 |
 | Latest check (UTC) | 2026-12-19T22:20:11Z |
 
 Every channel is checked automatically; a channel that stops working leaves the playlists until a later check succeeds, and a new one joins after its first successful check.
