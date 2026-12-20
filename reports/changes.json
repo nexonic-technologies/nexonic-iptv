@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-20T07:14:56Z",
-  "baseline_reference_time": "2026-12-19T22:16:49Z",
+  "reference_time": "2026-12-20T09:31:31Z",
+  "baseline_reference_time": "2026-12-20T07:14:56Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 678,
-    "verified_playlist": 572,
+    "verified_playlist": 566,
     "excluded": 184,
     "pending_authorization": 5,
     "quarantined": 186,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 1,
+    "new_candidates": 0,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 17,
-    "newly_quarantined": 11,
+    "newly_failing": 2,
+    "newly_quarantined": 2,
     "restored": 2,
-    "removed": 3
+    "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 165,
-    "restricted": 43,
+    "intermittent": 166,
+    "restricted": 46,
     "unknown": 8,
-    "unreachable": 40,
-    "working": 422
+    "unreachable": 38,
+    "working": 420
   },
   "latest_run": {
-    "run_id": "run-20261220T070632Z",
-    "started_at": "2026-12-20T07:06:32Z",
-    "finished_at": "2026-12-20T07:14:56Z",
+    "run_id": "run-20261220T092239Z",
+    "started_at": "2026-12-20T09:22:39Z",
+    "finished_at": "2026-12-20T09:31:31Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 862,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 64,
-      "INVALID_STREAM": 15,
-      "TIMEOUT": 39,
-      "UNAVAILABLE": 165,
-      "UNKNOWN": 45,
-      "VERIFIED_WORKING": 532
+      "GEO_RESTRICTED": 71,
+      "INVALID_STREAM": 10,
+      "TIMEOUT": 33,
+      "UNAVAILABLE": 153,
+      "UNKNOWN": 57,
+      "VERIFIED_WORKING": 536
     }
   },
   "discovery": {
@@ -70,268 +70,79 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "11 channel(s) newly quarantined (failing repeatedly)"
+    "2 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
-      {
-        "id": "tv5monde-info-fr",
-        "name": "TV5Monde Info",
-        "country": "fr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      }
-    ],
-    "new_published": [
-      {
-        "id": "animationvideophoto-webtv-fr",
-        "name": "AnimationVideoPhoto WebTV",
-        "country": "fr"
-      }
-    ],
+    "new_candidates": [],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "state": "unreachable",
-        "error": "connection error: ConnectError"
-      },
-      {
-        "id": "br-fernsehen-de",
-        "name": "BR Fernsehen",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "br-fernsehen-sued",
-        "name": "BR Fernsehen Süd",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "farra-play-py",
-        "name": "Farra Play",
+        "id": "canal-5-tv-max-py",
+        "name": "Canal 5 TV Max",
         "country": "py",
         "state": "unreachable",
         "error": "HTTP 404 (stream not found)"
       },
       {
-        "id": "finest-tv-de",
-        "name": "Finest TV",
-        "country": "de",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "hoy-tv",
-        "name": "HOY TV",
-        "country": "hk",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "le-figaro-tv-ile-de-france-fr",
-        "name": "Le Figaro TV Ile-de-France",
-        "country": "fr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError"
-      },
-      {
-        "id": "maxima-tv-ve",
-        "name": "Maxima TV",
-        "country": "ve",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
-      },
-      {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "qmusic-nl",
-        "name": "Qmusic",
-        "country": "nl",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "s4c",
-        "name": "S4C",
-        "country": "uk",
-        "state": "unreachable",
-        "error": "variant playlist: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "servustv",
-        "name": "ServusTV",
-        "country": "at",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "trt-1",
-        "name": "TRT 1",
-        "country": "tr",
+        "id": "laura-dave-media-tv-cm",
+        "name": "Laura Dave Media TV",
+        "country": "cm",
         "state": "unreachable",
         "error": "segment: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "trt-eba-ortaokul",
-        "name": "TRT EBA Ortaokul",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "tsv-md",
-        "name": "TSV",
-        "country": "md",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "zdfinfo",
-        "name": "ZDFinfo",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
+        "id": "canal-5-tv-max-py",
+        "name": "Canal 5 TV Max",
+        "country": "py",
+        "since": "2026-12-20T09:25:10Z"
+      },
+      {
+        "id": "laura-dave-media-tv-cm",
+        "name": "Laura Dave Media TV",
+        "country": "cm",
+        "since": "2026-12-20T09:23:10Z"
+      }
+    ],
+    "restored": [
+      {
         "id": "america-internacional-pe",
         "name": "America Internacional",
         "country": "pe",
-        "since": "2026-12-20T07:08:35Z"
-      },
-      {
-        "id": "br-fernsehen-de",
-        "name": "BR Fernsehen",
-        "country": "de",
-        "since": "2026-12-20T07:10:10Z"
-      },
-      {
-        "id": "br-fernsehen-sued",
-        "name": "BR Fernsehen Süd",
-        "country": "de",
-        "since": "2026-12-20T07:10:30Z"
-      },
-      {
-        "id": "farra-play-py",
-        "name": "Farra Play",
-        "country": "py",
-        "since": "2026-12-20T07:08:41Z"
-      },
-      {
-        "id": "finest-tv-de",
-        "name": "Finest TV",
-        "country": "de",
-        "since": "2026-12-20T07:07:14Z"
+        "restored_at": "2026-12-20T09:25:02Z"
       },
       {
         "id": "le-figaro-tv-ile-de-france-fr",
         "name": "Le Figaro TV Ile-de-France",
         "country": "fr",
-        "since": "2026-12-20T07:07:36Z"
-      },
-      {
-        "id": "maxima-tv-ve",
-        "name": "Maxima TV",
-        "country": "ve",
-        "since": "2026-12-20T07:09:33Z"
-      },
-      {
-        "id": "qmusic-nl",
-        "name": "Qmusic",
-        "country": "nl",
-        "since": "2026-12-20T07:08:31Z"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "since": "2026-12-20T07:09:40Z"
-      },
-      {
-        "id": "trt-1",
-        "name": "TRT 1",
-        "country": "tr",
-        "since": "2026-12-20T07:10:01Z"
-      },
-      {
-        "id": "trt-eba-ortaokul",
-        "name": "TRT EBA Ortaokul",
-        "country": "tr",
-        "since": "2026-12-20T07:10:03Z"
+        "restored_at": "2026-12-20T09:23:50Z"
       }
     ],
-    "restored": [
-      {
-        "id": "big-civic-channel-us",
-        "name": "BIG Civic Channel",
-        "country": "us",
-        "restored_at": "2026-12-20T07:09:25Z"
-      },
-      {
-        "id": "st-lucie-public-schools",
-        "name": "St Lucie Public Schools",
-        "country": "us",
-        "restored_at": "2026-12-20T07:10:06Z"
-      }
-    ],
-    "removed": [
-      {
-        "id": "tv5-monde-fr",
-        "name": "TV5 Monde",
-        "country": "fr"
-      },
-      {
-        "id": "tvm-internacional-mz",
-        "name": "TVM Internacional",
-        "country": "mz"
-      },
-      {
-        "id": "world-fashion-channel-ru",
-        "name": "World Fashion Channel",
-        "country": "ru"
-      }
-    ]
+    "removed": []
   },
   "truncated": {},
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 678,
-      "verified": 572,
-      "not_verified": 106,
+      "verified": 566,
+      "not_verified": 112,
       "with_measured_quality": 591,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 322,
         "4k": 1,
-        "720p": 197,
-        "sd": 69
+        "720p": 198,
+        "sd": 70
       }
     },
     "community": {
-      "published": 4416,
-      "verified": 4002,
+      "published": 4398,
+      "verified": 3984,
       "untested": 414,
-      "held_back_after_failed_check": 3052,
+      "held_back_after_failed_check": 3070,
       "never_checked": 0,
       "catalog_streams": 7469,
       "catalog_built_at": "2026-12-19T16:04:26Z",
@@ -339,12 +150,12 @@
       "countries": 161,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 655,
+        "intermittent": 638,
         "invalid": 1054,
         "restricted": 190,
         "unknown": 198,
-        "unreachable": 1999,
-        "working": 3372
+        "unreachable": 2017,
+        "working": 3371
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -353,27 +164,27 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 740
+          "streams": 732
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 552
+          "streams": 551
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 167
+          "streams": 166
         },
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 133
+          "streams": 132
         },
         {
           "code": "fr",
           "name": "France",
-          "streams": 120
+          "streams": 119
         },
         {
           "code": "ru",
@@ -398,7 +209,7 @@
         {
           "code": "es",
           "name": "Spain",
-          "streams": 98
+          "streams": 97
         }
       ],
       "playlist_files": 1,
