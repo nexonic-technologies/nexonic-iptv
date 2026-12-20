@@ -67,3 +67,11 @@ cd website && npm ci && npm run dev         # http://localhost:4321/nexonic-iptv
 - **Cloudflare PR check.** Workers Builds runs `npx wrangler preview` for pull requests, which failed with "configuration
   is missing a `previews` block". `cloud/wrangler.toml` now has an empty `[previews]` table. The dashboard shows root
   directory `/` while `cloud/README.md` says `/cloud`; production builds from `main` work either way.
+
+### 2026-12-05: follow-ups
+- First automated cycle after the fix (4–5 Dec): Refresh catalog, Verify streams and Deploy website all succeeded;
+  published channels went from 546 to 572 and 6 failing channels were quarantined.
+- `iprtl/m3u` removed from the extra sources: GitHub disabled the repository after a DMCA takedown (HTTP 451). It
+  never contributed a published channel.
+- Cloudflare "Builds for Preview branches" switched off in the dashboard; the `[previews]` table added on 4 Dec was
+  removed again. Production builds (root `/cloud`, `npx wrangler deploy`) are unchanged.
