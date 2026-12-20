@@ -4,15 +4,15 @@
     "started_at": "2026-12-19T22:08:41Z",
     "finished_at": "2026-12-19T22:16:49Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 860,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 68,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 35,
+      "TIMEOUT": 34,
       "UNAVAILABLE": 154,
-      "UNKNOWN": 60,
-      "VERIFIED_WORKING": 540
+      "UNKNOWN": 54,
+      "VERIFIED_WORKING": 539
     },
     "results": [
       {
@@ -16084,81 +16084,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "trace-africa-fr",
-        "status": "UNKNOWN",
-        "checked_at": "2026-12-19T22:10:00Z",
-        "level": 2,
-        "http_status": 403,
-        "latency_ms": 166,
-        "error": "HTTP 403 forbidden (could be regional limits or access control)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261219T220841Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "trace-kitoko-fr",
-        "status": "UNKNOWN",
-        "checked_at": "2026-12-19T22:13:19Z",
-        "level": 2,
-        "http_status": 403,
-        "latency_ms": 141,
-        "error": "HTTP 403 forbidden (could be regional limits or access control)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261219T220841Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "trace-naija-fr",
-        "status": "UNKNOWN",
-        "checked_at": "2026-12-19T22:13:43Z",
-        "level": 2,
-        "http_status": 403,
-        "latency_ms": 42,
-        "error": "HTTP 403 forbidden (could be regional limits or access control)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261219T220841Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "trace-toca-fr",
-        "status": "UNKNOWN",
-        "checked_at": "2026-12-19T22:13:55Z",
-        "level": 2,
-        "http_status": 403,
-        "latency_ms": 172,
-        "error": "HTTP 403 forbidden (could be regional limits or access control)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261219T220841Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "trace-uk-uk",
-        "status": "UNKNOWN",
-        "checked_at": "2026-12-19T22:14:01Z",
-        "level": 2,
-        "http_status": 403,
-        "latency_ms": 128,
-        "error": "HTTP 403 forbidden (could be regional limits or access control)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261219T220841Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "trivu-pe",
         "status": "VERIFIED_WORKING",
         "checked_at": "2026-12-19T22:11:19Z",
@@ -17056,21 +16981,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "tv5-monde-fr",
-        "status": "UNKNOWN",
-        "checked_at": "2026-12-19T22:10:00Z",
-        "level": 2,
-        "http_status": 403,
-        "latency_ms": 20,
-        "error": "HTTP 403 forbidden (could be regional limits or access control)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261219T220841Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "tv5monde-asia-fr",
         "status": "GEO_RESTRICTED",
         "checked_at": "2026-12-19T22:13:19Z",
@@ -17491,21 +17401,6 @@
           "target_duration": 3.0
         },
         "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "tvm-internacional-mz",
-        "status": "TIMEOUT",
-        "checked_at": "2026-12-19T22:13:28Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "no response within 10s",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261219T220841Z"
-        },
-        "method": "httpx",
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
@@ -18865,33 +18760,6 @@
           "segments_listed": 30,
           "target_duration": 5.0,
           "variants": 4
-        },
-        "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "world-fashion-channel-ru",
-        "status": "VERIFIED_WORKING",
-        "checked_at": "2026-12-19T22:11:49Z",
-        "level": 5,
-        "http_status": 200,
-        "latency_ms": 583,
-        "error": "",
-        "media_readable": true,
-        "details": {
-          "content_type": "application/vnd.apple.mpegurl",
-          "ffprobe": "ok",
-          "ffprobe_height": 720,
-          "ffprobe_streams": [
-            "audio",
-            "video"
-          ],
-          "max_resolution": "1080p",
-          "run_id": "run-20261219T220841Z",
-          "segment_container": "mpeg-ts",
-          "segments_listed": 5,
-          "target_duration": 10.0,
-          "variants": 2
         },
         "method": "httpx+ffprobe",
         "location": "github-actions (Linux, GitHub-hosted runner)"

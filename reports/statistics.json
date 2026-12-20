@@ -1,51 +1,51 @@
 {
   "reference_time": "2026-12-19T22:16:49Z",
   "records": {
-    "approved": 868,
+    "approved": 862,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 678,
-  "excluded_approved": 190,
+  "published_channels": 675,
+  "excluded_approved": 187,
   "countries": 102,
   "languages": 66,
   "categories": 15,
-  "verified_playlist_channels": 575,
+  "verified_playlist_channels": 573,
   "playlist_files": 555,
   "latest_run": {
     "run_id": "run-20261219T220841Z",
     "started_at": "2026-12-19T22:08:41Z",
     "finished_at": "2026-12-19T22:16:49Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 860,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 68,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 35,
+      "TIMEOUT": 34,
       "UNAVAILABLE": 154,
-      "UNKNOWN": 60,
-      "VERIFIED_WORKING": 540
+      "UNKNOWN": 54,
+      "VERIFIED_WORKING": 539
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 540,
+    "VERIFIED_WORKING": 539,
     "UNAVAILABLE": 154,
     "GEO_RESTRICTED": 68,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 35,
+    "TIMEOUT": 34,
     "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 60,
+    "UNKNOWN": 54,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
     "currently-failing": 33,
     "geo-restricted": 45,
-    "previously-working": 54,
+    "previously-working": 52,
     "unknown": 6,
-    "verified-recently": 540
+    "verified-recently": 539
   },
   "per_country": {
     "ae": {
@@ -221,7 +221,7 @@
     "fr": {
       "name": "France",
       "flag": "🇫🇷",
-      "channels": 22
+      "channels": 21
     },
     "ge": {
       "name": "Georgia",
@@ -406,7 +406,7 @@
     "mz": {
       "name": "Mozambique",
       "flag": "🇲🇿",
-      "channels": 2
+      "channels": 1
     },
     "ng": {
       "name": "Nigeria",
@@ -471,7 +471,7 @@
     "ru": {
       "name": "Russia",
       "flag": "🇷🇺",
-      "channels": 44
+      "channels": 43
     },
     "rw": {
       "name": "Rwanda",
@@ -638,7 +638,7 @@
     },
     "fr": {
       "name": "French",
-      "channels": 28
+      "channels": 27
     },
     "he": {
       "name": "Hebrew",
@@ -754,7 +754,7 @@
     },
     "pt": {
       "name": "Portuguese",
-      "channels": 13
+      "channels": 12
     },
     "ro": {
       "name": "Romanian",
@@ -762,7 +762,7 @@
     },
     "ru": {
       "name": "Russian",
-      "channels": 54
+      "channels": 53
     },
     "rw": {
       "name": "Kinyarwanda",
@@ -848,7 +848,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 257
+      "channels": 255
     },
     "kids": {
       "name": "Kids",
@@ -860,7 +860,7 @@
     },
     "lifestyle": {
       "name": "Lifestyle",
-      "channels": 18
+      "channels": 17
     },
     "movies": {
       "name": "Movies",
@@ -890,20 +890,20 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 678,
-      "verified": 575,
-      "not_verified": 103,
-      "with_measured_quality": 591,
+      "published": 675,
+      "verified": 573,
+      "not_verified": 102,
+      "with_measured_quality": 588,
       "per_quality": {
-        "1080p": 327,
+        "1080p": 324,
         "4k": 1,
         "720p": 193,
         "sd": 70
       }
     },
     "community": {
-      "published": 4427,
-      "verified": 3996,
+      "published": 4426,
+      "verified": 3995,
       "untested": 431,
       "held_back_after_failed_check": 3042,
       "never_checked": 0,
@@ -918,9 +918,11 @@
         "restricted": 194,
         "unknown": 211,
         "unreachable": 1988,
-        "working": 3400
+        "working": 3399
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",
@@ -945,7 +947,7 @@
         {
           "code": "fr",
           "name": "France",
-          "streams": 121
+          "streams": 120
         },
         {
           "code": "ru",

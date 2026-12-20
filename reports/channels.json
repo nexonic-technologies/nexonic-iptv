@@ -12833,60 +12833,6 @@
    }
   },
   {
-   "id": "tv5-monde-fr",
-   "name": "TV5 Monde",
-   "broadcaster": "France Télévisions",
-   "country": "fr",
-   "country_name": "France",
-   "flag": "🇫🇷",
-   "languages": [
-    "fr"
-   ],
-   "language_names": [
-    "French"
-   ],
-   "categories": [
-    "general"
-   ],
-   "website": "http://www.tv5monde.com/",
-   "stream_url": "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8",
-   "protocol": "hls",
-   "epg_id": "TV5Monde.fr",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "http://www.tv5monde.com/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": false,
-   "quality": "1080p",
-   "health": {
-    "score": null,
-    "grade": "NOT ENOUGH DATA",
-    "display_status": "previously-working",
-    "last_checked": "2026-12-19T22:10:00Z",
-    "last_success": "2026-12-13T17:42:40Z",
-    "last_status": "UNKNOWN",
-    "checks_in_window": 1,
-    "success_rate": 1.0,
-    "median_latency_ms": 354
-   },
-   "lifecycle": "working",
-   "quarantined": false,
-   "restored_at": null,
-   "last_validated": "2026-12-19T22:10:00Z",
-   "last_metadata_update": "2026-12-04",
-   "provenance": {
-    "source_reference": "https://github.com/LITUATUI/M3UPT/blob/main/M3U/M3UPT.m3u",
-    "evidence_url": "http://www.tv5monde.com/",
-    "evidence_summary": "Automated owner-domain match: stream host ott.tv5monde.com is on the broadcaster's domain tv5monde.com. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-12-04",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-12-04"
-   }
-  },
-  {
    "id": "tv5monde-style-fr",
    "name": "TV5Monde Style",
    "broadcaster": "TV5Monde Style",
@@ -21598,60 +21544,6 @@
    }
   },
   {
-   "id": "tvm-internacional-mz",
-   "name": "TVM Internacional",
-   "broadcaster": "TVM Internacional",
-   "country": "mz",
-   "country_name": "Mozambique",
-   "flag": "🇲🇿",
-   "languages": [
-    "pt"
-   ],
-   "language_names": [
-    "Portuguese"
-   ],
-   "categories": [
-    "general"
-   ],
-   "website": "https://www.tvm.co.mz/",
-   "stream_url": "https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8",
-   "protocol": "hls",
-   "epg_id": "TVMInternacional.mz",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://www.tvm.co.mz/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": "1080p",
-   "health": {
-    "score": 67,
-    "grade": "Fair",
-    "display_status": "previously-working",
-    "last_checked": "2026-12-19T22:13:28Z",
-    "last_success": "2026-12-19T15:59:16Z",
-    "last_status": "TIMEOUT",
-    "checks_in_window": 39,
-    "success_rate": 0.8,
-    "median_latency_ms": 1154
-   },
-   "lifecycle": "intermittent",
-   "quarantined": false,
-   "restored_at": null,
-   "last_validated": "2026-12-19T22:13:28Z",
-   "last_metadata_update": "2026-12-04",
-   "provenance": {
-    "source_reference": "https://github.com/LITUATUI/M3UPT/blob/main/M3U/M3UPT.m3u",
-    "evidence_url": "https://www.tvm.co.mz/",
-    "evidence_summary": "Automated owner-domain match: stream host stream.tvm.co.mz is on the broadcaster's domain tvm.co.mz. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-12-04",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-12-04"
-   }
-  },
-  {
    "id": "fortis-tv-ng",
    "name": "Fortis TV",
    "broadcaster": "Fortis TV",
@@ -28365,60 +28257,6 @@
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
     "reviewed_at": "2026-10-17"
-   }
-  },
-  {
-   "id": "world-fashion-channel-ru",
-   "name": "World Fashion Channel",
-   "broadcaster": "World Fashion Channel",
-   "country": "ru",
-   "country_name": "Russia",
-   "flag": "🇷🇺",
-   "languages": [
-    "ru"
-   ],
-   "language_names": [
-    "Russian"
-   ],
-   "categories": [
-    "lifestyle"
-   ],
-   "website": "https://wfc.tv/ru",
-   "stream_url": "https://cdn.wfc.tv/cdn/stream-eng.m3u8",
-   "protocol": "hls",
-   "epg_id": "WorldFashionChannel.ru",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://wfc.tv/ru",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": "1080p",
-   "health": {
-    "score": 100,
-    "grade": "Excellent",
-    "display_status": "verified-recently",
-    "last_checked": "2026-12-19T22:11:49Z",
-    "last_success": "2026-12-19T22:11:49Z",
-    "last_status": "VERIFIED_WORKING",
-    "checks_in_window": 39,
-    "success_rate": 1.0,
-    "median_latency_ms": 506
-   },
-   "lifecycle": "working",
-   "quarantined": false,
-   "restored_at": null,
-   "last_validated": "2026-12-19T22:11:49Z",
-   "last_metadata_update": "2026-12-04",
-   "provenance": {
-    "source_reference": "https://github.com/LITUATUI/M3UPT/blob/main/M3U/M3UPT.m3u",
-    "evidence_url": "https://wfc.tv/ru",
-    "evidence_summary": "Automated owner-domain match: stream host cdn.wfc.tv is on the broadcaster's domain wfc.tv. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-12-04",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-12-04"
    }
   },
   {
@@ -37385,44 +37223,20 @@
    "lifecycle": "restricted"
   },
   {
+   "id": "animationvideophoto-webtv-fr",
+   "name": "AnimationVideoPhoto WebTV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
+  },
+  {
    "id": "telegohelle-fr",
    "name": "TeleGohelle",
    "reasons": [
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
-  },
-  {
-   "id": "trace-africa-fr",
-   "name": "Trace Africa",
-   "reasons": [
-    "automated record awaiting its first successful live check"
-   ],
-   "lifecycle": "unknown"
-  },
-  {
-   "id": "trace-kitoko-fr",
-   "name": "Trace Kitoko",
-   "reasons": [
-    "automated record awaiting its first successful live check"
-   ],
-   "lifecycle": "unknown"
-  },
-  {
-   "id": "trace-naija-fr",
-   "name": "Trace Naija",
-   "reasons": [
-    "automated record awaiting its first successful live check"
-   ],
-   "lifecycle": "unknown"
-  },
-  {
-   "id": "trace-toca-fr",
-   "name": "Trace Toca",
-   "reasons": [
-    "automated record awaiting its first successful live check"
-   ],
-   "lifecycle": "unknown"
   },
   {
    "id": "tv5monde-asia-fr",
@@ -37447,6 +37261,14 @@
     "automated record awaiting its first successful live check"
    ],
    "lifecycle": "restricted"
+  },
+  {
+   "id": "tv5monde-info-fr",
+   "name": "TV5Monde Info",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "tv5monde-pacific-fr",
@@ -38239,14 +38061,6 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
-  },
-  {
-   "id": "trace-uk-uk",
-   "name": "Trace UK",
-   "reasons": [
-    "automated record awaiting its first successful live check"
-   ],
-   "lifecycle": "unknown"
   },
   {
    "id": "30a-lionel-nation-us",

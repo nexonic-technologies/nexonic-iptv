@@ -10,19 +10,19 @@
 
 | Metric | Value |
 |---|---:|
-| Published channels | 678 |
-| In verified playlist | 575 |
+| Published channels | 675 |
+| In verified playlist | 573 |
 | Quarantined | 177 |
-| Excluded approved records | 190 |
+| Excluded approved records | 187 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 2 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 1 |
 | Restored (verified again after quarantine) | 2 |
-| Removed from publication | 0 |
+| Removed from publication | 3 |
 
 ## Tiers
 
@@ -30,8 +30,8 @@ Tiers are published separately. Community streams are not limited to the broadca
 
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
-| Official | 678 | 575 | 103 |
-| Community: verified | 3996 | 3996 | 0 |
+| Official | 675 | 573 | 102 |
+| Community: verified | 3995 | 3995 | 0 |
 | Community: untested | 431 | 0 | 431 |
 | Free VOD (items) | 9613 | n/a | n/a |
 
@@ -41,11 +41,11 @@ Community catalogue: 7469 streams (built 2026-12-19T16:04:26Z); never checked: 0
 
 | State | Channels |
 |---|---:|
-| intermittent | 170 |
+| intermittent | 169 |
 | restricted | 46 |
 | unknown | 9 |
 | unreachable | 26 |
-| working | 427 |
+| working | 425 |
 
 ## Integrity
 
@@ -63,23 +63,31 @@ Community catalogue: 7469 streams (built 2026-12-19T16:04:26Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 673 |
+| aggregator-host | 1061 |
+| already-curated | 593 |
+| closed | 88 |
+| duplicate-channel-in-other-source | 170 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1443 |
+| host-not-owned-by-broadcaster | 9155 |
+| language-not-supported | 4 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1178 |
+| no-database-entry | 2823 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 570 |
+| streams | 22829 |
+| subscription-service | 121 |
+| url-policy | 4868 |
+
+## New candidates discovered (not published) (2)
+
+| Channel | Country | Detail |
+|---|---|---|
+| AnimationVideoPhoto WebTV (`animationvideophoto-webtv-fr`) | fr | record: approved, kind: awaiting-first-check |
+| TV5Monde Info (`tv5monde-info-fr`) | fr | record: approved, kind: awaiting-first-check |
 
 ## Newly failing (1)
 
@@ -99,3 +107,11 @@ Community catalogue: 7469 streams (built 2026-12-19T16:04:26Z); never checked: 0
 |---|---|---|
 | Das Erste (`das-erste`) | de | restored_at: 2026-12-19T22:12:38Z |
 | HLAJ-DTV (`hlaj-dtv-kr`) | kr | restored_at: 2026-12-19T22:10:38Z |
+
+## Removed from publication (3)
+
+| Channel | Country | Detail |
+|---|---|---|
+| TV5 Monde (`tv5-monde-fr`) | fr |  |
+| TVM Internacional (`tvm-internacional-mz`) | mz |  |
+| World Fashion Channel (`world-fashion-channel-ru`) | ru |  |

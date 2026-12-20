@@ -3,7 +3,7 @@
 - Run: `run-20261219T220841Z`
 - Started: 2026-12-19T22:08:41Z (UTC) · Finished: 2026-12-19T22:16:49Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 868
+- Channels checked: 860
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -12,10 +12,10 @@ Results describe reachability **from the checker's network location at that time
 | `AUTH_REQUIRED` | 2 |
 | `GEO_RESTRICTED` | 68 |
 | `INVALID_STREAM` | 9 |
-| `TIMEOUT` | 35 |
+| `TIMEOUT` | 34 |
 | `UNAVAILABLE` | 154 |
-| `UNKNOWN` | 60 |
-| `VERIFIED_WORKING` | 540 |
+| `UNKNOWN` | 54 |
+| `VERIFIED_WORKING` | 539 |
 
 | Channel | Status | Level | HTTP | Latency | Checked (UTC) | Note |
 |---|---|---:|---:|---:|---|---|
@@ -740,11 +740,6 @@ Results describe reachability **from the checker's network location at that time
 | Top News | `VERIFIED_WORKING` | 5 | 200 | 803 ms | 2026-12-19T22:11:55Z |  |
 | TopEstrada TV | `VERIFIED_WORKING` | 5 | 200 | 440 ms | 2026-12-19T22:11:01Z | 720p |
 | TR Sport | `VERIFIED_WORKING` | 5 | 200 | 1067 ms | 2026-12-19T22:13:23Z | 480p |
-| Trace Africa | `UNKNOWN` | 2 | 403 | 166 ms | 2026-12-19T22:10:00Z | HTTP 403 forbidden (could be regional limits or access control) |
-| Trace Kitoko | `UNKNOWN` | 2 | 403 | 141 ms | 2026-12-19T22:13:19Z | HTTP 403 forbidden (could be regional limits or access control) |
-| Trace Naija | `UNKNOWN` | 2 | 403 | 42 ms | 2026-12-19T22:13:43Z | HTTP 403 forbidden (could be regional limits or access control) |
-| Trace Toca | `UNKNOWN` | 2 | 403 | 172 ms | 2026-12-19T22:13:55Z | HTTP 403 forbidden (could be regional limits or access control) |
-| Trace UK | `UNKNOWN` | 2 | 403 | 128 ms | 2026-12-19T22:14:01Z | HTTP 403 forbidden (could be regional limits or access control) |
 | Trivu | `VERIFIED_WORKING` | 5 | 200 | 630 ms | 2026-12-19T22:11:19Z | 1080p |
 | TRT 1 | `UNKNOWN` | 2 | 403 | 15 ms | 2026-12-19T22:13:06Z | HTTP 403 forbidden (could be regional limits or access control) |
 | TRT 2 | `UNKNOWN` | 2 | 403 | 21 ms | 2026-12-19T22:13:08Z | HTTP 403 forbidden (could be regional limits or access control) |
@@ -785,7 +780,6 @@ Results describe reachability **from the checker's network location at that time
 | TV1 | `VERIFIED_WORKING` | 5 | 200 | 594 ms | 2026-12-19T22:11:49Z | 480p |
 | TV2000 | `VERIFIED_WORKING` | 5 | 200 | 755 ms | 2026-12-19T22:12:50Z | 1080p |
 | TV3 | `GEO_RESTRICTED` | 2 | 403 | 44 ms | 2026-12-19T22:12:44Z | HTTP 403 for a stream known or hinted to be region-limited |
-| TV5 Monde | `UNKNOWN` | 2 | 403 | 20 ms | 2026-12-19T22:10:00Z | HTTP 403 forbidden (could be regional limits or access control) |
 | TV5Monde Asia | `GEO_RESTRICTED` | 2 | 403 | 19 ms | 2026-12-19T22:13:19Z | HTTP 403 for a stream known or hinted to be region-limited |
 | TV5Monde Europe | `GEO_RESTRICTED` | 2 | 403 | 28 ms | 2026-12-19T22:13:43Z | HTTP 403 for a stream known or hinted to be region-limited |
 | TV5Monde France Belgium Switzerland Monaco | `GEO_RESTRICTED` | 2 | 403 | 190 ms | 2026-12-19T22:13:55Z | HTTP 403 for a stream known or hinted to be region-limited |
@@ -807,7 +801,6 @@ Results describe reachability **from the checker's network location at that time
 | TVK Stella | `VERIFIED_WORKING` | 5 | 200 | 716 ms | 2026-12-19T22:11:22Z |  |
 | TVKU | `UNAVAILABLE` | 2 | 404 | 3516 ms | 2026-12-19T22:10:12Z | HTTP 404 (stream not found) |
 | TVLatinaSat | `VERIFIED_WORKING` | 5 | 200 | 550 ms | 2026-12-19T22:09:06Z |  |
-| TVM Internacional | `TIMEOUT` | 2 | – | – | 2026-12-19T22:13:28Z | no response within 10s |
 | TVM | `TIMEOUT` | 2 | – | – | 2026-12-19T22:11:04Z | no response within 10s |
 | TVOMIX | `VERIFIED_WORKING` | 5 | 200 | 493 ms | 2026-12-19T22:13:19Z | 1440p |
 | TVR 1 | `VERIFIED_WORKING` | 5 | 200 | 395 ms | 2026-12-19T22:13:00Z | 1080p |
@@ -865,7 +858,6 @@ Results describe reachability **from the checker's network location at that time
 | Whiplash | `VERIFIED_WORKING` | 5 | 200 | 277 ms | 2026-12-19T22:13:32Z | 720p |
 | Window TV | `VERIFIED_WORKING` | 5 | 200 | 106 ms | 2026-12-19T22:14:07Z | 720p |
 | World Channel | `VERIFIED_WORKING` | 5 | 200 | 115 ms | 2026-12-19T22:13:11Z | 1080p |
-| World Fashion Channel | `VERIFIED_WORKING` | 5 | 200 | 583 ms | 2026-12-19T22:11:49Z | 1080p |
 | WOX TV | `INVALID_STREAM` | 3 | 200 | 350 ms | 2026-12-19T22:12:27Z | unsafe URL in manifest: port 3594 not allowed |
 | Yerkir Media | `VERIFIED_WORKING` | 5 | 200 | 324 ms | 2026-12-19T22:08:43Z |  |
 | Yle Teema & Fem | `GEO_RESTRICTED` | 2 | 403 | 68 ms | 2026-12-19T22:13:51Z | HTTP 403 for a stream known or hinted to be region-limited |
@@ -894,18 +886,18 @@ Compared with the run at 2026-12-19T16:04:20Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 2 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 1 |
 | Restored (verified again after quarantine) | 2 |
-| Removed from publication | 0 |
+| Removed from publication | 3 |
 
-Published 678 · verified playlist 575 · quarantined 177 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
+Published 675 · verified playlist 573 · quarantined 177 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 678 (575 verified) · community 3996 verified / 431 untested · free VOD 9613 items.
+Tiers: official 675 (573 verified) · community 3995 verified / 431 untested · free VOD 9613 items.
 
 **Needs attention:**
 

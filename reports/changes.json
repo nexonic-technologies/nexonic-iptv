@@ -4,62 +4,63 @@
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 678,
-    "verified_playlist": 575,
-    "excluded": 190,
+    "published": 675,
+    "verified_playlist": 573,
+    "excluded": 187,
     "pending_authorization": 5,
     "quarantined": 177,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 2,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
     "newly_failing": 1,
     "newly_quarantined": 1,
     "restored": 2,
-    "removed": 0
+    "removed": 3
   },
   "lifecycle_counts": {
-    "intermittent": 170,
+    "intermittent": 169,
     "restricted": 46,
     "unknown": 9,
     "unreachable": 26,
-    "working": 427
+    "working": 425
   },
   "latest_run": {
     "run_id": "run-20261219T220841Z",
     "started_at": "2026-12-19T22:08:41Z",
     "finished_at": "2026-12-19T22:16:49Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 860,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 68,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 35,
+      "TIMEOUT": 34,
       "UNAVAILABLE": 154,
-      "UNKNOWN": 60,
-      "VERIFIED_WORKING": 540
+      "UNKNOWN": 54,
+      "VERIFIED_WORKING": 539
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 673,
+    "aggregator-host": 1061,
+    "already-curated": 593,
+    "closed": 88,
+    "duplicate-channel-in-other-source": 170,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1443,
+    "host-not-owned-by-broadcaster": 9155,
+    "language-not-supported": 4,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1178,
+    "no-database-entry": 2823,
+    "nsfw-or-blocklisted": 9,
+    "sanctions-exclusion": 570,
+    "streams": 22829,
+    "subscription-service": 121,
+    "url-policy": 4868
   },
   "integrity": {
     "ok": true,
@@ -73,7 +74,22 @@
     "1 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "animationvideophoto-webtv-fr",
+        "name": "AnimationVideoPhoto WebTV",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "tv5monde-info-fr",
+        "name": "TV5Monde Info",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],
@@ -108,26 +124,42 @@
         "restored_at": "2026-12-19T22:10:38Z"
       }
     ],
-    "removed": []
+    "removed": [
+      {
+        "id": "tv5-monde-fr",
+        "name": "TV5 Monde",
+        "country": "fr"
+      },
+      {
+        "id": "tvm-internacional-mz",
+        "name": "TVM Internacional",
+        "country": "mz"
+      },
+      {
+        "id": "world-fashion-channel-ru",
+        "name": "World Fashion Channel",
+        "country": "ru"
+      }
+    ]
   },
   "truncated": {},
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 678,
-      "verified": 575,
-      "not_verified": 103,
-      "with_measured_quality": 591,
+      "published": 675,
+      "verified": 573,
+      "not_verified": 102,
+      "with_measured_quality": 588,
       "per_quality": {
-        "1080p": 327,
+        "1080p": 324,
         "4k": 1,
         "720p": 193,
         "sd": 70
       }
     },
     "community": {
-      "published": 4427,
-      "verified": 3996,
+      "published": 4426,
+      "verified": 3995,
       "untested": 431,
       "held_back_after_failed_check": 3042,
       "never_checked": 0,
@@ -142,9 +174,11 @@
         "restricted": 194,
         "unknown": 211,
         "unreachable": 1988,
-        "working": 3400
+        "working": 3399
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",
@@ -169,7 +203,7 @@
         {
           "code": "fr",
           "name": "France",
-          "streams": 121
+          "streams": 120
         },
         {
           "code": "ru",
