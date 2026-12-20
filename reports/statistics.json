@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-19T22:16:49Z",
+  "reference_time": "2026-12-20T07:14:56Z",
   "records": {
     "approved": 862,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 675,
-  "excluded_approved": 187,
+  "published_channels": 678,
+  "excluded_approved": 184,
   "countries": 102,
   "languages": 66,
   "categories": 15,
-  "verified_playlist_channels": 573,
+  "verified_playlist_channels": 572,
   "playlist_files": 555,
   "latest_run": {
-    "run_id": "run-20261219T220841Z",
-    "started_at": "2026-12-19T22:08:41Z",
-    "finished_at": "2026-12-19T22:16:49Z",
+    "run_id": "run-20261220T070632Z",
+    "started_at": "2026-12-20T07:06:32Z",
+    "finished_at": "2026-12-20T07:14:56Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 860,
+    "checked": 862,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 68,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 34,
-      "UNAVAILABLE": 154,
-      "UNKNOWN": 54,
-      "VERIFIED_WORKING": 539
+      "GEO_RESTRICTED": 64,
+      "INVALID_STREAM": 15,
+      "TIMEOUT": 39,
+      "UNAVAILABLE": 165,
+      "UNKNOWN": 45,
+      "VERIFIED_WORKING": 532
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 539,
-    "UNAVAILABLE": 154,
-    "GEO_RESTRICTED": 68,
+    "VERIFIED_WORKING": 532,
+    "UNAVAILABLE": 165,
+    "GEO_RESTRICTED": 64,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 34,
-    "INVALID_STREAM": 9,
+    "TIMEOUT": 39,
+    "INVALID_STREAM": 15,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 54,
+    "UNKNOWN": 45,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 33,
-    "geo-restricted": 45,
-    "previously-working": 52,
+    "currently-failing": 40,
+    "geo-restricted": 42,
+    "previously-working": 58,
     "unknown": 6,
-    "verified-recently": 539
+    "verified-recently": 532
   },
   "per_country": {
     "ae": {
@@ -221,7 +221,7 @@
     "fr": {
       "name": "France",
       "flag": "🇫🇷",
-      "channels": 21
+      "channels": 22
     },
     "ge": {
       "name": "Georgia",
@@ -541,7 +541,7 @@
     "us": {
       "name": "United States",
       "flag": "🇺🇸",
-      "channels": 67
+      "channels": 69
     },
     "ve": {
       "name": "Venezuela",
@@ -610,7 +610,7 @@
     },
     "en": {
       "name": "English",
-      "channels": 149
+      "channels": 152
     },
     "es": {
       "name": "Spanish",
@@ -638,7 +638,7 @@
     },
     "fr": {
       "name": "French",
-      "channels": 27
+      "channels": 28
     },
     "he": {
       "name": "Hebrew",
@@ -832,7 +832,7 @@
     },
     "culture": {
       "name": "Culture",
-      "channels": 31
+      "channels": 32
     },
     "documentary": {
       "name": "Documentary",
@@ -840,15 +840,15 @@
     },
     "education": {
       "name": "Education",
-      "channels": 47
+      "channels": 48
     },
     "entertainment": {
       "name": "Entertainment",
-      "channels": 52
+      "channels": 53
     },
     "general": {
       "name": "General",
-      "channels": 255
+      "channels": 256
     },
     "kids": {
       "name": "Kids",
@@ -864,11 +864,11 @@
     },
     "movies": {
       "name": "Movies",
-      "channels": 32
+      "channels": 33
     },
     "music": {
       "name": "Music",
-      "channels": 82
+      "channels": 83
     },
     "news": {
       "name": "News",
@@ -890,22 +890,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 675,
-      "verified": 573,
-      "not_verified": 102,
-      "with_measured_quality": 588,
+      "published": 678,
+      "verified": 572,
+      "not_verified": 106,
+      "with_measured_quality": 591,
       "per_quality": {
         "1080p": 324,
         "4k": 1,
-        "720p": 193,
-        "sd": 70
+        "720p": 197,
+        "sd": 69
       }
     },
     "community": {
-      "published": 4426,
-      "verified": 3995,
-      "untested": 431,
-      "held_back_after_failed_check": 3042,
+      "published": 4416,
+      "verified": 4002,
+      "untested": 414,
+      "held_back_after_failed_check": 3052,
       "never_checked": 0,
       "catalog_streams": 7469,
       "catalog_built_at": "2026-12-19T16:04:26Z",
@@ -913,12 +913,12 @@
       "countries": 161,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 621,
-        "invalid": 1055,
-        "restricted": 194,
-        "unknown": 211,
-        "unreachable": 1988,
-        "working": 3399
+        "intermittent": 655,
+        "invalid": 1054,
+        "restricted": 190,
+        "unknown": 198,
+        "unreachable": 1999,
+        "working": 3372
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -927,12 +927,12 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 747
+          "streams": 740
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 553
+          "streams": 552
         },
         {
           "code": "it",
@@ -967,7 +967,7 @@
         {
           "code": "tr",
           "name": "Turkiye",
-          "streams": 103
+          "streams": 102
         },
         {
           "code": "es",
