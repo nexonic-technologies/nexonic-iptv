@@ -5,35 +5,6 @@
    "counts": {
     "duplicates_excluded_total": 0,
     "duplicates_removed": 0,
-    "excluded": 192,
-    "new_candidates": 0,
-    "new_published": 3,
-    "newly_failing": 1,
-    "newly_quarantined": 0,
-    "pending_authorization": 43,
-    "published": 559,
-    "quarantined": 157,
-    "removed": 0,
-    "restored": 2,
-    "updated": 0,
-    "verified_playlist": 490
-   },
-   "date": "2026-10-31",
-   "integrity_ok": true,
-   "lifecycle_counts": {
-    "intermittent": 113,
-    "restricted": 44,
-    "unknown": 5,
-    "unreachable": 16,
-    "working": 381
-   },
-   "reference_time": "2026-10-31T22:36:01Z"
-  },
-  {
-   "attention": [],
-   "counts": {
-    "duplicates_excluded_total": 0,
-    "duplicates_removed": 0,
     "excluded": 194,
     "new_candidates": 0,
     "new_published": 0,
@@ -896,6 +867,37 @@
     "working": 417
    },
    "reference_time": "2026-12-20T22:30:29Z"
+  },
+  {
+   "attention": [
+    "5 channel(s) newly quarantined (failing repeatedly)"
+   ],
+   "counts": {
+    "duplicates_excluded_total": 0,
+    "duplicates_removed": 0,
+    "excluded": 193,
+    "new_candidates": 0,
+    "new_published": 1,
+    "newly_failing": 6,
+    "newly_quarantined": 5,
+    "pending_authorization": 5,
+    "published": 670,
+    "quarantined": 179,
+    "removed": 0,
+    "restored": 4,
+    "updated": 2,
+    "verified_playlist": 575
+   },
+   "date": "2026-12-21",
+   "integrity_ok": true,
+   "lifecycle_counts": {
+    "intermittent": 172,
+    "restricted": 44,
+    "unknown": 19,
+    "unreachable": 24,
+    "working": 411
+   },
+   "reference_time": "2026-12-21T08:05:42Z"
   }
  ],
  "schema": 1

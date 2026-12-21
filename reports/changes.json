@@ -1,66 +1,65 @@
 {
-  "reference_time": "2026-12-20T22:30:29Z",
-  "baseline_reference_time": "2026-12-20T16:18:16Z",
+  "reference_time": "2026-12-21T08:05:42Z",
+  "baseline_reference_time": "2026-12-20T22:30:29Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 667,
-    "verified_playlist": 573,
-    "excluded": 196,
+    "published": 670,
+    "verified_playlist": 575,
+    "excluded": 193,
     "pending_authorization": 5,
-    "quarantined": 178,
+    "quarantined": 179,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 0,
+    "new_candidates": 0,
+    "new_published": 1,
     "updated": 2,
     "duplicates_removed": 0,
-    "newly_failing": 2,
-    "newly_quarantined": 0,
-    "restored": 1,
+    "newly_failing": 6,
+    "newly_quarantined": 5,
+    "restored": 4,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 166,
+    "intermittent": 172,
     "restricted": 44,
     "unknown": 19,
-    "unreachable": 21,
-    "working": 417
+    "unreachable": 24,
+    "working": 411
   },
   "latest_run": {
-    "run_id": "run-20261220T222336Z",
-    "started_at": "2026-12-20T22:23:36Z",
-    "finished_at": "2026-12-20T22:30:29Z",
+    "run_id": "run-20261221T075422Z",
+    "started_at": "2026-12-21T07:54:22Z",
+    "finished_at": "2026-12-21T08:05:42Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 862,
+    "checked": 863,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 69,
-      "INVALID_STREAM": 10,
+      "GEO_RESTRICTED": 70,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 31,
-      "UNAVAILABLE": 156,
-      "UNKNOWN": 54,
-      "VERIFIED_WORKING": 540
+      "UNAVAILABLE": 143,
+      "UNKNOWN": 58,
+      "VERIFIED_WORKING": 550
     }
   },
   "discovery": {
-    "admitted": 674,
-    "aggregator-host": 1061,
-    "already-curated": 596,
-    "closed": 86,
-    "duplicate-channel-in-other-source": 165,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1448,
-    "host-not-owned-by-broadcaster": 9215,
-    "language-not-supported": 5,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1164,
-    "no-database-entry": 2824,
-    "nsfw-or-blocklisted": 9,
-    "sanctions-exclusion": 571,
-    "streams": 22890,
-    "subscription-service": 122,
-    "url-policy": 4877
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -70,18 +69,18 @@
     "playlist_files": 554,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [],
+  "attention": [
+    "5 channel(s) newly quarantined (failing repeatedly)"
+  ],
   "lists": {
-    "new_candidates": [
+    "new_candidates": [],
+    "new_published": [
       {
         "id": "guizhou-tv-cn",
         "name": "Guizhou TV",
-        "country": "cn",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "cn"
       }
     ],
-    "new_published": [],
     "updated": [
       {
         "id": "mcot-hd-th",
@@ -105,27 +104,104 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "hktv-us",
-        "name": "HKTV",
+        "id": "asharq-news-sa",
+        "name": "Asharq News",
+        "country": "sa",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "one-ard",
+        "name": "ONE",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
         "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "hoy-tv",
-        "name": "HOY TV",
-        "country": "hk",
+        "id": "trt-2",
+        "name": "TRT 2",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "segment: HTTP 404 (stream not found)"
+      },
+      {
+        "id": "trt-arabi",
+        "name": "TRT Arabi",
+        "country": "tr",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
-    "newly_quarantined": [],
+    "newly_quarantined": [
+      {
+        "id": "asharq-news-sa",
+        "name": "Asharq News",
+        "country": "sa",
+        "since": "2026-12-21T07:56:59Z"
+      },
+      {
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "since": "2026-12-21T07:57:48Z"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "since": "2026-12-21T07:57:33Z"
+      },
+      {
+        "id": "trt-2",
+        "name": "TRT 2",
+        "country": "tr",
+        "since": "2026-12-21T07:58:11Z"
+      },
+      {
+        "id": "trt-arabi",
+        "name": "TRT Arabi",
+        "country": "tr",
+        "since": "2026-12-21T07:58:11Z"
+      }
+    ],
     "restored": [
       {
-        "id": "maxima-tv-ve",
-        "name": "Maxima TV",
-        "country": "ve",
-        "restored_at": "2026-12-20T22:26:49Z"
+        "id": "ktv-ug",
+        "name": "KTV",
+        "country": "ug",
+        "restored_at": "2026-12-21T07:57:22Z"
+      },
+      {
+        "id": "rtl-tele-letzebuerg-lu",
+        "name": "RTL Tele Letzebuerg",
+        "country": "lu",
+        "restored_at": "2026-12-21T07:56:16Z"
+      },
+      {
+        "id": "rtl-zwee-lu",
+        "name": "RTL Zwee",
+        "country": "lu",
+        "restored_at": "2026-12-21T07:58:25Z"
+      },
+      {
+        "id": "stou-channel-th",
+        "name": "STOU Channel",
+        "country": "th",
+        "restored_at": "2026-12-21T07:57:03Z"
       }
     ],
     "removed": []
@@ -134,22 +210,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 667,
-      "verified": 573,
-      "not_verified": 94,
-      "with_measured_quality": 587,
+      "published": 670,
+      "verified": 575,
+      "not_verified": 95,
+      "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 319,
         "4k": 1,
-        "720p": 193,
-        "sd": 69
+        "720p": 198,
+        "sd": 72
       }
     },
     "community": {
-      "published": 4409,
-      "verified": 4018,
-      "untested": 391,
-      "held_back_after_failed_check": 3068,
+      "published": 4417,
+      "verified": 4019,
+      "untested": 398,
+      "held_back_after_failed_check": 3060,
       "never_checked": 0,
       "catalog_streams": 7478,
       "catalog_built_at": "2026-12-20T16:18:25Z",
@@ -157,12 +233,12 @@
       "countries": 162,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 630,
-        "invalid": 1052,
+        "intermittent": 645,
+        "invalid": 1050,
         "restricted": 187,
-        "unknown": 175,
-        "unreachable": 2020,
-        "working": 3413
+        "unknown": 182,
+        "unreachable": 2014,
+        "working": 3399
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -171,7 +247,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 732
+          "streams": 739
         },
         {
           "code": "in",
@@ -191,7 +267,7 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 129
+          "streams": 128
         },
         {
           "code": "ru",
@@ -206,7 +282,7 @@
         {
           "code": "cl",
           "name": "Chile",
-          "streams": 110
+          "streams": 109
         },
         {
           "code": "tr",
