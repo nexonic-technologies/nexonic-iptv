@@ -13,11 +13,11 @@
 | Published channels | 667 |
 | In verified playlist | 573 |
 | Quarantined | 178 |
-| Excluded approved records | 195 |
+| Excluded approved records | 196 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 2 |
 | Duplicates removed | 0 |
 | Newly failing | 2 |
 | Newly quarantined | 0 |
@@ -31,7 +31,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 667 | 573 | 94 |
-| Community: verified | 4019 | 4019 | 0 |
+| Community: verified | 4018 | 4018 | 0 |
 | Community: untested | 391 | 0 | 391 |
 | Free VOD (items) | 9940 | n/a | n/a |
 
@@ -63,23 +63,37 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 674 |
+| aggregator-host | 1061 |
+| already-curated | 596 |
+| closed | 86 |
+| duplicate-channel-in-other-source | 165 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1448 |
+| host-not-owned-by-broadcaster | 9215 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1164 |
+| no-database-entry | 2824 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 571 |
+| streams | 22890 |
+| subscription-service | 122 |
+| url-policy | 4877 |
+
+## New candidates discovered (not published) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Guizhou TV (`guizhou-tv-cn`) | cn | record: approved, kind: awaiting-first-check |
+
+## Channels updated (metadata or URL) (2)
+
+| Channel | Country | Detail |
+|---|---|---|
+| MCOT HD (`mcot-hd-th`) | th | fields: ['epg_id'], url_changed: False |
+| TMA (`tma-gp`) | gp | fields: ['broadcaster'], url_changed: False |
 
 ## Newly failing (2)
 

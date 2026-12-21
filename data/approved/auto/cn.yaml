@@ -416,6 +416,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: guizhou-tv-cn
+  name: Guizhou TV
+  alt_names: []
+  broadcaster: Guizhou TV
+  country: cn
+  languages:
+  - zh
+  categories:
+  - general
+  website: https://www.gzstv.com/
+  stream:
+    url: https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u
+    evidence_url: https://www.gzstv.com/
+    evidence_summary: 'Automated owner-domain match: stream host gc6b9g2jvpee.gzstv.com is on the broadcaster''s domain gzstv.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: GuizhouTV.cn@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-21'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-21'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: harbin-comprehensive-news-channel-cn
   name: Harbin Comprehensive News Channel
   alt_names:

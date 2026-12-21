@@ -12952,7 +12952,7 @@
   {
    "id": "tma-gp",
    "name": "TMA",
-   "broadcaster": "TMA",
+   "broadcaster": "Daniel Dublin",
    "country": "gp",
    "country_name": "Guadeloupe",
    "flag": "🇬🇵",
@@ -12991,7 +12991,7 @@
    "quarantined": false,
    "restored_at": null,
    "last_validated": "2026-12-20T22:24:44Z",
-   "last_metadata_update": "2026-10-17",
+   "last_metadata_update": "2026-12-20",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/gp.m3u",
     "evidence_url": "http://www.tmacaraibes.com/",
@@ -13000,7 +13000,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-21"
    }
   },
   {
@@ -29294,7 +29294,7 @@
    "website": "https://tv.mcot.net/mcothd",
    "stream_url": "https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8",
    "protocol": "hls",
-   "epg_id": "MCOTHD.th@HD",
+   "epg_id": "MCOTHD.th@SD",
    "geo_restricted": "unknown",
    "geo_regions": [],
    "evidence_url": "https://tv.mcot.net/mcothd",
@@ -29317,7 +29317,7 @@
    "quarantined": false,
    "restored_at": null,
    "last_validated": "2026-12-20T22:26:19Z",
-   "last_metadata_update": "2026-10-17",
+   "last_metadata_update": "2026-12-20",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/th.m3u",
     "evidence_url": "https://tv.mcot.net/mcothd",
@@ -29326,7 +29326,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
+    "reviewed_at": "2026-12-21"
    }
   },
   {
@@ -36554,6 +36554,14 @@
     "stale: failed its last 3+ checks and has not worked for 7+ days"
    ],
    "lifecycle": "unreachable"
+  },
+  {
+   "id": "guizhou-tv-cn",
+   "name": "Guizhou TV",
+   "reasons": [
+    "automated record awaiting its first successful live check"
+   ],
+   "lifecycle": "unknown"
   },
   {
    "id": "jingmen-comprehensive-news-channel-cn",
