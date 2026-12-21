@@ -170,13 +170,13 @@ channel data. Do not edit them by hand.
 | Channels in `all.m3u` | 4689 |
 | Countries | 163 |
 | Languages | 92 |
-| Working at the latest check (`verified.m3u`) | 4594 |
+| Working at the latest check (`verified.m3u`) | 4600 |
 | Waiting for a check (`playlists/community/untested.m3u`) | 398 |
 | Held back after a failed check (retried automatically) | 3060 |
 | Free movies and series (VOD) | 9940 |
 | Open media videos (documentaries, animation, science) | 3760 |
 | Free radio stations | 30000 |
-| Latest check (UTC) | 2026-12-21T08:08:44Z |
+| Latest check (UTC) | 2026-12-21T10:44:48Z |
 
 Every channel is checked automatically; a channel that stops working leaves the playlists until a later check succeeds, and a new one joins after its first successful check.
 
@@ -186,16 +186,16 @@ Every channel is checked automatically; a channel that stops working leaves the 
 
 | Change | Channels | Which |
 |---|---:|---|
-| New channels added | 1 | 🇨🇳 Guizhou TV |
-| Working again (back in the playlists) | 4 | 🇺🇬 KTV, 🇱🇺 RTL Tele Letzebuerg, 🇱🇺 RTL Zwee, 🇹🇭 STOU Channel |
-| Stopped working (taken out until they recover) | 5 | 🇸🇦 Asharq News, 🇩🇪 Das Erste, 🇺🇸 PBS, 🇹🇷 TRT 2, 🇹🇷 TRT Arabi |
+| New channels added | 0 | - |
+| Working again (back in the playlists) | 3 | 🇵🇾 Farra Play, 🇩🇪 Finest TV, 🇨🇲 Laura Dave Media TV |
+| Stopped working (taken out until they recover) | 4 | 🇵🇪 America Internacional, 🇺🇸 BIG Civic Channel, 🇱🇺 eldo.TV, 🇫🇷 Le Figaro TV Ile-de-France |
 | Removed for good | 0 | - |
 
 **Last 7 days:**
 
 | Date | New | Working again | Stopped working | Official channels working |
 |---|---:|---:|---:|---:|
-| 2026-12-21 | 1 | 4 | 5 | 411 |
+| 2026-12-21 | 0 | 3 | 4 | 412 |
 | 2026-12-20 | 0 | 1 | 0 | 417 |
 | 2026-12-19 | 0 | 2 | 1 | 427 |
 | 2026-12-18 | 0 | 1 | 0 | 439 |

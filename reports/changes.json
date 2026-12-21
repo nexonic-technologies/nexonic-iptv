@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-21T08:05:42Z",
-  "baseline_reference_time": "2026-12-20T22:30:29Z",
+  "reference_time": "2026-12-21T10:43:39Z",
+  "baseline_reference_time": "2026-12-21T08:05:42Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 670,
-    "verified_playlist": 575,
+    "verified_playlist": 581,
     "excluded": 193,
     "pending_authorization": 5,
-    "quarantined": 179,
+    "quarantined": 180,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 1,
-    "updated": 2,
+    "new_published": 0,
+    "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 6,
-    "newly_quarantined": 5,
-    "restored": 4,
+    "newly_failing": 8,
+    "newly_quarantined": 4,
+    "restored": 3,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 172,
+    "intermittent": 170,
     "restricted": 44,
     "unknown": 19,
-    "unreachable": 24,
-    "working": 411
+    "unreachable": 25,
+    "working": 412
   },
   "latest_run": {
-    "run_id": "run-20261221T075422Z",
-    "started_at": "2026-12-21T07:54:22Z",
-    "finished_at": "2026-12-21T08:05:42Z",
+    "run_id": "run-20261221T103426Z",
+    "started_at": "2026-12-21T10:34:26Z",
+    "finished_at": "2026-12-21T10:43:39Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 863,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 70,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 31,
-      "UNAVAILABLE": 143,
-      "UNKNOWN": 58,
-      "VERIFIED_WORKING": 550
+      "GEO_RESTRICTED": 68,
+      "INVALID_STREAM": 15,
+      "TIMEOUT": 34,
+      "UNAVAILABLE": 156,
+      "UNKNOWN": 43,
+      "VERIFIED_WORKING": 545
     }
   },
   "discovery": {
@@ -70,138 +70,115 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "5 channel(s) newly quarantined (failing repeatedly)"
+    "4 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "guizhou-tv-cn",
-        "name": "Guizhou TV",
-        "country": "cn"
-      }
-    ],
-    "updated": [
-      {
-        "id": "mcot-hd-th",
-        "name": "MCOT HD",
-        "country": "th",
-        "fields": [
-          "epg_id"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "tma-gp",
-        "name": "TMA",
-        "country": "gp",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      }
-    ],
+    "new_published": [],
+    "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "asharq-news-sa",
-        "name": "Asharq News",
-        "country": "sa",
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
         "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "error": "connection error: ConnectError"
       },
       {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "pbs-us",
-        "name": "PBS",
+        "id": "big-civic-channel-us",
+        "name": "BIG Civic Channel",
         "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "trt-2",
-        "name": "TRT 2",
-        "country": "tr",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
-        "error": "segment: HTTP 404 (stream not found)"
+        "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "trt-arabi",
-        "name": "TRT Arabi",
-        "country": "tr",
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "hktv-us",
+        "name": "HKTV",
+        "country": "us",
+        "state": "invalid",
+        "error": "manifest: body does not start with #EXTM3U"
+      },
+      {
+        "id": "le-figaro-tv-ile-de-france-fr",
+        "name": "Le Figaro TV Ile-de-France",
+        "country": "fr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError"
+      },
+      {
+        "id": "s4c",
+        "name": "S4C",
+        "country": "uk",
+        "state": "unreachable",
+        "error": "variant playlist: HTTP 404 (stream not found)"
+      },
+      {
+        "id": "servustv",
+        "name": "ServusTV",
+        "country": "at",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "asharq-news-sa",
-        "name": "Asharq News",
-        "country": "sa",
-        "since": "2026-12-21T07:56:59Z"
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "since": "2026-12-21T10:36:45Z"
       },
       {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
-        "since": "2026-12-21T07:57:48Z"
-      },
-      {
-        "id": "pbs-us",
-        "name": "PBS",
+        "id": "big-civic-channel-us",
+        "name": "BIG Civic Channel",
         "country": "us",
-        "since": "2026-12-21T07:57:33Z"
+        "since": "2026-12-21T10:37:45Z"
       },
       {
-        "id": "trt-2",
-        "name": "TRT 2",
-        "country": "tr",
-        "since": "2026-12-21T07:58:11Z"
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "since": "2026-12-21T10:36:24Z"
       },
       {
-        "id": "trt-arabi",
-        "name": "TRT Arabi",
-        "country": "tr",
-        "since": "2026-12-21T07:58:11Z"
+        "id": "le-figaro-tv-ile-de-france-fr",
+        "name": "Le Figaro TV Ile-de-France",
+        "country": "fr",
+        "since": "2026-12-21T10:35:37Z"
       }
     ],
     "restored": [
       {
-        "id": "ktv-ug",
-        "name": "KTV",
-        "country": "ug",
-        "restored_at": "2026-12-21T07:57:22Z"
+        "id": "farra-play-py",
+        "name": "Farra Play",
+        "country": "py",
+        "restored_at": "2026-12-21T10:36:52Z"
       },
       {
-        "id": "rtl-tele-letzebuerg-lu",
-        "name": "RTL Tele Letzebuerg",
-        "country": "lu",
-        "restored_at": "2026-12-21T07:56:16Z"
+        "id": "finest-tv-de",
+        "name": "Finest TV",
+        "country": "de",
+        "restored_at": "2026-12-21T10:35:14Z"
       },
       {
-        "id": "rtl-zwee-lu",
-        "name": "RTL Zwee",
-        "country": "lu",
-        "restored_at": "2026-12-21T07:58:25Z"
-      },
-      {
-        "id": "stou-channel-th",
-        "name": "STOU Channel",
-        "country": "th",
-        "restored_at": "2026-12-21T07:57:03Z"
+        "id": "laura-dave-media-tv-cm",
+        "name": "Laura Dave Media TV",
+        "country": "cm",
+        "restored_at": "2026-12-21T10:35:01Z"
       }
     ],
     "removed": []
@@ -211,14 +188,14 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 670,
-      "verified": 575,
-      "not_verified": 95,
+      "verified": 581,
+      "not_verified": 89,
       "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 319,
+        "1080p": 318,
         "4k": 1,
-        "720p": 198,
-        "sd": 72
+        "720p": 201,
+        "sd": 70
       }
     },
     "community": {
@@ -233,12 +210,12 @@
       "countries": 162,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 645,
-        "invalid": 1050,
+        "intermittent": 646,
+        "invalid": 1010,
         "restricted": 187,
-        "unknown": 182,
+        "unknown": 222,
         "unreachable": 2014,
-        "working": 3399
+        "working": 3398
       },
       "removed_at_generation": {
         "official-duplicate": 1
