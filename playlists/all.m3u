@@ -295,6 +295,8 @@ https://rtmp.radiobozsike.com/hls/stream1.m3u8
 https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
 #EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-name="YOL TV" tvg-country="DE" tvg-language="Turkish" group-title="Germany",YOL TV
 https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ZDFinfo.de@SD" tvg-name="ZDFinfo" tvg-country="DE" tvg-language="German" group-title="Germany",ZDFinfo
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
 #EXTINF:-1 tvg-id="ZDFneo.de@SD" tvg-name="ZDFneo" tvg-country="DE" tvg-language="German" group-title="Germany",ZDFneo
 https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
 #EXTINF:-1 tvg-id="DR1.dk@SD" tvg-name="DR1" tvg-country="DK" tvg-language="Danish" group-title="Denmark",DR1
@@ -469,8 +471,6 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
 https://live.palitranews.ge/hls/palitratv/index.m3u8
 #EXTINF:-1 tvg-id="RioniTV2.ge@SD" tvg-name="Rioni TV 2" tvg-country="GE" tvg-language="Georgian" group-title="Georgia",Rioni TV 2
 https://video.rionitv.com/hls/live2/rioni2.m3u8
-#EXTINF:-1 tvg-id="QTVGambia.gm@SD" tvg-name="QTV Gambia" tvg-country="GM" tvg-language="English;Wolof" group-title="Gambia",QTV Gambia
-https://player.qtv.gm/hls/live.stream.m3u8
 #EXTINF:-1 tvg-id="TMA.gp@SD" tvg-name="TMA" tvg-country="GP" tvg-language="French" group-title="Guadeloupe",TMA
 http://hls.tmacaraibes.com/live/index.m3u8
 #EXTINF:-1 tvg-id="SolTV.gq@SD" tvg-name="SolTV" tvg-country="GQ" tvg-language="Spanish" group-title="Equatorial Guinea",SolTV
@@ -741,20 +741,10 @@ https://rtcg-live-open-geo.morescreens.com/RTCG_1_002/playlist.m3u8
 https://rtcg-live-open-geo.morescreens.com/RTCG_1_003/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCGMNE.me" tvg-name="TVCG MNE" tvg-country="ME" tvg-language="Serbian" group-title="Montenegro",TVCG MNE
 https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
-#EXTINF:-1 tvg-id="CoolTV.mk@SD" tvg-name="Cool TV" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Cool TV
-https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
-#EXTINF:-1 tvg-id="FolkTV.mk@SD" tvg-name="Folk TV" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Folk TV
-https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
-#EXTINF:-1 tvg-id="JazzTV.mk@SD" tvg-name="Jazz TV" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Jazz TV
-https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
 #EXTINF:-1 tvg-id="Kanal8.mk@HD" tvg-name="Kanal 8" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Kanal 8
 https://tv.kanal8.mk/live/kanal8.m3u8
-#EXTINF:-1 tvg-id="LoveTV.mk@SD" tvg-name="Love TV" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Love TV
-https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
 #EXTINF:-1 tvg-id="NasaTV.mk@SD" tvg-name="Nasa TV" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Nasa TV
 https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
-#EXTINF:-1 tvg-id="RockTV.mk@SD" tvg-name="Rock TV" tvg-country="MK" tvg-language="Macedonian" group-title="North Macedonia",Rock TV
-https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
 #EXTINF:-1 tvg-id="TopEstradaTV.mk@SD" tvg-name="TopEstrada TV" tvg-country="MK" tvg-language="Albanian" group-title="North Macedonia",TopEstrada TV
 http://live.topestrada.com/live/topestrada/playlist.m3u8
 #EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-name="DVB TV" tvg-country="MM" tvg-language="Burmese" group-title="Myanmar",DVB TV
@@ -7097,6 +7087,8 @@ http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
 #EXTINF:-1 tvg-id="KomalaTV.se@SD" tvg-name="Komala TV" tvg-country="SE" tvg-language="Kurdish" tvg-logo="https://i.imgur.com/D6KBLB8.png" group-title="Sweden" x-tier="community" x-status="verified" x-quality="sd",Komala TV
 https://komhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="Medium.se@SE" tvg-name="Medium" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/68f0f54ca362b63a8df4d5a9/colorLogoPNG_1760622009795.png" group-title="Sweden" x-tier="community" x-status="verified" x-quality="720p",Medium
+https://jmp2.uk/plu-68f0f642a25ba0aab3e64e66.m3u8
 #EXTINF:-1 tvg-id="MiracleChannel.se@SD" tvg-name="Miracle Channel" tvg-country="SE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/rc68GZJ.png" group-title="Sweden" x-tier="community" x-status="verified" x-quality="1080p",Miracle Channel
 https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.se@SD" tvg-name="National Geographic" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Sweden" x-tier="community" x-status="verified" x-quality="1080p",National Geographic
