@@ -891,7 +891,7 @@ Compared with the run at 2026-12-21T10:43:39Z (UTC).
 |---|---:|
 | New candidates discovered (not published) | 0 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 8 |
 | Newly quarantined | 2 |

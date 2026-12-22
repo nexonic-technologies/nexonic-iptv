@@ -17,7 +17,7 @@
 | Pending authorization | 5 |
 | New candidates discovered (not published) | 0 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 8 |
 | Newly quarantined | 2 |
@@ -63,23 +63,30 @@ Community catalogue: 7536 streams (built 2026-12-21T20:23:24Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 674 |
+| aggregator-host | 1061 |
+| already-curated | 596 |
+| closed | 86 |
+| duplicate-channel-in-other-source | 168 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1453 |
+| host-not-owned-by-broadcaster | 9245 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1175 |
+| no-database-entry | 2824 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 571 |
+| streams | 22936 |
+| subscription-service | 122 |
+| url-policy | 4874 |
+
+## Channels updated (metadata or URL) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| TV1 (`tv1-rw`) | rw | fields: ['website'], url_changed: False |
 
 ## Newly failing (8)
 

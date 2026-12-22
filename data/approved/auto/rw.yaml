@@ -12,14 +12,14 @@ channels:
   - rw
   categories:
   - general
-  website: https://www.tv1.rw/
+  website: https://prime.tv1.rw/
   stream:
     url: https://live.tv1.rw/index.m3u8
     protocol: hls
     quality: unknown
   source:
     reference_url: https://github.com/iptv-org/iptv/blob/master/streams/rw.m3u
-    evidence_url: https://www.tv1.rw/
+    evidence_url: https://prime.tv1.rw/
     evidence_summary: 'Automated owner-domain match: stream host live.tv1.rw is on the broadcaster''s domain tv1.rw. Channel
       metadata from iptv-org/database.'
     evidence_checked: null
@@ -35,7 +35,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-22'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
