@@ -1,77 +1,76 @@
 {
-  "reference_time": "2026-12-21T20:23:13Z",
-  "baseline_reference_time": "2026-12-21T10:43:39Z",
+  "reference_time": "2026-12-22T08:08:38Z",
+  "baseline_reference_time": "2026-12-21T20:23:13Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 667,
-    "verified_playlist": 572,
+    "verified_playlist": 575,
     "excluded": 196,
     "pending_authorization": 5,
-    "quarantined": 181,
+    "quarantined": 183,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
     "updated": 1,
     "duplicates_removed": 0,
-    "newly_failing": 8,
-    "newly_quarantined": 2,
-    "restored": 1,
+    "newly_failing": 6,
+    "newly_quarantined": 5,
+    "restored": 3,
     "removed": 0
   },
   "lifecycle_counts": {
     "intermittent": 164,
-    "restricted": 37,
+    "restricted": 42,
     "unknown": 19,
-    "unreachable": 28,
-    "working": 419
+    "unreachable": 25,
+    "working": 417
   },
   "latest_run": {
-    "run_id": "run-20261221T201459Z",
-    "started_at": "2026-12-21T20:14:59Z",
-    "finished_at": "2026-12-21T20:23:13Z",
+    "run_id": "run-20261222T075929Z",
+    "started_at": "2026-12-22T07:59:29Z",
+    "finished_at": "2026-12-22T08:08:38Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 863,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 62,
-      "INVALID_STREAM": 10,
+      "GEO_RESTRICTED": 69,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 34,
-      "UNAVAILABLE": 151,
-      "UNKNOWN": 56,
-      "VERIFIED_WORKING": 548
+      "UNAVAILABLE": 161,
+      "UNKNOWN": 55,
+      "VERIFIED_WORKING": 533
     }
   },
   "discovery": {
-    "admitted": 674,
-    "aggregator-host": 1061,
-    "already-curated": 596,
-    "closed": 86,
-    "duplicate-channel-in-other-source": 168,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1453,
-    "host-not-owned-by-broadcaster": 9245,
-    "language-not-supported": 5,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1175,
-    "no-database-entry": 2824,
-    "nsfw-or-blocklisted": 9,
-    "sanctions-exclusion": 571,
-    "streams": 22936,
-    "subscription-service": 122,
-    "url-policy": 4874
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
     "record_errors": 0,
     "playlist_index_matches_files": true,
     "published_streams_unique": true,
-    "playlist_files": 553,
+    "playlist_files": 554,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "2 channel(s) newly quarantined (failing repeatedly)"
+    "5 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
@@ -90,82 +89,98 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "hoy-tv",
-        "name": "HOY TV",
-        "country": "hk",
+        "id": "harbin-comprehensive-news-channel-cn",
+        "name": "Harbin Comprehensive News Channel",
+        "country": "cn",
         "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
+        "error": "DNS resolution failed for stream.hrbtv.net: [Errno -5] No address associated with hostname"
       },
       {
-        "id": "mdr-sachsen",
-        "name": "MDR Sachsen",
+        "id": "harbin-movie-channel-cn",
+        "name": "Harbin Movie Channel",
+        "country": "cn",
+        "state": "unreachable",
+        "error": "DNS resolution failed for stream.hrbtv.net: [Errno -5] No address associated with hostname"
+      },
+      {
+        "id": "one-ard",
+        "name": "ONE",
         "country": "de",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "mdr-sachsen-anhalt",
-        "name": "MDR Sachsen-Anhalt",
-        "country": "de",
+        "id": "rtl-tele-letzebuerg-lu",
+        "name": "RTL Tele Letzebuerg",
+        "country": "lu",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "rbb-berlin",
-        "name": "rbb Fernsehen Berlin",
-        "country": "de",
+        "id": "rtl-zwee-lu",
+        "name": "RTL Zwee",
+        "country": "lu",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "swr-baden-wuerttemberg",
-        "name": "SWR Fernsehen Baden-Württemberg",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "swr-rheinland-pfalz",
-        "name": "SWR Fernsehen Rheinland-Pfalz",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "zdfinfo",
-        "name": "ZDFinfo",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "zdfneo",
-        "name": "ZDFneo",
-        "country": "de",
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "rbb-berlin",
-        "name": "rbb Fernsehen Berlin",
-        "country": "de",
-        "since": "2026-12-21T20:18:35Z"
+        "id": "harbin-comprehensive-news-channel-cn",
+        "name": "Harbin Comprehensive News Channel",
+        "country": "cn",
+        "since": "2026-12-22T08:00:10Z"
       },
       {
-        "id": "zdfinfo",
-        "name": "ZDFinfo",
-        "country": "de",
-        "since": "2026-12-21T20:18:34Z"
+        "id": "harbin-movie-channel-cn",
+        "name": "Harbin Movie Channel",
+        "country": "cn",
+        "since": "2026-12-22T08:04:01Z"
+      },
+      {
+        "id": "rtl-tele-letzebuerg-lu",
+        "name": "RTL Tele Letzebuerg",
+        "country": "lu",
+        "since": "2026-12-22T08:01:40Z"
+      },
+      {
+        "id": "rtl-zwee-lu",
+        "name": "RTL Zwee",
+        "country": "lu",
+        "since": "2026-12-22T08:04:11Z"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
+        "since": "2026-12-22T08:03:51Z"
       }
     ],
     "restored": [
       {
-        "id": "sonovision-ec",
-        "name": "Sonovision",
-        "country": "ec",
-        "restored_at": "2026-12-21T20:15:49Z"
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "restored_at": "2026-12-22T08:02:02Z"
+      },
+      {
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "restored_at": "2026-12-22T08:03:25Z"
+      },
+      {
+        "id": "eldo-tv-lu",
+        "name": "eldo.TV",
+        "country": "lu",
+        "restored_at": "2026-12-22T08:01:37Z"
       }
     ],
     "removed": []
@@ -175,46 +190,46 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 667,
-      "verified": 572,
-      "not_verified": 95,
+      "verified": 575,
+      "not_verified": 92,
       "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 318,
+        "1080p": 325,
         "4k": 1,
-        "720p": 200,
-        "sd": 71
+        "720p": 195,
+        "sd": 69
       }
     },
     "community": {
-      "published": 4455,
-      "verified": 4002,
-      "untested": 453,
-      "held_back_after_failed_check": 3081,
+      "published": 4510,
+      "verified": 4060,
+      "untested": 450,
+      "held_back_after_failed_check": 3026,
       "never_checked": 0,
       "catalog_streams": 7536,
       "catalog_built_at": "2026-12-21T20:23:24Z",
       "verified_days": 7,
-      "countries": 163,
+      "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 666,
-        "invalid": 972,
-        "restricted": 190,
-        "unknown": 258,
-        "unreachable": 2037,
-        "working": 3413
+        "intermittent": 640,
+        "invalid": 983,
+        "restricted": 186,
+        "unknown": 245,
+        "unreachable": 1983,
+        "working": 3499
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 762
+          "streams": 778
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 545
+          "streams": 554
         },
         {
           "code": "it",
@@ -224,7 +239,7 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 135
+          "streams": 139
         },
         {
           "code": "fr",
@@ -247,14 +262,14 @@
           "streams": 108
         },
         {
+          "code": "es",
+          "name": "Spain",
+          "streams": 104
+        },
+        {
           "code": "tr",
           "name": "Turkiye",
           "streams": 103
-        },
-        {
-          "code": "es",
-          "name": "Spain",
-          "streams": 102
         }
       ],
       "playlist_files": 1,

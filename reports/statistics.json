@@ -1,5 +1,5 @@
 {
-  "reference_time": "2026-12-21T20:23:13Z",
+  "reference_time": "2026-12-22T08:08:38Z",
   "records": {
     "approved": 863,
     "pending": 5,
@@ -10,42 +10,42 @@
   "countries": 102,
   "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 572,
-  "playlist_files": 553,
+  "verified_playlist_channels": 575,
+  "playlist_files": 554,
   "latest_run": {
-    "run_id": "run-20261221T201459Z",
-    "started_at": "2026-12-21T20:14:59Z",
-    "finished_at": "2026-12-21T20:23:13Z",
+    "run_id": "run-20261222T075929Z",
+    "started_at": "2026-12-22T07:59:29Z",
+    "finished_at": "2026-12-22T08:08:38Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 863,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 62,
-      "INVALID_STREAM": 10,
+      "GEO_RESTRICTED": 69,
+      "INVALID_STREAM": 9,
       "TIMEOUT": 34,
-      "UNAVAILABLE": 151,
-      "UNKNOWN": 56,
-      "VERIFIED_WORKING": 548
+      "UNAVAILABLE": 161,
+      "UNKNOWN": 55,
+      "VERIFIED_WORKING": 533
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 548,
-    "UNAVAILABLE": 151,
-    "GEO_RESTRICTED": 62,
+    "VERIFIED_WORKING": 533,
+    "UNAVAILABLE": 161,
+    "GEO_RESTRICTED": 69,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
     "TIMEOUT": 34,
-    "INVALID_STREAM": 10,
+    "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 56,
+    "UNKNOWN": 55,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 29,
-    "geo-restricted": 37,
-    "previously-working": 47,
+    "currently-failing": 23,
+    "geo-restricted": 42,
+    "previously-working": 63,
     "unknown": 6,
-    "verified-recently": 548
+    "verified-recently": 533
   },
   "per_country": {
     "ae": {
@@ -887,46 +887,46 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 667,
-      "verified": 572,
-      "not_verified": 95,
+      "verified": 575,
+      "not_verified": 92,
       "with_measured_quality": 590,
       "per_quality": {
-        "1080p": 318,
+        "1080p": 325,
         "4k": 1,
-        "720p": 200,
-        "sd": 71
+        "720p": 195,
+        "sd": 69
       }
     },
     "community": {
-      "published": 4455,
-      "verified": 4002,
-      "untested": 453,
-      "held_back_after_failed_check": 3081,
+      "published": 4510,
+      "verified": 4060,
+      "untested": 450,
+      "held_back_after_failed_check": 3026,
       "never_checked": 0,
       "catalog_streams": 7536,
       "catalog_built_at": "2026-12-21T20:23:24Z",
       "verified_days": 7,
-      "countries": 163,
+      "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 666,
-        "invalid": 972,
-        "restricted": 190,
-        "unknown": 258,
-        "unreachable": 2037,
-        "working": 3413
+        "intermittent": 640,
+        "invalid": 983,
+        "restricted": 186,
+        "unknown": 245,
+        "unreachable": 1983,
+        "working": 3499
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 762
+          "streams": 778
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 545
+          "streams": 554
         },
         {
           "code": "it",
@@ -936,7 +936,7 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 135
+          "streams": 139
         },
         {
           "code": "fr",
@@ -959,14 +959,14 @@
           "streams": 108
         },
         {
+          "code": "es",
+          "name": "Spain",
+          "streams": 104
+        },
+        {
           "code": "tr",
           "name": "Turkiye",
           "streams": 103
-        },
-        {
-          "code": "es",
-          "name": "Spain",
-          "streams": 102
         }
       ],
       "playlist_files": 1,
