@@ -69,7 +69,7 @@ https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlYaumTV.ae@SD" tvg-name="Al Yaum TV" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/rBixF3P.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",Al Yaum TV
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
-#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/0HYTK6w.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",Al Yawm
+#EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-name="Al Yawm" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/0HYTK6w.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="sd",Al Yawm
 http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
 #EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-name="Cinema 1" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="sd",Cinema 1
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
@@ -77,7 +77,7 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 tvg-id="CNBCArabiya.ae@SD" tvg-name="CNBC Arabiya" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/CNBC_Arabia_2025.svg" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",CNBC Arabiya
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
-#EXTINF:-1 tvg-id="Fann.ae@SD" tvg-name="Fann" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",Fann
+#EXTINF:-1 tvg-id="Fann.ae@SD" tvg-name="Fann" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="sd",Fann
 http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-name="Fatafeat" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",Fatafeat
 http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
@@ -91,6 +91,8 @@ http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-id="MBCDrama.ae@SD" tvg-name="MBC Drama" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",MBC Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusEtisalat.ae@SD" tvg-name="MBC+ Etisalat" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/62/Mbcpetis.png/revision/latest/scale-to-width-down/250?cb=20261111200648" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",MBC+ Etisalat
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-name="MBC+ Variety" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",MBC+ Variety
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 #EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",OSN Family
@@ -195,8 +197,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 #EXTINF:-1 tvg-id="MixOne.eg@SD" tvg-name="Mix One" tvg-country="EG" tvg-language="Arabic" group-title="Egypt" x-tier="community" x-status="verified" x-quality="sd",Mix One
 http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
-#EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-name="NogoumFMTV" tvg-country="EG" tvg-language="Arabic" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Egypt" x-tier="community" x-status="verified" x-quality="sd",NogoumFMTV
-https://nogoumtv.nrpstream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-name="Watan TV" tvg-country="EG" tvg-language="Arabic" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="Egypt" x-tier="community" x-status="verified" x-quality="1080p",Watan TV
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-name="RASD TV" tvg-country="EH" tvg-language="Arabic;Spanish" tvg-logo="https://i.imgur.com/9Pb8806.png" group-title="Western Sahara" x-tier="community" x-status="verified" x-quality="1080p",RASD TV
@@ -219,8 +219,6 @@ https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 https://indexforce.com/tvhighres/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSharqiyaNews.iq@SD" tvg-name="Al Sharqiya News" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="Iraq" x-tier="community" x-status="verified" x-quality="1080p",Al Sharqiya News
 https://indexforce.com/newshighres/mystream/playlist.m3u8
-#EXTINF:-1 tvg-id="AlAimmaTV.iq@SD" tvg-name="Al-Aimma TV" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://alaimma.tv/alaimma-logo.png" group-title="Iraq" x-tier="community" x-status="verified" x-quality="1080p",Al-Aimma TV
-https://alaimma.tv/live/index.m3u8
 #EXTINF:-1 tvg-id="AlabbassiaTV.iq@HD" tvg-name="Alabbassia TV" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://raw.githubusercontent.com/Alabbassia2026/Alabbassia-TV-Official/main/Logo%20PNG.png" group-title="Iraq" x-tier="community" x-status="verified" x-quality="1080p",Alabbassia TV
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
 #EXTINF:-1 tvg-id="Alquran.iq@SD" tvg-name="Alquran" tvg-country="IQ" tvg-language="Arabic" tvg-logo="https://i.imgur.com/lqVwrAF.png" group-title="Iraq" x-tier="community" x-status="verified" x-quality="1080p",Alquran
@@ -293,14 +291,6 @@ http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 #EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw@SD" tvg-name="Ch4Teen Documentary" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/pHpFGeg.png" group-title="Kuwait" x-tier="community" x-status="verified" x-quality="1080p",Ch4Teen Documentary
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
-#EXTINF:-1 tvg-id="KTV1.kw@SD" tvg-name="KTV 1" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/kG0d8Ay.png" group-title="Kuwait" x-tier="community" x-status="verified" x-quality="1080p",KTV 1
-https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVAlQurain.kw@SD" tvg-name="KTV Al Qurain" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/naVEZtj.png" group-title="Kuwait" x-tier="community" x-status="verified" x-quality="1080p",KTV Al Qurain
-https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVArabe.kw@SD" tvg-name="KTV Arabe" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jg3VAxO.png" group-title="Kuwait" x-tier="community" x-status="verified" x-quality="1080p",KTV Arabe
-https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVEthraa.kw@SD" tvg-name="KTV Ethraa" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/hqEbc49.png" group-title="Kuwait" x-tier="community" x-status="verified" x-quality="1080p",KTV Ethraa
-https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="AghaniAghaniTV.lb@SD" tvg-name="Aghani Aghani TV" tvg-country="LB" tvg-language="Arabic" tvg-logo="https://i.imgur.com/o6HSfNg.png" group-title="Lebanon" x-tier="community" x-status="verified" x-quality="1080p",Aghani Aghani TV
 https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 #EXTINF:-1 tvg-id="AlJadeed.lb@SD" tvg-name="Al Jadeed" tvg-country="LB" tvg-language="Arabic" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="Lebanon" x-tier="community" x-status="verified" x-quality="sd",Al Jadeed
