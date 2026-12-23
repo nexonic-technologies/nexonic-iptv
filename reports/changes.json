@@ -1,66 +1,65 @@
 {
-  "reference_time": "2026-12-22T23:58:32Z",
-  "baseline_reference_time": "2026-12-22T18:08:32Z",
+  "reference_time": "2026-12-23T07:59:55Z",
+  "baseline_reference_time": "2026-12-22T23:58:32Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 658,
-    "verified_playlist": 578,
-    "excluded": 206,
+    "published": 659,
+    "verified_playlist": 563,
+    "excluded": 205,
     "pending_authorization": 5,
-    "quarantined": 180,
+    "quarantined": 195,
     "duplicates_excluded_total": 0,
     "new_candidates": 1,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 0,
-    "newly_quarantined": 0,
-    "restored": 4,
+    "newly_failing": 20,
+    "newly_quarantined": 19,
+    "restored": 2,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 181,
-    "restricted": 38,
+    "intermittent": 163,
+    "restricted": 39,
     "unknown": 20,
-    "unreachable": 13,
-    "working": 406
+    "unreachable": 30,
+    "working": 407
   },
   "latest_run": {
-    "run_id": "run-20261222T235047Z",
-    "started_at": "2026-12-22T23:50:47Z",
-    "finished_at": "2026-12-22T23:58:32Z",
+    "run_id": "run-20261223T075119Z",
+    "started_at": "2026-12-23T07:51:20Z",
+    "finished_at": "2026-12-23T07:59:55Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 863,
+    "checked": 864,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 71,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 33,
-      "UNAVAILABLE": 151,
-      "UNKNOWN": 59,
-      "VERIFIED_WORKING": 538
+      "TIMEOUT": 32,
+      "UNAVAILABLE": 147,
+      "UNKNOWN": 56,
+      "VERIFIED_WORKING": 547
     }
   },
   "discovery": {
-    "admitted": 675,
-    "aggregator-host": 1030,
-    "already-curated": 595,
-    "closed": 83,
-    "duplicate-channel-in-other-source": 168,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1452,
-    "host-not-owned-by-broadcaster": 9121,
-    "language-not-supported": 5,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1149,
-    "no-database-entry": 2806,
-    "nsfw-or-blocklisted": 9,
-    "sanctions-exclusion": 542,
-    "streams": 22628,
-    "subscription-service": 121,
-    "url-policy": 4799
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -70,7 +69,9 @@
     "playlist_files": 556,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [],
+  "attention": [
+    "19 channel(s) newly quarantined (failing repeatedly)"
+  ],
   "lists": {
     "new_candidates": [
       {
@@ -84,32 +85,276 @@
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],
-    "newly_failing": [],
-    "newly_quarantined": [],
+    "newly_failing": [
+      {
+        "id": "maxima-tv-ve",
+        "name": "Maxima TV",
+        "country": "ve",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "qmusic-nl",
+        "name": "Qmusic",
+        "country": "nl",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-classica-ca",
+        "name": "Stingray Classica",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-naturescape-ca",
+        "name": "Stingray Naturescape",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-nothin-but-90s-ca",
+        "name": "Stingray Nothin' But 90s",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-smooth-jazz-ca",
+        "name": "Stingray Smooth Jazz",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-soul-storm-ca",
+        "name": "Stingray Soul Storm",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-the-spa-ca",
+        "name": "Stingray The Spa",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "stingray-today-s-k-pop-ca",
+        "name": "Stingray Today's K-Pop",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "trt-1",
+        "name": "TRT 1",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "segment: HTTP 404 (stream not found)"
+      },
+      {
+        "id": "trt-muzik",
+        "name": "TRT Müzik",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "vh010-robot-music-television-us",
+        "name": "VH010 Robot Music Television",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "world-channel",
+        "name": "World Channel",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "zenlife-by-stingray-ca",
+        "name": "ZenLIFE by Stingray",
+        "country": "ca",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      }
+    ],
+    "newly_quarantined": [
+      {
+        "id": "maxima-tv-ve",
+        "name": "Maxima TV",
+        "country": "ve",
+        "since": "2026-12-23T07:54:50Z"
+      },
+      {
+        "id": "qmusic-nl",
+        "name": "Qmusic",
+        "country": "nl",
+        "since": "2026-12-23T07:53:38Z"
+      },
+      {
+        "id": "stingray-classica-ca",
+        "name": "Stingray Classica",
+        "country": "ca",
+        "since": "2026-12-23T07:51:44Z"
+      },
+      {
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
+        "since": "2026-12-23T07:55:35Z"
+      },
+      {
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
+        "since": "2026-12-23T07:56:00Z"
+      },
+      {
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "since": "2026-12-23T07:56:13Z"
+      },
+      {
+        "id": "stingray-holidayscapes-ca",
+        "name": "Stingray Holidayscapes",
+        "country": "ca",
+        "since": "2026-12-23T07:56:20Z"
+      },
+      {
+        "id": "stingray-karaoke-ca",
+        "name": "Stingray Karaoke",
+        "country": "ca",
+        "since": "2026-12-23T07:56:26Z"
+      },
+      {
+        "id": "stingray-naturescape-ca",
+        "name": "Stingray Naturescape",
+        "country": "ca",
+        "since": "2026-12-23T07:56:29Z"
+      },
+      {
+        "id": "stingray-nothin-but-90s-ca",
+        "name": "Stingray Nothin' But 90s",
+        "country": "ca",
+        "since": "2026-12-23T07:56:32Z"
+      },
+      {
+        "id": "stingray-smooth-jazz-ca",
+        "name": "Stingray Smooth Jazz",
+        "country": "ca",
+        "since": "2026-12-23T07:56:33Z"
+      },
+      {
+        "id": "stingray-soul-storm-ca",
+        "name": "Stingray Soul Storm",
+        "country": "ca",
+        "since": "2026-12-23T07:56:35Z"
+      },
+      {
+        "id": "stingray-the-spa-ca",
+        "name": "Stingray The Spa",
+        "country": "ca",
+        "since": "2026-12-23T07:56:37Z"
+      },
+      {
+        "id": "stingray-today-s-k-pop-ca",
+        "name": "Stingray Today's K-Pop",
+        "country": "ca",
+        "since": "2026-12-23T07:56:39Z"
+      },
+      {
+        "id": "trt-1",
+        "name": "TRT 1",
+        "country": "tr",
+        "since": "2026-12-23T07:55:26Z"
+      },
+      {
+        "id": "trt-muzik",
+        "name": "TRT Müzik",
+        "country": "tr",
+        "since": "2026-12-23T07:55:27Z"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
+        "since": "2026-12-23T07:55:26Z"
+      },
+      {
+        "id": "world-channel",
+        "name": "World Channel",
+        "country": "us",
+        "since": "2026-12-23T07:55:32Z"
+      },
+      {
+        "id": "zenlife-by-stingray-ca",
+        "name": "ZenLIFE by Stingray",
+        "country": "ca",
+        "since": "2026-12-23T07:56:41Z"
+      }
+    ],
     "restored": [
       {
-        "id": "asharq-news-sa",
-        "name": "Asharq News",
-        "country": "sa",
-        "restored_at": "2026-12-22T23:53:35Z"
+        "id": "br-fernsehen-de",
+        "name": "BR Fernsehen",
+        "country": "de",
+        "restored_at": "2026-12-23T07:55:36Z"
       },
       {
-        "id": "kalu-tv-co",
-        "name": "Kalu TV",
-        "country": "co",
-        "restored_at": "2026-12-22T23:51:25Z"
-      },
-      {
-        "id": "le-figaro-tv-ile-de-france-fr",
-        "name": "Le Figaro TV Ile-de-France",
-        "country": "fr",
-        "restored_at": "2026-12-22T23:51:57Z"
-      },
-      {
-        "id": "pbs-us",
-        "name": "PBS",
-        "country": "us",
-        "restored_at": "2026-12-22T23:54:10Z"
+        "id": "br-fernsehen-sued",
+        "name": "BR Fernsehen Süd",
+        "country": "de",
+        "restored_at": "2026-12-23T07:56:04Z"
       }
     ],
     "removed": []
@@ -118,42 +363,42 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 658,
-      "verified": 578,
-      "not_verified": 80,
+      "published": 659,
+      "verified": 563,
+      "not_verified": 96,
       "with_measured_quality": 585,
       "per_quality": {
-        "1080p": 318,
+        "1080p": 319,
         "4k": 1,
         "720p": 198,
-        "sd": 68
+        "sd": 67
       }
     },
     "community": {
-      "published": 4526,
-      "verified": 4071,
-      "untested": 455,
-      "held_back_after_failed_check": 3032,
-      "never_checked": 12,
+      "published": 4515,
+      "verified": 4074,
+      "untested": 441,
+      "held_back_after_failed_check": 3043,
+      "never_checked": 0,
       "catalog_streams": 7558,
       "catalog_built_at": "2026-12-22T18:08:42Z",
       "verified_days": 7,
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 678,
+        "intermittent": 716,
         "invalid": 1046,
         "restricted": 181,
-        "unknown": 211,
-        "unreachable": 1985,
-        "working": 3457
+        "unknown": 197,
+        "unreachable": 1996,
+        "working": 3422
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 786
+          "streams": 782
         },
         {
           "code": "in",
@@ -163,7 +408,7 @@
         {
           "code": "it",
           "name": "Italy",
-          "streams": 166
+          "streams": 165
         },
         {
           "code": "uk",

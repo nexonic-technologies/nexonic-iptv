@@ -115,6 +115,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-name="MBC+ Variety" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",MBC+ Variety
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-name="OSN Family" tvg-country="AE" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="720p",OSN Family
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 #EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-name="OSN Yahala" tvg-country="AE" tvg-language="Arabic;Turkish" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="United Arab Emirates" x-tier="community" x-status="verified" x-quality="1080p",OSN Yahala
 http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 #EXTINF:-1 tvg-id="Canal10MardelPlata.ar@SD" tvg-name="Canal 10 Mar del Plata" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/bq29sfG.png" group-title="Argentina" x-tier="community" x-status="verified" x-quality="720p",Canal 10 Mar del Plata
@@ -253,7 +255,9 @@ https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 #EXTINF:-1 tvg-id="MixBelAraby.eg@SD" tvg-name="Mix Bel Araby" tvg-country="EG" tvg-language="Arabic" tvg-logo="https://i.imgur.com/KucgM9c.png" group-title="Egypt" x-tier="community" x-status="verified" x-quality="720p",Mix Bel Araby
 http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
-#EXTINF:-1 tvg-id="AMCBreak.es@SD" tvg-name="AMC Break" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="Spain" x-tier="community" x-status="verified" x-quality="sd",AMC Break
+#EXTINF:-1 tvg-id="MixOne.eg@SD" tvg-name="Mix One" tvg-country="EG" tvg-language="Arabic" group-title="Egypt" x-tier="community" x-status="verified" x-quality="sd",Mix One
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
+#EXTINF:-1 tvg-id="AMCBreak.es@SD" tvg-name="AMC Break" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="Spain" x-tier="community" x-status="verified" x-quality="1080p",AMC Break
 http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
 #EXTINF:-1 tvg-id="DejatedeHistoriasTV.es@SD" tvg-name="Dejate de Historias TV" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Vortgm7.png" group-title="Spain" x-tier="community" x-status="verified" x-quality="sd",Dejate de Historias TV
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
@@ -263,7 +267,7 @@ https://cdn1.etbon.eus/etb2on/index.mpd
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 #EXTINF:-1 tvg-id="MIXIATV.es@HD" tvg-name="MIXIA TV" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png" group-title="Spain" x-tier="community" x-status="verified" x-quality="720p",MIXIA TV
 https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
-#EXTINF:-1 tvg-id="Neox.es@SD" tvg-name="Neox" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png" group-title="Spain" x-tier="community" x-status="verified" x-quality="720p",Neox
+#EXTINF:-1 tvg-id="Neox.es@SD" tvg-name="Neox" tvg-country="ES" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png" group-title="Spain" x-tier="community" x-status="verified" x-quality="sd",Neox
 http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
 #EXTINF:-1 tvg-id="Jim.fi@SD" tvg-name="Jim" tvg-country="FI" tvg-language="Finnish" tvg-logo="https://i.imgur.com/PkMgY0K.png" group-title="Finland" x-tier="community" x-status="verified" x-quality="720p",Jim
 https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
@@ -515,8 +519,6 @@ https://clshls.wns.live/hls/stream.m3u8
 https://itnhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="7Gold.it@SD" tvg-name="7 Gold" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/7gold.jpg/960px-7gold.jpg" group-title="Italy" x-tier="community" x-status="verified" x-quality="1080p",7 Gold
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
-#EXTINF:-1 tvg-id="CGEntertainment.it@SD" tvg-name="CG Entertainment" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/XeWzy7e.png" group-title="Italy" x-tier="community" x-status="verified" x-quality="720p",CG Entertainment
-https://cgentertainment-cgtv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.it@SD" tvg-name="Discovery Channel" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Italy" x-tier="community" x-status="verified" x-quality="1080p",Discovery Channel
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="JordanComedy.jo@SD" tvg-name="Jordan Comedy" tvg-country="JO" tvg-language="Arabic" tvg-logo="https://i.imgur.com/DuwwoO2.png" group-title="Jordan" x-tier="community" x-status="verified" x-quality="720p",Jordan Comedy
@@ -525,6 +527,8 @@ https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-id="NHTV.kr@SD" tvg-name="NHTV" tvg-country="KR" tvg-language="Korean" tvg-logo="https://i.imgur.com/DfECkgB.png" group-title="South Korea" x-tier="community" x-status="verified" x-quality="720p",NHTV
 http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
+#EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-name="Alrai TV" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/ZohZFuq.png" group-title="Kuwait" x-tier="community" x-status="verified" x-quality="1080p",Alrai TV
+http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 #EXTINF:-1 tvg-id="NingTV.la@SD" tvg-name="Ning TV" tvg-country="LA" tvg-language="Lao" tvg-logo="https://i.imgur.com/ANnEPnK.png" group-title="Laos" x-tier="community" x-status="verified" x-quality="720p",Ning TV
 https://livefta.malimarcdn.com/ftaedge00/ningtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="VatiLao.la@SD" tvg-name="Vati Lao" tvg-country="LA" tvg-language="Lao" tvg-logo="https://i.imgur.com/NwxXABV.png" group-title="Laos" x-tier="community" x-status="verified" x-quality="720p",Vati Lao
@@ -589,7 +593,7 @@ https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 #EXTINF:-1 tvg-id="Kanal9.se@SD" tvg-name="Kanal 9" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_9_Logo_2024.svg" group-title="Sweden" x-tier="community" x-status="verified" x-quality="720p",Kanal 9
 http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
-#EXTINF:-1 tvg-id="TV4Guld.se@SD" tvg-name="TV4 Guld" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" group-title="Sweden" x-tier="community" x-status="verified" x-quality="720p",TV4 Guld
+#EXTINF:-1 tvg-id="TV4Guld.se@SD" tvg-name="TV4 Guld" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" group-title="Sweden" x-tier="community" x-status="verified" x-quality="1080p",TV4 Guld
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
 #EXTINF:-1 tvg-id="ChannelU.sg@SD" tvg-name="Channel U" tvg-country="SG" tvg-language="Chinese;Korean;Thai;English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Mediacorp_Channel_U_2023.svg/960px-Mediacorp_Channel_U_2023.svg.png" group-title="Singapore" x-tier="community" x-status="verified" x-quality="720p",Channel U
 https://cdn.qd.je/163189/chu
@@ -661,8 +665,8 @@ https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8
 https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8
 #EXTINF:-1 tvg-id="CanelaTV.us@SD" tvg-name="Canela TV" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/8Hllkpk.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Canela TV
 https://d3cx6yargdnl7q.cloudfront.net/canelatv.m3u8
-#EXTINF:-1 tvg-id="CinevaultWesterns.us@SD" tvg-name="Cinevault Westerns" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/K1W137J.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Cinevault Westerns
-https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.us@East" tvg-name="Comedy Central" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Comedy Central
+http://edge02.cdn.omxx.net/live/en/us/unit/comedy_central/index.m3u8
 #EXTINF:-1 tvg-id="ComedyDynamics.us@SD" tvg-name="Comedy Dynamics" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/1lEvUOa.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",Comedy Dynamics
 https://linear-903.frequency.stream/dist/xumo/903/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyTV.us@SD" tvg-name="Comedy.TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/KLfXnba.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Comedy.TV
@@ -681,7 +685,7 @@ https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 https://a-cdn.klowdtv.com/live2/estv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@Poland" tvg-name="FailArmy (Poland)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/VIpQJxL.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",FailArmy (Poland)
 https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZhaWxBcm15X0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="Freeform.us@East" tvg-name="Freeform" tvg-country="US" tvg-language="English" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="United States" x-tier="community" x-status="verified" x-quality="sd",Freeform
+#EXTINF:-1 tvg-id="Freeform.us@East" tvg-name="Freeform" tvg-country="US" tvg-language="English" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="United States" x-tier="community" x-status="verified" x-quality="720p",Freeform
 http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 #EXTINF:-1 tvg-id="FXX.us@East" tvg-name="FXX" tvg-country="US" tvg-language="English" tvg-logo="https://i.ibb.co/Q7jLGRLN/IMG-2452.png" group-title="United States" x-tier="community" x-status="verified" x-quality="1080p",FXX
 http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8

@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-22T23:58:32Z",
+  "reference_time": "2026-12-23T07:59:55Z",
   "records": {
     "approved": 864,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 658,
-  "excluded_approved": 206,
+  "published_channels": 659,
+  "excluded_approved": 205,
   "countries": 101,
   "languages": 64,
   "categories": 15,
-  "verified_playlist_channels": 578,
+  "verified_playlist_channels": 563,
   "playlist_files": 556,
   "latest_run": {
-    "run_id": "run-20261222T235047Z",
-    "started_at": "2026-12-22T23:50:47Z",
-    "finished_at": "2026-12-22T23:58:32Z",
+    "run_id": "run-20261223T075119Z",
+    "started_at": "2026-12-23T07:51:20Z",
+    "finished_at": "2026-12-23T07:59:55Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 863,
+    "checked": 864,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 71,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 33,
-      "UNAVAILABLE": 151,
-      "UNKNOWN": 59,
-      "VERIFIED_WORKING": 538
+      "TIMEOUT": 32,
+      "UNAVAILABLE": 147,
+      "UNKNOWN": 56,
+      "VERIFIED_WORKING": 547
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 538,
-    "UNAVAILABLE": 151,
+    "VERIFIED_WORKING": 547,
+    "UNAVAILABLE": 147,
     "GEO_RESTRICTED": 71,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 33,
+    "TIMEOUT": 32,
     "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 59,
+    "UNKNOWN": 56,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 19,
-    "geo-restricted": 38,
-    "previously-working": 57,
+    "currently-failing": 29,
+    "geo-restricted": 39,
+    "previously-working": 38,
     "unknown": 6,
-    "verified-recently": 538
+    "verified-recently": 547
   },
   "per_country": {
     "ae": {
@@ -181,7 +181,7 @@
     "de": {
       "name": "Germany",
       "flag": "🇩🇪",
-      "channels": 28
+      "channels": 29
     },
     "dk": {
       "name": "Denmark",
@@ -597,7 +597,7 @@
     },
     "de": {
       "name": "German",
-      "channels": 33
+      "channels": 34
     },
     "el": {
       "name": "Greek",
@@ -819,11 +819,11 @@
     },
     "culture": {
       "name": "Culture",
-      "channels": 31
+      "channels": 32
     },
     "documentary": {
       "name": "Documentary",
-      "channels": 12
+      "channels": 13
     },
     "education": {
       "name": "Education",
@@ -877,42 +877,42 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 658,
-      "verified": 578,
-      "not_verified": 80,
+      "published": 659,
+      "verified": 563,
+      "not_verified": 96,
       "with_measured_quality": 585,
       "per_quality": {
-        "1080p": 318,
+        "1080p": 319,
         "4k": 1,
         "720p": 198,
-        "sd": 68
+        "sd": 67
       }
     },
     "community": {
-      "published": 4526,
-      "verified": 4071,
-      "untested": 455,
-      "held_back_after_failed_check": 3032,
-      "never_checked": 12,
+      "published": 4515,
+      "verified": 4074,
+      "untested": 441,
+      "held_back_after_failed_check": 3043,
+      "never_checked": 0,
       "catalog_streams": 7558,
       "catalog_built_at": "2026-12-22T18:08:42Z",
       "verified_days": 7,
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 678,
+        "intermittent": 716,
         "invalid": 1046,
         "restricted": 181,
-        "unknown": 211,
-        "unreachable": 1985,
-        "working": 3457
+        "unknown": 197,
+        "unreachable": 1996,
+        "working": 3422
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 786
+          "streams": 782
         },
         {
           "code": "in",
@@ -922,7 +922,7 @@
         {
           "code": "it",
           "name": "Italy",
-          "streams": 166
+          "streams": 165
         },
         {
           "code": "uk",
