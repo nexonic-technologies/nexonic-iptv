@@ -10,19 +10,19 @@
 
 | Metric | Value |
 |---|---:|
-| Published channels | 659 |
+| Published channels | 658 |
 | In verified playlist | 568 |
-| Quarantined | 188 |
-| Excluded approved records | 205 |
+| Quarantined | 184 |
+| Excluded approved records | 203 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 1 |
 | Restored (verified again after quarantine) | 1 |
-| Removed from publication | 0 |
+| Removed from publication | 1 |
 
 ## Tiers
 
@@ -30,8 +30,8 @@ Tiers are published separately. Community streams are not limited to the broadca
 
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
-| Official | 659 | 568 | 91 |
-| Community: verified | 4132 | 4132 | 0 |
+| Official | 658 | 568 | 90 |
+| Community: verified | 4131 | 4131 | 0 |
 | Community: untested | 405 | 0 | 405 |
 | Free VOD (items) | 10807 | n/a | n/a |
 
@@ -44,7 +44,7 @@ Community catalogue: 7432 streams (built 2026-12-23T18:08:55Z); never checked: 0
 | intermittent | 159 |
 | restricted | 39 |
 | unknown | 20 |
-| unreachable | 25 |
+| unreachable | 24 |
 | working | 416 |
 
 ## Integrity
@@ -63,23 +63,30 @@ Community catalogue: 7432 streams (built 2026-12-23T18:08:55Z); never checked: 0
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 672 |
+| aggregator-host | 1032 |
+| already-curated | 596 |
+| closed | 84 |
+| duplicate-channel-in-other-source | 166 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1444 |
+| host-not-owned-by-broadcaster | 9094 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1158 |
+| no-database-entry | 2802 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 542 |
+| streams | 22609 |
+| subscription-service | 121 |
+| url-policy | 4810 |
+
+## New candidates discovered (not published) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| TVM Internacional (`tvm-internacional-mz`) | mz | record: approved, kind: awaiting-first-check |
 
 ## Newly failing (1)
 
@@ -98,3 +105,9 @@ Community catalogue: 7432 streams (built 2026-12-23T18:08:55Z); never checked: 0
 | Channel | Country | Detail |
 |---|---|---|
 | TRT 1 (`trt-1`) | tr | restored_at: 2026-12-23T23:48:28Z |
+
+## Removed from publication (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Harbin Movie Channel (`harbin-movie-channel-cn`) | cn |  |

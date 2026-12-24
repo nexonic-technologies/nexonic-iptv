@@ -3,7 +3,7 @@
 - Run: `run-20261223T234409Z`
 - Started: 2026-12-23T23:44:09Z (UTC) · Finished: 2026-12-23T23:53:16Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 864
+- Channels checked: 860
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -12,8 +12,8 @@ Results describe reachability **from the checker's network location at that time
 | `AUTH_REQUIRED` | 2 |
 | `GEO_RESTRICTED` | 72 |
 | `INVALID_STREAM` | 9 |
-| `TIMEOUT` | 32 |
-| `UNAVAILABLE` | 164 |
+| `TIMEOUT` | 30 |
+| `UNAVAILABLE` | 162 |
 | `UNKNOWN` | 54 |
 | `VERIFIED_WORKING` | 531 |
 
@@ -356,7 +356,6 @@ Results describe reachability **from the checker's network location at that time
 | GZT | `VERIFIED_WORKING` | 5 | 200 | 517 ms | 2026-12-23T23:48:31Z | 1080p |
 | Hamdard TV | `VERIFIED_WORKING` | 5 | 200 | 956 ms | 2026-12-23T23:44:36Z | 720p |
 | Harbin Comprehensive News Channel | `UNAVAILABLE` | 1 | – | – | 2026-12-23T23:44:48Z | DNS resolution failed for stream.hrbtv.net: [Errno -5] No address associated with hostname |
-| Harbin Movie Channel | `UNAVAILABLE` | 1 | – | – | 2026-12-23T23:48:39Z | DNS resolution failed for stream.hrbtv.net: [Errno -5] No address associated with hostname |
 | HC2 TV | `UNAVAILABLE` | 1 | – | – | 2026-12-23T23:44:25Z | DNS resolution failed for stream.hc2tv.bj: [Errno -2] Name or service not known |
 | HCTV Educational Access Channel | `UNKNOWN` | 2 | 403 | 14 ms | 2026-12-23T23:48:35Z | HTTP 403 forbidden (could be regional limits or access control) |
 | HKTV | `GEO_RESTRICTED` | 2 | 403 | 13 ms | 2026-12-23T23:47:46Z | HTTP 403 for a stream known or hinted to be region-limited |
@@ -621,7 +620,6 @@ Results describe reachability **from the checker's network location at that time
 | RTL Tele Letzebuerg | `UNAVAILABLE` | 2 | – | – | 2026-12-23T23:46:20Z | connection error: ConnectError: All connection attempts failed |
 | RTL Web Radio TV | `UNAVAILABLE` | 2 | – | – | 2026-12-23T23:46:20Z | connection error: ConnectError: All connection attempts failed |
 | RTL Zwee | `UNAVAILABLE` | 2 | – | – | 2026-12-23T23:48:49Z | connection error: ConnectError: All connection attempts failed |
-| RTM+ | `TIMEOUT` | 2 | – | – | 2026-12-23T23:44:56Z | no response within 10s |
 | RTNB Divertissement | `VERIFIED_WORKING` | 5 | 200 | 1664 ms | 2026-12-23T23:44:20Z | 480p |
 | RTNB TV | `VERIFIED_WORKING` | 5 | 200 | 1259 ms | 2026-12-23T23:44:21Z | 480p |
 | RTRS plus | `UNKNOWN` | 4 | 200 | 885 ms | 2026-12-23T23:44:18Z | segment: HTTP 403 forbidden (could be regional limits or access control) |
@@ -651,7 +649,6 @@ Results describe reachability **from the checker's network location at that time
 | Shandong TV Qilu Channel | `GEO_RESTRICTED` | 2 | 403 | 74 ms | 2026-12-23T23:48:39Z | HTTP 403 for a stream known or hinted to be region-limited |
 | Shchyolkovskoe TV | `VERIFIED_WORKING` | 5 | 200 | 881 ms | 2026-12-23T23:47:07Z | 1080p |
 | Shef | `UNAVAILABLE` | 2 | – | – | 2026-12-23T23:49:33Z | connection error: ConnectError: All connection attempts failed |
-| Sheffield Live TV | `UNAVAILABLE` | 2 | 404 | 562 ms | 2026-12-23T23:47:40Z | HTTP 404 (stream not found) |
 | Shift TV | `VERIFIED_WORKING` | 5 | 200 | 523 ms | 2026-12-23T23:45:31Z | 1080p |
 | Show Plus TV | `VERIFIED_WORKING` | 5 | 200 | 266 ms | 2026-12-23T23:44:17Z |  |
 | Sigma TV | `VERIFIED_WORKING` | 5 | 200 | 828 ms | 2026-12-23T23:44:55Z |  |
@@ -704,7 +701,6 @@ Results describe reachability **from the checker's network location at that time
 | TBS TV | `VERIFIED_WORKING` | 5 | 200 | 540 ms | 2026-12-23T23:46:12Z | 1080p |
 | TDI Radio TV | `VERIFIED_WORKING` | 5 | 200 | 503 ms | 2026-12-23T23:46:57Z | 720p |
 | TDM Entertainment | `TIMEOUT` | 2 | – | – | 2026-12-23T23:48:51Z | no response within 10s |
-| TDM Information | `TIMEOUT` | 2 | – | – | 2026-12-23T23:49:22Z | no response within 10s |
 | TDM-Macau Satellite | `TIMEOUT` | 2 | – | – | 2026-12-23T23:50:32Z | no response within 10s |
 | TDM Ou Mun | `TIMEOUT` | 2 | – | – | 2026-12-23T23:49:45Z | no response within 10s |
 | TDM Sports | `TIMEOUT` | 2 | – | – | 2026-12-23T23:50:09Z | no response within 10s |
@@ -890,18 +886,18 @@ Compared with the run at 2026-12-23T18:08:05Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 1 |
 | Restored (verified again after quarantine) | 1 |
-| Removed from publication | 0 |
+| Removed from publication | 1 |
 
-Published 659 · verified playlist 568 · quarantined 188 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
+Published 658 · verified playlist 568 · quarantined 184 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 659 (568 verified) · community 4132 verified / 405 untested · free VOD 10807 items.
+Tiers: official 658 (568 verified) · community 4131 verified / 405 untested · free VOD 10807 items.
 
 **Needs attention:**
 

@@ -4,13 +4,13 @@
     "started_at": "2026-12-23T23:44:09Z",
     "finished_at": "2026-12-23T23:53:16Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 864,
+    "checked": 860,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 72,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 32,
-      "UNAVAILABLE": 164,
+      "TIMEOUT": 30,
+      "UNAVAILABLE": 162,
       "UNKNOWN": 54,
       "VERIFIED_WORKING": 531
     },
@@ -7735,21 +7735,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "harbin-movie-channel-cn",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-23T23:48:39Z",
-        "level": 1,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "DNS resolution failed for stream.hrbtv.net: [Errno -5] No address associated with hostname",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261223T234409Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "hc2-tv-bj",
         "status": "UNAVAILABLE",
         "checked_at": "2026-12-23T23:44:25Z",
@@ -13498,21 +13483,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "rtm-cz",
-        "status": "TIMEOUT",
-        "checked_at": "2026-12-23T23:44:56Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "no response within 10s",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261223T234409Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "rtnb-divertissement-bi",
         "status": "VERIFIED_WORKING",
         "checked_at": "2026-12-23T23:44:20Z",
@@ -14120,21 +14090,6 @@
         "http_status": null,
         "latency_ms": null,
         "error": "connection error: ConnectError: All connection attempts failed",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261223T234409Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "sheffield-live-tv-uk",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-23T23:47:40Z",
-        "level": 2,
-        "http_status": 404,
-        "latency_ms": 562,
-        "error": "HTTP 404 (stream not found)",
         "media_readable": null,
         "details": {
           "run_id": "run-20261223T234409Z"
@@ -15182,21 +15137,6 @@
         "channel_id": "tdm-entertainment-mo",
         "status": "TIMEOUT",
         "checked_at": "2026-12-23T23:48:51Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "no response within 10s",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261223T234409Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "tdm-information-mo",
-        "status": "TIMEOUT",
-        "checked_at": "2026-12-23T23:49:22Z",
         "level": 2,
         "http_status": null,
         "latency_ms": null,

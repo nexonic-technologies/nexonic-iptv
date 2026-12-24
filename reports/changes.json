@@ -4,26 +4,26 @@
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 659,
+    "published": 658,
     "verified_playlist": 568,
-    "excluded": 205,
+    "excluded": 203,
     "pending_authorization": 5,
-    "quarantined": 188,
+    "quarantined": 184,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 1,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
     "newly_failing": 1,
     "newly_quarantined": 1,
     "restored": 1,
-    "removed": 0
+    "removed": 1
   },
   "lifecycle_counts": {
     "intermittent": 159,
     "restricted": 39,
     "unknown": 20,
-    "unreachable": 25,
+    "unreachable": 24,
     "working": 416
   },
   "latest_run": {
@@ -31,35 +31,36 @@
     "started_at": "2026-12-23T23:44:09Z",
     "finished_at": "2026-12-23T23:53:16Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 864,
+    "checked": 860,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 72,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 32,
-      "UNAVAILABLE": 164,
+      "TIMEOUT": 30,
+      "UNAVAILABLE": 162,
       "UNKNOWN": 54,
       "VERIFIED_WORKING": 531
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 672,
+    "aggregator-host": 1032,
+    "already-curated": 596,
+    "closed": 84,
+    "duplicate-channel-in-other-source": 166,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1444,
+    "host-not-owned-by-broadcaster": 9094,
+    "language-not-supported": 5,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1158,
+    "no-database-entry": 2802,
+    "nsfw-or-blocklisted": 9,
+    "sanctions-exclusion": 542,
+    "streams": 22609,
+    "subscription-service": 121,
+    "url-policy": 4810
   },
   "integrity": {
     "ok": true,
@@ -73,7 +74,15 @@
     "1 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "tvm-internacional-mz",
+        "name": "TVM Internacional",
+        "country": "mz",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],
@@ -102,15 +111,21 @@
         "restored_at": "2026-12-23T23:48:28Z"
       }
     ],
-    "removed": []
+    "removed": [
+      {
+        "id": "harbin-movie-channel-cn",
+        "name": "Harbin Movie Channel",
+        "country": "cn"
+      }
+    ]
   },
   "truncated": {},
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 659,
+      "published": 658,
       "verified": 568,
-      "not_verified": 91,
+      "not_verified": 90,
       "with_measured_quality": 585,
       "per_quality": {
         "1080p": 318,
@@ -120,8 +135,8 @@
       }
     },
     "community": {
-      "published": 4537,
-      "verified": 4132,
+      "published": 4536,
+      "verified": 4131,
       "untested": 405,
       "held_back_after_failed_check": 2895,
       "never_checked": 0,
@@ -136,9 +151,11 @@
         "restricted": 187,
         "unknown": 204,
         "unreachable": 1843,
-        "working": 3418
+        "working": 3417
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",

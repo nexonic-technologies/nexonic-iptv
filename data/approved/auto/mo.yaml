@@ -76,45 +76,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: tdm-information-mo
-  name: TDM Information
-  alt_names:
-  - 澳門資訊頻道
-  - TDMInformação
-  broadcaster: TDM Information
-  country: mo
-  languages:
-  - zh
-  categories:
-  - news
-  website: http://new.tdm.com.mo/c_tv/?ch=info
-  stream:
-    url: https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/mo.m3u
-    evidence_url: http://new.tdm.com.mo/c_tv/?ch=info
-    evidence_summary: 'Automated owner-domain match: stream host live3.tdm.com.mo is on the broadcaster''s domain com.mo.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: Not 24/7 according to iptv-org.
-    method: automated-domain-match
-  epg_id: TDMInformation.mo@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: tdm-ou-mun-mo
   name: TDM Ou Mun
   alt_names:
