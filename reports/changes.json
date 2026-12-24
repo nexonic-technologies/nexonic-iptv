@@ -1,14 +1,14 @@
 {
-  "reference_time": "2026-12-24T17:54:45Z",
-  "baseline_reference_time": "2026-12-24T10:32:30Z",
+  "reference_time": "2026-12-24T23:36:28Z",
+  "baseline_reference_time": "2026-12-24T17:54:45Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 656,
-    "verified_playlist": 567,
+    "verified_playlist": 570,
     "excluded": 205,
     "pending_authorization": 5,
-    "quarantined": 186,
+    "quarantined": 184,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
@@ -16,30 +16,30 @@
     "duplicates_removed": 0,
     "newly_failing": 0,
     "newly_quarantined": 0,
-    "restored": 0,
+    "restored": 2,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 164,
+    "intermittent": 171,
     "restricted": 38,
     "unknown": 19,
-    "unreachable": 22,
-    "working": 413
+    "unreachable": 20,
+    "working": 408
   },
   "latest_run": {
-    "run_id": "run-20261224T174435Z",
-    "started_at": "2026-12-24T17:44:35Z",
-    "finished_at": "2026-12-24T17:54:45Z",
+    "run_id": "run-20261224T232738Z",
+    "started_at": "2026-12-24T23:27:38Z",
+    "finished_at": "2026-12-24T23:36:28Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 861,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 69,
+      "GEO_RESTRICTED": 71,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 29,
-      "UNAVAILABLE": 164,
-      "UNKNOWN": 55,
-      "VERIFIED_WORKING": 533
+      "TIMEOUT": 32,
+      "UNAVAILABLE": 157,
+      "UNKNOWN": 59,
+      "VERIFIED_WORKING": 531
     }
   },
   "discovery": {
@@ -66,7 +66,7 @@
     "record_errors": 0,
     "playlist_index_matches_files": true,
     "published_streams_unique": true,
-    "playlist_files": 556,
+    "playlist_files": 555,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [],
@@ -77,7 +77,20 @@
     "duplicates_removed": [],
     "newly_failing": [],
     "newly_quarantined": [],
-    "restored": [],
+    "restored": [
+      {
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "restored_at": "2026-12-24T23:29:54Z"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "restored_at": "2026-12-24T23:30:57Z"
+      }
+    ],
     "removed": []
   },
   "truncated": {},
@@ -85,21 +98,21 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 656,
-      "verified": 567,
-      "not_verified": 89,
+      "verified": 570,
+      "not_verified": 86,
       "with_measured_quality": 585,
       "per_quality": {
-        "1080p": 323,
+        "1080p": 324,
         "4k": 1,
         "720p": 193,
-        "sd": 68
+        "sd": 67
       }
     },
     "community": {
-      "published": 4600,
-      "verified": 4206,
-      "untested": 394,
-      "held_back_after_failed_check": 2858,
+      "published": 4587,
+      "verified": 4192,
+      "untested": 395,
+      "held_back_after_failed_check": 2871,
       "never_checked": 0,
       "catalog_streams": 7458,
       "catalog_built_at": "2026-12-24T17:54:53Z",
@@ -107,24 +120,24 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 791,
+        "intermittent": 778,
         "invalid": 1053,
         "restricted": 182,
         "unknown": 202,
-        "unreachable": 1797,
-        "working": 3433
+        "unreachable": 1811,
+        "working": 3432
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 796
+          "streams": 795
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 558
+          "streams": 554
         },
         {
           "code": "it",
@@ -144,7 +157,7 @@
         {
           "code": "es",
           "name": "Spain",
-          "streams": 116
+          "streams": 115
         },
         {
           "code": "ru",
@@ -154,7 +167,7 @@
         {
           "code": "do",
           "name": "Dominican Republic",
-          "streams": 110
+          "streams": 109
         },
         {
           "code": "cl",
