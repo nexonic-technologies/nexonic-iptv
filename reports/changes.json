@@ -1,6 +1,6 @@
 {
-  "reference_time": "2026-12-23T18:08:05Z",
-  "baseline_reference_time": "2026-12-23T10:06:00Z",
+  "reference_time": "2026-12-23T23:53:16Z",
+  "baseline_reference_time": "2026-12-23T18:08:05Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
@@ -8,7 +8,7 @@
     "verified_playlist": 568,
     "excluded": 205,
     "pending_authorization": 5,
-    "quarantined": 190,
+    "quarantined": 188,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
@@ -16,30 +16,30 @@
     "duplicates_removed": 0,
     "newly_failing": 1,
     "newly_quarantined": 1,
-    "restored": 9,
+    "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 165,
-    "restricted": 38,
+    "intermittent": 159,
+    "restricted": 39,
     "unknown": 20,
     "unreachable": 25,
-    "working": 411
+    "working": 416
   },
   "latest_run": {
-    "run_id": "run-20261223T175435Z",
-    "started_at": "2026-12-23T17:54:35Z",
-    "finished_at": "2026-12-23T18:08:05Z",
+    "run_id": "run-20261223T234409Z",
+    "started_at": "2026-12-23T23:44:09Z",
+    "finished_at": "2026-12-23T23:53:16Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 864,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 69,
+      "GEO_RESTRICTED": 72,
       "INVALID_STREAM": 9,
       "TIMEOUT": 32,
-      "UNAVAILABLE": 165,
-      "UNKNOWN": 55,
-      "VERIFIED_WORKING": 532
+      "UNAVAILABLE": 164,
+      "UNKNOWN": 54,
+      "VERIFIED_WORKING": 531
     }
   },
   "discovery": {
@@ -79,8 +79,8 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "st-lucie-public-schools",
-        "name": "St Lucie Public Schools",
+        "id": "big-civic-channel-us",
+        "name": "BIG Civic Channel",
         "country": "us",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
@@ -88,66 +88,18 @@
     ],
     "newly_quarantined": [
       {
-        "id": "st-lucie-public-schools",
-        "name": "St Lucie Public Schools",
+        "id": "big-civic-channel-us",
+        "name": "BIG Civic Channel",
         "country": "us",
-        "since": "2026-12-23T17:58:59Z"
+        "since": "2026-12-23T23:47:42Z"
       }
     ],
     "restored": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
-        "country": "de",
-        "restored_at": "2026-12-23T17:58:27Z"
-      },
-      {
-        "id": "eldo-tv-lu",
-        "name": "eldo.TV",
-        "country": "lu",
-        "restored_at": "2026-12-23T17:56:41Z"
-      },
-      {
-        "id": "qmusic-nl",
-        "name": "Qmusic",
-        "country": "nl",
-        "restored_at": "2026-12-23T17:57:00Z"
-      },
-      {
-        "id": "senal-colombia",
-        "name": "Señal Colombia",
-        "country": "co",
-        "restored_at": "2026-12-23T17:58:24Z"
-      },
-      {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "restored_at": "2026-12-23T17:59:00Z"
-      },
-      {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "restored_at": "2026-12-23T17:59:30Z"
-      },
-      {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "restored_at": "2026-12-23T17:59:44Z"
-      },
-      {
-        "id": "stingray-holidayscapes-ca",
-        "name": "Stingray Holidayscapes",
-        "country": "ca",
-        "restored_at": "2026-12-23T17:59:53Z"
-      },
-      {
-        "id": "trivu-pe",
-        "name": "Trivu",
-        "country": "pe",
-        "restored_at": "2026-12-23T17:57:10Z"
+        "id": "trt-1",
+        "name": "TRT 1",
+        "country": "tr",
+        "restored_at": "2026-12-23T23:48:28Z"
       }
     ],
     "removed": []
@@ -161,17 +113,17 @@
       "not_verified": 91,
       "with_measured_quality": 585,
       "per_quality": {
-        "1080p": 315,
+        "1080p": 318,
         "4k": 1,
-        "720p": 200,
+        "720p": 197,
         "sd": 69
       }
     },
     "community": {
-      "published": 4543,
-      "verified": 4138,
+      "published": 4537,
+      "verified": 4132,
       "untested": 405,
-      "held_back_after_failed_check": 2889,
+      "held_back_after_failed_check": 2895,
       "never_checked": 0,
       "catalog_streams": 7432,
       "catalog_built_at": "2026-12-23T18:08:55Z",
@@ -179,11 +131,11 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 736,
-        "invalid": 1047,
+        "intermittent": 730,
+        "invalid": 1050,
         "restricted": 187,
         "unknown": 204,
-        "unreachable": 1840,
+        "unreachable": 1843,
         "working": 3418
       },
       "removed_at_generation": {},
@@ -191,12 +143,12 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 778
+          "streams": 776
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 560
+          "streams": 557
         },
         {
           "code": "it",
