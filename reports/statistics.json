@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-23T23:53:16Z",
+  "reference_time": "2026-12-24T08:03:15Z",
   "records": {
     "approved": 861,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 658,
-  "excluded_approved": 203,
+  "published_channels": 659,
+  "excluded_approved": 202,
   "countries": 101,
   "languages": 64,
   "categories": 15,
-  "verified_playlist_channels": 568,
+  "verified_playlist_channels": 561,
   "playlist_files": 554,
   "latest_run": {
-    "run_id": "run-20261223T234409Z",
-    "started_at": "2026-12-23T23:44:09Z",
-    "finished_at": "2026-12-23T23:53:16Z",
+    "run_id": "run-20261224T075340Z",
+    "started_at": "2026-12-24T07:53:40Z",
+    "finished_at": "2026-12-24T08:03:15Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 860,
+    "checked": 861,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 72,
+      "GEO_RESTRICTED": 70,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 30,
-      "UNAVAILABLE": 162,
+      "TIMEOUT": 32,
+      "UNAVAILABLE": 155,
       "UNKNOWN": 54,
-      "VERIFIED_WORKING": 531
+      "VERIFIED_WORKING": 539
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 531,
-    "UNAVAILABLE": 162,
-    "GEO_RESTRICTED": 72,
+    "VERIFIED_WORKING": 539,
+    "UNAVAILABLE": 155,
+    "GEO_RESTRICTED": 70,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 30,
+    "TIMEOUT": 32,
     "INVALID_STREAM": 9,
     "UNSUPPORTED": 0,
     "UNKNOWN": 54,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 26,
+    "currently-failing": 31,
     "geo-restricted": 39,
-    "previously-working": 56,
+    "previously-working": 44,
     "unknown": 6,
-    "verified-recently": 531
+    "verified-recently": 539
   },
   "per_country": {
     "ae": {
@@ -401,7 +401,7 @@
     "mz": {
       "name": "Mozambique",
       "flag": "🇲🇿",
-      "channels": 1
+      "channels": 2
     },
     "ng": {
       "name": "Nigeria",
@@ -745,7 +745,7 @@
     },
     "pt": {
       "name": "Portuguese",
-      "channels": 12
+      "channels": 13
     },
     "ro": {
       "name": "Romanian",
@@ -835,7 +835,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 247
+      "channels": 248
     },
     "kids": {
       "name": "Kids",
@@ -877,21 +877,21 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 658,
-      "verified": 568,
-      "not_verified": 90,
-      "with_measured_quality": 585,
+      "published": 659,
+      "verified": 561,
+      "not_verified": 98,
+      "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 318,
+        "1080p": 323,
         "4k": 1,
-        "720p": 197,
-        "sd": 69
+        "720p": 190,
+        "sd": 72
       }
     },
     "community": {
       "published": 4536,
-      "verified": 4131,
-      "untested": 405,
+      "verified": 4130,
+      "untested": 406,
       "held_back_after_failed_check": 2895,
       "never_checked": 0,
       "catalog_streams": 7432,
@@ -900,12 +900,12 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 730,
+        "intermittent": 744,
         "invalid": 1050,
-        "restricted": 187,
+        "restricted": 186,
         "unknown": 204,
         "unreachable": 1843,
-        "working": 3417
+        "working": 3404
       },
       "removed_at_generation": {
         "official-duplicate": 1

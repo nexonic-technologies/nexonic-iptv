@@ -1,66 +1,65 @@
 {
-  "reference_time": "2026-12-23T23:53:16Z",
-  "baseline_reference_time": "2026-12-23T18:08:05Z",
+  "reference_time": "2026-12-24T08:03:15Z",
+  "baseline_reference_time": "2026-12-23T23:53:16Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 658,
-    "verified_playlist": 568,
-    "excluded": 203,
+    "published": 659,
+    "verified_playlist": 561,
+    "excluded": 202,
     "pending_authorization": 5,
-    "quarantined": 184,
+    "quarantined": 194,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 0,
+    "new_candidates": 0,
+    "new_published": 1,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 1,
-    "newly_quarantined": 1,
-    "restored": 1,
+    "newly_failing": 11,
+    "newly_quarantined": 10,
+    "restored": 0,
     "removed": 1
   },
   "lifecycle_counts": {
-    "intermittent": 159,
+    "intermittent": 148,
     "restricted": 39,
     "unknown": 20,
-    "unreachable": 24,
-    "working": 416
+    "unreachable": 33,
+    "working": 419
   },
   "latest_run": {
-    "run_id": "run-20261223T234409Z",
-    "started_at": "2026-12-23T23:44:09Z",
-    "finished_at": "2026-12-23T23:53:16Z",
+    "run_id": "run-20261224T075340Z",
+    "started_at": "2026-12-24T07:53:40Z",
+    "finished_at": "2026-12-24T08:03:15Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 860,
+    "checked": 861,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 72,
+      "GEO_RESTRICTED": 70,
       "INVALID_STREAM": 9,
-      "TIMEOUT": 30,
-      "UNAVAILABLE": 162,
+      "TIMEOUT": 32,
+      "UNAVAILABLE": 155,
       "UNKNOWN": 54,
-      "VERIFIED_WORKING": 531
+      "VERIFIED_WORKING": 539
     }
   },
   "discovery": {
-    "admitted": 672,
-    "aggregator-host": 1032,
-    "already-curated": 596,
-    "closed": 84,
-    "duplicate-channel-in-other-source": 166,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1444,
-    "host-not-owned-by-broadcaster": 9094,
-    "language-not-supported": 5,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1158,
-    "no-database-entry": 2802,
-    "nsfw-or-blocklisted": 9,
-    "sanctions-exclusion": 542,
-    "streams": 22609,
-    "subscription-service": 121,
-    "url-policy": 4810
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -71,46 +70,161 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "1 channel(s) newly quarantined (failing repeatedly)"
+    "10 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
+    "new_candidates": [],
+    "new_published": [
       {
         "id": "tvm-internacional-mz",
         "name": "TVM Internacional",
-        "country": "mz",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "mz"
       }
     ],
-    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "big-civic-channel-us",
-        "name": "BIG Civic Channel",
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "state": "unreachable",
+        "error": "connection error: ConnectError"
+      },
+      {
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "hktv-us",
+        "name": "HKTV",
         "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "ibc-24-in",
+        "name": "IBC 24",
+        "country": "in",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rai-news-24",
+        "name": "Rai News 24",
+        "country": "it",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rtl-gold-lu",
+        "name": "RTL Gold",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "rtv-utrecht",
+        "name": "RTV Utrecht",
+        "country": "nl",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "today-radio-lu",
+        "name": "Today Radio",
+        "country": "lu",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
+        "country": "tr",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "big-civic-channel-us",
-        "name": "BIG Civic Channel",
-        "country": "us",
-        "since": "2026-12-23T23:47:42Z"
-      }
-    ],
-    "restored": [
+        "id": "america-internacional-pe",
+        "name": "America Internacional",
+        "country": "pe",
+        "since": "2026-12-24T07:56:09Z"
+      },
       {
-        "id": "trt-1",
-        "name": "TRT 1",
+        "id": "ibc-24-in",
+        "name": "IBC 24",
+        "country": "in",
+        "since": "2026-12-24T07:55:10Z"
+      },
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "since": "2026-12-24T07:57:15Z"
+      },
+      {
+        "id": "pbs-us",
+        "name": "PBS",
+        "country": "us",
+        "since": "2026-12-24T07:57:16Z"
+      },
+      {
+        "id": "rai-news-24",
+        "name": "Rai News 24",
+        "country": "it",
+        "since": "2026-12-24T07:57:41Z"
+      },
+      {
+        "id": "rtl-gold-lu",
+        "name": "RTL Gold",
+        "country": "lu",
+        "since": "2026-12-24T07:55:47Z"
+      },
+      {
+        "id": "rtv-utrecht",
+        "name": "RTV Utrecht",
+        "country": "nl",
+        "since": "2026-12-24T07:57:47Z"
+      },
+      {
+        "id": "today-radio-lu",
+        "name": "Today Radio",
+        "country": "lu",
+        "since": "2026-12-24T07:58:14Z"
+      },
+      {
+        "id": "trt-world",
+        "name": "TRT World",
         "country": "tr",
-        "restored_at": "2026-12-23T23:48:28Z"
+        "since": "2026-12-24T07:57:55Z"
+      },
+      {
+        "id": "vh010-robot-music-television-us",
+        "name": "VH010 Robot Music Television",
+        "country": "us",
+        "since": "2026-12-24T07:58:54Z"
       }
     ],
+    "restored": [],
     "removed": [
       {
         "id": "harbin-movie-channel-cn",
@@ -123,21 +237,21 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 658,
-      "verified": 568,
-      "not_verified": 90,
-      "with_measured_quality": 585,
+      "published": 659,
+      "verified": 561,
+      "not_verified": 98,
+      "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 318,
+        "1080p": 323,
         "4k": 1,
-        "720p": 197,
-        "sd": 69
+        "720p": 190,
+        "sd": 72
       }
     },
     "community": {
       "published": 4536,
-      "verified": 4131,
-      "untested": 405,
+      "verified": 4130,
+      "untested": 406,
       "held_back_after_failed_check": 2895,
       "never_checked": 0,
       "catalog_streams": 7432,
@@ -146,12 +260,12 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 730,
+        "intermittent": 744,
         "invalid": 1050,
-        "restricted": 187,
+        "restricted": 186,
         "unknown": 204,
         "unreachable": 1843,
-        "working": 3417
+        "working": 3404
       },
       "removed_at_generation": {
         "official-duplicate": 1
