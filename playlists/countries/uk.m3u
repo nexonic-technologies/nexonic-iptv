@@ -19,12 +19,16 @@ https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Poland" tvg-name="AMC Europe (Poland)" tvg-country="UK" tvg-language="Polish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Movies" x-tier="community" x-status="verified" x-quality="1080p",AMC Europe (Poland)
 http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
-#EXTINF:-1 tvg-id="AMCEurope.uk@Spain" tvg-name="AMC Europe (Spain)" tvg-country="UK" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Movies" x-tier="community" x-status="verified" x-quality="720p",AMC Europe (Spain)
-http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
+#EXTINF:-1 tvg-id="AMCEurope.uk@Spain" tvg-name="AMC Europe (Spain)" tvg-country="UK" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Movies" x-tier="community" x-status="verified" x-quality="1080p",AMC Europe (Spain)
+http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@SD" tvg-name="Animal Planet Europe" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentary" x-tier="community" x-status="verified" x-quality="720p",Animal Planet Europe
 http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk@MENA" tvg-name="BabyTV (MENA)" tvg-country="UK" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="720p",BabyTV (MENA)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@Netherlands" tvg-name="BabyTV (Netherlands)" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="sd",BabyTV (Netherlands)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@Spain" tvg-name="BabyTV (Spain)" tvg-country="UK" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="1080p",BabyTV (Spain)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
 #EXTINF:-1 tvg-id="BBCArabic.uk@SD" tvg-name="BBC Arabic" tvg-country="UK" tvg-language="Arabic" tvg-logo="https://i.imgur.com/ScyTG6P.png" group-title="News" x-tier="community" x-status="verified" x-quality="sd",BBC Arabic
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="BBCDrama.uk@Spain" tvg-name="BBC Drama" tvg-country="UK" tvg-language="Spanish" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Series" x-tier="community" x-status="verified" x-quality="1080p",BBC Drama
@@ -54,7 +58,11 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
 #EXTINF:-1 tvg-id="BritAsiaTV.uk@HD" tvg-name="Brit Asia TV" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/ULm80XF.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Brit Asia TV
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-name="Cartoon Network MENA" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="720p",Cartoon Network MENA
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_cartoon_network_hd/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk@Sweden" tvg-name="Cartoon Network Western Europe (Sweden)" tvg-country="UK" tvg-language="Swedish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="720p",Cartoon Network Western Europe (Sweden)
+http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Germany" tvg-name="Cartoonito CEE (Germany)" tvg-country="UK" tvg-language="German" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="720p",Cartoonito CEE (Germany)
+http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Romania" tvg-name="Cartoonito CEE (Romania)" tvg-country="UK" tvg-language="Romanian" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="sd",Cartoonito CEE (Romania)
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
 #EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-name="Cartoonito MENA" tvg-country="UK" tvg-language="English;Arabic;Greek" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="720p",Cartoonito MENA
@@ -97,8 +105,10 @@ https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/
 https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="GODTV.uk@USA" tvg-name="GOD TV (USA)" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/hW4g2oe.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="720p",GOD TV (USA)
 https://ott.god.tv/live/us/master.m3u8
+#EXTINF:-1 tvg-id="GREATmovies.uk@UK" tvg-name="GREAT! movies" tvg-country="UK" tvg-language="English" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png" group-title="Movies" x-tier="community" x-status="verified" x-quality="1080p",GREAT! movies
+https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="GREATromance.uk@UK" tvg-name="GREAT! romance" tvg-country="UK" tvg-language="English" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png" group-title="Movies" x-tier="community" x-status="verified" x-quality="1080p",GREAT! romance
-https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
+https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="HellenicTV.uk@SD" tvg-name="Hellenic TV" tvg-country="UK" tvg-language="Greek" tvg-logo="https://i.imgur.com/NE7ddhC.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Hellenic TV
 https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 #EXTINF:-1 tvg-id="HobbyMaker.uk@SD" tvg-name="Hobby Maker" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/VWHp5Tl.png" group-title="Lifestyle" x-tier="community" x-status="verified" x-quality="720p",Hobby Maker
@@ -193,3 +203,5 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/mas
 https://d2l4tng0wskzvn.cloudfront.net/Trace_GB.m3u8
 #EXTINF:-1 tvg-id="TravelChannelEMEA.uk@SD" tvg-name="Travel Channel EMEA" tvg-country="UK" tvg-language="English;Czech;Bulgarian;Hungarian;Greek;Russian;Ukrainian" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Lifestyle" x-tier="community" x-status="verified" x-quality="720p",Travel Channel EMEA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Poland" tvg-name="Viasat Epic Drama (Poland)" tvg-country="UK" tvg-language="Polish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="Series" x-tier="community" x-status="verified" x-quality="1080p",Viasat Epic Drama (Poland)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8
