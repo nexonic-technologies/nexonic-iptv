@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-24T08:03:15Z",
+  "reference_time": "2026-12-24T10:32:30Z",
   "records": {
     "approved": 861,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 659,
-  "excluded_approved": 202,
+  "published_channels": 657,
+  "excluded_approved": 204,
   "countries": 101,
-  "languages": 64,
+  "languages": 63,
   "categories": 15,
-  "verified_playlist_channels": 561,
+  "verified_playlist_channels": 575,
   "playlist_files": 554,
   "latest_run": {
-    "run_id": "run-20261224T075340Z",
-    "started_at": "2026-12-24T07:53:40Z",
-    "finished_at": "2026-12-24T08:03:15Z",
+    "run_id": "run-20261224T102300Z",
+    "started_at": "2026-12-24T10:23:00Z",
+    "finished_at": "2026-12-24T10:32:30Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 861,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 70,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 32,
-      "UNAVAILABLE": 155,
-      "UNKNOWN": 54,
-      "VERIFIED_WORKING": 539
+      "GEO_RESTRICTED": 62,
+      "INVALID_STREAM": 15,
+      "TIMEOUT": 41,
+      "UNAVAILABLE": 160,
+      "UNKNOWN": 44,
+      "VERIFIED_WORKING": 537
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 539,
-    "UNAVAILABLE": 155,
-    "GEO_RESTRICTED": 70,
+    "VERIFIED_WORKING": 537,
+    "UNAVAILABLE": 160,
+    "GEO_RESTRICTED": 62,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 32,
-    "INVALID_STREAM": 9,
+    "TIMEOUT": 41,
+    "INVALID_STREAM": 15,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 54,
+    "UNKNOWN": 44,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 31,
-    "geo-restricted": 39,
-    "previously-working": 44,
+    "currently-failing": 22,
+    "geo-restricted": 37,
+    "previously-working": 55,
     "unknown": 6,
-    "verified-recently": 539
+    "verified-recently": 537
   },
   "per_country": {
     "ae": {
@@ -91,7 +91,7 @@
     "ba": {
       "name": "Bosnia and Herzegovina",
       "flag": "🇧🇦",
-      "channels": 3
+      "channels": 2
     },
     "be": {
       "name": "Belgium",
@@ -181,7 +181,7 @@
     "de": {
       "name": "Germany",
       "flag": "🇩🇪",
-      "channels": 29
+      "channels": 28
     },
     "dk": {
       "name": "Denmark",
@@ -579,10 +579,6 @@
       "name": "Bengali",
       "channels": 5
     },
-    "bs": {
-      "name": "Bosnian",
-      "channels": 1
-    },
     "ca": {
       "name": "Catalan",
       "channels": 11
@@ -597,7 +593,7 @@
     },
     "de": {
       "name": "German",
-      "channels": 34
+      "channels": 33
     },
     "el": {
       "name": "Greek",
@@ -819,11 +815,11 @@
     },
     "culture": {
       "name": "Culture",
-      "channels": 32
+      "channels": 31
     },
     "documentary": {
       "name": "Documentary",
-      "channels": 13
+      "channels": 12
     },
     "education": {
       "name": "Education",
@@ -835,7 +831,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 248
+      "channels": 247
     },
     "kids": {
       "name": "Kids",
@@ -877,22 +873,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 659,
-      "verified": 561,
-      "not_verified": 98,
+      "published": 657,
+      "verified": 575,
+      "not_verified": 82,
       "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 323,
+        "1080p": 326,
         "4k": 1,
-        "720p": 190,
-        "sd": 72
+        "720p": 191,
+        "sd": 68
       }
     },
     "community": {
-      "published": 4536,
-      "verified": 4130,
-      "untested": 406,
-      "held_back_after_failed_check": 2895,
+      "published": 4561,
+      "verified": 4154,
+      "untested": 407,
+      "held_back_after_failed_check": 2870,
       "never_checked": 0,
       "catalog_streams": 7432,
       "catalog_built_at": "2026-12-23T18:08:55Z",
@@ -900,12 +896,12 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 744,
-        "invalid": 1050,
-        "restricted": 186,
+        "intermittent": 740,
+        "invalid": 1052,
+        "restricted": 187,
         "unknown": 204,
-        "unreachable": 1843,
-        "working": 3404
+        "unreachable": 1816,
+        "working": 3432
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -914,12 +910,12 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 776
+          "streams": 783
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 557
+          "streams": 558
         },
         {
           "code": "it",
@@ -929,12 +925,12 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 142
+          "streams": 143
         },
         {
           "code": "fr",
           "name": "France",
-          "streams": 134
+          "streams": 135
         },
         {
           "code": "ru",
@@ -947,14 +943,14 @@
           "streams": 110
         },
         {
-          "code": "cl",
-          "name": "Chile",
-          "streams": 109
-        },
-        {
           "code": "es",
           "name": "Spain",
           "streams": 109
+        },
+        {
+          "code": "cl",
+          "name": "Chile",
+          "streams": 108
         },
         {
           "code": "tr",
