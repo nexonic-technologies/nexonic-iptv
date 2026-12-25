@@ -1,11 +1,14 @@
 {
  "counters": {
-  "metadata_read": 221,
-  "rejected": {},
-  "searched_pages": 0,
-  "seen": 0
+  "metadata_read": 2,
+  "rejected": {
+   "adult-screening": 69,
+   "no-open-licence": 1254
+  },
+  "searched_pages": 10,
+  "seen": 2000
  },
- "last_run": "2026-12-24T18:05:37Z",
+ "last_run": "2026-12-25T18:06:38Z",
  "schema": 1,
  "views": {
   "Comedy_Films|cc": {
@@ -145,15 +148,14 @@
    "seen": 0
   },
   "feature_films|cc": {
-   "done": true,
-   "done_at": "2026-12-11T17:26:55Z",
-   "found": 9189,
-   "page": 46,
+   "done": false,
+   "found": 9204,
+   "page": 11,
    "rejected": {
-    "adult-screening": 508,
-    "no-open-licence": 1526
+    "adult-screening": 69,
+    "no-open-licence": 1254
    },
-   "seen": 9189
+   "seen": 2000
   },
   "feature_films|rights": {
    "done": true,
