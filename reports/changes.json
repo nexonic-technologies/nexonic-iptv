@@ -6,11 +6,11 @@
   "counts": {
     "published": 656,
     "verified_playlist": 570,
-    "excluded": 205,
+    "excluded": 207,
     "pending_authorization": 5,
-    "quarantined": 184,
+    "quarantined": 181,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 5,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
@@ -31,47 +31,84 @@
     "started_at": "2026-12-24T23:27:38Z",
     "finished_at": "2026-12-24T23:36:28Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 861,
+    "checked": 858,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 71,
-      "INVALID_STREAM": 9,
+      "INVALID_STREAM": 8,
       "TIMEOUT": 32,
-      "UNAVAILABLE": 157,
+      "UNAVAILABLE": 155,
       "UNKNOWN": 59,
       "VERIFIED_WORKING": 531
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 674,
+    "aggregator-host": 1033,
+    "already-curated": 597,
+    "closed": 84,
+    "duplicate-channel-in-other-source": 166,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1439,
+    "host-not-owned-by-broadcaster": 9123,
+    "language-not-supported": 5,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1166,
+    "no-database-entry": 2803,
+    "nsfw-or-blocklisted": 9,
+    "sanctions-exclusion": 514,
+    "streams": 22586,
+    "subscription-service": 122,
+    "url-policy": 4778
   },
   "integrity": {
     "ok": true,
     "record_errors": 0,
     "playlist_index_matches_files": true,
     "published_streams_unique": true,
-    "playlist_files": 555,
+    "playlist_files": 553,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "balastan-kg",
+        "name": "Balastan",
+        "country": "kg",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "madaniyat-kg",
+        "name": "Madaniyat",
+        "country": "kg",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "oireachtas-tv-ie",
+        "name": "Oireachtas TV",
+        "country": "ie",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "the-indie-beat-television-us",
+        "name": "The Indie Beat Television",
+        "country": "us",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "utrk-kg",
+        "name": "UTRK",
+        "country": "kg",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],
@@ -109,10 +146,10 @@
       }
     },
     "community": {
-      "published": 4587,
-      "verified": 4192,
+      "published": 4584,
+      "verified": 4189,
       "untested": 395,
-      "held_back_after_failed_check": 2871,
+      "held_back_after_failed_check": 2870,
       "never_checked": 0,
       "catalog_streams": 7458,
       "catalog_built_at": "2026-12-24T17:54:53Z",
@@ -124,10 +161,12 @@
         "invalid": 1053,
         "restricted": 182,
         "unknown": 202,
-        "unreachable": 1811,
-        "working": 3432
+        "unreachable": 1810,
+        "working": 3429
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 4
+      },
       "top_countries": [
         {
           "code": "us",

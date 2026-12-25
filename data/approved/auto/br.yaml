@@ -150,44 +150,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: laboral-tv-br
-  name: Laboral TV
-  alt_names:
-  - LabTV
-  broadcaster: Laboral SST
-  country: br
-  languages:
-  - pt
-  categories:
-  - business
-  website: https://tv.laboralsst.com.br
-  stream:
-    url: https://tv.laboralsst.com.br/hls/stream.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/br.m3u
-    evidence_url: https://tv.laboralsst.com.br
-    evidence_summary: 'Automated owner-domain match: stream host tv.laboralsst.com.br is on the broadcaster''s domain laboralsst.com.br.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: LaboralTV.br@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: mbc-brasil-tv-br
   name: MBC Brasil TV
   alt_names: []
@@ -211,44 +173,6 @@ channels:
     notes: ''
     method: automated-domain-match
   epg_id: MBCBrasilTV.br@SD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-10-17'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
-- id: nickonline-br
-  name: NickOnline
-  alt_names:
-  - Nickelodeon Online
-  broadcaster: x1co
-  country: br
-  languages:
-  - pt
-  categories:
-  - kids
-  website: https://x1colegal.com
-  stream:
-    url: https://x1colegal.com/hls/stream.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/br.m3u
-    evidence_url: https://x1colegal.com
-    evidence_summary: 'Automated owner-domain match: stream host x1colegal.com is on the broadcaster''s domain x1colegal.com.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: NickOnline.br@HD
   logo: null
   geo:
     restricted: unknown

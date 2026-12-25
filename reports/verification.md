@@ -3,7 +3,7 @@
 - Run: `run-20261224T232738Z`
 - Started: 2026-12-24T23:27:38Z (UTC) · Finished: 2026-12-24T23:36:28Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 861
+- Channels checked: 858
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -11,9 +11,9 @@ Results describe reachability **from the checker's network location at that time
 |---|---:|
 | `AUTH_REQUIRED` | 2 |
 | `GEO_RESTRICTED` | 71 |
-| `INVALID_STREAM` | 9 |
+| `INVALID_STREAM` | 8 |
 | `TIMEOUT` | 32 |
-| `UNAVAILABLE` | 157 |
+| `UNAVAILABLE` | 155 |
 | `UNKNOWN` | 59 |
 | `VERIFIED_WORKING` | 531 |
 
@@ -430,7 +430,6 @@ Results describe reachability **from the checker's network location at that time
 | La Otra | `UNAVAILABLE` | 2 | 400 | 35 ms | 2026-12-24T23:31:16Z | HTTP 400 |
 | La Tremenda TV | `VERIFIED_WORKING` | 5 | 200 | 204 ms | 2026-12-24T23:29:56Z |  |
 | La5 | `GEO_RESTRICTED` | 2 | 403 | 111 ms | 2026-12-24T23:31:50Z | HTTP 403 for a stream known or hinted to be region-limited |
-| Laboral TV | `UNAVAILABLE` | 1 | – | – | 2026-12-24T23:27:59Z | DNS resolution failed for tv.laboralsst.com.br: [Errno -2] Name or service not known |
 | Lakewood Channel 8 | `UNAVAILABLE` | 2 | 404 | 169 ms | 2026-12-24T23:30:55Z | HTTP 404 (stream not found) |
 | Lang Son TV | `VERIFIED_WORKING` | 5 | 200 | 719 ms | 2026-12-24T23:31:01Z | 1080p |
 | Larivision TV | `VERIFIED_WORKING` | 5 | 200 | 254 ms | 2026-12-24T23:28:27Z |  |
@@ -509,7 +508,6 @@ Results describe reachability **from the checker's network location at that time
 | News 24 | `VERIFIED_WORKING` | 5 | 200 | 394 ms | 2026-12-24T23:27:39Z | 1080p |
 | News Central | `VERIFIED_WORKING` | 5 | 200 | 947 ms | 2026-12-24T23:29:47Z | 720p |
 | NHK World-Japan | `VERIFIED_WORKING` | 5 | 200 | 335 ms | 2026-12-24T23:31:24Z | 720p |
-| NickOnline | `INVALID_STREAM` | 3 | 218 | 195 ms | 2026-12-24T23:27:59Z | manifest: body does not start with #EXTM3U |
 | Nopola News | `VERIFIED_WORKING` | 5 | 200 | 1052 ms | 2026-12-24T23:28:42Z | 1080p |
 | NordTV24 | `VERIFIED_WORKING` | 5 | 200 | 386 ms | 2026-12-24T23:31:15Z | 1080p |
 | NosTV Bonaire 2 | `VERIFIED_WORKING` | 5 | 200 | 371 ms | 2026-12-24T23:27:53Z |  |
@@ -560,7 +558,6 @@ Results describe reachability **from the checker's network location at that time
 | Perviy otdel | `UNAVAILABLE` | 2 | – | – | 2026-12-24T23:32:27Z | connection error: ConnectError: All connection attempts failed |
 | Pes | `UNAVAILABLE` | 2 | – | – | 2026-12-24T23:32:34Z | connection error: ConnectError: All connection attempts failed |
 | phoenix | `GEO_RESTRICTED` | 2 | 403 | 326 ms | 2026-12-24T23:31:14Z | HTTP 403 for a stream known or hinted to be region-limited |
-| Pleasant Programming | `UNAVAILABLE` | 2 | – | – | 2026-12-24T23:32:28Z | connection error: ConnectError: All connection attempts failed |
 | Pointe TV | `VERIFIED_WORKING` | 5 | 200 | 162 ms | 2026-12-24T23:27:38Z |  |
 | Polar TV | `UNAVAILABLE` | 2 | – | – | 2026-12-24T23:28:21Z | connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed |
 | Power Dance | `VERIFIED_WORKING` | 5 | 200 | 1457 ms | 2026-12-24T23:30:36Z | 1080p |
@@ -887,7 +884,7 @@ Compared with the run at 2026-12-24T17:54:45Z (UTC).
 
 | Change | Count |
 |---|---:|
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 5 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -896,6 +893,6 @@ Compared with the run at 2026-12-24T17:54:45Z (UTC).
 | Restored (verified again after quarantine) | 2 |
 | Removed from publication | 0 |
 
-Published 656 · verified playlist 570 · quarantined 184 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
+Published 656 · verified playlist 570 · quarantined 181 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 656 (570 verified) · community 4192 verified / 395 untested · free VOD 11026 items.
+Tiers: official 656 (570 verified) · community 4189 verified / 395 untested · free VOD 11026 items.

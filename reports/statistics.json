@@ -1,41 +1,41 @@
 {
   "reference_time": "2026-12-24T23:36:28Z",
   "records": {
-    "approved": 861,
+    "approved": 863,
     "pending": 5,
     "rejected": 16
   },
   "published_channels": 656,
-  "excluded_approved": 205,
+  "excluded_approved": 207,
   "countries": 101,
   "languages": 63,
   "categories": 15,
   "verified_playlist_channels": 570,
-  "playlist_files": 555,
+  "playlist_files": 553,
   "latest_run": {
     "run_id": "run-20261224T232738Z",
     "started_at": "2026-12-24T23:27:38Z",
     "finished_at": "2026-12-24T23:36:28Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 861,
+    "checked": 858,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 71,
-      "INVALID_STREAM": 9,
+      "INVALID_STREAM": 8,
       "TIMEOUT": 32,
-      "UNAVAILABLE": 157,
+      "UNAVAILABLE": 155,
       "UNKNOWN": 59,
       "VERIFIED_WORKING": 531
     }
   },
   "latest_run_status_counts": {
     "VERIFIED_WORKING": 531,
-    "UNAVAILABLE": 157,
+    "UNAVAILABLE": 155,
     "GEO_RESTRICTED": 71,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
     "TIMEOUT": 32,
-    "INVALID_STREAM": 9,
+    "INVALID_STREAM": 8,
     "UNSUPPORTED": 0,
     "UNKNOWN": 59,
     "NOT_TESTED": 0
@@ -885,10 +885,10 @@
       }
     },
     "community": {
-      "published": 4587,
-      "verified": 4192,
+      "published": 4584,
+      "verified": 4189,
       "untested": 395,
-      "held_back_after_failed_check": 2871,
+      "held_back_after_failed_check": 2870,
       "never_checked": 0,
       "catalog_streams": 7458,
       "catalog_built_at": "2026-12-24T17:54:53Z",
@@ -900,10 +900,12 @@
         "invalid": 1053,
         "restricted": 182,
         "unknown": 202,
-        "unreachable": 1811,
-        "working": 3432
+        "unreachable": 1810,
+        "working": 3429
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 4
+      },
       "top_countries": [
         {
           "code": "us",

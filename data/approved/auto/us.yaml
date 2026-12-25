@@ -2201,44 +2201,6 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
-- id: pleasant-programming-us
-  name: Pleasant Programming
-  alt_names: []
-  broadcaster: Botflix
-  country: us
-  languages:
-  - en
-  categories:
-  - lifestyle
-  - music
-  website: https://botflix.tv/watch/pleasant
-  stream:
-    url: https://hls.botflix.tv/pleasant-programming/index.m3u8
-    protocol: hls
-    quality: unknown
-  source:
-    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/us.m3u
-    evidence_url: https://botflix.tv/watch/pleasant
-    evidence_summary: 'Automated owner-domain match: stream host hls.botflix.tv is on the broadcaster''s domain botflix.tv.
-      Channel metadata from iptv-org/database.'
-    evidence_checked: null
-    notes: ''
-    method: automated-domain-match
-  epg_id: PleasantProgramming.us@HD
-  logo: null
-  geo:
-    restricted: unknown
-    regions: []
-  is_nsfw: false
-  first_discovered: '2026-12-08'
-  review:
-    status: approved
-    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-12-08'
-    authorization_basis: official-broadcaster-stream
-    adult_screening: pass
-    notes: Published only after passing a live check.
-    rejection_reason: ''
 - id: rally-tv-us
   name: Rally TV
   alt_names: []
@@ -2460,6 +2422,46 @@ channels:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
     reviewed_at: '2026-10-29'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: the-indie-beat-television-us
+  name: The Indie Beat Television
+  alt_names:
+  - TIBtv
+  - The Indie Beat TV
+  broadcaster: The Indie Beat Television
+  country: us
+  languages:
+  - en
+  categories:
+  - music
+  - kids
+  website: https://tv.theindiebeat.fm/
+  stream:
+    url: https://tv.theindiebeat.fm/hls/stream.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/us.m3u
+    evidence_url: https://tv.theindiebeat.fm/
+    evidence_summary: 'Automated owner-domain match: stream host tv.theindiebeat.fm is on the broadcaster''s domain theindiebeat.fm.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: TheIndieBeatTelevision.us@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-25'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-25'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

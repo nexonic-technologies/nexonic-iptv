@@ -1,0 +1,130 @@
+# Automatically admitted channels (scripts/expand_catalog.py). Published only after a successful live
+# check. Edit by moving a record to data/approved/<cc>.yaml (human-reviewed) or data/rejected/.
+channels:
+- id: balastan-kg
+  name: Balastan
+  alt_names:
+  - Баластан
+  - УТРК Баластан
+  - КТРК Баластан
+  broadcaster: National Broadcasting Corporation of the Kyrgyz Republic
+  country: kg
+  languages:
+  - ky
+  - ru
+  categories:
+  - kids
+  website: https://www.utrk.kg/kg/live/tv?channel=49
+  stream:
+    url: https://stream.utrk.kg/tv/balastan/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/kg.m3u
+    evidence_url: https://www.utrk.kg/kg/live/tv?channel=49
+    evidence_summary: 'Automated owner-domain match: stream host stream.utrk.kg is on the broadcaster''s domain utrk.kg. Channel
+      metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: Balastan.kg@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-25'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-25'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: madaniyat-kg
+  name: Madaniyat
+  alt_names:
+  - Маданият
+  - Маданият Тарых Тил
+  - УТРК Маданият
+  - КТРК Маданият
+  - МТТ
+  broadcaster: National Broadcasting Corporation of the Kyrgyz Republic
+  country: kg
+  languages:
+  - ky
+  - ru
+  categories:
+  - culture
+  website: https://www.utrk.kg/kg
+  stream:
+    url: https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/kg.m3u
+    evidence_url: https://www.utrk.kg/kg
+    evidence_summary: 'Automated owner-domain match: stream host stream.utrk.kg is on the broadcaster''s domain utrk.kg. Channel
+      metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: Madaniyat.kg@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-25'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-25'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
+- id: utrk-kg
+  name: UTRK
+  alt_names:
+  - УТРК
+  - ОТРК
+  - НТРК
+  - Улуттук канал
+  - Коомдук биринчи канал
+  broadcaster: National Broadcasting Corporation of the Kyrgyz Republic
+  country: kg
+  languages:
+  - ky
+  - ru
+  categories:
+  - general
+  website: https://www.utrk.kg
+  stream:
+    url: https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/kg.m3u
+    evidence_url: https://www.utrk.kg
+    evidence_summary: 'Automated owner-domain match: stream host stream.utrk.kg is on the broadcaster''s domain utrk.kg. Channel
+      metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: UTRK.kg@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-25'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-25'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''

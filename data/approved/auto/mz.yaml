@@ -21,7 +21,7 @@ channels:
     evidence_summary: 'Automated owner-domain match: stream host stream.tvm.co.mz is on the broadcaster''s domain tvm.co.mz.
       Channel metadata from iptv-org/database.'
     evidence_checked: null
-    notes: ''
+    notes: Not 24/7 according to iptv-org.
     method: automated-domain-match
   epg_id: TVM.mz@SD
   logo: null
@@ -33,7 +33,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-25'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

@@ -12,10 +12,10 @@
 |---|---:|
 | Published channels | 656 |
 | In verified playlist | 570 |
-| Quarantined | 184 |
-| Excluded approved records | 205 |
+| Quarantined | 181 |
+| Excluded approved records | 207 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 5 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -31,11 +31,11 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 656 | 570 | 86 |
-| Community: verified | 4192 | 4192 | 0 |
+| Community: verified | 4189 | 4189 | 0 |
 | Community: untested | 395 | 0 | 395 |
 | Free VOD (items) | 11026 | n/a | n/a |
 
-Community catalogue: 7458 streams (built 2026-12-24T17:54:53Z); never checked: 0; held back after a failed check: 2871; verified means worked at the latest check within 7 days.
+Community catalogue: 7458 streams (built 2026-12-24T17:54:53Z); never checked: 0; held back after a failed check: 2870; verified means worked at the latest check within 7 days.
 
 ## Lifecycle of published channels
 
@@ -63,23 +63,34 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 674 |
+| aggregator-host | 1033 |
+| already-curated | 597 |
+| closed | 84 |
+| duplicate-channel-in-other-source | 166 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1439 |
+| host-not-owned-by-broadcaster | 9123 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1166 |
+| no-database-entry | 2803 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 514 |
+| streams | 22586 |
+| subscription-service | 122 |
+| url-policy | 4778 |
+
+## New candidates discovered (not published) (5)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Balastan (`balastan-kg`) | kg | record: approved, kind: awaiting-first-check |
+| Madaniyat (`madaniyat-kg`) | kg | record: approved, kind: awaiting-first-check |
+| Oireachtas TV (`oireachtas-tv-ie`) | ie | record: approved, kind: awaiting-first-check |
+| The Indie Beat Television (`the-indie-beat-television-us`) | us | record: approved, kind: awaiting-first-check |
+| UTRK (`utrk-kg`) | kg | record: approved, kind: awaiting-first-check |
 
 ## Restored (verified again after quarantine) (2)
 

@@ -4,13 +4,13 @@
     "started_at": "2026-12-24T23:27:38Z",
     "finished_at": "2026-12-24T23:36:28Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 861,
+    "checked": 858,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 71,
-      "INVALID_STREAM": 9,
+      "INVALID_STREAM": 8,
       "TIMEOUT": 32,
-      "UNAVAILABLE": 157,
+      "UNAVAILABLE": 155,
       "UNKNOWN": 59,
       "VERIFIED_WORKING": 531
     },
@@ -9305,21 +9305,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "laboral-tv-br",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-24T23:27:59Z",
-        "level": 1,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "DNS resolution failed for tv.laboralsst.com.br: [Errno -2] Name or service not known",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261224T232738Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "lakewood-channel-8-us",
         "status": "UNAVAILABLE",
         "checked_at": "2026-12-24T23:30:55Z",
@@ -11057,22 +11042,6 @@
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {
-        "channel_id": "nickonline-br",
-        "status": "INVALID_STREAM",
-        "checked_at": "2026-12-24T23:27:59Z",
-        "level": 3,
-        "http_status": 218,
-        "latency_ms": 195,
-        "error": "manifest: body does not start with #EXTM3U",
-        "media_readable": null,
-        "details": {
-          "content_type": "text/plain",
-          "run_id": "run-20261224T232738Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
         "channel_id": "nopola-news-fi",
         "status": "VERIFIED_WORKING",
         "checked_at": "2026-12-24T23:28:42Z",
@@ -12219,21 +12188,6 @@
         "http_status": 403,
         "latency_ms": 326,
         "error": "HTTP 403 for a stream known or hinted to be region-limited",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261224T232738Z"
-        },
-        "method": "httpx",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "pleasant-programming-us",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-24T23:32:28Z",
-        "level": 2,
-        "http_status": null,
-        "latency_ms": null,
-        "error": "connection error: ConnectError: All connection attempts failed",
         "media_readable": null,
         "details": {
           "run_id": "run-20261224T232738Z"
