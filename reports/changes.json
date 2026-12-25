@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-25T08:14:30Z",
-  "baseline_reference_time": "2026-12-24T23:36:28Z",
+  "reference_time": "2026-12-25T10:40:13Z",
+  "baseline_reference_time": "2026-12-25T08:14:30Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 657,
-    "verified_playlist": 581,
+    "verified_playlist": 577,
     "excluded": 206,
     "pending_authorization": 5,
-    "quarantined": 174,
+    "quarantined": 183,
     "duplicates_excluded_total": 0,
-    "new_candidates": 1,
-    "new_published": 4,
+    "new_candidates": 0,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 5,
-    "newly_quarantined": 2,
-    "restored": 8,
+    "newly_failing": 10,
+    "newly_quarantined": 9,
+    "restored": 0,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 178,
+    "intermittent": 168,
     "restricted": 38,
     "unknown": 19,
-    "unreachable": 11,
-    "working": 411
+    "unreachable": 19,
+    "working": 413
   },
   "latest_run": {
-    "run_id": "run-20261225T080619Z",
-    "started_at": "2026-12-25T08:06:19Z",
-    "finished_at": "2026-12-25T08:14:30Z",
+    "run_id": "run-20261225T103157Z",
+    "started_at": "2026-12-25T10:31:57Z",
+    "finished_at": "2026-12-25T10:40:13Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 863,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 69,
-      "INVALID_STREAM": 8,
-      "TIMEOUT": 33,
-      "UNAVAILABLE": 133,
-      "UNKNOWN": 58,
-      "VERIFIED_WORKING": 560
+      "GEO_RESTRICTED": 68,
+      "INVALID_STREAM": 13,
+      "TIMEOUT": 47,
+      "UNAVAILABLE": 159,
+      "UNKNOWN": 46,
+      "VERIFIED_WORKING": 528
     }
   },
   "discovery": {
@@ -70,143 +70,142 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "2 channel(s) newly quarantined (failing repeatedly)"
+    "9 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
-    "new_candidates": [
-      {
-        "id": "the-indie-beat-television-us",
-        "name": "The Indie Beat Television",
-        "country": "us",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      }
-    ],
-    "new_published": [
-      {
-        "id": "balastan-kg",
-        "name": "Balastan",
-        "country": "kg"
-      },
-      {
-        "id": "madaniyat-kg",
-        "name": "Madaniyat",
-        "country": "kg"
-      },
-      {
-        "id": "oireachtas-tv-ie",
-        "name": "Oireachtas TV",
-        "country": "ie"
-      },
-      {
-        "id": "utrk-kg",
-        "name": "UTRK",
-        "country": "kg"
-      }
-    ],
+    "new_candidates": [],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
+        "id": "br-fernsehen-de",
+        "name": "BR Fernsehen",
         "country": "de",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "hoy-tv",
-        "name": "HOY TV",
-        "country": "hk",
+        "id": "channel-7-th",
+        "name": "Channel 7",
+        "country": "th",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "one-ard",
-        "name": "ONE",
-        "country": "de",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: All connection attempts failed"
-      },
-      {
-        "id": "polar-tv-cz",
-        "name": "Polar TV",
-        "country": "cz",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
-      },
-      {
-        "id": "the-indie-beat-television-us",
-        "name": "The Indie Beat Television",
+        "id": "dc-council-hearing-room-120-us",
+        "name": "DC Council Hearing Room 120",
         "country": "us",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "dcc-us",
+        "name": "DCC",
+        "country": "us",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "district-of-columbia-network-us",
+        "name": "District of Columbia Network",
+        "country": "us",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "dkn-us",
+        "name": "DKN",
+        "country": "us",
+        "state": "unreachable",
+        "error": "no response within 10s"
+      },
+      {
+        "id": "farra-play-py",
+        "name": "Farra Play",
+        "country": "py",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "laura-dave-media-tv-cm",
+        "name": "Laura Dave Media TV",
+        "country": "cm",
+        "state": "unreachable",
+        "error": "segment: HTTP 404 (stream not found)"
+      },
+      {
+        "id": "s4c",
+        "name": "S4C",
+        "country": "uk",
+        "state": "unreachable",
+        "error": "variant playlist: HTTP 404 (stream not found)"
+      },
+      {
+        "id": "trt-muzik",
+        "name": "TRT Müzik",
+        "country": "tr",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "das-erste",
-        "name": "Das Erste",
+        "id": "br-fernsehen-de",
+        "name": "BR Fernsehen",
         "country": "de",
-        "since": "2026-12-25T08:10:03Z"
+        "since": "2026-12-25T10:36:26Z"
       },
       {
-        "id": "polar-tv-cz",
-        "name": "Polar TV",
-        "country": "cz",
-        "since": "2026-12-25T08:07:04Z"
-      }
-    ],
-    "restored": [
-      {
-        "id": "livexlive-us",
-        "name": "LIVExLIVE",
+        "id": "dc-council-hearing-room-120-us",
+        "name": "DC Council Hearing Room 120",
         "country": "us",
-        "restored_at": "2026-12-25T08:09:45Z"
+        "since": "2026-12-25T10:35:32Z"
       },
       {
-        "id": "rtl-web-radio-tv-lu",
-        "name": "RTL Web Radio TV",
-        "country": "lu",
-        "restored_at": "2026-12-25T08:08:24Z"
+        "id": "dcc-us",
+        "name": "DCC",
+        "country": "us",
+        "since": "2026-12-25T10:36:46Z"
       },
       {
-        "id": "stingray-djazz-ca",
-        "name": "Stingray DJAZZ",
-        "country": "ca",
-        "restored_at": "2026-12-25T08:10:36Z"
+        "id": "district-of-columbia-network-us",
+        "name": "District of Columbia Network",
+        "country": "us",
+        "since": "2026-12-25T10:37:12Z"
       },
       {
-        "id": "stingray-everything-80s-ca",
-        "name": "Stingray Everything '80s",
-        "country": "ca",
-        "restored_at": "2026-12-25T08:11:06Z"
+        "id": "dkn-us",
+        "name": "DKN",
+        "country": "us",
+        "since": "2026-12-25T10:37:33Z"
       },
       {
-        "id": "stingray-hit-list-ca",
-        "name": "Stingray Hit List",
-        "country": "ca",
-        "restored_at": "2026-12-25T08:11:22Z"
+        "id": "farra-play-py",
+        "name": "Farra Play",
+        "country": "py",
+        "since": "2026-12-25T10:34:26Z"
       },
       {
-        "id": "stingray-the-spa-ca",
-        "name": "Stingray The Spa",
-        "country": "ca",
-        "restored_at": "2026-12-25T08:11:54Z"
+        "id": "laura-dave-media-tv-cm",
+        "name": "Laura Dave Media TV",
+        "country": "cm",
+        "since": "2026-12-25T10:32:30Z"
       },
       {
-        "id": "stingray-today-s-k-pop-ca",
-        "name": "Stingray Today's K-Pop",
-        "country": "ca",
-        "restored_at": "2026-12-25T08:11:57Z"
+        "id": "ru-tv-kids-ru",
+        "name": "RU.TV Kids",
+        "country": "ru",
+        "since": "2026-12-25T10:34:47Z"
       },
       {
-        "id": "zenlife-by-stingray-ca",
-        "name": "ZenLIFE by Stingray",
-        "country": "ca",
-        "restored_at": "2026-12-25T08:12:00Z"
+        "id": "trt-muzik",
+        "name": "TRT Müzik",
+        "country": "tr",
+        "since": "2026-12-25T10:36:16Z"
       }
     ],
+    "restored": [],
     "removed": []
   },
   "truncated": {},
@@ -214,21 +213,21 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 657,
-      "verified": 581,
-      "not_verified": 76,
+      "verified": 577,
+      "not_verified": 80,
       "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 331,
+        "1080p": 329,
         "4k": 1,
-        "720p": 187,
+        "720p": 189,
         "sd": 67
       }
     },
     "community": {
-      "published": 4577,
-      "verified": 4176,
+      "published": 4573,
+      "verified": 4172,
       "untested": 401,
-      "held_back_after_failed_check": 2877,
+      "held_back_after_failed_check": 2881,
       "never_checked": 0,
       "catalog_streams": 7458,
       "catalog_built_at": "2026-12-24T17:54:53Z",
@@ -236,12 +235,12 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 782,
-        "invalid": 1053,
+        "intermittent": 779,
+        "invalid": 1057,
         "restricted": 184,
         "unknown": 202,
         "unreachable": 1817,
-        "working": 3416
+        "working": 3415
       },
       "removed_at_generation": {
         "official-duplicate": 4
@@ -250,7 +249,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 794
+          "streams": 790
         },
         {
           "code": "in",
