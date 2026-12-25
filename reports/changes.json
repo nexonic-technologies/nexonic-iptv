@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-25T17:55:03Z",
-  "baseline_reference_time": "2026-12-25T10:40:13Z",
+  "reference_time": "2026-12-25T23:48:59Z",
+  "baseline_reference_time": "2026-12-25T17:55:03Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 656,
-    "verified_playlist": 573,
+    "verified_playlist": 575,
     "excluded": 207,
     "pending_authorization": 5,
-    "quarantined": 183,
+    "quarantined": 178,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
     "newly_failing": 1,
-    "newly_quarantined": 1,
-    "restored": 1,
+    "newly_quarantined": 0,
+    "restored": 5,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 167,
-    "restricted": 37,
+    "intermittent": 170,
+    "restricted": 38,
     "unknown": 19,
-    "unreachable": 18,
-    "working": 415
+    "unreachable": 13,
+    "working": 416
   },
   "latest_run": {
-    "run_id": "run-20261225T174526Z",
-    "started_at": "2026-12-25T17:45:26Z",
-    "finished_at": "2026-12-25T17:55:03Z",
+    "run_id": "run-20261225T234111Z",
+    "started_at": "2026-12-25T23:41:11Z",
+    "finished_at": "2026-12-25T23:48:59Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 863,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 70,
-      "INVALID_STREAM": 9,
-      "TIMEOUT": 34,
-      "UNAVAILABLE": 156,
-      "UNKNOWN": 58,
-      "VERIFIED_WORKING": 534
+      "GEO_RESTRICTED": 71,
+      "INVALID_STREAM": 8,
+      "TIMEOUT": 31,
+      "UNAVAILABLE": 132,
+      "UNKNOWN": 61,
+      "VERIFIED_WORKING": 558
     }
   },
   "discovery": {
@@ -69,9 +69,7 @@
     "playlist_files": 556,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [
-    "1 channel(s) newly quarantined (failing repeatedly)"
-  ],
+  "attention": [],
   "lists": {
     "new_candidates": [],
     "new_published": [],
@@ -79,27 +77,44 @@
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "big-civic-channel-us",
-        "name": "BIG Civic Channel",
-        "country": "us",
+        "id": "hoy-tv",
+        "name": "HOY TV",
+        "country": "hk",
         "state": "unreachable",
         "error": "connection error: ConnectError: All connection attempts failed"
       }
     ],
-    "newly_quarantined": [
-      {
-        "id": "big-civic-channel-us",
-        "name": "BIG Civic Channel",
-        "country": "us",
-        "since": "2026-12-25T17:48:44Z"
-      }
-    ],
+    "newly_quarantined": [],
     "restored": [
       {
-        "id": "maxima-tv-ve",
-        "name": "Maxima TV",
-        "country": "ve",
-        "restored_at": "2026-12-25T17:48:54Z"
+        "id": "br-fernsehen-de",
+        "name": "BR Fernsehen",
+        "country": "de",
+        "restored_at": "2026-12-25T23:45:39Z"
+      },
+      {
+        "id": "dc-council-hearing-room-120-us",
+        "name": "DC Council Hearing Room 120",
+        "country": "us",
+        "restored_at": "2026-12-25T23:44:42Z"
+      },
+      {
+        "id": "dcc-us",
+        "name": "DCC",
+        "country": "us",
+        "restored_at": "2026-12-25T23:45:59Z"
+      },
+      {
+        "id": "district-of-columbia-network-us",
+        "name": "District of Columbia Network",
+        "country": "us",
+        "restored_at": "2026-12-25T23:46:18Z"
+      },
+      {
+        "id": "dkn-us",
+        "name": "DKN",
+        "country": "us",
+        "restored_at": "2026-12-25T23:46:28Z"
       }
     ],
     "removed": []
@@ -109,21 +124,21 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 656,
-      "verified": 573,
-      "not_verified": 83,
+      "verified": 575,
+      "not_verified": 81,
       "with_measured_quality": 585,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 322,
         "4k": 1,
-        "720p": 192,
-        "sd": 68
+        "720p": 190,
+        "sd": 72
       }
     },
     "community": {
-      "published": 4592,
-      "verified": 4189,
-      "untested": 403,
-      "held_back_after_failed_check": 2879,
+      "published": 4524,
+      "verified": 4120,
+      "untested": 404,
+      "held_back_after_failed_check": 2947,
       "never_checked": 0,
       "catalog_streams": 7471,
       "catalog_built_at": "2026-12-25T17:55:17Z",
@@ -131,19 +146,19 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 783,
-        "invalid": 1058,
-        "restricted": 184,
+        "intermittent": 716,
+        "invalid": 1059,
+        "restricted": 185,
         "unknown": 201,
-        "unreachable": 1814,
-        "working": 3431
+        "unreachable": 1880,
+        "working": 3430
       },
       "removed_at_generation": {},
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 792
+          "streams": 775
         },
         {
           "code": "in",
@@ -153,7 +168,7 @@
         {
           "code": "it",
           "name": "Italy",
-          "streams": 165
+          "streams": 166
         },
         {
           "code": "uk",
@@ -166,14 +181,14 @@
           "streams": 137
         },
         {
-          "code": "es",
-          "name": "Spain",
-          "streams": 115
-        },
-        {
           "code": "ru",
           "name": "Russia",
           "streams": 115
+        },
+        {
+          "code": "es",
+          "name": "Spain",
+          "streams": 114
         },
         {
           "code": "cl",
@@ -183,7 +198,7 @@
         {
           "code": "do",
           "name": "Dominican Republic",
-          "streams": 109
+          "streams": 106
         },
         {
           "code": "tr",
