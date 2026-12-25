@@ -1,131 +1,210 @@
 {
-  "reference_time": "2026-12-24T23:36:28Z",
-  "baseline_reference_time": "2026-12-24T17:54:45Z",
+  "reference_time": "2026-12-25T08:14:30Z",
+  "baseline_reference_time": "2026-12-24T23:36:28Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 656,
-    "verified_playlist": 570,
-    "excluded": 207,
+    "published": 657,
+    "verified_playlist": 581,
+    "excluded": 206,
     "pending_authorization": 5,
-    "quarantined": 181,
+    "quarantined": 174,
     "duplicates_excluded_total": 0,
-    "new_candidates": 5,
-    "new_published": 0,
+    "new_candidates": 1,
+    "new_published": 4,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 0,
-    "newly_quarantined": 0,
-    "restored": 2,
+    "newly_failing": 5,
+    "newly_quarantined": 2,
+    "restored": 8,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 171,
+    "intermittent": 178,
     "restricted": 38,
     "unknown": 19,
-    "unreachable": 20,
-    "working": 408
+    "unreachable": 11,
+    "working": 411
   },
   "latest_run": {
-    "run_id": "run-20261224T232738Z",
-    "started_at": "2026-12-24T23:27:38Z",
-    "finished_at": "2026-12-24T23:36:28Z",
+    "run_id": "run-20261225T080619Z",
+    "started_at": "2026-12-25T08:06:19Z",
+    "finished_at": "2026-12-25T08:14:30Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 858,
+    "checked": 863,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 71,
+      "GEO_RESTRICTED": 69,
       "INVALID_STREAM": 8,
-      "TIMEOUT": 32,
-      "UNAVAILABLE": 155,
-      "UNKNOWN": 59,
-      "VERIFIED_WORKING": 531
+      "TIMEOUT": 33,
+      "UNAVAILABLE": 133,
+      "UNKNOWN": 58,
+      "VERIFIED_WORKING": 560
     }
   },
   "discovery": {
-    "admitted": 674,
-    "aggregator-host": 1033,
-    "already-curated": 597,
-    "closed": 84,
-    "duplicate-channel-in-other-source": 166,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1439,
-    "host-not-owned-by-broadcaster": 9123,
-    "language-not-supported": 5,
-    "moderation-quarantine": 1,
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
     "moderation-reject": 4,
-    "needs-special-headers": 1166,
-    "no-database-entry": 2803,
-    "nsfw-or-blocklisted": 9,
-    "sanctions-exclusion": 514,
-    "streams": 22586,
-    "subscription-service": 122,
-    "url-policy": 4778
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
     "record_errors": 0,
     "playlist_index_matches_files": true,
     "published_streams_unique": true,
-    "playlist_files": 553,
+    "playlist_files": 555,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [],
+  "attention": [
+    "2 channel(s) newly quarantined (failing repeatedly)"
+  ],
   "lists": {
     "new_candidates": [
-      {
-        "id": "balastan-kg",
-        "name": "Balastan",
-        "country": "kg",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "madaniyat-kg",
-        "name": "Madaniyat",
-        "country": "kg",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
-      {
-        "id": "oireachtas-tv-ie",
-        "name": "Oireachtas TV",
-        "country": "ie",
-        "record": "approved",
-        "kind": "awaiting-first-check"
-      },
       {
         "id": "the-indie-beat-television-us",
         "name": "The Indie Beat Television",
         "country": "us",
         "record": "approved",
         "kind": "awaiting-first-check"
+      }
+    ],
+    "new_published": [
+      {
+        "id": "balastan-kg",
+        "name": "Balastan",
+        "country": "kg"
+      },
+      {
+        "id": "madaniyat-kg",
+        "name": "Madaniyat",
+        "country": "kg"
+      },
+      {
+        "id": "oireachtas-tv-ie",
+        "name": "Oireachtas TV",
+        "country": "ie"
       },
       {
         "id": "utrk-kg",
         "name": "UTRK",
-        "country": "kg",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "kg"
       }
     ],
-    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
-    "newly_failing": [],
-    "newly_quarantined": [],
-    "restored": [
+    "newly_failing": [
       {
-        "id": "america-internacional-pe",
-        "name": "America Internacional",
-        "country": "pe",
-        "restored_at": "2026-12-24T23:29:54Z"
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
       },
       {
-        "id": "pbs-us",
-        "name": "PBS",
+        "id": "hoy-tv",
+        "name": "HOY TV",
+        "country": "hk",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "one-ard",
+        "name": "ONE",
+        "country": "de",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      },
+      {
+        "id": "polar-tv-cz",
+        "name": "Polar TV",
+        "country": "cz",
+        "state": "unreachable",
+        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ss"
+      },
+      {
+        "id": "the-indie-beat-television-us",
+        "name": "The Indie Beat Television",
         "country": "us",
-        "restored_at": "2026-12-24T23:30:57Z"
+        "state": "unreachable",
+        "error": "connection error: ConnectError: All connection attempts failed"
+      }
+    ],
+    "newly_quarantined": [
+      {
+        "id": "das-erste",
+        "name": "Das Erste",
+        "country": "de",
+        "since": "2026-12-25T08:10:03Z"
+      },
+      {
+        "id": "polar-tv-cz",
+        "name": "Polar TV",
+        "country": "cz",
+        "since": "2026-12-25T08:07:04Z"
+      }
+    ],
+    "restored": [
+      {
+        "id": "livexlive-us",
+        "name": "LIVExLIVE",
+        "country": "us",
+        "restored_at": "2026-12-25T08:09:45Z"
+      },
+      {
+        "id": "rtl-web-radio-tv-lu",
+        "name": "RTL Web Radio TV",
+        "country": "lu",
+        "restored_at": "2026-12-25T08:08:24Z"
+      },
+      {
+        "id": "stingray-djazz-ca",
+        "name": "Stingray DJAZZ",
+        "country": "ca",
+        "restored_at": "2026-12-25T08:10:36Z"
+      },
+      {
+        "id": "stingray-everything-80s-ca",
+        "name": "Stingray Everything '80s",
+        "country": "ca",
+        "restored_at": "2026-12-25T08:11:06Z"
+      },
+      {
+        "id": "stingray-hit-list-ca",
+        "name": "Stingray Hit List",
+        "country": "ca",
+        "restored_at": "2026-12-25T08:11:22Z"
+      },
+      {
+        "id": "stingray-the-spa-ca",
+        "name": "Stingray The Spa",
+        "country": "ca",
+        "restored_at": "2026-12-25T08:11:54Z"
+      },
+      {
+        "id": "stingray-today-s-k-pop-ca",
+        "name": "Stingray Today's K-Pop",
+        "country": "ca",
+        "restored_at": "2026-12-25T08:11:57Z"
+      },
+      {
+        "id": "zenlife-by-stingray-ca",
+        "name": "ZenLIFE by Stingray",
+        "country": "ca",
+        "restored_at": "2026-12-25T08:12:00Z"
       }
     ],
     "removed": []
@@ -134,22 +213,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 656,
-      "verified": 570,
-      "not_verified": 86,
-      "with_measured_quality": 585,
+      "published": 657,
+      "verified": 581,
+      "not_verified": 76,
+      "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 331,
         "4k": 1,
-        "720p": 193,
+        "720p": 187,
         "sd": 67
       }
     },
     "community": {
-      "published": 4584,
-      "verified": 4189,
-      "untested": 395,
-      "held_back_after_failed_check": 2870,
+      "published": 4577,
+      "verified": 4176,
+      "untested": 401,
+      "held_back_after_failed_check": 2877,
       "never_checked": 0,
       "catalog_streams": 7458,
       "catalog_built_at": "2026-12-24T17:54:53Z",
@@ -157,12 +236,12 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 778,
+        "intermittent": 782,
         "invalid": 1053,
-        "restricted": 182,
+        "restricted": 184,
         "unknown": 202,
-        "unreachable": 1810,
-        "working": 3429
+        "unreachable": 1817,
+        "working": 3416
       },
       "removed_at_generation": {
         "official-duplicate": 4
@@ -171,12 +250,12 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 795
+          "streams": 794
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 554
+          "streams": 553
         },
         {
           "code": "it",

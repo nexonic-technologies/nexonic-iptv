@@ -1,51 +1,51 @@
 {
-  "reference_time": "2026-12-24T23:36:28Z",
+  "reference_time": "2026-12-25T08:14:30Z",
   "records": {
     "approved": 863,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 656,
-  "excluded_approved": 207,
-  "countries": 101,
-  "languages": 63,
+  "published_channels": 657,
+  "excluded_approved": 206,
+  "countries": 103,
+  "languages": 65,
   "categories": 15,
-  "verified_playlist_channels": 570,
-  "playlist_files": 553,
+  "verified_playlist_channels": 581,
+  "playlist_files": 555,
   "latest_run": {
-    "run_id": "run-20261224T232738Z",
-    "started_at": "2026-12-24T23:27:38Z",
-    "finished_at": "2026-12-24T23:36:28Z",
+    "run_id": "run-20261225T080619Z",
+    "started_at": "2026-12-25T08:06:19Z",
+    "finished_at": "2026-12-25T08:14:30Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 858,
+    "checked": 863,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 71,
+      "GEO_RESTRICTED": 69,
       "INVALID_STREAM": 8,
-      "TIMEOUT": 32,
-      "UNAVAILABLE": 155,
-      "UNKNOWN": 59,
-      "VERIFIED_WORKING": 531
+      "TIMEOUT": 33,
+      "UNAVAILABLE": 133,
+      "UNKNOWN": 58,
+      "VERIFIED_WORKING": 560
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 531,
-    "UNAVAILABLE": 155,
-    "GEO_RESTRICTED": 71,
+    "VERIFIED_WORKING": 560,
+    "UNAVAILABLE": 133,
+    "GEO_RESTRICTED": 69,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
-    "TIMEOUT": 32,
+    "TIMEOUT": 33,
     "INVALID_STREAM": 8,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 59,
+    "UNKNOWN": 58,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 23,
+    "currently-failing": 9,
     "geo-restricted": 38,
-    "previously-working": 58,
+    "previously-working": 44,
     "unknown": 6,
-    "verified-recently": 531
+    "verified-recently": 560
   },
   "per_country": {
     "ae": {
@@ -273,6 +273,11 @@
       "flag": "🇮🇩",
       "channels": 5
     },
+    "ie": {
+      "name": "Ireland",
+      "flag": "🇮🇪",
+      "channels": 1
+    },
     "il": {
       "name": "Israel",
       "flag": "🇮🇱",
@@ -312,6 +317,11 @@
       "name": "Kenya",
       "flag": "🇰🇪",
       "channels": 2
+    },
+    "kg": {
+      "name": "Kyrgyzstan",
+      "flag": "🇰🇬",
+      "channels": 3
     },
     "kh": {
       "name": "Cambodia",
@@ -536,7 +546,7 @@
     "us": {
       "name": "United States",
       "flag": "🇺🇸",
-      "channels": 70
+      "channels": 67
     },
     "ve": {
       "name": "Venezuela",
@@ -601,7 +611,7 @@
     },
     "en": {
       "name": "English",
-      "channels": 151
+      "channels": 148
     },
     "es": {
       "name": "Spanish",
@@ -630,6 +640,10 @@
     "fr": {
       "name": "French",
       "channels": 26
+    },
+    "ga": {
+      "name": "Irish",
+      "channels": 1
     },
     "hi": {
       "name": "Hindi",
@@ -682,6 +696,10 @@
     "ku": {
       "name": "Kurdish",
       "channels": 7
+    },
+    "ky": {
+      "name": "Kyrgyz",
+      "channels": 3
     },
     "lb": {
       "name": "Luxembourgish",
@@ -749,7 +767,7 @@
     },
     "ru": {
       "name": "Russian",
-      "channels": 53
+      "channels": 56
     },
     "rw": {
       "name": "Kinyarwanda",
@@ -815,7 +833,7 @@
     },
     "culture": {
       "name": "Culture",
-      "channels": 31
+      "channels": 32
     },
     "documentary": {
       "name": "Documentary",
@@ -823,7 +841,7 @@
     },
     "education": {
       "name": "Education",
-      "channels": 48
+      "channels": 47
     },
     "entertainment": {
       "name": "Entertainment",
@@ -835,7 +853,7 @@
     },
     "kids": {
       "name": "Kids",
-      "channels": 25
+      "channels": 26
     },
     "legislative": {
       "name": "Legislative",
@@ -873,22 +891,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 656,
-      "verified": 570,
-      "not_verified": 86,
-      "with_measured_quality": 585,
+      "published": 657,
+      "verified": 581,
+      "not_verified": 76,
+      "with_measured_quality": 586,
       "per_quality": {
-        "1080p": 324,
+        "1080p": 331,
         "4k": 1,
-        "720p": 193,
+        "720p": 187,
         "sd": 67
       }
     },
     "community": {
-      "published": 4584,
-      "verified": 4189,
-      "untested": 395,
-      "held_back_after_failed_check": 2870,
+      "published": 4577,
+      "verified": 4176,
+      "untested": 401,
+      "held_back_after_failed_check": 2877,
       "never_checked": 0,
       "catalog_streams": 7458,
       "catalog_built_at": "2026-12-24T17:54:53Z",
@@ -896,12 +914,12 @@
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 778,
+        "intermittent": 782,
         "invalid": 1053,
-        "restricted": 182,
+        "restricted": 184,
         "unknown": 202,
-        "unreachable": 1810,
-        "working": 3429
+        "unreachable": 1817,
+        "working": 3416
       },
       "removed_at_generation": {
         "official-duplicate": 4
@@ -910,12 +928,12 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 795
+          "streams": 794
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 554
+          "streams": 553
         },
         {
           "code": "it",
