@@ -1,10 +1,16 @@
 #EXTM3U x-nexonic-playlist="Palestine"
 #EXTINF:-1 tvg-id="AlNajahNews.ps@SD" tvg-name="Al Najah News" tvg-country="PS" tvg-language="Arabic" group-title="News",Al Najah News
 https://streaming.najah.edu:8443/hls/AlNajah.m3u8
+#EXTINF:-1 tvg-id="AjyalTV.ps@SD" tvg-name="Ajyal TV" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/i6Y7beR.jpg" group-title="General" x-tier="community" x-status="verified" x-quality="720p",Ajyal TV
+http://htvmada.mada.ps:8888/ajyal/index.m3u8
+#EXTINF:-1 tvg-id="AlMadina.ps@SD" tvg-name="Al Madina" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/NVOeM3P.png" group-title="General" x-tier="community" x-status="verified" x-quality="720p",Al Madina
+https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
 #EXTINF:-1 tvg-id="FalastiniTV.ps@SD" tvg-name="Falastini TV" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/6B3Cims.png" group-title="Music" x-tier="community" x-status="verified" x-quality="1080p",Falastini TV
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="HolyQuranRadioNablus.ps@SD" tvg-name="Holy Quran Radio Nablus" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png" group-title="Culture" x-tier="community" x-status="verified" x-quality="720p",Holy Quran Radio Nablus
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
+#EXTINF:-1 tvg-id="MaanTV.ps@SD" tvg-name="Ma'an TV" tvg-country="PS" tvg-language="Arabic;Hebrew;English" tvg-logo="https://i.imgur.com/hRFa03k.png" group-title="News" x-tier="community" x-status="verified" x-quality="720p",Ma'an TV
+https://htvmada.mada.ps:4443/maannews/index.m3u8
 #EXTINF:-1 tvg-id="PalestineEdu.ps@SD" tvg-name="Palestine Edu" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/AwVHXyC.png" group-title="Education" x-tier="community" x-status="verified" x-quality="1080p",Palestine Edu
 https://pbc.furrera.ps/PalestineEDU/index.m3u8
 #EXTINF:-1 tvg-id="PalestineSatelliteChannel.ps@SD" tvg-name="Palestine Satellite Channel" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/4B5FvmX.png" group-title="General" x-tier="community" x-status="verified" x-quality="sd",Palestine Satellite Channel
@@ -17,5 +23,9 @@ https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
 #EXTINF:-1 tvg-id="RajeenTV.ps@SD" tvg-name="Rajeen TV" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/6Cx22ya.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Rajeen TV
 https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ShababFM.ps@SD" tvg-name="Shabab FM" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/4Cyz4Bn.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Shabab FM
+https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
 #EXTINF:-1 tvg-id="WatarTV.ps@SD" tvg-name="Watar TV" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jdr22Sk.jpeg" group-title="General" x-tier="community" x-status="verified" x-quality="720p",Watar TV
 https://htvint.mada.ps/orient/index.m3u8
+#EXTINF:-1 tvg-id="WattanTV.ps@SD" tvg-name="Wattan TV" tvg-country="PS" tvg-language="Arabic" tvg-logo="https://i.imgur.com/sf2A9vT.png" group-title="General" x-tier="community" x-status="verified" x-quality="720p",Wattan TV
+https://htvmada.mada.ps:4443/wattan/index.m3u8

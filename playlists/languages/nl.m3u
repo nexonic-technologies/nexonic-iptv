@@ -21,6 +21,8 @@ https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8
 https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVUtrecht.nl" tvg-name="RTV Utrecht" tvg-country="NL" tvg-language="Dutch" group-title="Netherlands",RTV Utrecht
 http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8
+#EXTINF:-1 tvg-id="StreekstadCentral.nl@SD" tvg-name="Streekstad Central" tvg-country="NL" tvg-language="Dutch" group-title="Netherlands",Streekstad Central
+https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8
 #EXTINF:-1 tvg-id="TweedeKamerActualiteitenkanaal.nl@SD" tvg-name="Tweede Kamer: Actualiteitenkanaal" tvg-country="NL" tvg-language="Dutch" group-title="Netherlands",Tweede Kamer: Actualiteitenkanaal
 https://livestreaming.b67buv2.tweedekamer.nl/live/evenementenkanaal/index.m3u8?hd=1&keyframes=1&subtitles=live
 #EXTINF:-1 tvg-id="TweedeKamerAlettaJacobszaal.nl@SD" tvg-name="Tweede Kamer: Aletta Jacobszaal" tvg-country="NL" tvg-language="Dutch" group-title="Netherlands",Tweede Kamer: Aletta Jacobszaal
@@ -53,28 +55,48 @@ https://cdn01.setar.aw/Canal23/canal23/playlist.m3u8
 https://vcp11.myplaytv.com/powerfm/powerfm/playlist.m3u8
 #EXTINF:-1 tvg-id="Telearuba.aw@SD" tvg-name="Telearuba" tvg-country="AW" tvg-language="Dutch;English;Spanish" tvg-logo="https://i.imgur.com/PY3P0aM.png" group-title="Aruba" x-tier="community" x-status="verified" x-quality="1080p",Telearuba
 https://cdn01.setar.aw/Telearuba/telearuba/playlist.m3u8
+#EXTINF:-1 tvg-id="VIPTV.aw@SD" tvg-name="VIP TV" tvg-country="AW" tvg-language="Dutch;English" tvg-logo="https://i.imgur.com/6N0qITv.png" group-title="Aruba" x-tier="community" x-status="verified" x-quality="sd",VIP TV
+https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8
+#EXTINF:-1 tvg-id="WavezFM.aw@SD" tvg-name="Wavez FM" tvg-country="AW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/uyROZSS.png" group-title="Aruba" x-tier="community" x-status="verified" x-quality="sd",Wavez FM
+https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
+#EXTINF:-1 tvg-id="ATV.be@SD" tvg-name="ATV" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/ATV_Belgium_logo.svg/960px-ATV_Belgium_logo.svg.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="1080p",ATV
+https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
 #EXTINF:-1 tvg-id="EbS.be@SD" tvg-name="EbS" tvg-country="BE" tvg-language="English;French;German;Italian;Spanish;Greek;Portuguese;Dutch;Danish;Finnish;Swedish;Czech;Estonian;Latvian;Lithuanian;Hungarian;Maltese;Polish;Slovak;Slovenian;Bulgarian;Romanian;Irish;Croatian;Ukrainian" tvg-logo="https://i.imgur.com/DIIRPNN.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="1080p",EbS
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 tvg-id="EbSPlus.be@SD" tvg-name="EbS+" tvg-country="BE" tvg-language="English;French;German;Italian;Spanish;Greek;Portuguese;Dutch;Danish;Finnish;Swedish;Czech;Estonian;Latvian;Lithuanian;Hungarian;Maltese;Polish;Slovak;Slovenian;Bulgarian;Romanian;Irish;Croatian;Macedonian;Serbian;Albanian;Bosnian" tvg-logo="https://i.imgur.com/7V012zQ.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="1080p",EbS+
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
-#EXTINF:-1 tvg-id="Bonairetv.bq@SD" tvg-name="Bonaire.tv" tvg-country="BQ" tvg-language="Dutch" tvg-logo="https://i.ibb.co/rG8pHh9/bonaire-tv-logo-596x150.png" group-title="Bonaire" x-tier="community" x-status="verified" x-quality="1080p",Bonaire.tv
-https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8
+#EXTINF:-1 tvg-id="Klara.be@SD" tvg-name="Klara" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="720p",Klara
+https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.mpd
+#EXTINF:-1 tvg-id="MNM.be@SD" tvg-name="MNM" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.imgur.com/L4cD18H.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="720p",MNM
+https://live.vrtcdn.be/groupa/live/1718328a-5c53-410d-87ec-d8db68124cfc/live.isml/.mpd
+#EXTINF:-1 tvg-id="Notele.be@SD" tvg-name="Notele" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.imgur.com/fGS55nR.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="1080p",Notele
+https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Radio1.be@SD" tvg-name="Radio 1" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="720p",Radio 1
+https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.mpd
+#EXTINF:-1 tvg-id="Radio2.be@SD" tvg-name="Radio 2" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="720p",Radio 2
+https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.mpd
+#EXTINF:-1 tvg-id="StuBru.be@SD" tvg-name="StuBru" tvg-country="BE" tvg-language="Dutch" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png" group-title="Belgium" x-tier="community" x-status="verified" x-quality="1080p",StuBru
+https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.mpd
 #EXTINF:-1 tvg-id="EnergiaTV.bq@SD" tvg-name="Energia TV" tvg-country="BQ" tvg-language="Dutch;English" tvg-logo="https://i.imgur.com/GVKjI5c.jpeg" group-title="Bonaire" x-tier="community" x-status="verified" x-quality="720p",Energia TV
 https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8
-#EXTINF:-1 tvg-id="TVDirect13.cw@SD" tvg-name="TV Direct 13" tvg-country="CW" tvg-language="Dutch" tvg-logo="https://i.imgur.com/T2IbQqv.png" group-title="Curacao" x-tier="community" x-status="verified" x-quality="1080p",TV Direct 13
-https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Live99FM.bq@SD" tvg-name="Live99FM" tvg-country="BQ" tvg-language="Dutch;English" tvg-logo="https://i.imgur.com/U43UrQT.png" group-title="Bonaire" x-tier="community" x-status="verified" x-quality="1080p",Live99FM
+https://media.streambrothers.com:1936/8014/8014/playlist.m3u8
 #EXTINF:-1 tvg-id="VAMTV.cw@SD" tvg-name="VAM TV" tvg-country="CW" tvg-language="Dutch;English" tvg-logo="https://i.imgur.com/CD1PffA.png" group-title="Curacao" x-tier="community" x-status="verified" x-quality="720p",VAM TV
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
 #EXTINF:-1 tvg-id="1AlmereTV.nl@SD" tvg-name="1AlmereTV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/XfkbTrU.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",1AlmereTV
 https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8
 #EXTINF:-1 tvg-id="1TwenteTV.nl@SD" tvg-name="1Twente TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/ftiuNK3.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",1Twente TV
 https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8
+#EXTINF:-1 tvg-id="AltenaTV.nl@SD" tvg-name="Altena TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/0wblu0I.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Altena TV
+https://dnx1f4sl30ba2.cloudfront.net/nlpo/clr-nlpo/altenatv/index.m3u8
 #EXTINF:-1 tvg-id="AssenTV.nl@SD" tvg-name="Assen TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/upik15D.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Assen TV
 https://takeoff.jetstre.am/?account=OmroepAssen&file=OmroepAssenTV/playlist.m3u8&output=playlist.m3u8&protocol=https&service=webdav&type=live
 #EXTINF:-1 tvg-id="AT5.nl@SD" tvg-name="AT5" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/iAiSlEL.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",AT5
 https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="BNRNieuwsradio.nl@SD" tvg-name="BNR Nieuwsradio" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/d0KLwkj.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",BNR Nieuwsradio
 https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8
+#EXTINF:-1 tvg-id="BVN.nl@SD" tvg-name="BVN" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/BVN_logo.svg/960px-BVN_logo.svg.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="sd",BVN
+http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L2/c0620faf/27ea2088.isml/.mpd
 #EXTINF:-1 tvg-id="DanceTelevision.nl@SD" tvg-name="Dance Television" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Dance Television
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="DitisHelmond.nl@SD" tvg-name="Dit is Helmond" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/fGAaBAs.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Dit is Helmond
@@ -85,32 +107,60 @@ https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&pro
 https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="DTVOssBernheze.nl@SD" tvg-name="DTV Oss & Bernheze" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/JL1f9Tx.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",DTV Oss & Bernheze
 https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
+#EXTINF:-1 tvg-id="GigantFM.nl@SD" tvg-name="Gigant FM" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/LwEHfjD.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Gigant FM
+https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8
 #EXTINF:-1 tvg-id="Haarlem105TV.nl@SD" tvg-name="Haarlem105 TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/xyOVVZ0.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Haarlem105 TV
 https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8
 #EXTINF:-1 tvg-id="KempenTV.nl@SD" tvg-name="KempenTV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/ZiPL9ar.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",KempenTV
 https://ms2.mx-cd.net/tv/242-2079866/Omroep_de_Kempen.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="L1TV.nl@SD" tvg-name="L1 TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/SDD5KS5.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",L1 TV
+https://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8
+#EXTINF:-1 tvg-id="LangstraatTV.nl@SD" tvg-name="Langstraat TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/xchUfks.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Langstraat TV
+https://d1qpgfi3ivud4k.cloudfront.net/nlpo/clr-nlpo/langstraat/index.m3u8
 #EXTINF:-1 tvg-id="LansingerlandTV.nl@SD" tvg-name="Lansingerland TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/1r7IZ7Q.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Lansingerland TV
 https://ms7.mx-cd.net/tv/278-3414514/RTV_Lansingerland.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LEOMiddelseTV.nl@SD" tvg-name="LEO Middelse TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/wF3FFZv.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",LEO Middelse TV
 https://ms7.mx-cd.net/tv/238-2061506/Omroep_LEO_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LONTV.nl@SD" tvg-name="LON TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/bH4XSGw.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",LON TV
 https://streamingserver02.omroepnuenen.nl/lon/lonweb/chunklist_w1463772894.m3u8
+#EXTINF:-1 tvg-id="MagicPowerRadio.nl@SD" tvg-name="Magic PowerRadio" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/sWcwIte.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="sd",Magic PowerRadio
+https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playlist.m3u8
+#EXTINF:-1 tvg-id="MaLive.nl@SD" tvg-name="MaLive" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/0Vzg2OR.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",MaLive
+https://live.salto.nl/hls/malive_high.m3u8
+#EXTINF:-1 tvg-id="MerweTV.nl@SD" tvg-name="MerweTV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/JjB7U1q.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",MerweTV
+https://d2ycaxub5x98iw.cloudfront.net/nlpo/clr-nlpo/merwetv/index.m3u8
 #EXTINF:-1 tvg-id="NH.nl@SD" tvg-name="NH" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/SPkK4md.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",NH
 https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="NOOSTV.nl@SD" tvg-name="NOOS TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/X8xLcpT.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",NOOS TV
 https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="OmroepBrabant.nl@SD" tvg-name="Omroep Brabant" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/KLYsKKC.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Omroep Brabant
+https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8
+#EXTINF:-1 tvg-id="OmroepBrabantRadio.nl@SD" tvg-name="Omroep Brabant Radio" tvg-country="NL" tvg-language="Dutch" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Omroep Brabant Radio
+https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/visualradio/index.m3u8
 #EXTINF:-1 tvg-id="OmroepDommelland.nl@SD" tvg-name="Omroep Dommelland" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/6Tkd9Pv.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Dommelland
 https://de68fck4398ez.cloudfront.net/nlpo/clr-nlpo/omroepdommelland/index.m3u8
+#EXTINF:-1 tvg-id="OmroepFlevoland.nl@SD" tvg-name="Omroep Flevoland" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/rF4MTYD.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Flevoland
+https://d5ms27yy6exnf.cloudfront.net/live/omroepflevoland/tv/index.m3u8
+#EXTINF:-1 tvg-id="OmroepGelderland.nl@HD" tvg-name="Omroep Gelderland" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/G08hKit.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Omroep Gelderland
+https://d2od87akyl46nm.cloudfront.net/live/omroepgelderland/tvgelderland-hls/index.m3u8
 #EXTINF:-1 tvg-id="OmroepHoekscheWaard.nl@SD" tvg-name="Omroep Hoeksche Waard" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/pgMwNGV.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="sd",Omroep Hoeksche Waard
 https://ms2.mx-cd.net/tv/272-2641704/Hoeksche_Waard_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OmroepLandvanCuijk.nl@SD" tvg-name="Omroep Land van Cuijk" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/Pt2gXJ1.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Land van Cuijk
 https://d3go236bg358u.cloudfront.net/nlpo/clr-nlpo/omroeplandvancuijk/index.m3u8
+#EXTINF:-1 tvg-id="OmroepLingewaard.nl@SD" tvg-name="Omroep Lingewaard" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/FqyTFVN.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Lingewaard
+https://highvolume02.streampartner.nl/omroeplingewaard_1/omroeplingewaard_1/playlist.m3u8
 #EXTINF:-1 tvg-id="OmroepPeelrand.nl@SD" tvg-name="Omroep Peelrand" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/K4AhATP.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Peelrand
 https://ms7.mx-cd.net/dtv-11/208-1258878/Omroep_Peelrand_TV.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="OmroepSudwest.nl@SD" tvg-name="Omroep Sudwest" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/XtKLmQS.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Sudwest
+https://d2ecwd3cgy6wo0.cloudfront.net/nlpo/clr-nlpo/omroepsudwest/index.m3u8
 #EXTINF:-1 tvg-id="OmroepTilburg.nl@SD" tvg-name="Omroep Tilburg" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/rhazkU7.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Tilburg
 https://ms7.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="OmroepVenlo.nl@SD" tvg-name="Omroep Venlo" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/zjDZdmM.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Venlo
+https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8
 #EXTINF:-1 tvg-id="OmroepVenray.nl@SD" tvg-name="Omroep Venray" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/uVqTbi2.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Omroep Venray
 https://d3j015sg8r68y.cloudfront.net/nlpo/clr-nlpo/omroepvenray/index.m3u8
+#EXTINF:-1 tvg-id="OmroepWest.nl@HD" tvg-name="Omroep West" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/5IDb9fk.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Omroep West
+https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8
 #EXTINF:-1 tvg-id="OmroepZeeland.nl@SD" tvg-name="Omroep Zeeland" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/3c3QUSn.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Omroep Zeeland
 https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 #EXTINF:-1 tvg-id="OmropFryslan.nl@SD" tvg-name="Omrop Fryslan" tvg-country="NL" tvg-language="Dutch;Western Frisian" tvg-logo="https://i.imgur.com/khacDTU.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Omrop Fryslan
@@ -129,16 +179,34 @@ https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC2&output=playlist.m3u8&
 https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC3&output=playlist.m3u8&service=wowza&type=live
 #EXTINF:-1 tvg-id="Radio10.nl@SD" tvg-name="Radio 10" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/2oGtj7r.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Radio 10
 https://radio10.prd1.talpatvcdn.nl/2b725bc7c93f477eaf0e43955ea8a6c1/index.m3u8
+#EXTINF:-1 tvg-id="Radio538.nl@SD" tvg-name="Radio 538" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/sd7BX9H.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Radio 538
+https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8
+#EXTINF:-1 tvg-id="RadioAalsmeerTV.nl@SD" tvg-name="Radio Aalsmeer TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/SYzjLlI.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Radio Aalsmeer TV
+https://radioaalsmeer.nl:4443/live/tv.m3u8
 #EXTINF:-1 tvg-id="RadioJND.nl@SD" tvg-name="Radio JND" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/nyVlZeL.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Radio JND
 https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioToppers.nl@SD" tvg-name="RadioToppers" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/9OMsUd7.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RadioToppers
+https://server-67.stream-server.nl:1936/RadioToppers/RadioToppers/playlist.m3u8
+#EXTINF:-1 tvg-id="RN7.nl@SD" tvg-name="RN7" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/dYBTrLc.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RN7
+https://streams.rn7.nl/memfs/49823eea-a17d-4e39-a435-75b6d60df96e.m3u8
+#EXTINF:-1 tvg-id="RPLWoerden.nl@SD" tvg-name="RPL Woerden" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/UdYMXWQ.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RPL Woerden
+https://d1893oi5c6e5u0.cloudfront.net/nlpo/clr-nlpo/rpltvwoerden/index.m3u8
 #EXTINF:-1 tvg-id="RTV1.nl@SD" tvg-name="RTV 1" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/lRCsPWT.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RTV 1
 https://dy7fxpkq4ggk8.cloudfront.net/nlpo/clr-nlpo/rtv1/index.m3u8
 #EXTINF:-1 tvg-id="RTVHorizon.nl@SD" tvg-name="RTV Horizon" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/wnRsI8B.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RTV Horizon
 https://tv.rtvhorizon.nl/hls/horizon/1_2/index.m3u8
+#EXTINF:-1 tvg-id="RTVMaastricht.nl@SD" tvg-name="RTV Maastricht" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/nYl8H2e.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RTV Maastricht
+http://stream.rtvmaastricht.nl:8081/rtvm_live/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVMeppel.nl@SD" tvg-name="RTV Meppel" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/RosyQkb.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RTV Meppel
+https://d2eanln3bsfb0d.cloudfront.net/nlpo/clr-nlpo/rtvmeppel/index.m3u8
 #EXTINF:-1 tvg-id="RTVNoordExtra.nl@SD" tvg-name="RTV Noord Extra" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/T0UvltB.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",RTV Noord Extra
 https://media.rtvnoord.nl/live/rtvnoord/extra/index.m3u8
+#EXTINF:-1 tvg-id="RTVOost.nl@SD" tvg-name="RTV Oost" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/nTR6q9H.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",RTV Oost
+https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8
 #EXTINF:-1 tvg-id="RTVPurmerend.nl@SD" tvg-name="RTV Purmerend" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/dLKSpqz.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RTV Purmerend
 https://ms2.mx-cd.net/dtv-10/268-2641474/RTV_Purmerend_TV.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVRijnmond.nl@SD" tvg-name="RTV Rijnmond" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/fJTs9xH.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",RTV Rijnmond
+https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8
 #EXTINF:-1 tvg-id="RTVVeluwezoomTV.nl@SD" tvg-name="RTV Veluwezoom TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/KeHbJTM.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",RTV Veluwezoom TV
 https://dt4pogjgi3q8s.cloudfront.net/nlpo/clr-nlpo/rtvveluwezoom/index.m3u8
 #EXTINF:-1 tvg-id="RTVWesterwolde.nl@SD" tvg-name="RTV Westerwolde" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/002YXP6.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="sd",RTV Westerwolde
@@ -149,20 +217,32 @@ http://ms7.mx-cd.net/tv/212-1299944/RTV-Zulthe.smil/playlist.m3u8
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8
 #EXTINF:-1 tvg-id="Salto2.nl@SD" tvg-name="Salto 2" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/6H3ycdL.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Salto 2
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8
+#EXTINF:-1 tvg-id="SchieTV.nl@SD" tvg-name="Schie TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/kt4Aqvq.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Schie TV
+https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8
 #EXTINF:-1 tvg-id="SleutelstadTV.nl@SD" tvg-name="Sleutelstad TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/ljVGMWV.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Sleutelstad TV
 https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
+#EXTINF:-1 tvg-id="SRCTV.nl@SD" tvg-name="SRC TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/VSSbjrM.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",SRC TV
+http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8
+#EXTINF:-1 tvg-id="StreekTV.nl@SD" tvg-name="StreekTV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/48lkh57.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",StreekTV
+http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8
 #EXTINF:-1 tvg-id="StudioRheden.nl@SD" tvg-name="Studio Rheden" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/swfxaac.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",Studio Rheden
 https://stream.studiorhedenlive.nl/hlstv/stream.m3u8
 #EXTINF:-1 tvg-id="Studio040TV.nl@SD" tvg-name="Studio040 TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/NBludRL.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Studio040 TV
 https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8
 #EXTINF:-1 tvg-id="TVEllef.nl@SD" tvg-name="TV Ellef" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/FaCd2QY.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",TV Ellef
 http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="UStad.nl@SD" tvg-name="UStad" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/9F8ieEz.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",UStad
+https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/ustad/index.m3u8
 #EXTINF:-1 tvg-id="VechtdalTV.nl@SD" tvg-name="Vechtdal TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/MhcKEwr.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",Vechtdal TV
 https://ms2.mx-cd.net/tv/81-334271/VechtdalTV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="WeertFMTV.nl@SD" tvg-name="WeertFM TV" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/8bt6xt2.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",WeertFM TV
 https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="WOS.nl@SD" tvg-name="WOS" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/L7MUBIo.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="1080p",WOS
 https://ms7.mx-cd.net/tv/99-660295/WOS.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ZO34.nl@SD" tvg-name="ZO!34" tvg-country="NL" tvg-language="Dutch" tvg-logo="https://i.imgur.com/yiihDg6.png" group-title="Netherlands" x-tier="community" x-status="verified" x-quality="720p",ZO!34
+https://video.uitzending.tv:19360/zo34/zo34.m3u8
+#EXTINF:-1 tvg-id="ShalomTV.sr@SD" tvg-name="Shalom TV" tvg-country="SR" tvg-language="Dutch" tvg-logo="https://i.imgur.com/lJ4MLHn.png" group-title="Suriname" x-tier="community" x-status="verified" x-quality="sd",Shalom TV
+https://media.streambrothers.com:1936/8400/8400/playlist.m3u8
 #EXTINF:-1 tvg-id="TrishulBroadcastingNetwork.sr@SD" tvg-name="Trishul Broadcasting Network" tvg-country="SR" tvg-language="English;Dutch;Hindi" tvg-logo="https://i.imgur.com/Fhl1dtY.jpg" group-title="Suriname" x-tier="community" x-status="verified" x-quality="720p",Trishul Broadcasting Network
 https://live.suricloud.com/hls/tbntv/index.m3u8
 #EXTINF:-1 tvg-id="TVCARiBCinema.sx@SD" tvg-name="TVCARiB Cinema" tvg-country="SX" tvg-language="Dutch;English" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="Sint Maarten" x-tier="community" x-status="verified" x-quality="720p",TVCARiB Cinema

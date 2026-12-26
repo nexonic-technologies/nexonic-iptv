@@ -1,3 +1,19 @@
 #EXTM3U x-nexonic-playlist="Ireland"
 #EXTINF:-1 tvg-id="OireachtasTV.ie@SD" tvg-name="Oireachtas TV" tvg-country="IE" tvg-language="Irish" group-title="Legislative",Oireachtas TV
 https://oirtv.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="DublinCommunityTelevision.ie@SD" tvg-name="Dublin Community Television" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/Jmvq8qA.png" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",Dublin Community Television
+https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie@SD" tvg-name="Oireachtas TV Committee Room 1" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/JLYqKC0.jpg" group-title="Legislative" x-tier="community" x-status="verified" x-quality="720p",Oireachtas TV Committee Room 1
+https://cr1.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie@SD" tvg-name="Oireachtas TV Committee Room 2" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/2Wxx2jK.jpg" group-title="Legislative" x-tier="community" x-status="verified" x-quality="720p",Oireachtas TV Committee Room 2
+https://cr2.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie@SD" tvg-name="Oireachtas TV Committee Room 3" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/EoAQeg5.jpg" group-title="Legislative" x-tier="community" x-status="verified" x-quality="720p",Oireachtas TV Committee Room 3
+https://cr3.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie@SD" tvg-name="Oireachtas TV Committee Room 4" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/U9U4rgs.jpg" group-title="Legislative" x-tier="community" x-status="verified" x-quality="720p",Oireachtas TV Committee Room 4
+https://cr4.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie@SD" tvg-name="Oireachtas TV Dail Eireann" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/mexKiS0.jpg" group-title="Legislative" x-tier="community" x-status="verified" x-quality="720p",Oireachtas TV Dail Eireann
+https://dail.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie@SD" tvg-name="Oireachtas TV Seanad Eireann" tvg-country="IE" tvg-language="English" tvg-logo="https://i.imgur.com/c5TI2DT.jpg" group-title="Legislative" x-tier="community" x-status="verified" x-quality="720p",Oireachtas TV Seanad Eireann
+https://seanad.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="SkyNews.ie@SD" tvg-name="Sky News" tvg-country="IE" tvg-language="English" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" group-title="News" x-tier="community" x-status="verified" x-quality="sd",Sky News
+https://dash4.antik.sk/live/test_skynews/playlist.m3u8
