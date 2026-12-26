@@ -43,14 +43,14 @@ class M3UError(ValueError):
     pass
 
 
+_EXTINF_META = re.compile(r'(?:[^",]+|"[^"]*")*')
+
+
 def _split_extinf(rest: str) -> tuple[str, str, str]:
     """Split ``duration attrs,title`` at the first comma that is not inside a quoted attribute value."""
-    quoted = False
-    for i, ch in enumerate(rest):
-        if ch == '"':
-            quoted = not quoted
-        elif ch == "," and not quoted:
-            return rest[:i], ",", rest[i + 1 :]
+    i = _EXTINF_META.match(rest).end()
+    if i < len(rest) and rest[i] == ",":
+        return rest[:i], ",", rest[i + 1 :]
     return rest, "", ""
 
 

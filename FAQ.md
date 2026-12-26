@@ -2,11 +2,12 @@
 
 **Is it free?** Yes — no subscriptions, ads, accounts or paid tiers.
 
-**Is it legal?** Nexonic links only to streams that broadcasters offer free to the public, with recorded evidence,
-hosts no video and bypasses nothing. Laws differ by country; this is not legal advice. See [docs/LEGAL.md](docs/LEGAL.md).
+**Is it legal?** Nexonic hosts no video and bypasses nothing. Official channels are linked from the broadcaster's own
+free stream, with recorded evidence. Community channels come from public, openly licensed lists; pay channels are left
+out, and a rights holder can have any link removed. Laws differ by country; this is not legal advice. See [docs/LEGAL.md](docs/LEGAL.md).
 
-**Why so few channels?** Only official free streams from broadcaster-controlled servers are accepted, and broken ones
-are dropped. See [docs/COMPETITOR_ANALYSIS.md](docs/COMPETITOR_ANALYSIS.md).
+**Why do some other lists have more channels?** Many large lists keep dead links and copies of paid channels. A stream
+is published here only after it passes a real check, and pay channels are left out. See [docs/COMPETITOR_ANALYSIS.md](docs/COMPETITOR_ANALYSIS.md).
 
 **A channel doesn't play.** It may be limited to its home country, off-air, or changed. Check the status page; report
 it if it stays broken.

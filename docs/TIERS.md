@@ -31,10 +31,23 @@ A stream is admitted to the community catalogue only if **all** hold:
 2. Passes the adult-content screening used for the official tier (`nexonic/moderation.py`).
 3. URL policy: `http` or `https`, no credentials, no token, signature or expiry parameter, no IP-literal host.
    Known restream or aggregator hosts are allowed only when the URL carries no token (`community.allow_restream_hosts`).
+   Besides the web ports, the usual ports of rented streaming servers are accepted (Wowza, Ant Media and similar);
+   ports and login paths of subscription panels are not.
 4. No special request headers (referrer or user agent) needed.
 5. Not in `data/community-exclusions.yaml` (see [Takedown](#takedown)).
-6. Not a duplicate: a stream is dropped when its normalised URL or its channel identity is already published in an
-   earlier tier, or earlier in the community catalogue. The official tier always wins.
+6. Not a pay channel (beIN, HBO, Sky Sport, Canal+ and similar, by name), not on a server that carries whole pay-TV
+   packages, and not an RT outlet (`not_free_or_sanctioned` in `nexonic/iptvorg.py`). Free, ad-supported channels of
+   the same brands stay.
+7. Not a duplicate: a stream is dropped when its normalised URL or its channel identity is already published in an
+   earlier tier, or earlier in the community catalogue. The official tier always wins. Only while the official stream
+   of a channel does not work, a working community stream stands in for it.
+
+iptv-org entries without a database record (mostly free ad-supported channels) are listed with their name and the
+country of the list, category "General" and no language (`community.include_unlisted`). Names on the blocklist are
+left out.
+
+Up to `community.streams_per_channel` streams are kept per channel. One is published: a working one if there is any. The
+others are only checked when it stops working.
 
 Metadata (name, id, country, languages, categories, `tvg-id`, quality label) comes from the source lists; categories
 are normalised to the project's set. A logo is used only when the iptv-org database lists one.
@@ -61,10 +74,11 @@ process and bounded by the same workflow, it:
    implausibly small refresh keeps the last good snapshot in `state/community/catalog.json`;
 2. checks a rotating slice: never-checked streams first, then the oldest-checked, at most `max_checks_per_run`, at most
    `max_per_host_per_run` per host, no new check after `run_budget_seconds` or after `total_deadline_minutes` since the
-   run started. Failed streams wait `retry_failed_days`, quarantined ones `retry_quarantined_days`. No FFprobe is used;
+   run started. Failed streams wait `retry_failed_days`, quarantined ones `retry_quarantined_days`; failures from
+   before `retry_failures_before` (set after a fix in the checker) do not wait. No FFprobe is used;
 3. records results in `state/community/history.json` (compact, last `history_per_stream` results) and derives the
    lifecycle with the same code as the official tier;
-4. refreshes the free VOD cache.
+4. reads the next slice of the free VOD collections.
 
 Errors in steps 1 to 4 are reported as warnings and never change the official results. All knobs are in the
 `[community]` and `[vod]` sections of `config/pipeline.toml`.

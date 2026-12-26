@@ -204,3 +204,49 @@ def test_safe_backend_allows_configured_proxy_only():
     assert calls == ["127.0.0.1"]
     with pytest.raises(UnsafeURLError):
         asyncio.run(backend.connect_tcp("127.0.0.1", 8080))
+
+
+def test_resolve_public_puts_ipv4_first(monkeypatch):
+    """The checks run on hosts without IPv6; "2a01:…" sorted before "91.…", so working streams counted as down."""
+    answers = ["2a01:4f8:c016:bc81::1", "91.98.222.33"]
+    monkeypatch.setattr("socket.getaddrinfo", lambda *a, **k: [(0, 0, 0, "", (ip, 443)) for ip in answers])
+    assert resolve_public("live.example.com", 443) == ["91.98.222.33", "2a01:4f8:c016:bc81::1"]
+
+
+def test_safe_backend_tries_the_next_address():
+    import httpcore
+
+    calls = []
+
+    class Inner:
+        async def connect_tcp(self, host, port, timeout=None, **kw):
+            calls.append((host, timeout))
+            if host != "93.184.216.35":
+                raise httpcore.ConnectError("unreachable")
+            return "stream"
+
+    backend = SafeNetworkBackend(resolver=lambda h, p: ["93.184.216.34", "93.184.216.35"])
+    backend._inner = Inner()
+    assert asyncio.run(backend.connect_tcp("example.com", 443, timeout=12)) == "stream"
+    assert calls == [("93.184.216.34", 6), ("93.184.216.35", 6)]
+
+
+def test_safe_backend_reports_the_last_failure():
+    import httpcore
+
+    class Inner:
+        async def connect_tcp(self, host, port, **kw):
+            raise httpcore.ConnectError("unreachable")
+
+    backend = SafeNetworkBackend(resolver=lambda h, p: ["93.184.216.34", "2606:2800::1"])
+    backend._inner = Inner()
+    with pytest.raises(httpcore.ConnectError):
+        asyncio.run(backend.connect_tcp("example.com", 443))
+
+
+def test_streaming_server_ports_and_panel_logins():
+    wowza, panel = "https://tv.example.org:1936/a/a/playlist.m3u8", "http://tv.example.org:25461/a.m3u8"
+    assert not check_url_policy(wowza).ok and check_url_policy(wowza, allow_restream=True).ok
+    assert not check_url_policy(panel, allow_restream=True).ok
+    login = "https://tv.example.org/live/user1/pass1/47.m3u8"
+    assert not check_url_policy(login, allow_restream=True, strict_tokens=True).ok

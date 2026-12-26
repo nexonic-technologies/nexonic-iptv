@@ -50,8 +50,11 @@ from .iptvorg import (
     SANCTIONED_NAME_TERMS,
     SANCTIONED_OWNER_TERMS,
     SPECIAL_OPTION_PREFIXES,
+    not_free_or_sanctioned,
     parse_streams,
+    plain_title,
     resolution_rank,
+    slug,
 )
 from .moderation import Decision, Subject, screen_subject
 from .quality import BUCKET_LABELS, QUALITY_BUCKETS, height_of, quality_bucket
@@ -67,6 +70,7 @@ HISTORY_FILE = STATE_DIR / "history.json"
 EXCLUSIONS_FILE = DATA / "community-exclusions.yaml"
 LOGO_OVERRIDES_FILE = DATA / "logo-overrides.yaml"
 SCHEMA = 1
+CATALOG_RULES = 2  # raise when build_catalog admits other streams than before
 COLUMNS = ["id", "ch", "fd", "name", "url", "cc", "lg", "ct", "q", "lo", "fl", "sr"]
 
 FLAG_GEO_BLOCKED = 1  # iptv-org labels the stream "[Geo-blocked]"
@@ -92,6 +96,7 @@ NON_STREAM_EXTENSIONS = (
     ".png",
     ".html",
 )
+UNLISTED_PREFIX = "nx-"  # channel ids made here for list entries that have no iptv-org database record
 GENERIC_FEED_NAMES = {"", "sd", "hd", "fhd", "uhd", "4k", "main"}
 
 # Status codes of the compact history rows.
@@ -263,18 +268,34 @@ class OfficialContext:
         return None
 
 
-def official_context(records: LoadResult) -> OfficialContext:
+def official_context(records: LoadResult, unpublished: Iterable[str] = ()) -> OfficialContext:
     """Approved records are official; pending and rejected ones were not accepted, so the community tier does not
-    list their streams or channels either (a maintainer decision wins over a public list)."""
+    list their streams or channels either (a maintainer decision wins over a public list).
+
+    ``unpublished`` are approved ids whose official stream does not work at the moment. Only that stream is taken; a
+    working community stream of the same channel stands in until the official one is back."""
     ctx = OfficialContext()
+    away = set(unpublished)
     for status, group in records.channels.items():
         for ch in group:
             ctx.stream_keys.add(stream_key(ch.stream.url))
+            if status == "approved" and ch.id in away:
+                continue
             if ch.epg_id:
                 ctx.epg_bases.add(ch.epg_id.split("@")[0].lower())
             if status == "approved":
                 ctx.names.add((ch.country, fold_name(ch.name)))
     return ctx
+
+
+def unpublished_official(path: Path | None = None) -> set[str]:
+    """Ids of approved channels that the last playlist build left out (``state/lifecycle.json``)."""
+    path = path or ROOT / "state" / "lifecycle.json"
+    try:
+        channels = json.loads(path.read_text(encoding="utf-8"))["current"]["channels"]
+        return {cid for cid, c in channels.items() if c.get("record") == "approved" and c.get("published") is False}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return set()
 
 
 # ------------------------------------------------------------------------------------------------ catalogue build
@@ -308,6 +329,29 @@ def _categories(raw: str) -> list[str]:
         if mapped and mapped in CATEGORIES and mapped not in out:
             out.append(mapped)
     return out or ["general"]
+
+
+def _unlisted_channel(path: Path, title: str, blocked_names: set[str]) -> dict | None:
+    """A minimal channel record for a list entry without a database record: name and country only, nothing guessed.
+
+    The country is the start of the iptv-org file name (``uk_pluto.m3u``). None when the name is empty, on the
+    blocklist."""
+    name = plain_title(title)
+    cc = path.stem.partition("_")[0].lower()
+    if len(name) < 2 or fold_name(name) in blocked_names:
+        return None
+    return {
+        "id": f"{UNLISTED_PREFIX}{slug(name)}.{cc}",
+        "name": name,
+        "alt_names": "",
+        "owners": "",
+        "network": "",
+        "country": cc.upper(),
+        "categories": "",
+        "website": "",
+        "is_nsfw": "FALSE",
+        "closed": "",
+    }
 
 
 def _rank(s: CStream, priority: int) -> tuple:
@@ -349,10 +393,10 @@ def build_catalog(
         sources.append((ex.path, ex.source, order[ex.source]))
 
     # Pass 1: read the entries (stream data only) to learn which channels the database lookups are needed for.
-    entries: list[tuple[dict, str, str, list[str], str, int]] = []
+    entries: list[tuple[dict, str, str, list[str], str, int, Path]] = []
     for path, name, priority in sources:
         for attrs, title, url, opts in parse_streams(path):
-            entries.append((attrs, title, url, opts, name, priority))
+            entries.append((attrs, title, url, opts, name, priority, path))
     need = {a.get("tvg-id", "").partition("@")[0] for a, *_ in entries}
     channels = {r["id"]: r for r in _read_csv(database_dir / "channels.csv", lambda r: r["id"] in need)}
     feeds: dict[tuple[str, str], dict] = {}
@@ -362,6 +406,10 @@ def build_catalog(
         if r["is_main"] == "TRUE":
             main_feed[r["channel"]] = r["id"]
     blocked = {r["channel"] for r in _read_csv(database_dir / "blocklist.csv")}
+    blocked_names = {
+        fold_name(r["name"])
+        for r in _read_csv(database_dir / "channels.csv", lambda r: r["id"] in blocked or r["is_nsfw"] == "TRUE")
+    }
     channel_logo: dict[str, str] = {}
     feed_logo: dict[str, str] = {}
     logo_path = database_dir / "logos.csv"
@@ -376,11 +424,15 @@ def build_catalog(
     passed = Counter()
     candidates: list[tuple[CStream, int]] = []
 
-    for attrs, title, url, opts, source, priority in entries:
+    for attrs, title, url, opts, source, priority, path in entries:
         report["sources"][source] += 1
         tvg = attrs.get("tvg-id", "")
         cid, _, feed = tvg.partition("@")
         ch = channels.get(cid)
+        if not ch and not cid and cfg.include_unlisted and source == "iptv-org":
+            ch = _unlisted_channel(path, title, blocked_names)
+            cid = ch["id"] if ch else ""
+            report["unlisted"] = report.get("unlisted", 0) + bool(ch)
         if not ch:
             report["dropped"]["no-database-entry"] += 1
             continue
@@ -420,6 +472,7 @@ def build_catalog(
             or any(t in lname for t in EXCLUDED_NAME_TERMS)
             or any(t in lname for t in PAID_NAME_TERMS)
             or PAID_HOST_PATTERNS.search(host)
+            or not_free_or_sanctioned(ch["name"], host)
         ):
             report["dropped"]["policy-exclusion"] += 1
             continue
@@ -434,7 +487,7 @@ def build_catalog(
                 broadcaster=(ch["owners"].split(";")[0] or ch["network"] or ch["name"]).strip(),
                 website=ch["website"],
                 categories=[c for c in ch["categories"].split(";") if c],
-                epg_id=tvg,
+                epg_id=tvg or None,
             )
         )
         if verdict.decision is not Decision.PASS:
@@ -485,6 +538,15 @@ def build_catalog(
             dedup[f"official-duplicate-{why}"] += 1
             continue
         kept.append((row, priority))
+    known = {(r.cc, fold_name(r.name)) for r, _ in kept if not r.ch.startswith(UNLISTED_PREFIX)}
+    listed = [it for it in kept if not it[0].ch.startswith(UNLISTED_PREFIX)]
+    for it in kept:
+        if it[0].ch.startswith(UNLISTED_PREFIX):
+            if (it[0].cc, fold_name(it[0].name)) in known:
+                dedup["unlisted-duplicate-name"] += 1
+            else:
+                listed.append(it)
+    kept = listed
     by_url: dict[str, tuple[CStream, int]] = {}
     for row, priority in kept:
         key = stream_key(row.url)
@@ -516,11 +578,17 @@ def build_catalog(
         "schema": SCHEMA,
         "built_at": built_at or iso(utc_now()),
         "source_mode": mode,
+        "rules": catalog_rules(cfg),
         "report": report,
         "columns": COLUMNS,
         "streams": [list(s) for s in final],
     }
     return catalog, report
+
+
+def catalog_rules(cfg: CommunityConfig) -> str:
+    """Names the build rules, so a stored catalogue made with other ones is rebuilt at the next run."""
+    return f"{CATALOG_RULES}:{cfg.streams_per_channel}:{int(cfg.include_unlisted)}:{int(cfg.allow_restream_hosts)}"
 
 
 def _policy_key(reason: str) -> str:
@@ -693,6 +761,8 @@ def apply_tier_rules(
         pol = check_url_policy(s.url, allow_restream=allow_restream, strict_tokens=True)
         if not pol.ok:
             removed[_policy_key(pol.reason)] += 1
+        elif not_free_or_sanctioned(s.name, s.host):
+            removed["pay-channel-or-sanctioned"] += 1
         elif exclusions.reason(s.ch, s.id, s.url):
             removed["excluded-by-takedown-list"] += 1
         elif official.overlap(s.ch, s.cc, s.name, s.url):
@@ -700,6 +770,21 @@ def apply_tier_rules(
         else:
             kept.append(s)
     return kept, dict(removed)
+
+
+def best_of_channel(evaluated: list[Evaluated]) -> list[Evaluated]:
+    """One stream per channel feed: a working one if there is any, then an untested one, then the failing one.
+
+    The catalogue keeps a few streams per channel so that another can take over when the first one stops."""
+    order = {"verified": 2, "untested": 1, "failing": 0}
+    best: dict[tuple[str, str], Evaluated] = {}
+    for e in evaluated:
+        key = (e.stream.ch, e.stream.fd)
+        rank = (order[e.state], *_rank(e.stream, 0))
+        if key not in best or rank > (order[best[key].state], *_rank(best[key].stream, 0)):
+            best[key] = e
+    chosen = {e.stream.id for e in best.values()}
+    return [e for e in evaluated if e.stream.id in chosen]
 
 
 # ------------------------------------------------------------------------------------------------ rotation
@@ -717,12 +802,19 @@ def select_for_check(
 
     A stream whose last check failed waits ``retry_failed_days`` (``retry_quarantined_days`` when quarantined) before
     it is tried again; every other stream waits ``min_recheck_hours``. At most ``max_per_host_per_run`` streams of one
-    host and ``max_checks_per_run`` in total are selected.
+    host and ``max_checks_per_run`` in total are selected. The spare streams of a channel are not checked while its
+    published one works.
     """
     q = quarantine_config(cfg)
+    states = evaluate_streams(streams, history, cfg, now)
+    working = {e.stream.id: (e.stream.ch, e.stream.fd) for e in best_of_channel(states) if e.state == "verified"}
+    covered = set(working.values())
+    redo = parse_iso(cfg.retry_failures_before) if cfg.retry_failures_before else None
     never: list[tuple[str, CStream]] = []
     due: list[tuple[str, str, CStream]] = []
     for s in streams:
+        if (s.ch, s.fd) in covered and s.id not in working:
+            continue
         rows = history.get(s.id) or []
         if not rows:
             never.append((_stable(s.id), s))
@@ -732,6 +824,8 @@ def select_for_check(
         if CODE_STATUS.get(last_code) in FAILURES:
             quarantined = lifecycle.is_quarantined(results_of(s.id, rows), q)
             wait = dt.timedelta(days=cfg.retry_quarantined_days if quarantined else cfg.retry_failed_days)
+            if redo and parse_iso(last_at) < redo:
+                wait = dt.timedelta(0)
         if parse_iso(last_at) + wait <= now:
             due.append((last_at, _stable(s.id), s))
     ordered = [s for _, s in sorted(never, key=lambda t: t[0])] + [s for _, _, s in sorted(due, key=lambda t: t[:2])]
@@ -821,6 +915,8 @@ def download_sources(
 
 def catalog_is_stale(catalog: dict | None, cfg: CommunityConfig, now: dt.datetime) -> bool:
     if not catalog:
+        return True
+    if catalog.get("rules") != catalog_rules(cfg):
         return True
     try:
         built = parse_iso(catalog["built_at"])
@@ -995,7 +1091,7 @@ def plan_community(
         streams = [s._replace(lo=logo_overrides[s.ch]) if s.ch in logo_overrides else s for s in streams]
     ref = reference_time(history)
     evaluated = evaluate_streams(streams, history, cfg, ref)
-    published = [e for e in evaluated if e.state in ("verified", "untested")]
+    published = [e for e in best_of_channel(evaluated) if e.state in ("verified", "untested")]
     published.sort(key=_order)
     verified = [e for e in published if e.state == "verified"]
     untested = [e for e in published if e.state == "untested"]
@@ -1109,9 +1205,10 @@ def _finish_stats(plan, catalog, streams, removed, ref, evaluated, published, cf
         "after_generation_rules": len(streams),
         "removed_at_generation": removed,
         "reference_time": iso(ref) if ref else None,
-        "verified": states["verified"],
-        "untested": states["untested"],
+        "verified": sum(1 for e in published if e.state == "verified"),
+        "untested": sum(1 for e in published if e.state == "untested"),
         "failing_held_back": states["failing"],
+        "spare_streams": len(evaluated) - states["failing"] - len(published),
         "never_checked": never,
         "lifecycle": dict(sorted(life.items())),
         "verified_days": cfg.verified_days,

@@ -6,7 +6,7 @@ and [docs/CONTENT_POLICY.md](docs/CONTENT_POLICY.md) before suggesting channels.
 ## Contributors wanted
 Nexonic IPTV is a free, open directory of officially free live TV, organised by country, language and category. Every
 stream is checked automatically every day and the catalogue is growing. Help is welcome (see also
-[issue #10](https://github.com/nexonic-technologies/nexonic-iptv/issues/10)).
+[issue #49](https://github.com/nexonic-technologies/nexonic-iptv/issues/49)).
 
 - **Suggest channels.** A broadcaster that streams a channel free on its own website: use the
   [channel suggestion form](https://github.com/nexonic-technologies/nexonic-iptv/issues/new?template=2-suggest-channel.yml)

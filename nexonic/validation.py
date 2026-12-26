@@ -12,6 +12,8 @@ import json
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import yaml
+
 from . import community, config, extras_config, guard, m3u, openmedia, radio, vod
 from . import regional as regional_mod
 from .dedup import stream_key
@@ -50,6 +52,10 @@ class _TierContext:
         self.rejected = {stream_key(c.stream.url) for k in ("pending", "rejected") for c in records.channels[k]}
         self.vod = {r[0]: r for r in vod.load_items()}
         self.radio = {r[2] for r in radio.load()["rows"]}
+        try:
+            self.radio |= {fix["url"] for fix in extras_config.load_radio_overrides().values() if "url" in fix}
+        except (OSError, ValueError, yaml.YAMLError) as exc:
+            errors.append({"stage": "radio-tier", "error": f"data/radio-overrides.yaml: {exc}"})
         self.media = {r[2]: r for r in openmedia.load()["rows"]}
         self.extras = extras_config.load_extras()
         try:

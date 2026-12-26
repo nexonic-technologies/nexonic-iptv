@@ -134,10 +134,11 @@ licence = "MIT"
 enabled = true
 refresh_max_age_hours = 20.0      # the catalogue is rebuilt by the daily run when it is older than this
 min_catalog_ratio = 0.5           # a rebuilt catalogue smaller than this share of the last good one is rejected
-streams_per_channel = 1           # best-ranked streams kept per channel feed (max 5)
+streams_per_channel = 3           # best-ranked streams kept per channel feed (max 5); only the best working one is published
+include_unlisted = true           # iptv-org entries without a database record (many free ad-supported channels)
 allow_restream_hosts = true       # known restream hosts may be listed and checked here (never with tokens)
 # Rotating, budgeted validation: never-checked streams first, then the oldest-checked ones.
-max_checks_per_run = 5000
+max_checks_per_run = 9000
 run_budget_seconds = 1500.0       # no new community check is started after this
 total_deadline_minutes = 44.0     # ... nor after this many minutes since scripts/verify.py started (workflow limit: 60)
 concurrency = 32
@@ -146,11 +147,12 @@ timeout = 8.0                     # seconds per request
 retries = 0
 backoff_base = 1.0
 per_host_interval = 1.0           # minimum seconds between requests to the same host
-max_per_host_per_run = 100        # one CDN carrying hundreds of channels cannot use the whole budget
+max_per_host_per_run = 250        # one CDN carrying hundreds of channels cannot use the whole budget
 channel_timeout = 30.0
 min_recheck_hours = 20.0          # a stream checked more recently than this is not due again
 retry_failed_days = 3             # a stream whose last check failed waits this long ...
 retry_quarantined_days = 14       # ... or this long when it is quarantined
+retry_failures_before = "2026-12-28T00:00:00Z"  # failed checks older than this are repeated at once (IPv6 fix)
 history_per_stream = 8            # results kept per stream in state/community/history.json
 # Lifecycle thresholds (nexonic/lifecycle.py) suited to one check every few days
 quarantine_failures = 2
@@ -166,17 +168,17 @@ merge_into_main = true            # verified community streams are added to the 
 # Free VOD tier (nexonic/vod.py, docs/TIERS.md): Internet Archive items that record public domain or an open CC licence.
 [vod]
 enabled = true
-refresh_max_age_hours = 20.0
+refresh_max_age_hours = 5.0       # every verification run reads the next slice
 timeout = 30.0
 retries = 3
 backoff_base = 2.0
 request_interval = 1.0            # seconds between requests to archive.org
 rows_per_page = 200
 search_pages_per_run = 10         # advanced-search pages read per daily run, across all collections
-metadata_per_run = 400           # item metadata documents read per daily run (the daily slice)
+metadata_per_run = 600           # item metadata documents read per daily run (the daily slice)
 run_budget_seconds = 600.0
 total_deadline_minutes = 48.0     # no VOD request is made after this many minutes since verify.py started
-max_items = 20000
+max_items = 30000
 rescan_days = 14                  # a finished collection search starts over after this many days
 allow_weak_terms = false          # titles with words such as "love" or "night" go to manual review unless true
 allowed_licences = ["publicdomain", "by", "by-sa", "by-nc", "by-nc-sa", "by-nd", "by-nc-nd"]
@@ -230,3 +232,38 @@ genre = "documentary"
 [[vod.collections]]
 id = "classic_tv"
 kind = "series"
+
+[[vod.collections]]
+id = "FedFlix"
+kind = "movie"
+genre = "documentary"
+
+[[vod.collections]]
+id = "universal_newsreels"
+kind = "movie"
+genre = "history"
+
+[[vod.collections]]
+id = "avgeeks"
+kind = "movie"
+genre = "documentary"
+
+[[vod.collections]]
+id = "more_animation"
+kind = "movie"
+genre = "animation"
+
+[[vod.collections]]
+id = "vintage_cartoons"
+kind = "movie"
+genre = "animation"
+
+[[vod.collections]]
+id = "culturalandacademicfilms"
+kind = "movie"
+genre = "education"
+
+[[vod.collections]]
+id = "nasa"
+kind = "movie"
+genre = "science"

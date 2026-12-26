@@ -146,7 +146,7 @@ def extra_tiers(cfg_all, records, args, started: float) -> None:
         community.run_daily(
             cfg_all.discovery,
             cfg_all.community,
-            community.official_context(records),
+            community.official_context(records, community.unpublished_official()),
             exclusions,
             elapsed_seconds=time.monotonic() - started,
             budget_override=args.community_budget_seconds,

@@ -18,6 +18,14 @@ from urllib.parse import parse_qsl, urlsplit
 
 ALLOWED_SCHEMES = {"http", "https"}
 ALLOWED_PORTS = {None, 80, 443, 8080, 8443}
+# Default ports of streaming servers (Wowza, Ant Media, MediaCP and similar) that small broadcasters rent. Accepted in
+# the community tier only. Ports typical of resold subscription panels (25461, 2052, 2082, 2086, 2095 ...) stay refused.
+STREAMING_SERVER_PORTS = {
+    81, 444, 1443, 1935, 1936, 1937, 4433, 4443, 4444, 5080, 5443, 7443, 8000, 8081, 8082, 8083, 8085, 8087, 8088, 8090,
+    8181, 8888, 9443, 19360,
+}  # fmt: skip
+# A subscription panel link carries the login in the path: /live/<user>/<password>/<number>.m3u8
+PANEL_PATH_RE = re.compile(r"^/live/[^/]+/[^/]+/\d+(\.(m3u8|ts))?$", re.IGNORECASE)
 BLOCKED_HOST_SUFFIXES = (
     ".local",
     ".localhost",
@@ -179,6 +187,7 @@ def check_url_policy(
 ) -> PolicyResult:
     """Static policy check of a URL string. Never performs network access.
 
+    ``allow_restream`` is the community tier: known restream hosts and the usual streaming server ports are accepted.
     ``strict_tokens`` adds the pattern-based credential rules (parameter names, JWTs, opaque values) to the fixed
     ``TOKEN_PARAMS`` list. The community build and generation use it; validation keeps the fixed list for now.
     """
@@ -198,7 +207,7 @@ def check_url_policy(
     host = (parts.hostname or "").lower().rstrip(".")
     if not host:
         return PolicyResult(False, "missing host")
-    if port not in ALLOWED_PORTS:
+    if port not in ALLOWED_PORTS and not (allow_restream and port in STREAMING_SERVER_PORTS):
         return PolicyResult(False, f"port {port} not allowed")
     if _is_ip_literal(host):
         if not allow_ip_literal:
@@ -240,6 +249,8 @@ def _opaque_credential(name: str, value: str) -> bool:
 def _token_reason(parts, strict: bool) -> str:
     """Why the URL looks signed, tokenized or credentialed, or ``""``."""
     if strict:
+        if PANEL_PATH_RE.match(parts.path):
+            return "tokenized or credentialed URL: login in the path"
         for segment in parts.path.split("/"):
             if JWT_RE.search(segment):
                 return "tokenized or credentialed URL: JWT in the path"
@@ -268,13 +279,17 @@ def resolve_public(host: str, port: int) -> list[str]:
         infos = socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)
     except socket.gaierror as exc:
         raise OSError(f"DNS resolution failed for {host}: {exc}") from exc
-    addrs = sorted({info[4][0] for info in infos})
+    # IPv4 first: the checks run on hosts without IPv6 (GitHub-hosted runners), where an IPv6 address never answers.
+    addrs = sorted({info[4][0] for info in infos}, key=lambda a: (":" in a, a))
     if not addrs:
         raise OSError(f"no addresses for {host}")
     bad = [a for a in addrs if not is_public_ip(a)]
     if bad:
         raise UnsafeURLError(f"{host} resolves to non-public address(es): {', '.join(bad)}")
     return addrs
+
+
+MAX_CONNECT_ADDRESSES = 4
 
 
 class SafeNetworkBackend:
@@ -293,15 +308,23 @@ class SafeNetworkBackend:
 
     async def connect_tcp(self, host, port, timeout=None, local_address=None, socket_options=None):
         import anyio
+        import httpcore
 
         if (host, port) in self._allowed_proxies:
-            target = host
+            targets = [host]
         else:
-            addrs = await anyio.to_thread.run_sync(self._resolver, host, port)
-            target = addrs[0]
-        return await self._inner.connect_tcp(
-            target, port, timeout=timeout, local_address=local_address, socket_options=socket_options
-        )
+            targets = (await anyio.to_thread.run_sync(self._resolver, host, port))[:MAX_CONNECT_ADDRESSES]
+        # One address of a host may be out of reach from here while another works, so try them in turn. The attempts
+        # share the timeout.
+        share = timeout / len(targets) if timeout else timeout
+        for i, target in enumerate(targets):
+            try:
+                return await self._inner.connect_tcp(
+                    target, port, timeout=share, local_address=local_address, socket_options=socket_options
+                )
+            except (httpcore.ConnectError, httpcore.ConnectTimeout):
+                if i == len(targets) - 1:
+                    raise
 
     async def connect_unix_socket(self, *args, **kwargs):  # pragma: no cover - never allowed
         raise UnsafeURLError("unix sockets are not allowed")

@@ -225,7 +225,22 @@ def entry(r: list, country_names: dict[str, str]) -> m3u.Entry:
     return m3u.Entry(title=name, url=url, attrs=attrs)
 
 
-def plan_radio(data: dict, cfg: RadioConfig, excluded=frozenset(), country_names: dict | None = None) -> RadioPlan:
+def corrected(r: list, fix: dict) -> list:
+    """The station row with the corrections from ``data/radio-overrides.yaml``."""
+    r = list(r)
+    for key, col in (("name", 1), ("url", 2), ("language", 4), ("tags", 5)):
+        if key in fix:
+            r[col] = fix[key]
+    return r
+
+
+def plan_radio(
+    data: dict,
+    cfg: RadioConfig,
+    excluded=frozenset(),
+    country_names: dict | None = None,
+    overrides: dict[str, dict] | None = None,
+) -> RadioPlan:
     plan = RadioPlan()
     if not cfg.enabled:
         return plan
@@ -233,6 +248,8 @@ def plan_radio(data: dict, cfg: RadioConfig, excluded=frozenset(), country_names
     rows = [r for r in data.get("rows", []) if r[0].lower() not in excluded]
     if not rows:
         return plan
+    if overrides:
+        rows = [corrected(r, overrides[r[0].lower()]) if r[0].lower() in overrides else r for r in rows]
 
     def add(rel: str, kind: str, key: str, title: str, chosen: list[list]) -> None:
         plan.files[rel] = m3u.render(

@@ -91,7 +91,7 @@ def build(root: Path) -> int:
     cplan = community.plan_community(
         community.load_catalog(),
         community.load_history(),
-        community.official_context(records),
+        community.official_context(records, {c.id for c in records.approved} - {c.id for c in plan.published}),
         exclusions,
         cfg.community,
         logo_overrides,
@@ -104,7 +104,12 @@ def build(root: Path) -> int:
     mplan = openmedia.plan_media(openmedia.load(), extras.media, extra_excluded["media"])
     generate.extend(plan, "media", mplan.files, mplan.index, mplan.stats)
     names = {k.upper(): v["name"] for k, v in reference.countries().items()}
-    rplan = radio.plan_radio(radio.load(), extras.radio, extra_excluded["radio"], names)
+    try:
+        radio_overrides = extras_config.load_radio_overrides()
+    except (OSError, ValueError, yaml.YAMLError) as exc:
+        print(f"ERROR data/radio-overrides.yaml: {exc}", file=sys.stderr)
+        return 2
+    rplan = radio.plan_radio(radio.load(), extras.radio, extra_excluded["radio"], names, radio_overrides)
     generate.extend(plan, "radio", rplan.files, rplan.index, rplan.stats)
     current = changes.build_snapshot(records, plan, state.get("current"))
     plan.last_metadata_update = {

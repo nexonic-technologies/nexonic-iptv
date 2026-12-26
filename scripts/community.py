@@ -26,7 +26,7 @@ from nexonic.timeutil import iso, utc_now
 
 
 def _context(records):
-    return community.official_context(records), community.load_exclusions()
+    return community.official_context(records, community.unpublished_official()), community.load_exclusions()
 
 
 def cmd_refresh(args) -> int:

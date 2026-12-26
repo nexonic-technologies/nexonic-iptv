@@ -1,0 +1,11 @@
+# Corrections for the free radio tier that a station asked for. The station list itself is refreshed from an open
+# directory every day, so edits there would be lost; these are applied at every playlist build.
+# Key: the station id (the tvg-id part after "radio-"). Fields: name, url (https), language, tags. source says where the
+# correction was checked.
+aaec305b-cd90-4cd8-b4c1-f7db3df6ef6d:
+  name: Romance106
+  url: https://s13.myradiostream.com:41400/listen.mp3
+  language: spanish
+  tags:
+  - música romántica
+  source: Asked for by the station on 25 December 2026; the same stream is on its website https://www.wner.es
