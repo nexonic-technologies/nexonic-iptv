@@ -893,7 +893,7 @@ Compared with the run at 2026-12-25T23:48:59Z (UTC).
 |---|---:|
 | New candidates discovered (not published) | 0 |
 | New channels published | 5 |
-| Channels updated (metadata or URL) | 1 |
+| Channels updated (metadata or URL) | 6 |
 | Duplicates removed | 0 |
 | Newly failing | 6 |
 | Newly quarantined | 5 |
@@ -902,7 +902,7 @@ Compared with the run at 2026-12-25T23:48:59Z (UTC).
 
 Published 680 · verified playlist 614 · quarantined 158 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 680 (614 verified) · community 5306 verified / 1449 untested · free VOD 11264 items.
+Tiers: official 680 (614 verified) · community 5305 verified / 1449 untested · free VOD 11264 items.
 
 **Needs attention:**
 

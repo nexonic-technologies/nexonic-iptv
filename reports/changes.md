@@ -17,7 +17,7 @@
 | Pending authorization | 5 |
 | New candidates discovered (not published) | 0 |
 | New channels published | 5 |
-| Channels updated (metadata or URL) | 1 |
+| Channels updated (metadata or URL) | 6 |
 | Duplicates removed | 0 |
 | Newly failing | 6 |
 | Newly quarantined | 5 |
@@ -31,7 +31,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 680 | 614 | 66 |
-| Community: verified | 5306 | 5306 | 0 |
+| Community: verified | 5305 | 5305 | 0 |
 | Community: untested | 1449 | 0 | 1449 |
 | Free VOD (items) | 11264 | n/a | n/a |
 
@@ -63,23 +63,24 @@ Community catalogue: 11300 streams (built 2026-12-26T01:28:14Z); never checked: 
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
+| admitted | 670 |
+| aggregator-host | 1033 |
+| already-curated | 603 |
+| closed | 84 |
+| duplicate-channel-in-other-source | 165 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1440 |
+| host-not-owned-by-broadcaster | 9130 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
 | moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| needs-special-headers | 1178 |
+| no-database-entry | 2804 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 514 |
+| streams | 22605 |
+| subscription-service | 122 |
+| url-policy | 4775 |
 
 ## New channels published (5)
 
@@ -91,11 +92,16 @@ Community catalogue: 11300 streams (built 2026-12-26T01:28:14Z); never checked: 
 | TV5Monde Info (`tv5monde-info-fr`) | fr |  |
 | VH010 Robot Music Television (`vh010-robot-music-television-us`) | us |  |
 
-## Channels updated (metadata or URL) (1)
+## Channels updated (metadata or URL) (6)
 
 | Channel | Country | Detail |
 |---|---|---|
+| Baku.TV (`baku-tv-az`) | az | fields: ['epg_id'], url_changed: False |
 | Botflix TV (`botflix-tv-us`) | us | fields: ['categories'], url_changed: False |
+| Ictimai TV (`ictimai-tv-az`) | az | fields: ['epg_id'], url_changed: False |
+| Show Plus TV (`show-plus-tv-az`) | az | fields: ['epg_id'], url_changed: False |
+| Yerkir Media (`yerkir-media-am`) | am | fields: ['stream_url'], url_changed: True |
+| YourTime TV (`yourtime-tv-ir`) | ir | fields: ['stream_url'], url_changed: True |
 
 ## Newly failing (6)
 

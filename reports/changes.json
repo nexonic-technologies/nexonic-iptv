@@ -12,7 +12,7 @@
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 5,
-    "updated": 1,
+    "updated": 6,
     "duplicates_removed": 0,
     "newly_failing": 6,
     "newly_quarantined": 5,
@@ -43,23 +43,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
+    "admitted": 670,
+    "aggregator-host": 1033,
+    "already-curated": 603,
+    "closed": 84,
+    "duplicate-channel-in-other-source": 165,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1440,
+    "host-not-owned-by-broadcaster": 9130,
+    "language-not-supported": 5,
+    "moderation-quarantine": 1,
     "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "needs-special-headers": 1178,
+    "no-database-entry": 2804,
+    "nsfw-or-blocklisted": 9,
+    "sanctions-exclusion": 514,
+    "streams": 22605,
+    "subscription-service": 122,
+    "url-policy": 4775
   },
   "integrity": {
     "ok": true,
@@ -103,6 +104,15 @@
     ],
     "updated": [
       {
+        "id": "baku-tv-az",
+        "name": "Baku.TV",
+        "country": "az",
+        "fields": [
+          "epg_id"
+        ],
+        "url_changed": false
+      },
+      {
         "id": "botflix-tv-us",
         "name": "Botflix TV",
         "country": "us",
@@ -110,6 +120,42 @@
           "categories"
         ],
         "url_changed": false
+      },
+      {
+        "id": "ictimai-tv-az",
+        "name": "Ictimai TV",
+        "country": "az",
+        "fields": [
+          "epg_id"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "show-plus-tv-az",
+        "name": "Show Plus TV",
+        "country": "az",
+        "fields": [
+          "epg_id"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "yerkir-media-am",
+        "name": "Yerkir Media",
+        "country": "am",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
+      },
+      {
+        "id": "yourtime-tv-ir",
+        "name": "YourTime TV",
+        "country": "ir",
+        "fields": [
+          "stream_url"
+        ],
+        "url_changed": true
       }
     ],
     "duplicates_removed": [],
@@ -359,8 +405,8 @@
       }
     },
     "community": {
-      "published": 6755,
-      "verified": 5306,
+      "published": 6754,
+      "verified": 5305,
       "untested": 1449,
       "held_back_after_failed_check": 2842,
       "never_checked": 1867,
@@ -375,10 +421,10 @@
         "restricted": 590,
         "unknown": 2218,
         "unreachable": 1579,
-        "working": 4302
+        "working": 4301
       },
       "removed_at_generation": {
-        "official-duplicate": 3
+        "official-duplicate": 4
       },
       "top_countries": [
         {

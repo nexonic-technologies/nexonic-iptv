@@ -559,7 +559,7 @@
     "general"
    ],
    "website": "https://yerkirmedia.am/",
-   "stream_url": "http://yerkirmedia.am/yerkirmedia/live.m3u8",
+   "stream_url": "http://www.yerkirmedia.am/yerkirmedia/live.m3u8",
    "protocol": "hls",
    "epg_id": "YerkirMedia.am@SD",
    "geo_restricted": "unknown",
@@ -584,16 +584,16 @@
    "quarantined": false,
    "restored_at": "2026-11-01T22:51:49Z",
    "last_validated": "2026-12-26T01:20:27Z",
-   "last_metadata_update": "2026-10-28",
+   "last_metadata_update": "2026-12-26",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/am.m3u",
     "evidence_url": "https://yerkirmedia.am/",
-    "evidence_summary": "Automated owner-domain match: stream host yerkirmedia.am is on the broadcaster's domain yerkirmedia.am. Channel metadata from iptv-org/database.",
+    "evidence_summary": "Automated owner-domain match: stream host www.yerkirmedia.am is on the broadcaster's domain yerkirmedia.am. Channel metadata from iptv-org/database.",
     "evidence_checked": null,
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-28",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-28"
+    "reviewed_at": "2026-12-26"
    }
   },
   {
@@ -1381,7 +1381,7 @@
    "website": "https://baku.tv/",
    "stream_url": "https://rtmp.baku.tv/hls/bakutv.m3u8",
    "protocol": "hls",
-   "epg_id": "BakuTV.az",
+   "epg_id": "BakuTV.az@SD",
    "geo_restricted": "unknown",
    "geo_regions": [],
    "evidence_url": "https://baku.tv/",
@@ -1404,7 +1404,7 @@
    "quarantined": false,
    "restored_at": null,
    "last_validated": "2026-12-26T01:20:31Z",
-   "last_metadata_update": "2026-12-04",
+   "last_metadata_update": "2026-12-26",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/az.m3u",
     "evidence_url": "https://baku.tv/",
@@ -1413,7 +1413,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-10-17",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-12-04"
+    "reviewed_at": "2026-12-26"
    }
   },
   {
@@ -1435,7 +1435,7 @@
    "website": "https://showplus.az/",
    "stream_url": "https://rtmp.showplus.tv/hls/myshow.m3u8",
    "protocol": "hls",
-   "epg_id": "ShowPlusTV.az",
+   "epg_id": "ShowPlusTV.az@SD",
    "geo_restricted": "unknown",
    "geo_regions": [],
    "evidence_url": "https://showplus.az/",
@@ -1458,7 +1458,7 @@
    "quarantined": false,
    "restored_at": null,
    "last_validated": "2026-12-26T01:20:33Z",
-   "last_metadata_update": "2026-12-04",
+   "last_metadata_update": "2026-12-26",
    "provenance": {
     "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/az.m3u",
     "evidence_url": "https://showplus.az/",
@@ -1467,7 +1467,7 @@
     "discovery_method": "automated-domain-match",
     "first_discovered": "2026-12-04",
     "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-12-04"
+    "reviewed_at": "2026-12-26"
    }
   },
   {
