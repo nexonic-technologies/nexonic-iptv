@@ -10,14 +10,14 @@
 
 | Metric | Value |
 |---|---:|
-| Published channels | 656 |
+| Published channels | 659 |
 | In verified playlist | 575 |
 | Quarantined | 178 |
-| Excluded approved records | 207 |
+| Excluded approved records | 206 |
 | Pending authorization | 5 |
 | New candidates discovered (not published) | 0 |
-| New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| New channels published | 3 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 1 |
 | Newly quarantined | 0 |
@@ -30,12 +30,12 @@ Tiers are published separately. Community streams are not limited to the broadca
 
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
-| Official | 656 | 575 | 81 |
-| Community: verified | 4120 | 4120 | 0 |
-| Community: untested | 404 | 0 | 404 |
+| Official | 659 | 575 | 84 |
+| Community: verified | 3561 | 3561 | 0 |
+| Community: untested | 394 | 0 | 394 |
 | Free VOD (items) | 11028 | n/a | n/a |
 
-Community catalogue: 7471 streams (built 2026-12-25T17:55:17Z); never checked: 0; held back after a failed check: 2947; verified means worked at the latest check within 7 days.
+Community catalogue: 7471 streams (built 2026-12-25T17:55:17Z); never checked: 0; held back after a failed check: 2896; verified means worked at the latest check within 7 days.
 
 ## Lifecycle of published channels
 
@@ -43,8 +43,8 @@ Community catalogue: 7471 streams (built 2026-12-25T17:55:17Z); never checked: 0
 |---|---:|
 | intermittent | 170 |
 | restricted | 38 |
-| unknown | 19 |
-| unreachable | 13 |
+| unknown | 21 |
+| unreachable | 14 |
 | working | 416 |
 
 ## Integrity
@@ -80,6 +80,20 @@ Nothing.
 | streams | 21345 |
 | subscription-service | 101 |
 | url-policy | 4628 |
+
+## New channels published (3)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Botflix Kids (`botflix-kids-us`) | us |  |
+| Pleasant Programming (`pleasant-programming-us`) | us |  |
+| VH010 Robot Music Television (`vh010-robot-music-television-us`) | us |  |
+
+## Channels updated (metadata or URL) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Botflix TV (`botflix-tv-us`) | us | fields: ['categories'], url_changed: False |
 
 ## Newly failing (1)
 

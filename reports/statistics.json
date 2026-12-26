@@ -1,17 +1,17 @@
 {
   "reference_time": "2026-12-25T23:48:59Z",
   "records": {
-    "approved": 863,
+    "approved": 865,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 656,
-  "excluded_approved": 207,
+  "published_channels": 659,
+  "excluded_approved": 206,
   "countries": 103,
   "languages": 65,
   "categories": 15,
   "verified_playlist_channels": 575,
-  "playlist_files": 556,
+  "playlist_files": 554,
   "latest_run": {
     "run_id": "run-20261225T234111Z",
     "started_at": "2026-12-25T23:41:11Z",
@@ -41,8 +41,9 @@
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 13,
+    "currently-failing": 14,
     "geo-restricted": 38,
+    "not-tested": 2,
     "previously-working": 41,
     "unknown": 6,
     "verified-recently": 558
@@ -546,7 +547,7 @@
     "us": {
       "name": "United States",
       "flag": "🇺🇸",
-      "channels": 67
+      "channels": 70
     },
     "ve": {
       "name": "Venezuela",
@@ -611,7 +612,7 @@
     },
     "en": {
       "name": "English",
-      "channels": 148
+      "channels": 151
     },
     "es": {
       "name": "Spanish",
@@ -853,7 +854,7 @@
     },
     "kids": {
       "name": "Kids",
-      "channels": 26
+      "channels": 27
     },
     "legislative": {
       "name": "Legislative",
@@ -861,7 +862,7 @@
     },
     "lifestyle": {
       "name": "Lifestyle",
-      "channels": 17
+      "channels": 18
     },
     "movies": {
       "name": "Movies",
@@ -869,7 +870,7 @@
     },
     "music": {
       "name": "Music",
-      "channels": 78
+      "channels": 80
     },
     "news": {
       "name": "News",
@@ -891,9 +892,9 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 656,
+      "published": 659,
       "verified": 575,
-      "not_verified": 81,
+      "not_verified": 84,
       "with_measured_quality": 585,
       "per_quality": {
         "1080p": 322,
@@ -903,65 +904,58 @@
       }
     },
     "community": {
-      "published": 4524,
-      "verified": 4120,
-      "untested": 404,
-      "held_back_after_failed_check": 2947,
+      "published": 3955,
+      "verified": 3561,
+      "untested": 394,
+      "held_back_after_failed_check": 2896,
       "never_checked": 0,
       "catalog_streams": 7471,
       "catalog_built_at": "2026-12-25T17:55:17Z",
       "verified_days": 7,
-      "countries": 164,
+      "countries": 160,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 716,
-        "invalid": 1059,
-        "restricted": 185,
-        "unknown": 201,
-        "unreachable": 1880,
-        "working": 3430
+        "intermittent": 685,
+        "invalid": 1050,
+        "restricted": 178,
+        "unknown": 194,
+        "unreachable": 1842,
+        "working": 2902
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "pay-channel-or-sanctioned": 619,
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",
           "name": "United States",
-          "streams": 775
+          "streams": 689
         },
         {
           "code": "in",
           "name": "India",
-          "streams": 554
+          "streams": 551
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 166
+          "streams": 144
         },
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 153
-        },
-        {
-          "code": "fr",
-          "name": "France",
-          "streams": 137
+          "streams": 119
         },
         {
           "code": "ru",
           "name": "Russia",
-          "streams": 115
-        },
-        {
-          "code": "es",
-          "name": "Spain",
-          "streams": 114
+          "streams": 112
         },
         {
           "code": "cl",
           "name": "Chile",
-          "streams": 109
+          "streams": 108
         },
         {
           "code": "do",
@@ -969,9 +963,19 @@
           "streams": 106
         },
         {
+          "code": "pe",
+          "name": "Peru",
+          "streams": 98
+        },
+        {
           "code": "tr",
           "name": "Turkiye",
-          "streams": 103
+          "streams": 98
+        },
+        {
+          "code": "br",
+          "name": "Brazil",
+          "streams": 91
         }
       ],
       "playlist_files": 1,
