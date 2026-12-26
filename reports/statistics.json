@@ -1,5 +1,5 @@
 {
-  "reference_time": "2026-12-26T07:58:30Z",
+  "reference_time": "2026-12-26T10:07:05Z",
   "records": {
     "approved": 865,
     "pending": 5,
@@ -10,12 +10,12 @@
   "countries": 104,
   "languages": 66,
   "categories": 15,
-  "verified_playlist_channels": 602,
+  "verified_playlist_channels": 603,
   "playlist_files": 558,
   "latest_run": {
-    "run_id": "run-20261226T074944Z",
-    "started_at": "2026-12-26T07:49:44Z",
-    "finished_at": "2026-12-26T07:58:30Z",
+    "run_id": "run-20261226T095815Z",
+    "started_at": "2026-12-26T09:58:15Z",
+    "finished_at": "2026-12-26T10:07:05Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 865,
     "by_status": {
@@ -23,29 +23,29 @@
       "GEO_RESTRICTED": 72,
       "INVALID_STREAM": 7,
       "TIMEOUT": 31,
-      "UNAVAILABLE": 93,
-      "UNKNOWN": 63,
-      "VERIFIED_WORKING": 597
+      "UNAVAILABLE": 96,
+      "UNKNOWN": 62,
+      "VERIFIED_WORKING": 595
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 597,
-    "UNAVAILABLE": 93,
+    "VERIFIED_WORKING": 595,
+    "UNAVAILABLE": 96,
     "GEO_RESTRICTED": 72,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
     "TIMEOUT": 31,
     "INVALID_STREAM": 7,
     "UNSUPPORTED": 0,
-    "UNKNOWN": 63,
+    "UNKNOWN": 62,
     "NOT_TESTED": 0
   },
   "display_status_counts": {
     "currently-failing": 9,
     "geo-restricted": 39,
-    "previously-working": 32,
+    "previously-working": 34,
     "unknown": 4,
-    "verified-recently": 597
+    "verified-recently": 595
   },
   "per_country": {
     "ae": {
@@ -901,34 +901,34 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 681,
-      "verified": 602,
-      "not_verified": 79,
+      "verified": 603,
+      "not_verified": 78,
       "with_measured_quality": 612,
       "per_quality": {
-        "1080p": 337,
+        "1080p": 336,
         "4k": 1,
-        "720p": 203,
+        "720p": 204,
         "sd": 71
       }
     },
     "community": {
-      "published": 6573,
-      "verified": 5375,
-      "untested": 1198,
-      "held_back_after_failed_check": 3034,
-      "never_checked": 1594,
+      "published": 6340,
+      "verified": 5386,
+      "untested": 954,
+      "held_back_after_failed_check": 3273,
+      "never_checked": 1344,
       "catalog_streams": 11300,
       "catalog_built_at": "2026-12-26T01:28:14Z",
       "verified_days": 7,
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 1343,
-        "invalid": 1566,
+        "intermittent": 1347,
+        "invalid": 1806,
         "restricted": 576,
-        "unknown": 1945,
-        "unreachable": 1545,
-        "working": 4321
+        "unknown": 1695,
+        "unreachable": 1544,
+        "working": 4328
       },
       "removed_at_generation": {
         "official-duplicate": 4
@@ -937,7 +937,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 1559
+          "streams": 1531
         },
         {
           "code": "in",
@@ -947,32 +947,32 @@
         {
           "code": "uk",
           "name": "United Kingdom",
-          "streams": 296
+          "streams": 271
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 218
+          "streams": 204
         },
         {
           "code": "de",
           "name": "Germany",
-          "streams": 200
-        },
-        {
-          "code": "es",
-          "name": "Spain",
-          "streams": 177
-        },
-        {
-          "code": "ca",
-          "name": "Canada",
-          "streams": 173
+          "streams": 169
         },
         {
           "code": "do",
           "name": "Dominican Republic",
           "streams": 163
+        },
+        {
+          "code": "es",
+          "name": "Spain",
+          "streams": 162
+        },
+        {
+          "code": "ca",
+          "name": "Canada",
+          "streams": 155
         },
         {
           "code": "ru",
