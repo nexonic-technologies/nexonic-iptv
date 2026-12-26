@@ -18,6 +18,7 @@ from .config import ConfigError
 ROOT = Path(__file__).resolve().parent.parent
 EXTRAS_FILE = ROOT / "config" / "extras.toml"
 EXCLUSIONS_FILE = ROOT / "data" / "extra-exclusions.yaml"
+RADIO_OVERRIDES_FILE = ROOT / "data" / "radio-overrides.yaml"
 
 DEFAULT_MEDIA_SEARCHES = (
     {"q": "public domain feature film", "genre": "films"},
@@ -140,4 +141,34 @@ def load_exclusions(path: Path | None = None) -> dict[str, frozenset[str]]:
         if not isinstance(values, list) or not all(isinstance(v, str) for v in values):
             raise ValueError(f"{path.name}: {key} must be a list of strings")
         out[key] = frozenset(v.lower() for v in values)
+    return out
+
+
+def load_radio_overrides(path: Path | None = None) -> dict[str, dict]:
+    """{station id: corrected fields} from ``data/radio-overrides.yaml``; corrections a station asked for.
+
+    Each entry has any of name, url (https), language and tags, plus source: where the correction was checked.
+    """
+    path = path or RADIO_OVERRIDES_FILE
+    raw = (yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else None) or {}
+    if not isinstance(raw, dict):
+        raise ValueError(f"{path.name}: must be a mapping of station ids")
+    out = {}
+    for sid, item in raw.items():
+        if not isinstance(sid, str) or not isinstance(item, dict):
+            raise ValueError(f"{path.name}: {sid!r} must be a station id with a mapping")
+        if set(item) - {"name", "url", "language", "tags", "source"} or not set(item) - {"source"}:
+            raise ValueError(f"{path.name}: {sid} takes name, url, language, tags and source")
+        for key in ("name", "url", "language", "source"):
+            value = item.get(key)
+            if key == "source" and not value:
+                raise ValueError(f"{path.name}: {sid} needs a source")
+            if value is not None and (not isinstance(value, str) or not value.strip() or '"' in value or "\n" in value):
+                raise ValueError(f"{path.name}: {sid}: {key} must be a plain text")
+        if "url" in item and (not item["url"].startswith("https://") or any(c.isspace() for c in item["url"])):
+            raise ValueError(f"{path.name}: {sid}: url must be an https address")
+        tags = item.get("tags", [])
+        if not isinstance(tags, list) or not all(isinstance(t, str) and '"' not in t for t in tags):
+            raise ValueError(f"{path.name}: {sid}: tags must be a list of texts")
+        out[sid.lower()] = item
     return out

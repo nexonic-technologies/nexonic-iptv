@@ -85,6 +85,11 @@ GENRE_LABELS = {
     "war": "War",
     "documentary": "Documentary",
     "family": "Family",
+    "history": "History",
+    "education": "Education",
+    "science": "Science",
+    "silent": "Silent films",
+    "short": "Short films",
 }
 # Formats a player can open, best first: H.264 MP4 derivatives, other MPEG-4, the small 512Kb derivative.
 FORMAT_RANK = {"h.264": 0, "h.264 hd": 0, "h.264 ia": 0, "mpeg4": 1, "512kb mpeg4": 2}

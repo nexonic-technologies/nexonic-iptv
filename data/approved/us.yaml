@@ -586,3 +586,227 @@ channels:
     notes: 'Pending: stored URL fails (segments HTTP 404); cbsnews.com/live describes CBS News 24/7 as free to watch but names
       no stream host. Maintainer must supply the current official stream URL and confirm no login is needed.'
     rejection_reason: ''
+- id: botflix-tv-us
+  name: Botflix TV
+  broadcaster: Botflix
+  country: us
+  languages:
+  - en
+  categories:
+  - entertainment
+  description: Robot sitcoms, parody commercials and shorts from a computer-animated city. Live around the clock.
+  website: https://botflix.tv/watch/tv
+  stream:
+    url: https://hls.botflix.tv/tv/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/nexonic-technologies/nexonic-iptv/issues/53
+    evidence_url: https://botflix.tv/watch/tv
+    evidence_summary: 'Suggested in issue #53. Its own page plays this stream live, free and without login;
+      the host hls.botflix.tv is on the broadcaster''s own domain.'
+    evidence_checked: '2026-12-26'
+    notes: ''
+  epg_id: BotflixTV.us@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-28'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-26'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: ''
+    rejection_reason: ''
+- id: botflix-radioo-us
+  name: Botflix Radioo
+  broadcaster: Botflix
+  country: us
+  languages:
+  - en
+  categories:
+  - music
+  description: Computer-made robot pop, synth disco and glitch rock, live around the clock.
+  website: https://botflix.tv/watch/radioo
+  stream:
+    url: https://hls.botflix.tv/radioo/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/nexonic-technologies/nexonic-iptv/issues/54
+    evidence_url: https://botflix.tv/watch/radioo
+    evidence_summary: 'Suggested in issue #54. Its own page plays this stream live, free and without login;
+      the host hls.botflix.tv is on the broadcaster''s own domain.'
+    evidence_checked: '2026-12-26'
+    notes: ''
+  epg_id: BotflixRadioo.us@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-28'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-26'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: ''
+    rejection_reason: ''
+- id: vh010-robot-music-television-us
+  name: VH010 Robot Music Television
+  alt_names:
+  - Botflix VH010
+  - VH010
+  broadcaster: Botflix
+  country: us
+  languages:
+  - en
+  categories:
+  - music
+  description: Computer-made music videos, from pop and rock to electronic, live around the clock.
+  website: https://botflix.tv/watch/vh010
+  stream:
+    url: https://hls.botflix.tv/vh010/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/nexonic-technologies/nexonic-iptv/issues/55
+    evidence_url: https://botflix.tv/watch/vh010
+    evidence_summary: 'Suggested in issue #55. Its own page plays this stream live, free and without login;
+      the host hls.botflix.tv is on the broadcaster''s own domain.'
+    evidence_checked: '2026-12-26'
+    notes: ''
+  epg_id: VH010RobotMusicTelevision.us@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-23'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-26'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: ''
+    rejection_reason: ''
+- id: pleasant-programming-us
+  name: Pleasant Programming
+  alt_names:
+  - Pleasant Programming - The Robot Meditation Channel
+  broadcaster: Botflix
+  country: us
+  languages:
+  - en
+  categories:
+  - lifestyle
+  - music
+  description: Ambient music over calm, computer-made landscapes, live around the clock.
+  website: https://botflix.tv/watch/pleasant
+  stream:
+    url: https://hls.botflix.tv/pleasant-programming/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/nexonic-technologies/nexonic-iptv/issues/56
+    evidence_url: https://botflix.tv/watch/pleasant
+    evidence_summary: 'Suggested in issue #56. Its own page plays this stream live, free and without login;
+      the host hls.botflix.tv is on the broadcaster''s own domain.'
+    evidence_checked: '2026-12-26'
+    notes: ''
+  epg_id: PleasantProgrammingTheRobotMeditationChannel.us@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-25'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-26'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: ''
+    rejection_reason: ''
+- id: botflix-news-network-us
+  name: Botflix News Network
+  alt_names:
+  - BNN
+  broadcaster: Botflix
+  country: us
+  languages:
+  - en
+  categories:
+  - news
+  description: The day's headlines read by computer-generated robot presenters. The broadcaster says so on its page.
+  website: https://botflix.tv/watch/bnn
+  stream:
+    url: https://hls.botflix.tv/bnn/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/nexonic-technologies/nexonic-iptv/issues/57
+    evidence_url: https://botflix.tv/watch/bnn
+    evidence_summary: 'Suggested in issue #57. Its own page plays this stream live, free and without login;
+      the host hls.botflix.tv is on the broadcaster''s own domain.'
+    evidence_checked: '2026-12-26'
+    notes: ''
+  epg_id: BotflixNewsNetwork.us@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-08'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-26'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: ''
+    rejection_reason: ''
+- id: botflix-kids-us
+  name: Botflix Kids
+  broadcaster: Botflix
+  country: us
+  languages:
+  - en
+  categories:
+  - kids
+  description: Gentle songs and stories with four little robots, made for ages 2 to 5.
+  website: https://botflixkids.com/
+  stream:
+    url: https://hls.botflix.tv/kids/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/nexonic-technologies/nexonic-iptv/issues/52
+    evidence_url: https://botflixkids.com/
+    evidence_summary: 'Suggested in issue #52. Its own page plays this stream live, free and without login;
+      the host hls.botflix.tv is on the broadcaster''s own domain.'
+    evidence_checked: '2026-12-26'
+    notes: ''
+  epg_id: BotflixKids.us@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-08'
+  review:
+    status: approved
+    reviewer: Shahrukh Khalid
+    reviewed_at: '2026-12-26'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: ''
+    rejection_reason: ''

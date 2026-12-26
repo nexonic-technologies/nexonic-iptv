@@ -1,6 +1,24 @@
 # Changelog
 
 ## Unreleased
+- Working streams were marked as down when their server also has an IPv6 address: the checker tried only that one, and
+  the machines it runs on have no IPv6. It now tries IPv4 first and then the other addresses. This hid about 70
+  official channels, among them Das Erste, NDR, BR, RTL and TRT; they return after the next checks.
+- More channels: iptv-org entries without a database record are listed too (about 1,900, mostly free ad-supported
+  channels), streaming servers on their usual ports are accepted (about 700 streams, mostly small broadcasters), and
+  every channel keeps up to three streams, so another one takes over when the first stops. When the official stream of
+  a channel is down, a working community stream stands in.
+- Pay-TV removed: a server in the public lists carried whole pay packages (beIN, HBO, Sky, Canal+ and others). That
+  server, eight similar ones, pay channels by name and RT are no longer listed in any playlist. This takes out about
+  540 entries; they were never free offers.
+- More free films: the Internet Archive collections FedFlix, Universal Newsreels, AV Geeks, More Animation, Vintage
+  Cartoons, Academic Films and NASA are read as well, and every verification run now reads the next slice.
+- Botflix: Botflix TV, Radioo, VH010, Pleasant Programming, Botflix News Network and Botflix Kids are now reviewed
+  channels, each checked on the broadcaster's own page.
+- Every channel of China, the Dominican Republic and the Faroe Islands has its evidence page checked by hand
+  (`source.evidence_checked`).
+- `data/radio-overrides.yaml` keeps corrections that a radio station asked for, since the station list is refreshed from
+  an open directory every day. First entry: Romance106 (Cuba), now on its https address.
 - TV guide link in playlist headers: live TV playlists (official and community, all, verified, country, language,
   category and quality files) now name the guide as both `url-tvg` and `x-tvg-url`, since players read one or the
   other. A new `[guide] epg_url` setting in `config/extras.toml` names an outside XMLTV guide while no own guide is

@@ -83,6 +83,8 @@ relaxation for any source.
 - Logos are **not** included unless the owner permits reuse; the field stays empty.
 - A broadcaster can ask for its own logo to be used in the community tier; it goes in `data/logo-overrides.yaml`
   (iptv-org channel id, https URL and where the broadcaster asked) and replaces the iptv-org/database logo.
+- A radio station can ask for a corrected name, address, language or genre; it goes in `data/radio-overrides.yaml`
+  (station id, https URL and where it was checked) and is applied at every playlist build.
 - Unknown facts are written as `unknown`, never guessed.
 
 ## 6. Geographic restrictions

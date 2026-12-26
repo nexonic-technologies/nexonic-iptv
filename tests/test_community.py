@@ -134,7 +134,7 @@ def test_each_filter_drops_what_it_should_and_the_report_counts_them(sources):
             extinf("Pipe.de@SD", "Pipe", "https://cdn.f.test/index.m3u8|User-Agent=x"),
             extinf("Token.de@SD", "Token", "https://cdn.g.test/index.m3u8?token=abc"),
             extinf("Ip.de@SD", "Ip", "http://93.184.216.34/index.m3u8"),
-            extinf("Port.de@SD", "Port", "http://cdn.h.test:8081/index.m3u8"),
+            extinf("Port.de@SD", "Port", "http://cdn.h.test:25461/index.m3u8"),
             extinf("Rtmp.de@SD", "Rtmp", "rtmp://cdn.i.test/live"),
             extinf("File.de@SD", "File", "https://cdn.j.test/movie.mp4"),
             extinf("Rt.ru@SD", "Rt", "https://cdn.k.test/index.m3u8"),
@@ -156,7 +156,7 @@ def test_each_filter_drops_what_it_should_and_the_report_counts_them(sources):
     assert after["not-nsfw-or-blocklisted"] == 15  # nsfw flag, dmca blocklist and xxx category
     assert after["not-closed"] == 14
     assert after["no-special-headers"] == 11
-    assert after["url-policy"] == 7  # token, IP host, port 8081 and rtmp
+    assert after["url-policy"] == 7  # token, IP host, port 25461 and rtmp
     assert after["hls-or-dash"] == 6
     assert after["policy-exclusions"] == 5  # sanctioned broadcaster
     assert after["adult-screening-pass"] == 3  # strong term rejected, weak term quarantined
@@ -167,6 +167,55 @@ def test_each_filter_drops_what_it_should_and_the_report_counts_them(sources):
     assert d["adult-screening-reject"] == 1 and d["adult-screening-quarantine"] == 1
     assert d["community-exclusion"] == 1 and d["unknown-country"] == 1
     assert rep["catalog"] == 1
+
+
+def test_entries_without_a_database_record_are_listed_by_name_and_country(sources):
+    sources.channels = [chan("Known.uk", "Known TV", country="UK"), chan("Bad.uk", "Blocked TV", country="UK")]
+    sources.feeds = [feed("Known.uk"), feed("Bad.uk")]
+    sources.blocked = [["Bad.uk", "dmca", "https://example.test/issue/1"]]
+    sources.files = {
+        "uk.m3u": [extinf("Known.uk@SD", "Known", "https://k.test/i.m3u8")],
+        "uk_free.m3u": [
+            extinf("", "Fishing TV (720p) [Geo-blocked]", "https://f.test/i.m3u8"),
+            extinf("", "Known TV", "https://k2.test/i.m3u8"),  # already there with its record
+            extinf("", "Blocked TV", "https://b.test/i.m3u8"),
+            extinf("", "HBO", "https://h.test/i.m3u8"),
+        ],
+    }
+    cat, _ = sources.build()
+    assert names(cat) == {"Known TV", "Fishing TV"}
+    row = next(c.CStream(*r) for r in cat["streams"] if r[3] == "Fishing TV")
+    assert (row.ch, row.cc, row.lg, row.ct, row.q) == ("nx-fishing-tv.uk", "uk", [], ["general"], 720)
+    assert row.fl == c.FLAG_GEO_BLOCKED
+    cat, _ = sources.build(cfg=CommunityConfig(include_unlisted=False))
+    assert names(cat) == {"Known TV"}
+
+
+@pytest.mark.parametrize(
+    ("name", "host", "refused"),
+    [
+        ("beIN Sports 1", "tv.example.org", True),
+        ("beIN SPORTS XTRA", "bein-xtra-bein.amagi.tv", False),  # the free, ad-supported channel
+        ("Local News", "edge02.cdn.omxx.net", True),  # a server that carries whole pay-TV packages
+        ("RT DE", "tv.example.org", True),
+        ("RTS 1", "tv.example.org", False),
+        ("Discovery Channel", "streaming.aurora.enhanced.live", False),  # free in Italy, from the broadcaster
+        ("TNT Kids TV", "tnt.ba", False),
+    ],
+)
+def test_pay_channels_and_rt_are_never_listed(name, host, refused):
+    row = stream(1)._replace(name=name, url=f"https://{host}/live/x.m3u8")
+    kept, removed = c.apply_tier_rules([row], c.OfficialContext(), c.Exclusions(), True)
+    assert (not kept) is refused and removed == ({"pay-channel-or-sanctioned": 1} if refused else {})
+
+
+def test_a_working_community_stream_stands_in_for_a_failing_official_one(dataset):
+    record = make(id="off", name="Official", epg_id="Off.de", **{"stream.url": "https://down.test/o.m3u8"})
+    records = load_records(dataset([record]))
+    assert c.official_context(records).overlap("Off.de", "de", "Official", "https://other.test/1.m3u8") == "channel"
+    away = c.official_context(records, {"off"})
+    assert away.overlap("Off.de", "de", "Official", "https://other.test/1.m3u8") is None
+    assert away.overlap("Off.de", "de", "Official", "https://down.test/o.m3u8") == "stream"
 
 
 def test_adult_screening_reuses_the_moderation_module(sources):
@@ -292,9 +341,12 @@ def test_duplicates_inside_the_tier(sources):
         ]
     }
     cat, rep = sources.build()
-    got = {r[1]: r[4] for r in cat["streams"]}
+    assert len([r for r in cat["streams"] if r[1] == "A.de"]) == 3  # the best one and its spares
+    assert rep["deduplicated"]["duplicate-url"] == 1
+    cat1, rep1 = sources.build(cfg=CommunityConfig(streams_per_channel=1))
+    got = {r[1]: r[4] for r in cat1["streams"]}
     assert got["A.de"] == "https://a.test/high.m3u8"  # best-ranked stream of the channel feed wins
-    assert rep["deduplicated"]["duplicate-channel"] == 2 and rep["deduplicated"]["duplicate-url"] == 1
+    assert rep1["deduplicated"]["duplicate-channel"] == 2
     cat2, _ = sources.build(cfg=CommunityConfig(streams_per_channel=2))
     assert sorted(r[4] for r in cat2["streams"] if r[1] == "A.de") == [
         "https://a.test/high.m3u8",
@@ -467,7 +519,9 @@ def test_rotation_prefers_never_checked_then_oldest(monkeypatch):
 
 
 def test_rotation_respects_failure_waiting_times_and_quarantine():
-    cfg = CommunityConfig(retry_failed_days=3, retry_quarantined_days=14, quarantine_failures=2)
+    cfg = CommunityConfig(
+        retry_failed_days=3, retry_quarantined_days=14, quarantine_failures=2, retry_failures_before=""
+    )
     a, b, q = stream(1), stream(2), stream(3)
     history = {
         a.id: rows(({"days": 1}, "U")),  # failed yesterday: waits
@@ -477,6 +531,25 @@ def test_rotation_respects_failure_waiting_times_and_quarantine():
     assert [s.id for s in c.select_for_check([a, b, q], history, NOW, cfg)] == [b.id]
     history[q.id] = rows(({"days": 20}, "U"), ({"days": 18}, "T"), ({"days": 16}, "U"))
     assert {s.id for s in c.select_for_check([a, b, q], history, NOW, cfg)} == {b.id, q.id}
+
+
+def test_failures_from_before_a_checker_fix_are_repeated_at_once():
+    a, b = stream(1), stream(2)
+    history = {a.id: rows(({"days": 2}, "U"), ({"days": 1}, "U")), b.id: rows(({"hours": 1}, "U"))}
+    cfg = CommunityConfig(retry_failures_before=iso(NOW - dt.timedelta(hours=2)))
+    assert [s.id for s in c.select_for_check([a, b], history, NOW, cfg)] == [a.id]
+
+
+def test_spare_streams_take_over_and_are_left_alone_while_the_first_works():
+    first, spare = stream(1), stream(1)._replace(id="Ch1.de~spare", url="http://spare.test/1.m3u8")
+    cfg = CommunityConfig()
+    works = {first.id: rows(({"days": 2}, "W"))}
+    assert [s.id for s in c.select_for_check([first, spare], works, NOW, cfg)] == [first.id]
+    down = {first.id: rows(({"days": 1}, "U"))}
+    assert [s.id for s in c.select_for_check([first, spare], down, NOW, cfg)][0] == spare.id
+    down[spare.id] = rows(({"hours": 1}, "W"))
+    best = c.best_of_channel(c.evaluate_streams([first, spare], down, cfg, NOW))
+    assert [(e.stream.id, e.state) for e in best] == [(spare.id, "verified")]
 
 
 def test_rotation_caps_total_and_per_host():
@@ -515,7 +588,13 @@ class FakeChecker:
 
 
 def seeded(tmp_path, n=5):
-    cat = {"schema": 1, "built_at": iso(NOW), "columns": c.COLUMNS, "streams": [list(stream(i)) for i in range(n)]}
+    cat = {
+        "schema": 1,
+        "built_at": iso(NOW),
+        "rules": c.catalog_rules(CommunityConfig()),
+        "columns": c.COLUMNS,
+        "streams": [list(stream(i)) for i in range(n)],
+    }
     path = tmp_path / "catalog.json"
     c.save_catalog(cat, path)
     return path, tmp_path / "history.json"

@@ -6,7 +6,7 @@
 | Level | Check | Failing outcome |
 |---:|---|---|
 | 1 | URL syntax and policy: http(s) only, no credentials, allowed ports (80/443/8080/8443), no IP-literal or internal hosts, no tokens, no known restream hosts | `INVALID_STREAM` |
-| 2 | DNS resolution; **every** resolved address must be globally routable | `UNAVAILABLE` / `INVALID_STREAM` (unsafe) |
+| 2 | DNS resolution; **every** resolved address must be globally routable. IPv4 is tried first, then the other addresses | `UNAVAILABLE` / `INVALID_STREAM` (unsafe) |
 | 3 | Bounded GET of the manifest (≤512 KiB), manual redirects (≤3), each hop re-validated (levels 1–2) | see table below |
 | 4 | HLS parse: master → lowest-bandwidth variant → media playlist with `EXT-X-TARGETDURATION` and ≥1 segment; DASH MPD sanity; DRM detection | `INVALID_STREAM`, `UNSUPPORTED` |
 | 5 | `Range` read of ≤188 KiB of the newest segment; must look like MPEG-TS, fMP4, ADTS or ID3. Optional FFprobe probe (`--ffprobe`) of the media playlist | `INVALID_STREAM` |

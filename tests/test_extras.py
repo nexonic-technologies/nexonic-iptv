@@ -7,7 +7,7 @@ import pytest
 
 from nexonic import finder, guide, m3u, openmedia, radio
 from nexonic.config import ConfigError
-from nexonic.extras_config import ExtrasConfig, GuideConfig, MediaConfig, RadioConfig, load_extras
+from nexonic.extras_config import ExtrasConfig, GuideConfig, MediaConfig, RadioConfig, load_extras, load_radio_overrides
 
 NOW = dt.datetime(2026, 11, 14, 12, tzinfo=dt.UTC)
 
@@ -170,3 +170,42 @@ def test_radio_drops_click_tracking_from_addresses():
     assert radio.strip_tracking(clean + "?id=7") == clean + "?id=7"
     row = radio.row_of({"stationuuid": "a", "name": "A", "url_resolved": clean + "?utm_source=chatgpt.com"})
     assert row[2] == clean
+
+
+def test_radio_overrides_correct_a_station(tmp_path):
+    path = tmp_path / "s.json"
+    radio.refresh(
+        RadioConfig(), now=NOW, path=path, fetcher=lambda *a, **k: [station(0), station(1)], log=lambda _m: None
+    )
+    sid = radio.load(path)["rows"][0][0]
+    fixes = tmp_path / "o.yaml"
+    fixes.write_text(
+        f"{sid}:\n  name: New name\n  url: https://new.example.org/live.mp3\n  tags: [jazz]\n  source: its website\n",
+        encoding="utf-8",
+    )
+    plan = radio.plan_radio(radio.load(path), RadioConfig(), overrides=load_radio_overrides(fixes))
+    first, second = m3u.parse(plan.files["playlists/radio/all.m3u"])
+    assert (first.title, first.url) == ("New name", "https://new.example.org/live.mp3")
+    assert first.attrs["x-genre"] == "jazz" and first.attrs["tvg-id"] == f"radio-{sid}"
+    assert second.title != "New name"
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "x:\n  url: http://a.example.org/a\n  source: s\n",
+        "x:\n  name: A\n",
+        "x:\n  logo: A\n  source: s\n",
+        "x:\n  source: s\n",
+        "- x\n",
+    ],
+)
+def test_radio_overrides_are_validated(tmp_path, text):
+    fixes = tmp_path / "o.yaml"
+    fixes.write_text(text, encoding="utf-8")
+    with pytest.raises(ValueError):
+        load_radio_overrides(fixes)
+
+
+def test_shipped_radio_overrides_load():
+    assert all(v["source"] for v in load_radio_overrides().values())

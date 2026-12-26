@@ -13,6 +13,8 @@ import tomllib
 from dataclasses import dataclass, field, fields
 from pathlib import Path
 
+from .timeutil import parse_iso
+
 REPO = os.environ.get("NEXONIC_REPO", "nexonic-technologies/nexonic-iptv")
 SITE_URL = os.environ.get("NEXONIC_SITE_URL", "https://nexonic-technologies.github.io/nexonic-iptv").rstrip("/")
 RAW_BASE = os.environ.get("NEXONIC_RAW_BASE", f"https://raw.githubusercontent.com/{REPO}/main").rstrip("/")
@@ -171,10 +173,11 @@ class CommunityConfig:
     enabled: bool = True
     refresh_max_age_hours: float = 20.0  # the catalogue is rebuilt by the daily run when older than this
     min_catalog_ratio: float = 0.5  # a rebuilt catalogue smaller than this share of the last good one is rejected
-    streams_per_channel: int = 1  # best-ranked streams kept per channel feed (1 = one stream per channel identity)
+    streams_per_channel: int = 3  # best-ranked streams kept per channel feed; only the best working one is published
+    include_unlisted: bool = True  # iptv-org entries without a database record (many free ad-supported channels)
     allow_restream_hosts: bool = True  # known restream hosts may be listed and checked in this tier (never tokens)
     # Rotating, budgeted validation
-    max_checks_per_run: int = 5000
+    max_checks_per_run: int = 9000
     run_budget_seconds: float = 1500.0  # no new community check is started after this
     total_deadline_minutes: float = 44.0  # ... nor after this many minutes since scripts/verify.py started
     concurrency: int = 32
@@ -183,10 +186,12 @@ class CommunityConfig:
     retries: int = 0
     backoff_base: float = 1.0
     per_host_interval: float = 1.0  # minimum seconds between requests to the same host
-    max_per_host_per_run: int = 100  # one CDN carrying hundreds of channels cannot use the whole budget
+    max_per_host_per_run: int = 250  # one CDN carrying hundreds of channels cannot use the whole budget
     channel_timeout: float = 30.0
     retry_failed_days: int = 3  # a stream whose last check failed is not re-checked before this
     retry_quarantined_days: int = 14
+    # A failed check older than this (ISO date and time, UTC) does not wait: set after the checker itself was fixed.
+    retry_failures_before: str = "2026-12-28T00:00:00Z"
     history_per_stream: int = 8
     # Lifecycle (nexonic/lifecycle.py) with thresholds suited to one check every few days
     min_recheck_hours: float = 20.0  # a stream checked more recently than this is not due again
@@ -211,6 +216,13 @@ def _default_vod_collections() -> list[dict]:
         {"id": "short_films", "kind": "movie", "genre": "short"},
         {"id": "prelinger", "kind": "movie", "genre": "documentary"},
         {"id": "classic_tv", "kind": "series"},
+        {"id": "FedFlix", "kind": "movie", "genre": "documentary"},
+        {"id": "universal_newsreels", "kind": "movie", "genre": "history"},
+        {"id": "avgeeks", "kind": "movie", "genre": "documentary"},
+        {"id": "more_animation", "kind": "movie", "genre": "animation"},
+        {"id": "vintage_cartoons", "kind": "movie", "genre": "animation"},
+        {"id": "culturalandacademicfilms", "kind": "movie", "genre": "education"},
+        {"id": "nasa", "kind": "movie", "genre": "science"},
     ]
 
 
@@ -219,16 +231,16 @@ class VodConfig:
     """Free VOD tier (nexonic/vod.py): Internet Archive public-domain and openly licensed films and TV."""
 
     enabled: bool = True
-    refresh_max_age_hours: float = 20.0
+    refresh_max_age_hours: float = 5.0  # every verification run reads the next slice
     timeout: float = 30.0
     retries: int = 3
     backoff_base: float = 2.0
     request_interval: float = 1.0  # seconds between requests to archive.org
     rows_per_page: int = 200
     search_pages_per_run: int = 10  # advancedsearch pages read per run, across all collections
-    metadata_per_run: int = 400  # item metadata documents read per run (the daily slice)
+    metadata_per_run: int = 600  # item metadata documents read per run (the daily slice)
     run_budget_seconds: float = 600.0
-    max_items: int = 20000  # items kept in state/vod/items.json
+    max_items: int = 30000  # items kept in state/vod/items.json
     rescan_days: int = 14  # a finished collection search starts over after this many days
     allow_weak_terms: bool = False  # titles with words such as "love" or "night" go to manual review unless true
     total_deadline_minutes: float = 48.0  # no VOD request is made after this many minutes since verify.py started
@@ -269,6 +281,8 @@ def _fill(cls, raw: dict, where: str):
         elif isinstance(current, float):
             ok = isinstance(value, int | float) and not isinstance(value, bool)
             value = float(value) if ok else value
+        elif isinstance(current, str):
+            ok = isinstance(value, str)
         else:
             ok = isinstance(value, list)
         if not ok:
@@ -423,6 +437,11 @@ def _check(cfg: PipelineConfig) -> None:
             raise ConfigError(f"{name} must not be negative")
     if not 0 < c.min_catalog_ratio <= 1:
         raise ConfigError("community.min_catalog_ratio must be between 0 (exclusive) and 1")
+    if c.retry_failures_before:
+        try:
+            parse_iso(c.retry_failures_before)
+        except (TypeError, ValueError) as exc:
+            raise ConfigError("community.retry_failures_before must be an ISO date and time") from exc
     if c.streams_per_channel > 5:
         raise ConfigError("community.streams_per_channel must be at most 5")
     _check_vod(vod)

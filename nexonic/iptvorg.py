@@ -203,6 +203,39 @@ PAID_HOST_PATTERNS = re.compile(r"(antenaplay\.ro|telewebion\.ir)$", re.I)
 PAID_NAME_TERMS = ("fox news channel", "fox business", "formula 1", "f1 ")
 
 
+# Servers in public lists that carry whole pay-TV packages (beIN, HBO, Sky, Canal+ ...). Nothing on them is listed, not
+# even the free channels, because the same server gives both.
+PAY_TV_SERVERS = re.compile(
+    r"(^|\.)(omxx\.net|rundle\.tv|onnethn\.com|ranapkz\.site|hopslan\.com|iptv-24\.net|mangeinde4\.lat|rezofoot\.tv"
+    r"|(r|n-5-\d)\.(eu|il)\.cdn-redge\.media)$"
+)
+# Channels sold only by subscription, by the start of their name. Their streams in public lists are not free offers.
+PAY_CHANNEL_RE = re.compile(
+    r"^(osn|bein|hbo|cinemax|showtime|starz|dazn|canal\+|cine\+|sky (sports?|cinema|movies|uno|atlantic|arte|crime|serie|"
+    r"primafila|documentar|investigation)|espn|eurosport|supersport|premier sports|ziggo sport|viaplay|v (sport|film|"
+    r"series)|rmc sport|digi sport|polsat sport|tnt( sports?| \(west\))?$|tnt sports|nfl (redzone|network)|mlb network|"
+    r"nba tv|star sports|star (movies|world)|sony (ten|sports|max|sab|pix)|axn|cartoon network|cartoonito|nickelodeon|"
+    r"nick jr|nicktoons|disney (channel|junior|jr|xd)|discovery (channel|science|family|kids)|national geographic|"
+    r"nat geo|animal planet|tlc|hgtv|warner (tv|channel)|filmbox|syfy|fx$|movistar|planete\+|ppv)",
+    re.IGNORECASE,
+)
+# Free, ad-supported channels of the same brands ("beIN SPORTS XTRA", "Nickelodeon Pluto TV") come from these services
+# and from the broadcasters' own servers.
+FREE_AD_SUPPORTED_HOSTS = re.compile(
+    r"(^|\.)(jmp2\.uk|amagi\.tv|wurl\.(tv|com)|cloudfront\.net|akamaized\.net|frequency\.stream|tubi\.io|sofast\.tv|"
+    r"ottera\.tv|xumo\.com|nbcuni\.com|transmit\.live|enhanced\.live)$"
+)
+RT_RE = re.compile(r"^rt( (de|france|india|balkan|uk|america|en espanol|arabic|documentary|doc))?$", re.IGNORECASE)
+RT_HOST_RE = re.compile(r"(^|\.)rttv\.com$")
+
+
+def not_free_or_sanctioned(name: str, host: str) -> bool:
+    """A pay channel, a server of pay-TV packages, or an RT outlet: never listed in the community tier."""
+    if PAY_TV_SERVERS.search(host) or RT_HOST_RE.search(host) or RT_RE.match(name):
+        return True
+    return bool(PAY_CHANNEL_RE.match(name)) and not FREE_AD_SUPPORTED_HOSTS.search(host)
+
+
 def slug(text: str) -> str:
     t = unicodedata.normalize("NFKD", text)
     t = "".join(c for c in t if not unicodedata.combining(c)).lower()
@@ -230,6 +263,11 @@ def parse_streams(path: Path):
             i = j + 1
         else:
             i += 1
+
+
+def plain_title(title: str) -> str:
+    """The channel name without iptv-org's "(720p)" and "[Not 24/7]" style labels."""
+    return re.sub(r"\s*(\(\d{3,4}[pi]\)|\[[^\]]*\])", "", title).strip()
 
 
 def resolution_rank(title: str) -> int:

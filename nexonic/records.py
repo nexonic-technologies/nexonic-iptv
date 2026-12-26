@@ -14,6 +14,7 @@ from .models import Channel, ReviewStatus
 from .status import CheckResult
 
 ROOT = Path(__file__).resolve().parent.parent
+SAFE_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the same safe loader, in C where available
 DATA = ROOT / "data"
 STATE = ROOT / "state"
 HISTORY_FILE = STATE / "history.json"
@@ -51,7 +52,7 @@ def load_records(data_dir: Path = DATA) -> LoadResult:
         for path in sorted(folder.rglob("*.yaml")):
             rel = path.relative_to(data_dir).as_posix()
             try:
-                raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+                raw = yaml.load(path.read_text(encoding="utf-8"), Loader=SAFE_LOADER) or {}  # noqa: S506
             except yaml.YAMLError as exc:
                 out.errors.append({"file": rel, "error": f"YAML error: {exc}"})
                 continue

@@ -505,6 +505,13 @@ def test_vod_and_community_defaults_match_the_shipped_file():
         "short_films",
         "prelinger",
         "classic_tv",
+        "FedFlix",
+        "universal_newsreels",
+        "avgeeks",
+        "more_animation",
+        "vintage_cartoons",
+        "culturalandacademicfilms",
+        "nasa",
     ]
 
 
