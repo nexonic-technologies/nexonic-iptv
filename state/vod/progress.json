@@ -1,14 +1,14 @@
 {
  "counters": {
-  "metadata_read": 314,
+  "metadata_read": 329,
   "rejected": {
-   "adult-screening": 114,
-   "no-open-licence": 353
+   "adult-screening": 107,
+   "no-open-licence": 629
   },
   "searched_pages": 10,
-  "seen": 1620
+  "seen": 1746
  },
- "last_run": "2026-12-26T08:06:01Z",
+ "last_run": "2026-12-26T17:10:42Z",
  "schema": 1,
  "views": {
   "Comedy_Films|cc": {
@@ -33,12 +33,12 @@
   "FedFlix|cc": {
    "done": false,
    "found": 5948,
-   "page": 3,
+   "page": 4,
    "rejected": {
-    "adult-screening": 3,
-    "no-open-licence": 138
+    "adult-screening": 7,
+    "no-open-licence": 194
    },
-   "seen": 400
+   "seen": 600
   },
   "FedFlix|rights": {
    "done": true,
@@ -110,14 +110,15 @@
    "seen": 7
   },
   "avgeeks|cc": {
-   "done": false,
+   "done": true,
+   "done_at": "2026-12-26T17:10:42Z",
    "found": 414,
    "page": 3,
    "rejected": {
     "adult-screening": 9,
     "no-open-licence": 90
    },
-   "seen": 400
+   "seen": 414
   },
   "avgeeks|rights": {
    "done": true,
@@ -186,31 +187,32 @@
   "culturalandacademicfilms|cc": {
    "done": false,
    "found": 8508,
-   "page": 2,
+   "page": 3,
    "rejected": {
-    "adult-screening": 36
+    "adult-screening": 56,
+    "no-open-licence": 1
    },
-   "seen": 200
+   "seen": 400
   },
   "culturalandacademicfilms|rights": {
    "done": false,
    "found": 26128,
-   "page": 2,
+   "page": 3,
    "rejected": {
-    "adult-screening": 31,
-    "no-open-licence": 15
+    "adult-screening": 48,
+    "no-open-licence": 16
    },
-   "seen": 200
+   "seen": 400
   },
   "feature_films|cc": {
    "done": false,
    "found": 9204,
-   "page": 13,
+   "page": 14,
    "rejected": {
-    "adult-screening": 113,
-    "no-open-licence": 1349
+    "adult-screening": 135,
+    "no-open-licence": 1390
    },
-   "seen": 2400
+   "seen": 2600
   },
   "feature_films|rights": {
    "done": true,
@@ -240,14 +242,15 @@
    "seen": 0
   },
   "more_animation|cc": {
-   "done": false,
+   "done": true,
+   "done_at": "2026-12-26T17:10:42Z",
    "found": 537,
    "page": 3,
    "rejected": {
-    "adult-screening": 16,
-    "no-open-licence": 167
+    "adult-screening": 21,
+    "no-open-licence": 173
    },
-   "seen": 400
+   "seen": 537
   },
   "more_animation|rights": {
    "done": true,
@@ -262,12 +265,12 @@
   "nasa|cc": {
    "done": false,
    "found": 719,
-   "page": 2,
+   "page": 3,
    "rejected": {
-    "adult-screening": 4,
-    "no-open-licence": 4
+    "adult-screening": 9,
+    "no-open-licence": 6
    },
-   "seen": 200
+   "seen": 400
   },
   "nasa|rights": {
    "done": false,
@@ -277,15 +280,13 @@
    "seen": 0
   },
   "prelinger|cc": {
-   "done": true,
-   "done_at": "2026-12-12T16:24:53Z",
-   "found": 1914,
-   "page": 10,
+   "done": false,
+   "found": 1935,
+   "page": 2,
    "rejected": {
-    "adult-screening": 1,
-    "no-open-licence": 1873
+    "no-open-licence": 198
    },
-   "seen": 1914
+   "seen": 200
   },
   "prelinger|rights": {
    "done": true,
@@ -298,15 +299,14 @@
    "seen": 64
   },
   "short_films|cc": {
-   "done": true,
-   "done_at": "2026-12-12T16:24:53Z",
-   "found": 3440,
-   "page": 18,
+   "done": false,
+   "found": 3437,
+   "page": 2,
    "rejected": {
-    "adult-screening": 161,
-    "no-open-licence": 780
+    "adult-screening": 34,
+    "no-open-licence": 129
    },
-   "seen": 3440
+   "seen": 200
   },
   "short_films|rights": {
    "done": true,
@@ -340,14 +340,15 @@
    "seen": 7
   },
   "universal_newsreels|cc": {
-   "done": false,
+   "done": true,
+   "done_at": "2026-12-26T17:10:42Z",
    "found": 595,
    "page": 3,
    "rejected": {
     "adult-screening": 1,
-    "no-open-licence": 392
+    "no-open-licence": 587
    },
-   "seen": 400
+   "seen": 595
   },
   "universal_newsreels|rights": {
    "done": true,
