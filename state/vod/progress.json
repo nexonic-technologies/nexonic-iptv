@@ -1,14 +1,14 @@
 {
  "counters": {
-  "metadata_read": 2,
+  "metadata_read": 238,
   "rejected": {
-   "adult-screening": 69,
-   "no-open-licence": 1254
+   "adult-screening": 40,
+   "no-open-licence": 549
   },
   "searched_pages": 10,
-  "seen": 2000
+  "seen": 1203
  },
- "last_run": "2026-12-25T18:06:38Z",
+ "last_run": "2026-12-26T01:39:21Z",
  "schema": 1,
  "views": {
   "Comedy_Films|cc": {
@@ -29,6 +29,24 @@
    "page": 1,
    "rejected": {},
    "seen": 3
+  },
+  "FedFlix|cc": {
+   "done": false,
+   "found": 5948,
+   "page": 2,
+   "rejected": {
+    "adult-screening": 1,
+    "no-open-licence": 74
+   },
+   "seen": 200
+  },
+  "FedFlix|rights": {
+   "done": true,
+   "done_at": "2026-12-26T01:39:21Z",
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
   },
   "Film_Noir|cc": {
    "done": true,
@@ -91,6 +109,24 @@
    },
    "seen": 7
   },
+  "avgeeks|cc": {
+   "done": false,
+   "found": 414,
+   "page": 2,
+   "rejected": {
+    "adult-screening": 7,
+    "no-open-licence": 88
+   },
+   "seen": 200
+  },
+  "avgeeks|rights": {
+   "done": true,
+   "done_at": "2026-12-26T01:39:21Z",
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
+  },
   "classic_cartoons|cc": {
    "done": true,
    "done_at": "2026-12-19T16:16:49Z",
@@ -147,15 +183,29 @@
    "rejected": {},
    "seen": 0
   },
+  "culturalandacademicfilms|cc": {
+   "done": false,
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
+  },
+  "culturalandacademicfilms|rights": {
+   "done": false,
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
+  },
   "feature_films|cc": {
    "done": false,
    "found": 9204,
-   "page": 11,
+   "page": 12,
    "rejected": {
-    "adult-screening": 69,
-    "no-open-licence": 1254
+    "adult-screening": 89,
+    "no-open-licence": 1311
    },
-   "seen": 2000
+   "seen": 2200
   },
   "feature_films|rights": {
    "done": true,
@@ -179,6 +229,40 @@
   "film_noir|rights": {
    "done": true,
    "done_at": "2026-10-28T04:22:06Z",
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
+  },
+  "more_animation|cc": {
+   "done": false,
+   "found": 537,
+   "page": 2,
+   "rejected": {
+    "adult-screening": 5,
+    "no-open-licence": 137
+   },
+   "seen": 200
+  },
+  "more_animation|rights": {
+   "done": true,
+   "done_at": "2026-12-26T01:39:21Z",
+   "found": 3,
+   "page": 1,
+   "rejected": {
+    "adult-screening": 1
+   },
+   "seen": 3
+  },
+  "nasa|cc": {
+   "done": false,
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
+  },
+  "nasa|rights": {
+   "done": false,
    "found": 0,
    "page": 1,
    "rejected": {},
@@ -246,6 +330,41 @@
     "no-open-licence": 2
    },
    "seen": 7
+  },
+  "universal_newsreels|cc": {
+   "done": false,
+   "found": 595,
+   "page": 2,
+   "rejected": {
+    "adult-screening": 1,
+    "no-open-licence": 192
+   },
+   "seen": 200
+  },
+  "universal_newsreels|rights": {
+   "done": true,
+   "done_at": "2026-12-26T01:39:21Z",
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
+  },
+  "vintage_cartoons|cc": {
+   "done": false,
+   "found": 216,
+   "page": 2,
+   "rejected": {
+    "adult-screening": 5,
+    "no-open-licence": 1
+   },
+   "seen": 200
+  },
+  "vintage_cartoons|rights": {
+   "done": false,
+   "found": 0,
+   "page": 1,
+   "rejected": {},
+   "seen": 0
   }
  }
 }
