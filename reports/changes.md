@@ -13,9 +13,9 @@
 | Published channels | 679 |
 | In verified playlist | 606 |
 | Quarantined | 153 |
-| Excluded approved records | 186 |
+| Excluded approved records | 188 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 2 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -31,7 +31,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 679 | 606 | 73 |
-| Community: verified | 5673 | 5673 | 0 |
+| Community: verified | 5671 | 5671 | 0 |
 | Community: untested | 554 | 0 | 554 |
 | Free VOD (items) | 12185 | n/a | n/a |
 
@@ -63,23 +63,31 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
-| moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| admitted | 672 |
+| aggregator-host | 1032 |
+| already-curated | 607 |
+| closed | 87 |
+| duplicate-channel-in-other-source | 167 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1449 |
+| host-not-owned-by-broadcaster | 9151 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
+| moderation-reject | 1 |
+| needs-special-headers | 1186 |
+| no-database-entry | 2801 |
+| nsfw-or-blocklisted | 9 |
+| sanctions-exclusion | 513 |
+| streams | 22627 |
+| subscription-service | 122 |
+| url-policy | 4756 |
+
+## New candidates discovered (not published) (2)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Radio Ticino Channel (`radio-ticino-channel-ch`) | ch | record: approved, kind: awaiting-first-check |
+| Radyo Gunes (`radyo-gunes-tr`) | tr | record: approved, kind: awaiting-first-check |
 
 ## Restored (verified again after quarantine) (2)
 

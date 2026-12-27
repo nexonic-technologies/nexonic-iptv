@@ -1081,7 +1081,8 @@ channels:
     rejection_reason: ''
 - id: district-of-columbia-network-us
   name: District of Columbia Network
-  alt_names: []
+  alt_names:
+  - DCN
   broadcaster: District of Columbia Network
   country: us
   languages:
@@ -1111,7 +1112,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-27'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

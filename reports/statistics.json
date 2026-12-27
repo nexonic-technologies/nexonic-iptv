@@ -1,12 +1,12 @@
 {
   "reference_time": "2026-12-26T22:54:20Z",
   "records": {
-    "approved": 865,
+    "approved": 867,
     "pending": 5,
     "rejected": 16
   },
   "published_channels": 679,
-  "excluded_approved": 186,
+  "excluded_approved": 188,
   "countries": 104,
   "languages": 66,
   "categories": 15,
@@ -912,8 +912,8 @@
       }
     },
     "community": {
-      "published": 6227,
-      "verified": 5673,
+      "published": 6225,
+      "verified": 5671,
       "untested": 554,
       "held_back_after_failed_check": 3388,
       "never_checked": 1190,
@@ -928,9 +928,11 @@
         "restricted": 380,
         "unknown": 1474,
         "unreachable": 1510,
-        "working": 4526
+        "working": 4524
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 2
+      },
       "top_countries": [
         {
           "code": "us",
@@ -950,7 +952,7 @@
         {
           "code": "it",
           "name": "Italy",
-          "streams": 198
+          "streams": 197
         },
         {
           "code": "do",

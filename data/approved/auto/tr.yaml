@@ -565,6 +565,46 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: radyo-gunes-tr
+  name: Radyo Gunes
+  alt_names:
+  - Radyo Güneş
+  - Radyo Güneş 94.8 FM
+  - GUNES FM
+  broadcaster: Radyo Gunes
+  country: tr
+  languages:
+  - tr
+  categories:
+  - music
+  website: https://www.radyogunes.com
+  stream:
+    url: https://hls.radyogunes.com/live-video/visual.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/tr.m3u
+    evidence_url: https://www.radyogunes.com
+    evidence_summary: 'Automated owner-domain match: stream host hls.radyogunes.com is on the broadcaster''s domain radyogunes.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: RadyoGunes.tr@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-27'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-27'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: sports-tv-tr
   name: Sports TV
   alt_names: []

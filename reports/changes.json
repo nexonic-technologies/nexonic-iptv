@@ -6,11 +6,11 @@
   "counts": {
     "published": 679,
     "verified_playlist": 606,
-    "excluded": 186,
+    "excluded": 188,
     "pending_authorization": 5,
     "quarantined": 153,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 2,
     "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
@@ -43,23 +43,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
-    "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "admitted": 672,
+    "aggregator-host": 1032,
+    "already-curated": 607,
+    "closed": 87,
+    "duplicate-channel-in-other-source": 167,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1449,
+    "host-not-owned-by-broadcaster": 9151,
+    "language-not-supported": 5,
+    "moderation-quarantine": 1,
+    "moderation-reject": 1,
+    "needs-special-headers": 1186,
+    "no-database-entry": 2801,
+    "nsfw-or-blocklisted": 9,
+    "sanctions-exclusion": 513,
+    "streams": 22627,
+    "subscription-service": 122,
+    "url-policy": 4756
   },
   "integrity": {
     "ok": true,
@@ -71,7 +72,22 @@
   },
   "attention": [],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "radio-ticino-channel-ch",
+        "name": "Radio Ticino Channel",
+        "country": "ch",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      },
+      {
+        "id": "radyo-gunes-tr",
+        "name": "Radyo Gunes",
+        "country": "tr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
     "updated": [],
     "duplicates_removed": [],
@@ -109,8 +125,8 @@
       }
     },
     "community": {
-      "published": 6227,
-      "verified": 5673,
+      "published": 6225,
+      "verified": 5671,
       "untested": 554,
       "held_back_after_failed_check": 3388,
       "never_checked": 1190,
@@ -125,9 +141,11 @@
         "restricted": 380,
         "unknown": 1474,
         "unreachable": 1510,
-        "working": 4526
+        "working": 4524
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 2
+      },
       "top_countries": [
         {
           "code": "us",
@@ -147,7 +165,7 @@
         {
           "code": "it",
           "name": "Italy",
-          "streams": 198
+          "streams": 197
         },
         {
           "code": "do",

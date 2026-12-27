@@ -38,3 +38,40 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: radio-ticino-channel-ch
+  name: Radio Ticino Channel
+  alt_names: []
+  broadcaster: Radio Fiume Ticino SA
+  country: ch
+  languages:
+  - it
+  categories:
+  - music
+  website: https://radioticino.com/
+  stream:
+    url: https://radioticino.com/tv.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/it.m3u
+    evidence_url: https://radioticino.com/
+    evidence_summary: 'Automated owner-domain match: stream host radioticino.com is on the broadcaster''s domain radioticino.com.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: RadioTicinoChannel.ch@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-27'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-27'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
