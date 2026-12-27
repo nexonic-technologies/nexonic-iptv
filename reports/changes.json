@@ -1,45 +1,45 @@
 {
-  "reference_time": "2026-12-27T07:54:51Z",
-  "baseline_reference_time": "2026-12-26T22:54:20Z",
+  "reference_time": "2026-12-27T10:24:56Z",
+  "baseline_reference_time": "2026-12-27T07:54:51Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 681,
-    "verified_playlist": 607,
+    "verified_playlist": 608,
     "excluded": 186,
     "pending_authorization": 5,
-    "quarantined": 157,
+    "quarantined": 156,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 2,
+    "new_published": 0,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 3,
-    "newly_quarantined": 4,
-    "restored": 0,
+    "newly_failing": 1,
+    "newly_quarantined": 1,
+    "restored": 2,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 186,
+    "intermittent": 187,
     "restricted": 40,
     "unknown": 5,
-    "unreachable": 11,
+    "unreachable": 10,
     "working": 439
   },
   "latest_run": {
-    "run_id": "run-20261227T074659Z",
-    "started_at": "2026-12-27T07:46:59Z",
-    "finished_at": "2026-12-27T07:54:51Z",
+    "run_id": "run-20261227T101636Z",
+    "started_at": "2026-12-27T10:16:36Z",
+    "finished_at": "2026-12-27T10:24:56Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 867,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 72,
-      "INVALID_STREAM": 7,
+      "INVALID_STREAM": 8,
       "TIMEOUT": 28,
-      "UNAVAILABLE": 101,
+      "UNAVAILABLE": 97,
       "UNKNOWN": 59,
-      "VERIFIED_WORKING": 598
+      "VERIFIED_WORKING": 601
     }
   },
   "discovery": {
@@ -70,74 +70,44 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "4 channel(s) newly quarantined (failing repeatedly)"
+    "1 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "radio-ticino-channel-ch",
-        "name": "Radio Ticino Channel",
-        "country": "ch"
-      },
-      {
-        "id": "radyo-gunes-tr",
-        "name": "Radyo Gunes",
-        "country": "tr"
-      }
-    ],
+    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "cctv-1-cn",
-        "name": "CCTV+ 1",
-        "country": "cn",
+        "id": "rtnb-tv-bi",
+        "name": "RTNB TV",
+        "country": "bi",
         "state": "unreachable",
-        "error": "segment: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "kalu-tv-co",
-        "name": "Kalu TV",
-        "country": "co",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
-      },
-      {
-        "id": "oizmendi-telebista-es",
-        "name": "Oizmendi Telebista",
-        "country": "es",
-        "state": "unreachable",
-        "error": "HTTP 404 (stream not found)"
+        "error": "HTTP 503 (server error)"
       }
     ],
     "newly_quarantined": [
       {
+        "id": "rtnb-tv-bi",
+        "name": "RTNB TV",
+        "country": "bi",
+        "since": "2026-12-27T10:16:45Z"
+      }
+    ],
+    "restored": [
+      {
         "id": "cctv-1-cn",
         "name": "CCTV+ 1",
         "country": "cn",
-        "since": "2026-12-27T07:47:31Z"
-      },
-      {
-        "id": "kalu-tv-co",
-        "name": "Kalu TV",
-        "country": "co",
-        "since": "2026-12-27T07:47:37Z"
-      },
-      {
-        "id": "kanal-7",
-        "name": "Kanal 7",
-        "country": "tr",
-        "since": "2026-12-27T07:51:20Z"
+        "restored_at": "2026-12-27T10:17:02Z"
       },
       {
         "id": "oizmendi-telebista-es",
         "name": "Oizmendi Telebista",
         "country": "es",
-        "since": "2026-12-27T07:48:03Z"
+        "restored_at": "2026-12-27T10:17:34Z"
       }
     ],
-    "restored": [],
     "removed": []
   },
   "truncated": {},
@@ -145,34 +115,34 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 681,
-      "verified": 607,
-      "not_verified": 74,
+      "verified": 608,
+      "not_verified": 73,
       "with_measured_quality": 612,
       "per_quality": {
-        "1080p": 340,
+        "1080p": 334,
         "4k": 1,
-        "720p": 199,
+        "720p": 205,
         "sd": 72
       }
     },
     "community": {
-      "published": 6205,
-      "verified": 5645,
-      "untested": 560,
-      "held_back_after_failed_check": 3415,
-      "never_checked": 1189,
+      "published": 6221,
+      "verified": 5664,
+      "untested": 557,
+      "held_back_after_failed_check": 3397,
+      "never_checked": 1184,
       "catalog_streams": 11297,
       "catalog_built_at": "2026-12-26T22:54:28Z",
       "verified_days": 7,
       "countries": 164,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 1429,
-        "invalid": 1946,
-        "restricted": 383,
-        "unknown": 1473,
-        "unreachable": 1540,
-        "working": 4524
+        "intermittent": 1445,
+        "invalid": 1940,
+        "restricted": 385,
+        "unknown": 1468,
+        "unreachable": 1529,
+        "working": 4528
       },
       "removed_at_generation": {
         "official-duplicate": 2
@@ -181,7 +151,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 1512
+          "streams": 1518
         },
         {
           "code": "in",
@@ -196,7 +166,7 @@
         {
           "code": "it",
           "name": "Italy",
-          "streams": 196
+          "streams": 198
         },
         {
           "code": "do",
@@ -204,14 +174,14 @@
           "streams": 164
         },
         {
-          "code": "ru",
-          "name": "Russia",
+          "code": "de",
+          "name": "Germany",
           "streams": 155
         },
         {
-          "code": "de",
-          "name": "Germany",
-          "streams": 154
+          "code": "ru",
+          "name": "Russia",
+          "streams": 155
         },
         {
           "code": "es",
