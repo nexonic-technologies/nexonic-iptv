@@ -1,8 +1,6 @@
 #EXTM3U x-nexonic-playlist="Australia"
 #EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-name="ABC News (Australia)" tvg-country="AU" tvg-language="English" group-title="News",ABC News (Australia)
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-#EXTINF:-1 tvg-id="10Bold.au@Sydney" tvg-name="10 Bold" tvg-country="AU" tvg-language="English" tvg-logo="https://i.imgur.com/2xglh33.png" group-title="Lifestyle" x-tier="community" x-status="verified" x-quality="sd",10 Bold
-https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 #EXTINF:-1 tvg-id="ABCEntertains.au@Sydney" tvg-name="ABC Entertains" tvg-country="AU" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png" group-title="Education" x-tier="community" x-status="verified" x-quality="720p",ABC Entertains
 https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-id="ABCKids.au@Sydney" tvg-name="ABC Kids" tvg-country="AU" tvg-language="English" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512" group-title="Kids" x-tier="community" x-status="verified" x-quality="720p",ABC Kids
@@ -55,6 +53,12 @@ https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
 https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="News24.au@SD" tvg-name="News24" tvg-country="AU" tvg-language="English" tvg-logo="https://cf-images.ap-southeast-2.prod.boltdns.net/v1/static/5647924203001/8e3eba6d-3ed7-4687-8793-ce06bebb0f37/4f567b79-c56c-426c-91c3-0b277e41879e/1920x1080/match/image.jpg" group-title="News" x-tier="community" x-status="verified" x-quality="1080p",News24
 https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
+#EXTINF:-1 tvg-id="News24OnlineLivestream1.au@SD" tvg-name="News24 Online Livestream 1" tvg-country="AU" tvg-language="English" tvg-logo="https://i.imgur.com/yRni2rT.png" group-title="News" x-tier="community" x-status="verified" x-quality="sd",News24 Online Livestream 1
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+#EXTINF:-1 tvg-id="News24OnlineLivestream2.au@SD" tvg-name="News24 Online Livestream 2" tvg-country="AU" tvg-language="English" tvg-logo="https://i.imgur.com/yRni2rT.png" group-title="News" x-tier="community" x-status="verified" x-quality="sd",News24 Online Livestream 2
+https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
+#EXTINF:-1 tvg-id="News24OnlineLivestream3.au@SD" tvg-name="News24 Online Livestream 3" tvg-country="AU" tvg-language="English" tvg-logo="https://i.imgur.com/yRni2rT.png" group-title="News" x-tier="community" x-status="verified" x-quality="sd",News24 Online Livestream 3
+https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 #EXTINF:-1 tvg-id="News24Weather.au@SD" tvg-name="News24 Weather" tvg-country="AU" tvg-language="English" tvg-logo="https://i.imgur.com/HkBec1e.png" group-title="Weather" x-tier="community" x-status="verified" x-quality="sd",News24 Weather
 https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
 #EXTINF:-1 tvg-id="nx-pbs-history.au" tvg-name="PBS History" tvg-country="AU" group-title="General" x-tier="community" x-status="verified" x-quality="1080p",PBS History
