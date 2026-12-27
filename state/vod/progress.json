@@ -1,14 +1,14 @@
 {
  "counters": {
-  "metadata_read": 384,
+  "metadata_read": 294,
   "rejected": {
-   "adult-screening": 103,
-   "no-open-licence": 473
+   "adult-screening": 120,
+   "no-open-licence": 565
   },
   "searched_pages": 10,
-  "seen": 1919
+  "seen": 2000
  },
- "last_run": "2026-12-27T08:02:41Z",
+ "last_run": "2026-12-27T17:46:10Z",
  "schema": 1,
  "views": {
   "Comedy_Films|cc": {
@@ -33,12 +33,12 @@
   "FedFlix|cc": {
    "done": false,
    "found": 5948,
-   "page": 6,
+   "page": 7,
    "rejected": {
     "adult-screening": 8,
-    "no-open-licence": 285
+    "no-open-licence": 335
    },
-   "seen": 1000
+   "seen": 1200
   },
   "FedFlix|rights": {
    "done": true,
@@ -148,15 +148,14 @@
    "seen": 0
   },
   "classic_tv|cc": {
-   "done": true,
-   "done_at": "2026-12-13T15:22:57Z",
-   "found": 2520,
-   "page": 13,
+   "done": false,
+   "found": 2521,
+   "page": 2,
    "rejected": {
-    "adult-screening": 93,
-    "no-open-licence": 1232
+    "adult-screening": 4,
+    "no-open-licence": 161
    },
-   "seen": 2520
+   "seen": 200
   },
   "classic_tv|rights": {
    "done": true,
@@ -187,32 +186,32 @@
   "culturalandacademicfilms|cc": {
    "done": false,
    "found": 8508,
-   "page": 5,
+   "page": 6,
    "rejected": {
-    "adult-screening": 99,
+    "adult-screening": 117,
     "no-open-licence": 1
    },
-   "seen": 800
+   "seen": 1000
   },
   "culturalandacademicfilms|rights": {
    "done": false,
    "found": 26128,
-   "page": 5,
+   "page": 6,
    "rejected": {
-    "adult-screening": 59,
+    "adult-screening": 61,
     "no-open-licence": 16
    },
-   "seen": 800
+   "seen": 1000
   },
   "feature_films|cc": {
    "done": false,
    "found": 9204,
-   "page": 18,
+   "page": 20,
    "rejected": {
-    "adult-screening": 221,
-    "no-open-licence": 1471
+    "adult-screening": 271,
+    "no-open-licence": 1494
    },
-   "seen": 3400
+   "seen": 3800
   },
   "feature_films|rights": {
    "done": true,
@@ -276,20 +275,21 @@
   "nasa|rights": {
    "done": false,
    "found": 1605,
-   "page": 3,
+   "page": 4,
    "rejected": {
-    "adult-screening": 19
+    "adult-screening": 38,
+    "no-open-licence": 1
    },
-   "seen": 400
+   "seen": 600
   },
   "prelinger|cc": {
    "done": false,
    "found": 1935,
-   "page": 4,
+   "page": 5,
    "rejected": {
-    "no-open-licence": 597
+    "no-open-licence": 796
    },
-   "seen": 600
+   "seen": 800
   },
   "prelinger|rights": {
    "done": true,
@@ -304,12 +304,12 @@
   "short_films|cc": {
    "done": false,
    "found": 3437,
-   "page": 6,
+   "page": 8,
    "rejected": {
-    "adult-screening": 70,
-    "no-open-licence": 600
+    "adult-screening": 97,
+    "no-open-licence": 731
    },
-   "seen": 1000
+   "seen": 1400
   },
   "short_films|rights": {
    "done": true,
