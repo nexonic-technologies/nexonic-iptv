@@ -3,9 +3,7 @@
 channels:
 - id: git-ua
   name: GIT
-  alt_names:
-  - ГІТ
-  - Громадське Інтерактивне Телебачення
+  alt_names: []
   broadcaster: GIT
   country: ua
   languages:
@@ -35,7 +33,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -79,9 +77,7 @@ channels:
     rejection_reason: ''
 - id: irt-ua
   name: IRT
-  alt_names:
-  - ІРТ
-  - ИРТ
+  alt_names: []
   broadcaster: IRT
   country: ua
   languages:
@@ -111,15 +107,14 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
 - id: orbita-tv-ua
   name: Orbita TV
-  alt_names:
-  - Орбіта ТВ
+  alt_names: []
   broadcaster: Orbita TV
   country: ua
   languages:
@@ -149,7 +144,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -232,8 +227,7 @@ channels:
     rejection_reason: ''
 - id: telekanal-rai-ua
   name: Telekanal RAI
-  alt_names:
-  - Телерадіокомпанія РАІ
+  alt_names: []
   broadcaster: RAI Media Group
   country: ua
   languages:
@@ -263,7 +257,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

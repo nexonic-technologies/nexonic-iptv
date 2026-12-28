@@ -1,12 +1,12 @@
 {
   "reference_time": "2026-12-27T22:59:46Z",
   "records": {
-    "approved": 867,
+    "approved": 868,
     "pending": 5,
     "rejected": 16
   },
   "published_channels": 680,
-  "excluded_approved": 187,
+  "excluded_approved": 188,
   "countries": 104,
   "languages": 66,
   "categories": 15,
@@ -912,8 +912,8 @@
       }
     },
     "community": {
-      "published": 6293,
-      "verified": 5730,
+      "published": 6292,
+      "verified": 5729,
       "untested": 563,
       "held_back_after_failed_check": 3362,
       "never_checked": 1185,
@@ -928,9 +928,11 @@
         "restricted": 385,
         "unknown": 1476,
         "unreachable": 1512,
-        "working": 4577
+        "working": 4576
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",

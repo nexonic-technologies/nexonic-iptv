@@ -3,8 +3,7 @@
 channels:
 - id: sonovision-ec
   name: Sonovision
-  alt_names:
-  - Sonovisión
+  alt_names: []
   broadcaster: Sonovision
   country: ec
   languages:
@@ -34,7 +33,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-12-11'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -42,7 +41,7 @@ channels:
 - id: tv-legislativa-ec
   name: TV Legislativa
   alt_names: []
-  broadcaster: Asamblea Nacional del Ecuador
+  broadcaster: TV Legislativa
   country: ec
   languages:
   - es
@@ -71,16 +70,15 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
 - id: utv-ec
   name: UTV
-  alt_names:
-  - Televisión Universitaria
-  broadcaster: Universidad Técnica del Norte
+  alt_names: []
+  broadcaster: UTV
   country: ec
   languages:
   - es
@@ -110,7 +108,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-12-11'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

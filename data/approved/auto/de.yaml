@@ -5,7 +5,7 @@ channels:
   name: ARD-alpha
   alt_names:
   - BR-alpha
-  broadcaster: Bayerischer Rundfunk
+  broadcaster: ARD-alpha
   country: de
   languages:
   - de
@@ -34,7 +34,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -42,7 +42,7 @@ channels:
 - id: br-fernsehen-de
   name: BR Fernsehen
   alt_names: []
-  broadcaster: Bayerischer Rundfunk
+  broadcaster: BR Fernsehen
   country: de
   languages:
   - de
@@ -71,7 +71,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -191,7 +191,7 @@ channels:
 - id: ndr-fernsehen-de
   name: NDR Fernsehen
   alt_names: []
-  broadcaster: Norddeutscher Rundfunk
+  broadcaster: NDR Fernsehen
   country: de
   languages:
   - de
@@ -220,7 +220,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -377,8 +377,7 @@ channels:
     rejection_reason: ''
 - id: tv-bozsike-hamburg-hd-de
   name: TV Bozsike Hamburg HD
-  alt_names:
-  - TV Bözsike Hamburg HD
+  alt_names: []
   broadcaster: TV Bozsike Hamburg HD
   country: de
   languages:
@@ -409,7 +408,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-28'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

@@ -155,10 +155,46 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: canal-32-fr
+  name: Canal 32
+  alt_names: []
+  broadcaster: Canal 32
+  country: fr
+  languages:
+  - fr
+  categories:
+  - general
+  website: https://www.canal32.fr/
+  stream:
+    url: https://canal32-lineaire.b-cdn.net/master.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/fr.m3u
+    evidence_url: https://www.canal32.fr/
+    evidence_summary: 'Automated owner-domain match: CDN hostname canal32-lineaire.b-cdn.net is named for the broadcaster''s
+      domain ''canal32'' (canal32.fr). Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: Canal32.fr@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-28'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-28'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
 - id: euronews-russian-fr
   name: Euronews Russian
   alt_names:
-  - Euronews по-русски
   - Euronews Russki
   broadcaster: Euronews SA
   country: fr
@@ -189,7 +225,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -197,7 +233,6 @@ channels:
 - id: le-figaro-tv-ile-de-france-fr
   name: Le Figaro TV Ile-de-France
   alt_names:
-  - Le Figaro TV Île-de-France
   - Le Figaro TV
   broadcaster: Le Figaro TV Ile-de-France
   country: fr
@@ -228,15 +263,14 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-12-12'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
 - id: telegohelle-fr
   name: TeleGohelle
-  alt_names:
-  - TéléGohelle
+  alt_names: []
   broadcaster: TeleGohelle
   country: fr
   languages:
@@ -266,7 +300,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

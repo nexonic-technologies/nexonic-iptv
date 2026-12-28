@@ -13,11 +13,11 @@
 | Published channels | 680 |
 | In verified playlist | 606 |
 | Quarantined | 156 |
-| Excluded approved records | 187 |
+| Excluded approved records | 188 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 1 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 27 |
 | Duplicates removed | 0 |
 | Newly failing | 0 |
 | Newly quarantined | 0 |
@@ -31,7 +31,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
 | Official | 680 | 606 | 74 |
-| Community: verified | 5730 | 5730 | 0 |
+| Community: verified | 5729 | 5729 | 0 |
 | Community: untested | 563 | 0 | 563 |
 | Free VOD (items) | 13148 | n/a | n/a |
 
@@ -64,20 +64,59 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
-| moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| admitted | 673 |
+| aggregator-host | 1033 |
+| already-curated | 593 |
+| closed | 83 |
+| duplicate-channel-in-other-source | 167 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1433 |
+| host-not-owned-by-broadcaster | 8705 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
+| moderation-reject | 1 |
+| needs-special-headers | 1174 |
+| no-database-entry | 2810 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 499 |
+| streams | 22047 |
+| subscription-service | 122 |
+| url-policy | 4672 |
+
+## New candidates discovered (not published) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| Canal 32 (`canal-32-fr`) | fr | record: approved, kind: awaiting-first-check |
+
+## Channels updated (metadata or URL) (27)
+
+| Channel | Country | Detail |
+|---|---|---|
+| ARD-alpha (`ard-alpha-de`) | de | fields: ['broadcaster'], url_changed: False |
+| Atlantico Television (`atlantico-television-es`) | es | fields: ['broadcaster'], url_changed: False |
+| BR Fernsehen (`br-fernsehen-de`) | de | fields: ['broadcaster'], url_changed: False |
+| BTB Info (`btb-info-pl`) | pl | fields: ['broadcaster'], url_changed: False |
+| BTB (`btb-pl`) | pl | fields: ['broadcaster'], url_changed: False |
+| Can Tho TV (`can-tho-tv-vn`) | vn | fields: ['broadcaster'], url_changed: False |
+| Canal 10 (`canal-10-ni`) | ni | fields: ['broadcaster'], url_changed: False |
+| CTV (`ctv-bo`) | bo | fields: ['broadcaster'], url_changed: False |
+| Farra Play (`farra-play-py`) | py | fields: ['broadcaster'], url_changed: False |
+| K100 (`k100-is`) | is | fields: ['broadcaster'], url_changed: False |
+| Kalu TV (`kalu-tv-co`) | co | fields: ['broadcaster'], url_changed: False |
+| La Tremenda TV (`la-tremenda-tv-pe`) | pe | fields: ['broadcaster'], url_changed: False |
+| Nanduti (`nanduti-py`) | py | fields: ['broadcaster'], url_changed: False |
+| NDR Fernsehen (`ndr-fernsehen-de`) | de | fields: ['broadcaster'], url_changed: False |
+| Oireachtas TV (`oireachtas-tv-ie`) | ie | fields: ['broadcaster'], url_changed: False |
+| RTV Novi Pazar (`rtv-novi-pazar-rs`) | rs | fields: ['broadcaster'], url_changed: False |
+| RTV Zenica (`rtv-zenica-ba`) | ba | fields: ['broadcaster'], url_changed: False |
+| TV BUAP (`tv-buap-mx`) | mx | fields: ['broadcaster'], url_changed: False |
+| TV Cultura (`tv-cultura-br`) | br | fields: ['broadcaster'], url_changed: False |
+| TV Jefimija (`tv-jefimija-rs`) | rs | fields: ['broadcaster'], url_changed: False |
+| TV Legislativa (`tv-legislativa-ec`) | ec | fields: ['broadcaster'], url_changed: False |
+| UTV (`utv-ec`) | ec | fields: ['broadcaster'], url_changed: False |
+| Vantage Classic (`vantage-classic-ee`) | ee | fields: ['broadcaster'], url_changed: False |
+| Vantage Dance (`vantage-dance-ee`) | ee | fields: ['broadcaster'], url_changed: False |
+| Vantage Music (`vantage-music-ee`) | ee | fields: ['broadcaster'], url_changed: False |
+
+2 more in `reports/changes.json`.

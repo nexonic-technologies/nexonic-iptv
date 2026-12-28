@@ -6,13 +6,13 @@
   "counts": {
     "published": 680,
     "verified_playlist": 606,
-    "excluded": 187,
+    "excluded": 188,
     "pending_authorization": 5,
     "quarantined": 156,
     "duplicates_excluded_total": 0,
-    "new_candidates": 0,
+    "new_candidates": 1,
     "new_published": 0,
-    "updated": 0,
+    "updated": 27,
     "duplicates_removed": 0,
     "newly_failing": 0,
     "newly_quarantined": 0,
@@ -44,23 +44,24 @@
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
-    "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "admitted": 673,
+    "aggregator-host": 1033,
+    "already-curated": 593,
+    "closed": 83,
+    "duplicate-channel-in-other-source": 167,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1433,
+    "host-not-owned-by-broadcaster": 8705,
+    "language-not-supported": 5,
+    "moderation-quarantine": 1,
+    "moderation-reject": 1,
+    "needs-special-headers": 1174,
+    "no-database-entry": 2810,
+    "nsfw-or-blocklisted": 8,
+    "sanctions-exclusion": 499,
+    "streams": 22047,
+    "subscription-service": 122,
+    "url-policy": 4672
   },
   "integrity": {
     "ok": true,
@@ -72,9 +73,261 @@
   },
   "attention": [],
   "lists": {
-    "new_candidates": [],
+    "new_candidates": [
+      {
+        "id": "canal-32-fr",
+        "name": "Canal 32",
+        "country": "fr",
+        "record": "approved",
+        "kind": "awaiting-first-check"
+      }
+    ],
     "new_published": [],
-    "updated": [],
+    "updated": [
+      {
+        "id": "ard-alpha-de",
+        "name": "ARD-alpha",
+        "country": "de",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "atlantico-television-es",
+        "name": "Atlantico Television",
+        "country": "es",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "br-fernsehen-de",
+        "name": "BR Fernsehen",
+        "country": "de",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "btb-info-pl",
+        "name": "BTB Info",
+        "country": "pl",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "btb-pl",
+        "name": "BTB",
+        "country": "pl",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "can-tho-tv-vn",
+        "name": "Can Tho TV",
+        "country": "vn",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "canal-10-ni",
+        "name": "Canal 10",
+        "country": "ni",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "ctv-bo",
+        "name": "CTV",
+        "country": "bo",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "farra-play-py",
+        "name": "Farra Play",
+        "country": "py",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "k100-is",
+        "name": "K100",
+        "country": "is",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "kalu-tv-co",
+        "name": "Kalu TV",
+        "country": "co",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "la-tremenda-tv-pe",
+        "name": "La Tremenda TV",
+        "country": "pe",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "nanduti-py",
+        "name": "Nanduti",
+        "country": "py",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "ndr-fernsehen-de",
+        "name": "NDR Fernsehen",
+        "country": "de",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "oireachtas-tv-ie",
+        "name": "Oireachtas TV",
+        "country": "ie",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "rtv-novi-pazar-rs",
+        "name": "RTV Novi Pazar",
+        "country": "rs",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "rtv-zenica-ba",
+        "name": "RTV Zenica",
+        "country": "ba",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "tv-buap-mx",
+        "name": "TV BUAP",
+        "country": "mx",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "tv-cultura-br",
+        "name": "TV Cultura",
+        "country": "br",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "tv-jefimija-rs",
+        "name": "TV Jefimija",
+        "country": "rs",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "tv-legislativa-ec",
+        "name": "TV Legislativa",
+        "country": "ec",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "utv-ec",
+        "name": "UTV",
+        "country": "ec",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "vantage-classic-ee",
+        "name": "Vantage Classic",
+        "country": "ee",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "vantage-dance-ee",
+        "name": "Vantage Dance",
+        "country": "ee",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "vantage-music-ee",
+        "name": "Vantage Music",
+        "country": "ee",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "vantage-rock-ee",
+        "name": "Vantage Rock",
+        "country": "ee",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      },
+      {
+        "id": "zarok-tv-tr",
+        "name": "Zarok TV",
+        "country": "tr",
+        "fields": [
+          "broadcaster"
+        ],
+        "url_changed": false
+      }
+    ],
     "duplicates_removed": [],
     "newly_failing": [],
     "newly_quarantined": [],
@@ -97,8 +350,8 @@
       }
     },
     "community": {
-      "published": 6293,
-      "verified": 5730,
+      "published": 6292,
+      "verified": 5729,
       "untested": 563,
       "held_back_after_failed_check": 3362,
       "never_checked": 1185,
@@ -113,9 +366,11 @@
         "restricted": 385,
         "unknown": 1476,
         "unreachable": 1512,
-        "working": 4577
+        "working": 4576
       },
-      "removed_at_generation": {},
+      "removed_at_generation": {
+        "official-duplicate": 1
+      },
       "top_countries": [
         {
           "code": "us",

@@ -43,7 +43,6 @@ channels:
   name: Bialogardzka Telewizja Kablowa
   alt_names:
   - BTK
-  - Białogardzka Telewizja Kablowa
   broadcaster: Bialogardzka Telewizja Kablowa
   country: pl
   languages:
@@ -73,17 +72,15 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
 - id: btb-pl
   name: BTB
-  alt_names:
-  - Telewizja BTB
-  - Bombaska Telewizja Boża
-  broadcaster: Telewizja BTB
+  alt_names: []
+  broadcaster: BTB
   country: pl
   languages:
   - pl
@@ -112,7 +109,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -120,7 +117,7 @@ channels:
 - id: btb-info-pl
   name: BTB Info
   alt_names: []
-  broadcaster: Telewizja BTB
+  broadcaster: BTB Info
   country: pl
   languages:
   - pl
@@ -151,7 +148,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
@@ -197,7 +194,6 @@ channels:
 - id: radiowa-czworka-pl
   name: Radiowa Czworka
   alt_names:
-  - Radiowa Czwórka
   - Polskie Radio Program IV
   broadcaster: Polskie Radio
   country: pl
@@ -228,7 +224,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-10-17'
+    reviewed_at: '2026-12-28'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.
