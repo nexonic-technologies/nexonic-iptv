@@ -1,46 +1,46 @@
 {
-  "reference_time": "2026-12-28T09:01:52Z",
-  "baseline_reference_time": "2026-12-27T22:59:46Z",
+  "reference_time": "2026-12-28T11:39:16Z",
+  "baseline_reference_time": "2026-12-28T09:01:52Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
     "published": 684,
-    "verified_playlist": 620,
+    "verified_playlist": 607,
     "excluded": 184,
     "pending_authorization": 5,
     "quarantined": 152,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
-    "new_published": 1,
-    "updated": 27,
+    "new_published": 0,
+    "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 8,
-    "newly_quarantined": 4,
-    "restored": 8,
+    "newly_failing": 0,
+    "newly_quarantined": 0,
+    "restored": 0,
     "removed": 0
   },
   "lifecycle_counts": {
     "intermittent": 199,
     "invalid": 1,
-    "restricted": 39,
+    "restricted": 40,
     "unknown": 5,
     "unreachable": 6,
-    "working": 434
+    "working": 433
   },
   "latest_run": {
-    "run_id": "run-20261228T085251Z",
-    "started_at": "2026-12-28T08:52:51Z",
-    "finished_at": "2026-12-28T09:01:52Z",
+    "run_id": "run-20261228T112917Z",
+    "started_at": "2026-12-28T11:29:17Z",
+    "finished_at": "2026-12-28T11:39:16Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
     "checked": 868,
     "by_status": {
       "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 67,
-      "INVALID_STREAM": 21,
-      "TIMEOUT": 34,
-      "UNAVAILABLE": 101,
-      "UNKNOWN": 43,
-      "VERIFIED_WORKING": 600
+      "GEO_RESTRICTED": 70,
+      "INVALID_STREAM": 12,
+      "TIMEOUT": 31,
+      "UNAVAILABLE": 97,
+      "UNKNOWN": 60,
+      "VERIFIED_WORKING": 596
     }
   },
   "discovery": {
@@ -70,398 +70,15 @@
     "playlist_files": 556,
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
-  "attention": [
-    "4 channel(s) newly quarantined (failing repeatedly)"
-  ],
+  "attention": [],
   "lists": {
     "new_candidates": [],
-    "new_published": [
-      {
-        "id": "canal-32-fr",
-        "name": "Canal 32",
-        "country": "fr"
-      }
-    ],
-    "updated": [
-      {
-        "id": "ard-alpha-de",
-        "name": "ARD-alpha",
-        "country": "de",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "atlantico-television-es",
-        "name": "Atlantico Television",
-        "country": "es",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "br-fernsehen-de",
-        "name": "BR Fernsehen",
-        "country": "de",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "btb-info-pl",
-        "name": "BTB Info",
-        "country": "pl",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "btb-pl",
-        "name": "BTB",
-        "country": "pl",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "can-tho-tv-vn",
-        "name": "Can Tho TV",
-        "country": "vn",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "canal-10-ni",
-        "name": "Canal 10",
-        "country": "ni",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "ctv-bo",
-        "name": "CTV",
-        "country": "bo",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "farra-play-py",
-        "name": "Farra Play",
-        "country": "py",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "k100-is",
-        "name": "K100",
-        "country": "is",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "kalu-tv-co",
-        "name": "Kalu TV",
-        "country": "co",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "la-tremenda-tv-pe",
-        "name": "La Tremenda TV",
-        "country": "pe",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "nanduti-py",
-        "name": "Nanduti",
-        "country": "py",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "ndr-fernsehen-de",
-        "name": "NDR Fernsehen",
-        "country": "de",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "oireachtas-tv-ie",
-        "name": "Oireachtas TV",
-        "country": "ie",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "rtv-novi-pazar-rs",
-        "name": "RTV Novi Pazar",
-        "country": "rs",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "rtv-zenica-ba",
-        "name": "RTV Zenica",
-        "country": "ba",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "tv-buap-mx",
-        "name": "TV BUAP",
-        "country": "mx",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "tv-cultura-br",
-        "name": "TV Cultura",
-        "country": "br",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "tv-jefimija-rs",
-        "name": "TV Jefimija",
-        "country": "rs",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "tv-legislativa-ec",
-        "name": "TV Legislativa",
-        "country": "ec",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "utv-ec",
-        "name": "UTV",
-        "country": "ec",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "vantage-classic-ee",
-        "name": "Vantage Classic",
-        "country": "ee",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "vantage-dance-ee",
-        "name": "Vantage Dance",
-        "country": "ee",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "vantage-music-ee",
-        "name": "Vantage Music",
-        "country": "ee",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "vantage-rock-ee",
-        "name": "Vantage Rock",
-        "country": "ee",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      },
-      {
-        "id": "zarok-tv-tr",
-        "name": "Zarok TV",
-        "country": "tr",
-        "fields": [
-          "broadcaster"
-        ],
-        "url_changed": false
-      }
-    ],
+    "new_published": [],
+    "updated": [],
     "duplicates_removed": [],
-    "newly_failing": [
-      {
-        "id": "hktv-us",
-        "name": "HKTV",
-        "country": "us",
-        "state": "invalid",
-        "error": "manifest: body does not start with #EXTM3U"
-      },
-      {
-        "id": "hldg-dtv-kr",
-        "name": "HLDG-DTV",
-        "country": "kr",
-        "state": "unreachable",
-        "error": "connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer c"
-      },
-      {
-        "id": "qpvn-vn",
-        "name": "QPVN",
-        "country": "vn",
-        "state": "unreachable",
-        "error": "variant playlist: HTTP 500 (server error)"
-      },
-      {
-        "id": "s4c",
-        "name": "S4C",
-        "country": "uk",
-        "state": "unreachable",
-        "error": "variant playlist: HTTP 404 (stream not found)"
-      },
-      {
-        "id": "shandong-tv-life-channel-cn",
-        "name": "Shandong TV Life Channel",
-        "country": "cn",
-        "state": "unreachable",
-        "error": "DNS resolution failed for livealone302.iqilu.com: [Errno -2] Name or service not known"
-      },
-      {
-        "id": "shandong-tv-qilu-channel-cn",
-        "name": "Shandong TV Qilu Channel",
-        "country": "cn",
-        "state": "unreachable",
-        "error": "DNS resolution failed for livealone302.iqilu.com: [Errno -2] Name or service not known"
-      },
-      {
-        "id": "sonovision-ec",
-        "name": "Sonovision",
-        "country": "ec",
-        "state": "unreachable",
-        "error": "no response within 10s"
-      },
-      {
-        "id": "trt-1",
-        "name": "TRT 1",
-        "country": "tr",
-        "state": "unreachable",
-        "error": "segment: HTTP 404 (stream not found)"
-      }
-    ],
-    "newly_quarantined": [
-      {
-        "id": "qpvn-vn",
-        "name": "QPVN",
-        "country": "vn",
-        "since": "2026-12-28T08:56:30Z"
-      },
-      {
-        "id": "sonovision-ec",
-        "name": "Sonovision",
-        "country": "ec",
-        "since": "2026-12-28T08:53:41Z"
-      },
-      {
-        "id": "trt-1",
-        "name": "TRT 1",
-        "country": "tr",
-        "since": "2026-12-28T08:57:08Z"
-      },
-      {
-        "id": "tsv-md",
-        "name": "TSV",
-        "country": "md",
-        "since": "2026-12-28T08:54:58Z"
-      }
-    ],
-    "restored": [
-      {
-        "id": "big-civic-channel-us",
-        "name": "BIG Civic Channel",
-        "country": "us",
-        "restored_at": "2026-12-28T08:56:18Z"
-      },
-      {
-        "id": "bx-arts",
-        "name": "BX Arts",
-        "country": "us",
-        "restored_at": "2026-12-28T08:57:47Z"
-      },
-      {
-        "id": "bx-culture",
-        "name": "BX Culture",
-        "country": "us",
-        "restored_at": "2026-12-28T08:57:14Z"
-      },
-      {
-        "id": "farra-play-py",
-        "name": "Farra Play",
-        "country": "py",
-        "restored_at": "2026-12-28T08:55:21Z"
-      },
-      {
-        "id": "finest-tv-de",
-        "name": "Finest TV",
-        "country": "de",
-        "restored_at": "2026-12-28T08:53:34Z"
-      },
-      {
-        "id": "hctv-educational-access-channel",
-        "name": "HCTV Educational Access Channel",
-        "country": "us",
-        "restored_at": "2026-12-28T08:57:16Z"
-      },
-      {
-        "id": "laura-dave-media-tv-cm",
-        "name": "Laura Dave Media TV",
-        "country": "cm",
-        "restored_at": "2026-12-28T08:53:21Z"
-      },
-      {
-        "id": "rtv-zenica-ba",
-        "name": "RTV Zenica",
-        "country": "ba",
-        "restored_at": "2026-12-28T08:53:00Z"
-      }
-    ],
+    "newly_failing": [],
+    "newly_quarantined": [],
+    "restored": [],
     "removed": []
   },
   "truncated": {},
@@ -469,34 +86,34 @@
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
       "published": 684,
-      "verified": 620,
-      "not_verified": 64,
+      "verified": 607,
+      "not_verified": 77,
       "with_measured_quality": 615,
       "per_quality": {
-        "1080p": 335,
+        "1080p": 334,
         "4k": 1,
-        "720p": 208,
+        "720p": 209,
         "sd": 71
       }
     },
     "community": {
-      "published": 6280,
-      "verified": 5720,
-      "untested": 560,
-      "held_back_after_failed_check": 3378,
-      "never_checked": 1185,
+      "published": 6281,
+      "verified": 5725,
+      "untested": 556,
+      "held_back_after_failed_check": 3377,
+      "never_checked": 1181,
       "catalog_streams": 11345,
       "catalog_built_at": "2026-12-27T22:59:55Z",
       "verified_days": 7,
       "countries": 165,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 1462,
-        "invalid": 1921,
+        "intermittent": 1469,
+        "invalid": 1917,
         "restricted": 384,
-        "unknown": 1476,
-        "unreachable": 1526,
-        "working": 4575
+        "unknown": 1472,
+        "unreachable": 1529,
+        "working": 4573
       },
       "removed_at_generation": {
         "official-duplicate": 1
@@ -510,7 +127,7 @@
         {
           "code": "in",
           "name": "India",
-          "streams": 680
+          "streams": 679
         },
         {
           "code": "uk",
@@ -520,7 +137,7 @@
         {
           "code": "it",
           "name": "Italy",
-          "streams": 199
+          "streams": 200
         },
         {
           "code": "do",
@@ -550,7 +167,7 @@
         {
           "code": "ca",
           "name": "Canada",
-          "streams": 139
+          "streams": 140
         }
       ],
       "playlist_files": 1,
