@@ -127,7 +127,7 @@ channels:
   - news
   website: https://btb.j00r.us
   stream:
-    url: https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
+    url: https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8
     protocol: hls
     quality: unknown
   source:
@@ -148,7 +148,7 @@ channels:
   review:
     status: approved
     reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
-    reviewed_at: '2026-12-28'
+    reviewed_at: '2026-12-29'
     authorization_basis: official-broadcaster-stream
     adult_screening: pass
     notes: Published only after passing a live check.

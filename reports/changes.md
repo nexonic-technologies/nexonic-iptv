@@ -10,19 +10,19 @@
 
 | Metric | Value |
 |---|---:|
-| Published channels | 684 |
-| In verified playlist | 607 |
+| Published channels | 683 |
+| In verified playlist | 606 |
 | Quarantined | 152 |
 | Excluded approved records | 184 |
 | Pending authorization | 5 |
 | New candidates discovered (not published) | 0 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 0 |
 | Newly quarantined | 0 |
 | Restored (verified again after quarantine) | 0 |
-| Removed from publication | 0 |
+| Removed from publication | 1 |
 
 ## Tiers
 
@@ -30,12 +30,12 @@ Tiers are published separately. Community streams are not limited to the broadca
 
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
-| Official | 684 | 607 | 77 |
+| Official | 683 | 606 | 77 |
 | Community: verified | 5725 | 5725 | 0 |
 | Community: untested | 556 | 0 | 556 |
 | Free VOD (items) | 13498 | n/a | n/a |
 
-Community catalogue: 11345 streams (built 2026-12-27T22:59:55Z); never checked: 1181; held back after a failed check: 3377; verified means worked at the latest check within 7 days.
+Community catalogue: 11345 streams (built 2026-12-27T22:59:55Z); never checked: 1181; held back after a failed check: 3376; verified means worked at the latest check within 7 days.
 
 ## Lifecycle of published channels
 
@@ -46,7 +46,7 @@ Community catalogue: 11345 streams (built 2026-12-27T22:59:55Z); never checked: 
 | restricted | 40 |
 | unknown | 5 |
 | unreachable | 6 |
-| working | 433 |
+| working | 432 |
 
 ## Integrity
 
@@ -64,20 +64,33 @@ Nothing.
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
-| moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| admitted | 672 |
+| aggregator-host | 1034 |
+| already-curated | 593 |
+| closed | 86 |
+| duplicate-channel-in-other-source | 170 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1440 |
+| host-not-owned-by-broadcaster | 8744 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
+| moderation-reject | 1 |
+| needs-special-headers | 1171 |
+| no-database-entry | 2806 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 499 |
+| streams | 22099 |
+| subscription-service | 122 |
+| url-policy | 4680 |
+
+## Channels updated (metadata or URL) (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| BTB Info (`btb-info-pl`) | pl | fields: ['stream_url'], url_changed: True |
+
+## Removed from publication (1)
+
+| Channel | Country | Detail |
+|---|---|---|
+| NTD TV (`ntd-tv-us`) | us |  |

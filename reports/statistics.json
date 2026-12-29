@@ -1,23 +1,23 @@
 {
   "reference_time": "2026-12-28T11:39:16Z",
   "records": {
-    "approved": 868,
+    "approved": 867,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 684,
+  "published_channels": 683,
   "excluded_approved": 184,
   "countries": 104,
   "languages": 67,
   "categories": 15,
-  "verified_playlist_channels": 607,
+  "verified_playlist_channels": 606,
   "playlist_files": 556,
   "latest_run": {
     "run_id": "run-20261228T112917Z",
     "started_at": "2026-12-28T11:29:17Z",
     "finished_at": "2026-12-28T11:39:16Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 867,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 70,
@@ -25,11 +25,11 @@
       "TIMEOUT": 31,
       "UNAVAILABLE": 97,
       "UNKNOWN": 60,
-      "VERIFIED_WORKING": 596
+      "VERIFIED_WORKING": 595
     }
   },
   "latest_run_status_counts": {
-    "VERIFIED_WORKING": 596,
+    "VERIFIED_WORKING": 595,
     "UNAVAILABLE": 97,
     "GEO_RESTRICTED": 70,
     "AUTH_REQUIRED": 2,
@@ -45,7 +45,7 @@
     "geo-restricted": 39,
     "previously-working": 37,
     "unknown": 4,
-    "verified-recently": 596
+    "verified-recently": 595
   },
   "per_country": {
     "ae": {
@@ -551,7 +551,7 @@
     "us": {
       "name": "United States",
       "flag": "🇺🇸",
-      "channels": 75
+      "channels": 74
     },
     "ve": {
       "name": "Venezuela",
@@ -620,7 +620,7 @@
     },
     "en": {
       "name": "English",
-      "channels": 160
+      "channels": 159
     },
     "es": {
       "name": "Spanish",
@@ -836,7 +836,7 @@
     },
     "zh": {
       "name": "Chinese",
-      "channels": 18
+      "channels": 17
     }
   },
   "per_category": {
@@ -862,7 +862,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 252
+      "channels": 251
     },
     "kids": {
       "name": "Kids",
@@ -904,22 +904,22 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 684,
-      "verified": 607,
+      "published": 683,
+      "verified": 606,
       "not_verified": 77,
-      "with_measured_quality": 615,
+      "with_measured_quality": 614,
       "per_quality": {
         "1080p": 334,
         "4k": 1,
         "720p": 209,
-        "sd": 71
+        "sd": 70
       }
     },
     "community": {
       "published": 6281,
       "verified": 5725,
       "untested": 556,
-      "held_back_after_failed_check": 3377,
+      "held_back_after_failed_check": 3376,
       "never_checked": 1181,
       "catalog_streams": 11345,
       "catalog_built_at": "2026-12-27T22:59:55Z",
@@ -931,11 +931,11 @@
         "invalid": 1917,
         "restricted": 384,
         "unknown": 1472,
-        "unreachable": 1529,
+        "unreachable": 1528,
         "working": 4573
       },
       "removed_at_generation": {
-        "official-duplicate": 1
+        "official-duplicate": 2
       },
       "top_countries": [
         {

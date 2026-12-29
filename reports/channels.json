@@ -35242,62 +35242,6 @@
    }
   },
   {
-   "id": "ntd-tv-us",
-   "name": "NTD TV",
-   "broadcaster": "Epoch Media Group",
-   "country": "us",
-   "country_name": "United States",
-   "flag": "🇺🇸",
-   "languages": [
-    "zh",
-    "en"
-   ],
-   "language_names": [
-    "Chinese",
-    "English"
-   ],
-   "categories": [
-    "general"
-   ],
-   "website": "https://www.ntdtv.com/",
-   "stream_url": "https://live.ntdtv.com/uwlive990/playlist.m3u8",
-   "protocol": "hls",
-   "epg_id": "NTDTV.us@West",
-   "geo_restricted": "unknown",
-   "geo_regions": [],
-   "evidence_url": "https://www.ntdtv.com/",
-   "authorization_basis": "official-broadcaster-stream",
-   "admission": "automated",
-   "in_verified_playlist": true,
-   "quality": "sd",
-   "health": {
-    "score": 100,
-    "grade": "Excellent",
-    "display_status": "verified-recently",
-    "last_checked": "2026-12-28T11:33:05Z",
-    "last_success": "2026-12-28T11:33:05Z",
-    "last_status": "VERIFIED_WORKING",
-    "checks_in_window": 52,
-    "success_rate": 1.0,
-    "median_latency_ms": 145
-   },
-   "lifecycle": "working",
-   "quarantined": false,
-   "restored_at": null,
-   "last_validated": "2026-12-28T11:33:05Z",
-   "last_metadata_update": "2026-10-17",
-   "provenance": {
-    "source_reference": "https://github.com/iptv-org/iptv/blob/master/streams/us.m3u",
-    "evidence_url": "https://www.ntdtv.com/",
-    "evidence_summary": "Automated owner-domain match: stream host live.ntdtv.com is on the broadcaster's domain ntdtv.com. Channel metadata from iptv-org/database.",
-    "evidence_checked": null,
-    "discovery_method": "automated-domain-match",
-    "first_discovered": "2026-10-17",
-    "authorization_basis": "official-broadcaster-stream",
-    "reviewed_at": "2026-10-17"
-   }
-  },
-  {
    "id": "ntd-tv-asia-pacific-us",
    "name": "NTD TV Asia-Pacific",
    "broadcaster": "Epoch Media Group",

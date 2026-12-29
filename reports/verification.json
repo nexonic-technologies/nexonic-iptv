@@ -4,7 +4,7 @@
     "started_at": "2026-12-28T11:29:17Z",
     "finished_at": "2026-12-28T11:39:16Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 868,
+    "checked": 867,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 70,
@@ -12,7 +12,7 @@
       "TIMEOUT": 31,
       "UNAVAILABLE": 97,
       "UNKNOWN": 60,
-      "VERIFIED_WORKING": 596
+      "VERIFIED_WORKING": 595
     },
     "results": [
       {
@@ -11637,32 +11637,6 @@
           "segment_container": "mpeg-ts",
           "segments_listed": 3,
           "target_duration": 14.0
-        },
-        "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "ntd-tv-us",
-        "status": "VERIFIED_WORKING",
-        "checked_at": "2026-12-28T11:33:05Z",
-        "level": 5,
-        "http_status": 200,
-        "latency_ms": 72,
-        "error": "",
-        "media_readable": true,
-        "details": {
-          "content_type": "application/x-mpegurl",
-          "ffprobe": "ok",
-          "ffprobe_height": 486,
-          "ffprobe_streams": [
-            "audio",
-            "data",
-            "video"
-          ],
-          "run_id": "run-20261228T112917Z",
-          "segment_container": "mpeg-ts",
-          "segments_listed": 3,
-          "target_duration": 12.0
         },
         "method": "httpx+ffprobe",
         "location": "github-actions (Linux, GitHub-hosted runner)"

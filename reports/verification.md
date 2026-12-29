@@ -3,7 +3,7 @@
 - Run: `run-20261228T112917Z`
 - Started: 2026-12-28T11:29:17Z (UTC) · Finished: 2026-12-28T11:39:16Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 868
+- Channels checked: 867
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -15,7 +15,7 @@ Results describe reachability **from the checker's network location at that time
 | `TIMEOUT` | 31 |
 | `UNAVAILABLE` | 97 |
 | `UNKNOWN` | 60 |
-| `VERIFIED_WORKING` | 596 |
+| `VERIFIED_WORKING` | 595 |
 
 | Channel | Status | Level | HTTP | Latency | Checked (UTC) | Note |
 |---|---|---:|---:|---:|---|---|
@@ -521,7 +521,6 @@ Results describe reachability **from the checker's network location at that time
 | NTD TV Asia-Pacific | `VERIFIED_WORKING` | 5 | 200 | 52 ms | 2026-12-28T11:34:25Z |  |
 | NTD TV Canada | `VERIFIED_WORKING` | 5 | 200 | 51 ms | 2026-12-28T11:34:43Z |  |
 | NTD TV China | `VERIFIED_WORKING` | 5 | 200 | 50 ms | 2026-12-28T11:34:52Z |  |
-| NTD TV | `VERIFIED_WORKING` | 5 | 200 | 72 ms | 2026-12-28T11:33:05Z |  |
 | NW Economie | `UNKNOWN` | 2 | 403 | 35 ms | 2026-12-28T11:32:32Z | HTTP 403 forbidden (could be regional limits or access control) |
 | NW Info 2 | `UNKNOWN` | 2 | 403 | 32 ms | 2026-12-28T11:34:41Z | HTTP 403 forbidden (could be regional limits or access control) |
 | NW Info | `UNKNOWN` | 2 | 403 | 36 ms | 2026-12-28T11:34:19Z | HTTP 403 forbidden (could be regional limits or access control) |
@@ -896,13 +895,13 @@ Compared with the run at 2026-12-28T09:01:52Z (UTC).
 |---|---:|
 | New candidates discovered (not published) | 0 |
 | New channels published | 0 |
-| Channels updated (metadata or URL) | 0 |
+| Channels updated (metadata or URL) | 1 |
 | Duplicates removed | 0 |
 | Newly failing | 0 |
 | Newly quarantined | 0 |
 | Restored (verified again after quarantine) | 0 |
-| Removed from publication | 0 |
+| Removed from publication | 1 |
 
-Published 684 · verified playlist 607 · quarantined 152 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
+Published 683 · verified playlist 606 · quarantined 152 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 684 (607 verified) · community 5725 verified / 556 untested · free VOD 13498 items.
+Tiers: official 683 (606 verified) · community 5725 verified / 556 untested · free VOD 13498 items.
