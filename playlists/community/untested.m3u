@@ -1,6 +1,4 @@
 #EXTM3U x-nexonic-playlist="Community UNTESTED (never checked, not recently checked or inconclusive; not confirmed working)" x-nexonic-tier="community"
-#EXTINF:-1 tvg-id="AndorraTV.ad@SD" tvg-name="Andorra TV" tvg-country="AD" tvg-language="Catalan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png" group-title="Untested | Andorra" x-tier="community" x-status="untested" x-quality="1080p",Andorra TV
-https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
 #EXTINF:-1 tvg-id="FujairahTV.ae@SD" tvg-name="Fujairah TV" tvg-country="AE" tvg-language="Arabic" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="Untested | United Arab Emirates" x-tier="community" x-status="untested" x-quality="720p",Fujairah TV
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SharjahSports.ae@SD" tvg-name="Sharjah Sports" tvg-country="AE" tvg-language="Arabic;English" tvg-logo="https://i.imgur.com/CsEElsJ.png" group-title="Untested | United Arab Emirates" x-tier="community" x-status="untested" x-quality="1080p",Sharjah Sports
@@ -35,6 +33,8 @@ https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="nx-malta.ba" tvg-name="Malta" tvg-country="BA" group-title="Untested | Bosnia and Herzegovina" x-tier="community" x-status="untested" x-quality="720p",Malta
 https://webtvstream.bhtelecom.ba/malta.m3u8
+#EXTINF:-1 tvg-id="M3UWorld4K.bd@HD" tvg-name="M3U World 4K" tvg-country="BD" tvg-language="Bengali" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Untested | Bangladesh" x-tier="community" x-status="untested" x-quality="1080p",M3U World 4K
+https://m3uworld4k.paid4k.workers.dev/index.m3u8
 #EXTINF:-1 tvg-id="TSports.bd@SD" tvg-name="T Sports" tvg-country="BD" tvg-language="Bengali" tvg-logo="https://i.imgur.com/2JzlorD.png" group-title="Untested | Bangladesh" x-tier="community" x-status="untested" x-quality="720p",T Sports
 https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="VoktaTV.bd@SD" tvg-name="Vokta TV" tvg-country="BD" tvg-language="Bengali" tvg-logo="https://i.imgur.com/szAGBCU.png" group-title="Untested | Bangladesh" x-tier="community" x-status="untested" x-quality="720p",Vokta TV
@@ -107,10 +107,6 @@ https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8
 https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAssembleiaPiaui.br@SD" tvg-name="TV Assembleia Piaui" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/eMguSjM.png" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="sd",TV Assembleia Piaui
 https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-name="TV Brasil Oeste" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/noqGfuy.png" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="1080p",TV Brasil Oeste
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
-#EXTINF:-1 tvg-id="TVDiarioMacapa.br@SD" tvg-name="TV Diario Macapa" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/yAW2Z5j.jpg" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="1080p",TV Diario Macapa
-https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVEncontrodasAguas.br@SD" tvg-name="TV Encontro das Aguas" tvg-country="BR" tvg-language="Portuguese" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="sd",TV Encontro das Aguas
 https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVProfissao.br@SD" tvg-name="TV Profissao" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/c33suOT.png" group-title="Untested | Brazil" x-tier="community" x-status="untested" x-quality="sd",TV Profissao
@@ -189,6 +185,8 @@ https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
 https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="LCN.ca@SD" tvg-name="LCN" tvg-country="CA" tvg-language="French" tvg-logo="https://i.imgur.com/iKDLgOG.png" group-title="Untested | Canada" x-tier="community" x-status="untested" x-quality="sd",LCN
 https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca@LATAM" tvg-name="NatureTime (LATAM)" tvg-country="CA" tvg-language="Spanish" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Untested | Canada" x-tier="community" x-status="untested" x-quality="sd",NatureTime (LATAM)
+https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8
 #EXTINF:-1 tvg-id="nx-schitt-s-creek-channel.ca" tvg-name="Schitt’s Creek Channel" tvg-country="CA" group-title="Untested | Canada" x-tier="community" x-status="untested" x-quality="1080p",Schitt’s Creek Channel
 https://amagi-streams.akamaized.net/hls/live/2120484/schittscreek/master.m3u8
 #EXTINF:-1 tvg-id="TVA.ca@CFTMDT" tvg-name="TVA (CFTM-DT)" tvg-country="CA" tvg-language="French" tvg-logo="https://i.imgur.com/BwOzFj7.png" group-title="Untested | Canada" x-tier="community" x-status="untested" x-quality="sd",TVA (CFTM-DT)
@@ -213,10 +211,6 @@ https://strhlslb01.streamakaci.tv/str_mtv_mtv/str_mtv_multi/playlist.m3u8
 https://wifispeed.trapemn.tv:1936/comunales/caracola-tv/chunks.m3u8
 #EXTINF:-1 tvg-id="ChileVision.cl@SD" tvg-name="ChileVision" tvg-country="CL" tvg-language="Spanish" tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Untested | Chile" x-tier="community" x-status="untested" x-quality="1080p",ChileVision
 https://redirector.dps.live/hls/chv/playlist.m3u8
-#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-name="Beijing Satellite TV" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="1080p",Beijing Satellite TV
-http://go.bkpcp.top/mg/bjws
-#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-name="CCTV-13" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="1080p",CCTV-13
-http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn@SD" tvg-name="Hunan Politics & Law Channel" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="sd",Hunan Politics & Law Channel
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
 #EXTINF:-1 tvg-id="HunanWomensChannel.cn@SD" tvg-name="Hunan Womens Channel" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.tvchinese.net/uploads/tv/csnxpd.jpg" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="sd",Hunan Womens Channel
@@ -233,26 +227,20 @@ https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8
 #EXTINF:-1 tvg-id="NanchangNewsGeneralistChannel.cn@SD" tvg-name="Nanchang News & Generalist Channel" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://www.tvchinese.net/uploads/tv/nctv1.jpg" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="sd",Nanchang News & Generalist Channel
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
-#EXTINF:-1 tvg-id="ShandongTVAgriculturalScienceChannel.cn@SD" tvg-name="Shandong TV Agricultural Science Channel" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/EY2zH06.png" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="sd",Shandong TV Agricultural Science Channel
-http://livealone302.iqilu.com/iqilu/nkpd.m3u8
-#EXTINF:-1 tvg-id="ShandongTVChildrensChannel.cn@SD" tvg-name="Shandong TV Children's Channel" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/ph7YKNa.png" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="sd",Shandong TV Children's Channel
-http://livealone302.iqilu.com/iqilu/sepd.m3u8
-#EXTINF:-1 tvg-id="ShandongTVSportsChannel.cn@SD" tvg-name="Shandong TV Sports Channel" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/zX4RxvG.png" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="1080p",Shandong TV Sports Channel
-http://livealone302.iqilu.com/iqilu/typd.m3u8
-#EXTINF:-1 tvg-id="ShandongTVVarietyChannel.cn@SD" tvg-name="Shandong TV Variety Channel" tvg-country="CN" tvg-language="Chinese" tvg-logo="https://i.imgur.com/a2XK8N9.png" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="sd",Shandong TV Variety Channel
-http://livealone302.iqilu.com/iqilu/zypd.m3u8
 #EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn@SD" tvg-name="Shenzhen Satellite TV" tvg-country="CN" tvg-language="Chinese" group-title="Untested | China" x-tier="community" x-status="untested" x-quality="4k",Shenzhen Satellite TV
 https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
 #EXTINF:-1 tvg-id="CanalCapital.co@SD" tvg-name="Canal Capital" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/zAYtbYi.png" group-title="Untested | Colombia" x-tier="community" x-status="untested" x-quality="1080p",Canal Capital
 https://mdstrm.com/live-stream-playlist/6952dc88cb62083467eb6ab4.m3u8
+#EXTINF:-1 tvg-id="CanalCHD.co@SD" tvg-name="Canal CHD" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg" group-title="Untested | Colombia" x-tier="community" x-status="untested" x-quality="sd",Canal CHD
+https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 #EXTINF:-1 tvg-id="Eureka.co@SD" tvg-name="Eureka" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/WgnZPol.png" group-title="Untested | Colombia" x-tier="community" x-status="untested" x-quality="1080p",Eureka
 https://mdstrm.com/live-stream-playlist/6952e02d19eabace52e2885f.m3u8
 #EXTINF:-1 tvg-id="MarsellaTV.co@SD" tvg-name="Marsella TV" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/wwYOa00.png" group-title="Untested | Colombia" x-tier="community" x-status="untested" x-quality="sd",Marsella TV
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 #EXTINF:-1 tvg-id="OndambientalTV.co@SD" tvg-name="Ondambiental TV" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/u5804Au.jpg" group-title="Untested | Colombia" x-tier="community" x-status="untested" x-quality="sd",Ondambiental TV
 https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8
-#EXTINF:-1 tvg-id="SOYPlanchaTV.cr@SD" tvg-name="SOY Plancha TV" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://i.ibb.co/P4kpMgk/1689344714578.jpg" group-title="Untested | Costa Rica" x-tier="community" x-status="untested" x-quality="720p",SOY Plancha TV
-https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
+#EXTINF:-1 tvg-id="VintageMusic.cr@SD" tvg-name="Vintage Music" tvg-country="CR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/KImqYnN.jpeg" group-title="Untested | Costa Rica" x-tier="community" x-status="untested" x-quality="720p",Vintage Music
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 #EXTINF:-1 tvg-id="nx-intermediate-league-curacao.cw" tvg-name="Intermediate League Curaçao" tvg-country="CW" group-title="Untested | Curacao" x-tier="community" x-status="untested",Intermediate League Curaçao
 https://streannlivecariflix.cachefly.net/cariflix12/cariflix12/playlist.m3u8
 #EXTINF:-1 tvg-id="RIK1.cy@SD" tvg-name="RIK 1" tvg-country="CY" tvg-language="Greek" tvg-logo="https://i.imgur.com/31eq4lS.png" group-title="Untested | Cyprus" x-tier="community" x-status="untested" x-quality="sd",RIK 1
@@ -269,16 +257,30 @@ https://ma.anixa.tv/clips/stream/anixesd/index.m3u8
 https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
 #EXTINF:-1 tvg-id="AristoTV.de@SD" tvg-name="Aristo TV" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/DLVjeno.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="sd",Aristo TV
 https://ma.anixa.tv/clips/stream/aristo/index.m3u8
-#EXTINF:-1 tvg-id="DaVinciAsia.de@Vietnam" tvg-name="Da Vinci Asia (Vietnam)" tvg-country="DE" tvg-language="Vietnamese;English" tvg-logo="https://i.imgur.com/iBx7K1M.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="1080p",Da Vinci Asia (Vietnam)
-https://vmttv.dpdns.org/tv360?id=davinci-hd
+#EXTINF:-1 tvg-id="CagneyLacey.de@GB" tvg-name="Cagney & Lacey" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/6960c5a906d76f50db2816dc/colorLogoPNG_1767949823270.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Cagney & Lacey
+https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
+#EXTINF:-1 tvg-id="Cine666byPlutoTV.de@FR" tvg-name="Cine 666 by Pluto TV" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Cine 666 by Pluto TV
+https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
+#EXTINF:-1 tvg-id="CinedAsiebyPlutoTV.de@FR" tvg-name="Cine d'Asie by Pluto TV" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Cine d'Asie by Pluto TV
+https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8
+#EXTINF:-1 tvg-id="CineHorreurbyPlutoTV.de@FR" tvg-name="Cine Horreur by Pluto TV" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Cine Horreur by Pluto TV
+https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
+#EXTINF:-1 tvg-id="CuriosityChannel.de@SD" tvg-name="Curiosity Channel" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Curiosity_Channel_Logo_2023.svg/960px-Curiosity_Channel_Logo_2023.svg.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Curiosity Channel
+https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
+#EXTINF:-1 tvg-id="GeordieShore.de@IT" tvg-name="Geordie Shore" tvg-country="DE" tvg-language="Italian" tvg-logo="https://i.imgur.com/WOkqDRi.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Geordie Shore
+https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8
 #EXTINF:-1 tvg-id="iSTUFF.de@SD" tvg-name="iSTUFF" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/1V3UXVb.jpg" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",iSTUFF
 https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8
-#EXTINF:-1 tvg-id="labor14.de@HD" tvg-name="labor14" tvg-country="DE" tvg-language="German" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="sd",labor14
+#EXTINF:-1 tvg-id="labor14.de@HD" tvg-name="labor14" tvg-country="DE" tvg-language="German" tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",labor14
 https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MDRFernsehen.de@Sachsen" tvg-name="MDR Fernsehen" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="1080p",MDR Fernsehen
 https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8
 #EXTINF:-1 tvg-id="MDRFernsehen.de@SachsenAnhalt" tvg-name="MDR Fernsehen (Sachsen Anhalt)" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="1080p",MDR Fernsehen (Sachsen Anhalt)
 https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
+#EXTINF:-1 tvg-id="Medium.de@ES" tvg-name="Medium" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Medium
+https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
+#EXTINF:-1 tvg-id="NickJrClub.de@DACH" tvg-name="Nick Jr. Club" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Nick Jr. Club
+https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
 #EXTINF:-1 tvg-id="OKKaiserslautern.de@SD" tvg-name="OK Kaiserslautern" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/MRrETTh.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",OK Kaiserslautern
 https://s.ok54.de/abr_okkl/webstream/playlist.m3u8
 #EXTINF:-1 tvg-id="OKRheinMain.de@SD" tvg-name="OK Rhein-Main" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/XsmPI4N.jpg" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="sd",OK Rhein-Main
@@ -287,6 +289,50 @@ https://s.ok54.de/mok-rm/mok-rm/playlist.m3u8
 https://s.ok54.de/abr_ok4/live/playlist.m3u8
 #EXTINF:-1 tvg-id="OneAdria.de@SD" tvg-name="One Adria" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/NYkMamU.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="sd",One Adria
 https://oneadriaapp.b-cdn.net/1080p/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTV90sClassics.de@FR" tvg-name="Pluto TV 90's Classics" tvg-country="DE" tvg-language="French" tvg-logo="https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV 90's Classics
+https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAmericanTrueCrime.de@GB" tvg-name="Pluto TV American True Crime" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/692ebafce72f03e07e7df985/colorLogoPNG_1768902223754.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV American True Crime
+https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimals.de@GB" tvg-name="Pluto TV Animals (GB)" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/N00seOn.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Animals (GB)
+https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCatastrofes.de@ES" tvg-name="Pluto TV Catastrofes" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/645a309c5a0cd5000873f609/colorLogoPNG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Catastrofes
+https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCinedeautor.de@ES" tvg-name="Pluto TV Cine de autor" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/60cc807324d60a0007708dc8/colorLogoPNG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Cine de autor
+https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCinemaOrientale.de@IT" tvg-name="Pluto TV Cinema Orientale" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoPNG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Cinema Orientale
+https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVClassicTV.de@GB" tvg-name="Pluto TV Classic TV" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/hGdXRMd.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Classic TV
+https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8
+#EXTINF:-1 tvg-id="PlutoTVConspiracy.de@GB" tvg-name="Pluto TV Conspiracy" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/sr0kYSH.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Conspiracy
+https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCrime.de@GB" tvg-name="Pluto TV Crime (GB)" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/QwEpDY9.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Crime (GB)
+https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCultFilms.de@GB" tvg-name="Pluto TV Cult Films" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Cult Films
+https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDeutscheComedy.de@DACH" tvg-name="Pluto TV Deutsche Comedy" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Deutsche Comedy
+https://jmp2.uk/plu-6672f49f61a39900089db68e.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFamilyMovieClub.de@GB" tvg-name="Pluto TV Family Movie Club" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5dc3fc6b9133f500099c7d98/colorLogoPNG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Family Movie Club
+https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFantasyHorror.de@GB" tvg-name="Pluto TV Fantasy & Horror" tvg-country="DE" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoPNG_1753696741486.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Fantasy & Horror
+https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmStorici.de@IT" tvg-name="Pluto TV Film Storici" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/68750875759366af05a151ce/colorLogoPNG_1756144116606.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Film Storici
+https://jmp2.uk/plu-68750875759366af05a151ce.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmThriller.de@IT" tvg-name="Pluto TV Film Thriller" tvg-country="DE" tvg-language="Italian" tvg-logo="https://i.imgur.com/3SWPIek.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Film Thriller
+https://jmp2.uk/plu-608aa5e995132a00075f7005.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFood.de@DACH" tvg-name="Pluto TV Food" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/HTLo1GG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Food
+https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVInvasionAlien.de@ES" tvg-name="Pluto TV Invasion Alien" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoPNG.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Invasion Alien
+https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKidsClassics.de@ES" tvg-name="Pluto TV Kids Classics" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Kids Classics
+https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de@DACH" tvg-name="Pluto TV Polizeiserien" tvg-country="DE" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Polizeiserien
+https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRealLife.de@IT" tvg-name="Pluto TV Real Life" tvg-country="DE" tvg-language="Italian" tvg-logo="https://i.imgur.com/uvk27Fe.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Real Life
+https://jmp2.uk/plu-60801976f92a750007a0699c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVScifiSeries.de@GB" tvg-name="Pluto TV Sci-fi Series" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/Ubj8sEU.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Sci-fi Series
+https://jmp2.uk/plu-619247c34a270700077c8415.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSerieCrime.de@IT" tvg-name="Pluto TV Serie Crime" tvg-country="DE" tvg-language="Italian" tvg-logo="https://images.pluto.tv/channels/608aa777b907770007e5d05d/colorLogoPNG_1750402183051.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Serie Crime
+https://jmp2.uk/plu-608aa777b907770007e5d05d.m3u8
 #EXTINF:-1 tvg-id="RadioBremenFernsehen.de@SD" tvg-name="Radio Bremen Fernsehen" tvg-country="DE" tvg-language="German" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="1080p",Radio Bremen Fernsehen
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
 #EXTINF:-1 tvg-id="rbbFernsehen.de@Berlin" tvg-name="rbb Fernsehen (Berlin)" tvg-country="DE" tvg-language="German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png" group-title="Untested | Germany" x-tier="community" x-status="untested" x-quality="1080p",rbb Fernsehen (Berlin)
@@ -345,8 +391,8 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
 #EXTINF:-1 tvg-id="MerejaTV.et@SD" tvg-name="Mereja TV" tvg-country="ET" tvg-language="Amharic" tvg-logo="https://i.imgur.com/PaAacxF.png" group-title="Untested | Ethiopia" x-tier="community" x-status="untested" x-quality="1080p",Mereja TV
 https://rumble.com/live-hls-dvr/4c14o3/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalJ.fr@SD" tvg-name="Canal J" tvg-country="FR" tvg-language="French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png" group-title="Untested | France" x-tier="community" x-status="untested" x-quality="1080p",Canal J
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
+#EXTINF:-1 tvg-id="ILTV.fr@SD" tvg-name="ILTV" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/fVhrJHK.png" group-title="Untested | France" x-tier="community" x-status="untested" x-quality="720p",ILTV
+https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="nx-ina-ardivision.fr" tvg-name="INA Ardivision" tvg-country="FR" group-title="Untested | France" x-tier="community" x-status="untested" x-quality="1080p",INA Ardivision
 https://fast-rakuten.okast.tv/fa2e8c4385712f9a3b579747e448699c/channels/34d82f76-b51f-4bf5-9b35-769fb5904e79/a4226699-b685-4f5d-9cb6-2a6cac14c377/media_.m3u8
 #EXTINF:-1 tvg-id="MoselleTV.fr@SD" tvg-name="Moselle TV" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/hrm5QnU.png" group-title="Untested | France" x-tier="community" x-status="untested" x-quality="720p",Moselle TV
@@ -357,6 +403,8 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
 https://mumt03.tangotv.in/Dsly5z3HTV5MONDEASIA/index.m3u8
 #EXTINF:-1 tvg-id="W9.fr@SD" tvg-name="W9" tvg-country="FR" tvg-language="French" tvg-logo="https://i.imgur.com/reYeMuE.png" group-title="Untested | France" x-tier="community" x-status="untested" x-quality="720p",W9
 https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-short-hd720.m3u8
+#EXTINF:-1 tvg-id="FarosTV2.gr@SD" tvg-name="Faros TV2" tvg-country="GR" tvg-language="Greek" tvg-logo="https://i.imgur.com/7xtz1Jo.png" group-title="Untested | Greece" x-tier="community" x-status="untested" x-quality="sd",Faros TV2
+https://s1.cystream.net/live/faros2/playlist.m3u8
 #EXTINF:-1 tvg-id="NuestraImagenTV.gt@SD" tvg-name="Nuestra Imagen TV" tvg-country="GT" tvg-language="Spanish" tvg-logo="https://i.imgur.com/sknLXZI.jpeg" group-title="Untested | Guatemala" x-tier="community" x-status="untested" x-quality="720p",Nuestra Imagen TV
 https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8
 #EXTINF:-1 tvg-id="DTV8.gy@SD" tvg-name="DTV-8" tvg-country="GY" tvg-language="English" tvg-logo="https://i.imgur.com/A5r0aZA.png" group-title="Untested | Guyana" x-tier="community" x-status="untested" x-quality="sd",DTV-8
@@ -375,8 +423,12 @@ https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
 https://novacasthd.com/hls/azatvhn/index.m3u8
 #EXTINF:-1 tvg-id="BuendiaTV.hn@SD" tvg-name="Buendia TV" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/m5hNyNE.png" group-title="Untested | Honduras" x-tier="community" x-status="untested" x-quality="1080p",Buendia TV
 https://novacasthd.com/hls/buendiamundo/index.m3u8
+#EXTINF:-1 tvg-id="Canal5ElLider.hn@SD" tvg-name="Canal 5 El Lider" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="Untested | Honduras" x-tier="community" x-status="untested" x-quality="720p",Canal 5 El Lider
+https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
 #EXTINF:-1 tvg-id="MayaTV.hn@SD" tvg-name="Maya TV" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png" group-title="Untested | Honduras" x-tier="community" x-status="untested" x-quality="sd",Maya TV
 https://media.streambrothers.com:19360/8036/8036.m3u8
+#EXTINF:-1 tvg-id="TSi.hn@SD" tvg-name="TSi" tvg-country="HN" tvg-language="Spanish" tvg-logo="https://i.imgur.com/GEyxDnf.png" group-title="Untested | Honduras" x-tier="community" x-status="untested" x-quality="720p",TSi
+https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
 #EXTINF:-1 tvg-id="TNH.ht@SD" tvg-name="TNH" tvg-country="HT" tvg-language="French;Haitian Creole" tvg-logo="https://i.imgur.com/8nvCXzt.png" group-title="Untested | Haiti" x-tier="community" x-status="untested" x-quality="720p",TNH
 https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8
 #EXTINF:-1 tvg-id="BerenteTV.hu@SD" tvg-name="Berente TV" tvg-country="HU" tvg-language="Hungarian" tvg-logo="https://i.imgur.com/3H3Ct9f.png" group-title="Untested | Hungary" x-tier="community" x-status="untested" x-quality="1080p",Berente TV
@@ -405,6 +457,8 @@ https://mncmedia.malingtv.workers.dev/rcti.m3u8
 https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 #EXTINF:-1 tvg-id="Baby.il@SD" tvg-name="Baby" tvg-country="IL" tvg-language="Hebrew" tvg-logo="https://upload.wikimedia.org/wikipedia/he/b/b8/LogoBabyIsrael.png" group-title="Untested | Israel" x-tier="community" x-status="untested" x-quality="1080p",Baby
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby_new/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Makan33.il@SD" tvg-name="Makan 33" tvg-country="IL" tvg-language="Arabic" tvg-logo="https://i.imgur.com/RVtQTed.png" group-title="Untested | Israel" x-tier="community" x-status="untested" x-quality="1080p",Makan 33
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AnandWariTV.in@SD" tvg-name="Anand Wari TV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://papaji.freetvindia.com/media/channels/anandvari.png" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",Anand Wari TV
 https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8
 #EXTINF:-1 tvg-id="AwakeningTV.in@SD" tvg-name="Awakening TV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/p26iWOi.png" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",Awakening TV
@@ -425,8 +479,6 @@ https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8
 https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8
 #EXTINF:-1 tvg-id="OnlyBharat.in@SD" tvg-name="Only Bharat" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AMV_NETWORK/images/LOGO_HD/image.png" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",Only Bharat
 https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8
-#EXTINF:-1 tvg-id="PeriyarVision.in@SD" tvg-name="Periyar Vision" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://play-lh.googleusercontent.com/Oh0y8uEVV7LIlMBig3mi5xthzsUeOMWXxkHh6CpNf8uousEVwTCCEgLnNIYPPOd5aWw5f7lAWOqPqP93y2H7" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="720p",Periyar Vision
-https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
 #EXTINF:-1 tvg-id="RepublicBusiness.in@SD" tvg-name="Republic Business" tvg-country="IN" tvg-language="English" tvg-logo="https://yt3.googleusercontent.com/Q1oCTccWVtIPxZA79uKM6Qnm4h3s0Jo1Ipx2FHldTh-u1RNGIMfQD6_VIfM8BYcAvP2We6ydRVE=s900-c-k-c0x00ffffff-no-rj" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",Republic Business
 https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8
 #EXTINF:-1 tvg-id="SadhnaPlusNews.in@SD" tvg-name="Sadhna Plus News" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/h4UehKC.png" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",Sadhna Plus News
@@ -441,6 +493,8 @@ https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8
 #EXTINF:-1 tvg-id="SohamTV.in@SD" tvg-name="Soham TV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://i.imgur.com/cpedJ0L.png" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",Soham TV
 https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8
+#EXTINF:-1 tvg-id="SunSurya.in@HD" tvg-name="Sun Surya" tvg-country="IN" tvg-language="Malayalam" tvg-logo="https://sund-images.sunnxt.com/194398/300x300_SunSurya_194398_f62d9cbc-0fd2-4a49-9da4-1a0fe8521aaa.png" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="1080p",Sun Surya
+https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8
 #EXTINF:-1 tvg-id="ThanthiOne.in@SD" tvg-name="Thanthi One" tvg-country="IN" tvg-language="Tamil" tvg-logo="https://dtil.tmsimg.com/assets/s158791_ld_h15_aa.png?lock=720x540" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",Thanthi One
 https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8
 #EXTINF:-1 tvg-id="VissaTV.in@SD" tvg-name="Vissa TV" tvg-country="IN" tvg-language="Telugu" tvg-logo="https://dtil.tmsimg.com/assets/s144081_ld_h15_aa.png?lock=720x540" group-title="Untested | India" x-tier="community" x-status="untested" x-quality="sd",Vissa TV
@@ -469,8 +523,6 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
 https://stream4.xdevel.com/video0s975955-782/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="OttoChannel.it@SD" tvg-name="Otto Channel" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/zxdwM4f.png" group-title="Untested | Italy" x-tier="community" x-status="untested" x-quality="sd",Otto Channel
 https://ottop-live-meride.akamaized.net/hls/live/2039996/ch1/playlist.m3u8
-#EXTINF:-1 tvg-id="SportitaliaMotori.it@SD" tvg-name="Sportitalia Motori" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Untested | Italy" x-tier="community" x-status="untested" x-quality="720p",Sportitalia Motori
-https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTennis.it@SD" tvg-name="SuperTennis" tvg-country="IT" tvg-language="Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png" group-title="Untested | Italy" x-tier="community" x-status="untested" x-quality="1080p",SuperTennis
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 tvg-id="VideoRola.it@SD" tvg-name="Video Rola" tvg-country="IT" tvg-language="Italian" tvg-logo="https://i.imgur.com/9w54eVy.png" group-title="Untested | Italy" x-tier="community" x-status="untested" x-quality="1080p",Video Rola
@@ -487,18 +539,6 @@ https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
 https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
 #EXTINF:-1 tvg-id="ChannelA.kr@SD" tvg-name="Channel A" tvg-country="KR" tvg-language="Korean" tvg-logo="https://i.imgur.com/W9laHPD.png" group-title="Untested | South Korea" x-tier="community" x-status="untested" x-quality="sd",Channel A
 http://channelalive.ktcdn.co.kr/chalivepc/_definst_/atv2/playlist.m3u8
-#EXTINF:-1 tvg-id="KTV2.kw@SD" tvg-name="KTV 2" tvg-country="KW" tvg-language="English" tvg-logo="https://i.imgur.com/hB57mNh.png" group-title="Untested | Kuwait" x-tier="community" x-status="untested" x-quality="1080p",KTV 2
-https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVAlQurain.kw@SD" tvg-name="KTV Al Qurain" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/naVEZtj.png" group-title="Untested | Kuwait" x-tier="community" x-status="untested" x-quality="1080p",KTV Al Qurain
-https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVArabe.kw@SD" tvg-name="KTV Arabe" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/jg3VAxO.png" group-title="Untested | Kuwait" x-tier="community" x-status="untested" x-quality="1080p",KTV Arabe
-https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVEthraa.kw@SD" tvg-name="KTV Ethraa" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/hqEbc49.png" group-title="Untested | Kuwait" x-tier="community" x-status="untested" x-quality="1080p",KTV Ethraa
-https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVSport.kw@SD" tvg-name="KTV Sport" tvg-country="KW" tvg-language="English;Arabic" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-title="Untested | Kuwait" x-tier="community" x-status="untested" x-quality="1080p",KTV Sport
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVSportPlus.kw@SD" tvg-name="KTV Sport Plus" tvg-country="KW" tvg-language="Arabic" tvg-logo="https://i.imgur.com/l4oX0gf.png" group-title="Untested | Kuwait" x-tier="community" x-status="untested" x-quality="1080p",KTV Sport Plus
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="ITN.lk@SD" tvg-name="ITN" tvg-country="LK" tvg-language="Sinhala" tvg-logo="https://i.imgur.com/NLu3guG.png" group-title="Untested | Sri Lanka" x-tier="community" x-status="untested" x-quality="sd",ITN
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 #EXTINF:-1 tvg-id="SirasaTV.lk@SD" tvg-name="Sirasa TV" tvg-country="LK" tvg-language="Sinhala" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sirasa_TV_Logo.png/500px-Sirasa_TV_Logo.png" group-title="Untested | Sri Lanka" x-tier="community" x-status="untested" x-quality="sd",Sirasa TV
@@ -523,6 +563,8 @@ https://lana.psm.mv/live/yes.m3u8
 https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
 #EXTINF:-1 tvg-id="AztecaUno.mx" tvg-name="Azteca Uno" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="Untested | Mexico" x-tier="community" x-status="untested" x-quality="sd",Azteca Uno
 https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
+#EXTINF:-1 tvg-id="BAMOSTV.mx@SD" tvg-name="BAMOS TV" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ntK4D64.png" group-title="Untested | Mexico" x-tier="community" x-status="untested" x-quality="720p",BAMOS TV
+https://video2.getstreamhosting.com:19360/8092/8092.m3u8
 #EXTINF:-1 tvg-id="bitMe.mx@SD" tvg-name="bitMe" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Untested | Mexico" x-tier="community" x-status="untested" x-quality="1080p",bitMe
 https://cablered.iptvperu.tv:1936/cablered/bitme-srt_new/playlist.m3u8
 #EXTINF:-1 tvg-id="bitMeLatinAmerica.mx@SD" tvg-name="bitMe Latin America" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/JgXQz6c.png" group-title="Untested | Mexico" x-tier="community" x-status="untested" x-quality="sd",bitMe Latin America
@@ -553,6 +595,8 @@ https://mdstrm.com/live-stream-playlist/5d56ed29c92dd106ff01543b.m3u8
 https://mdstrm.com/live-stream-playlist/5d5d51a4e9a40e25f4a0332c.m3u8
 #EXTINF:-1 tvg-id="MVSTV.mx@SD" tvg-name="MVS TV" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/TcB37yV.png" group-title="Untested | Mexico" x-tier="community" x-status="untested" x-quality="sd",MVS TV
 https://dish.akamaized.net/Content/HLS_HLS_CLR/Live/channel(mvs)/variant.m3u8
+#EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-name="TeleFormula" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="Untested | Mexico" x-tier="community" x-status="untested" x-quality="1080p",TeleFormula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="Teleritmo.mx@SD" tvg-name="Teleritmo" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/9s380Bz.png" group-title="Untested | Mexico" x-tier="community" x-status="untested" x-quality="720p",Teleritmo
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 tvg-id="TVCuatro43.mx@SD" tvg-name="TV Cuatro 4.3" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Of044Jx.png" group-title="Untested | Mexico" x-tier="community" x-status="untested" x-quality="1080p",TV Cuatro 4.3
@@ -605,8 +649,6 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realcrimebe
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvsur.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ATVPlus.pe@SD" tvg-name="ATV+" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png" group-title="Untested | Peru" x-tier="community" x-status="untested" x-quality="1080p",ATV+
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvplus.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CNCCajamarca.pe@SD" tvg-name="CNC Cajamarca" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/l9OJjoT.png" group-title="Untested | Peru" x-tier="community" x-status="untested" x-quality="1080p",CNC Cajamarca
-https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 #EXTINF:-1 tvg-id="EvolucionTV.pe@SD" tvg-name="Evolucion TV" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://i.imgur.com/OUsT530.jpeg" group-title="Untested | Peru" x-tier="community" x-status="untested" x-quality="sd",Evolucion TV
 https://edgectc.com/CTC_SAN_RAFAEL/index.m3u8
 #EXTINF:-1 tvg-id="LaTele.pe@SD" tvg-name="La Tele" tvg-country="PE" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png" group-title="Untested | Peru" x-tier="community" x-status="untested" x-quality="1080p",La Tele
@@ -617,16 +659,12 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/tvperunoticias.stream/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
 #EXTINF:-1 tvg-id="AikNews.pk@SD" tvg-name="Aik News" tvg-country="PK" tvg-language="Urdu" tvg-logo="https://i.imgur.com/svPXoAP.png" group-title="Untested | Pakistan" x-tier="community" x-status="untested" x-quality="sd",Aik News
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/PNN-abr/live/vsat-84H/chunks.m3u8
-#EXTINF:-1 tvg-id="ARYNews.pk@SD" tvg-name="ARY News" tvg-country="PK" tvg-language="Urdu" tvg-logo="https://i.imgur.com/R4KtTbJ.jpg" group-title="Untested | Pakistan" x-tier="community" x-status="untested" x-quality="sd",ARY News
-https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
 #EXTINF:-1 tvg-id="Filmax.pk@SD" tvg-name="Filmax" tvg-country="PK" tvg-language="Urdu" tvg-logo="https://i.imgur.com/eLmdZ6k.png" group-title="Untested | Pakistan" x-tier="community" x-status="untested" x-quality="sd",Filmax
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
 #EXTINF:-1 tvg-id="Echo24.pl@SD" tvg-name="Echo24" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/KPogWAG.png" group-title="Untested | Poland" x-tier="community" x-status="untested" x-quality="720p",Echo24
 https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8
 #EXTINF:-1 tvg-id="Mango.pl@SD" tvg-name="Mango" tvg-country="PL" tvg-language="Polish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/NewLogoMango.svg" group-title="Untested | Poland" x-tier="community" x-status="untested" x-quality="1080p",Mango
 https://lb2.pluscdn.pl/ch/1580235/3496/hls/a149fc4b/masterlist.m3u8
-#EXTINF:-1 tvg-id="PolsatGames.pl@HD" tvg-name="Polsat Games" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/OSCrBvh.png" group-title="Untested | Poland" x-tier="community" x-status="untested" x-quality="1080p",Polsat Games
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697
 #EXTINF:-1 tvg-id="PolsatNews.pl@SD" tvg-name="Polsat News" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/sx1yPuc.png" group-title="Untested | Poland" x-tier="community" x-status="untested" x-quality="1080p",Polsat News
 https://cdn-s-lb2.pluscdn.pl/lv/1517830/349/hls/f03a76f3/masterlist.m3u8
 #EXTINF:-1 tvg-id="PolsatNews2.pl@SD" tvg-name="Polsat News 2" tvg-country="PL" tvg-language="Polish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Polsat_News_2_2021_gradient.svg/500px-Polsat_News_2_2021_gradient.svg.png" group-title="Untested | Poland" x-tier="community" x-status="untested" x-quality="1080p",Polsat News 2
@@ -713,10 +751,78 @@ https://cdn-01.bonus-tv.ru/u/playlist.m3u8
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 #EXTINF:-1 tvg-id="MBCLoud.sa@SD" tvg-name="MBC Loud" tvg-country="SA" tvg-language="English" tvg-logo="https://i.imgur.com/mptwwLs.png" group-title="Untested | Saudi Arabia" x-tier="community" x-status="untested" x-quality="sd",MBC Loud
 https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
+#EXTINF:-1 tvg-id="AreYouTheOne.se@NO" tvg-name="Are You The One? (NO)" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://i.imgur.com/cIt8UWE.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Are You The One? (NO)
+https://jmp2.uk/plu-61c1db8ed6d97900076ea15c.m3u8
+#EXTINF:-1 tvg-id="BeavisandButtHead.se@SE" tvg-name="Beavis and Butt-Head" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Beavis and Butt-Head
+https://jmp2.uk/plu-6486e8b48e3c0a0008e56914.m3u8
+#EXTINF:-1 tvg-id="BeavisandButtHead.se@NO" tvg-name="Beavis and Butt-Head (NO)" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Beavis and Butt-Head (NO)
+https://jmp2.uk/plu-6486e8328e3c0a0008e5686c.m3u8
+#EXTINF:-1 tvg-id="BestofParadiseHotelFinalveckan.se@SE" tvg-name="Best of Paradise Hotel: Finalveckan" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/65e97d41f7f0af0008da2543/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Best of Paradise Hotel: Finalveckan
+https://jmp2.uk/plu-65e97d41f7f0af0008da2543.m3u8
+#EXTINF:-1 tvg-id="BET.se@SE" tvg-name="BET" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",BET
+https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8
+#EXTINF:-1 tvg-id="BET.se@NO" tvg-name="BET (NO)" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",BET (NO)
+https://jmp2.uk/plu-61dd5bf8db0b8e00080804ff.m3u8
+#EXTINF:-1 tvg-id="Boligjakten.se@NO" tvg-name="Boligjakten" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/61c1dc21b9587d0007e3fc15/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Boligjakten
+https://jmp2.uk/plu-61c1dc21b9587d0007e3fc15.m3u8
+#EXTINF:-1 tvg-id="Boligkjopiblinde.se@NO" tvg-name="Boligkjop i blinde" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/63c6a1c46d126a000760b91c/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Boligkjop i blinde
+https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
+#EXTINF:-1 tvg-id="Boligkobiblinde.se@DK" tvg-name="Boligkob i blinde" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/63c6a27a4faf1c0007b48f7b/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Boligkob i blinde
+https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8
+#EXTINF:-1 tvg-id="EverybodyHatesChris.se@NO" tvg-name="Everybody Hates Chris (NO)" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Everybody Hates Chris (NO)
+https://jmp2.uk/plu-697b5a6c9567bf7b5f71a350.m3u8
+#EXTINF:-1 tvg-id="FamilienfraBryggen.se@DK" tvg-name="Familien fra Bryggen" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/61c19c8c9863900007acaa57/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Familien fra Bryggen
+https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8
+#EXTINF:-1 tvg-id="FCKLovinderne.se@DK" tvg-name="FCK Lovinderne" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/colorLogoPNG_1756124331035.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",FCK Lovinderne
+https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8
+#EXTINF:-1 tvg-id="JerseyShoreFamilyVacation.se@SE" tvg-name="Jersey Shore Family Vacation" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Jersey Shore Family Vacation
+https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8
+#EXTINF:-1 tvg-id="JudgeJudy.se@SE" tvg-name="Judge Judy" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Judge Judy
+https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8
 #EXTINF:-1 tvg-id="Kunskapskanalen.se@HD" tvg-name="Kunskapskanalen" tvg-country="SE" tvg-language="Swedish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Kunskapskanalen_2017.svg/960px-Kunskapskanalen_2017.svg.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="1080p",Kunskapskanalen
 https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-id="ManwithaPlan.se@NO" tvg-name="Man with a Plan (NO)" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/678f88bb272ded16b1558c5e/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Man with a Plan (NO)
+https://jmp2.uk/plu-6825eeeeb19ce6d4a34ebb2a.m3u8
+#EXTINF:-1 tvg-id="MasterChefDanmarksstorstemadtalenter.se@DK" tvg-name="MasterChef Danmarks storste madtalenter" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/61c19edbf535220007075c4e/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",MasterChef Danmarks storste madtalenter
+https://jmp2.uk/plu-61c19edbf535220007075c4e.m3u8
+#EXTINF:-1 tvg-id="Medium.se@DK" tvg-name="Medium (DK)" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/68f0f54ca362b63a8df4d5a9/colorLogoPNG_1760622009795.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Medium (DK)
+https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8
+#EXTINF:-1 tvg-id="MTVTheHills.se@SE" tvg-name="MTV The Hills" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://i.imgur.com/s1Rlj2a.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",MTV The Hills
+https://jmp2.uk/plu-61c08d7c73bdb800070eef0a.m3u8
+#EXTINF:-1 tvg-id="Paradise.se@SE" tvg-name="Paradise" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/629e095e511d4b00070c9f44/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Paradise
+https://jmp2.uk/plu-6380c73f76e43f000721f73b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBudTerence.se@DK" tvg-name="Pluto TV Bud & Terence (DK)" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Bud & Terence (DK)
+https://jmp2.uk/plu-65b915b1dc10a40008d53797.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDanskeklassikere.se@DK" tvg-name="Pluto TV Danske klassikere" tvg-country="SE" tvg-language="Danish" tvg-logo="https://images.pluto.tv/channels/67d2b814fe36d6e7b1d2318a/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Danske klassikere
+https://jmp2.uk/plu-67d2b814fe36d6e7b1d2318a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDokumentar.se@SE" tvg-name="Pluto TV Dokumentar" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Dokumentar
+https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDokumentar.se@DK" tvg-name="Pluto TV Dokumentar (DK)" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/62b30b0060a9ca0007d628b4/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Dokumentar (DK)
+https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHarlequin.se@SE" tvg-name="Pluto TV Harlequin" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Harlequin
+https://jmp2.uk/plu-68c01bed508ba507f0d0dd60.m3u8
+#EXTINF:-1 tvg-id="PlutoTVJuniorklubben.se@DK" tvg-name="Pluto TV Juniorklubben (DK)" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Juniorklubben (DK)
+https://jmp2.uk/plu-61c09a78bd194c0008decc28.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKomedie.se@NO" tvg-name="Pluto TV Komedie" tvg-country="SE" tvg-language="Norwegian" tvg-logo="https://images.pluto.tv/channels/61c1e3a679a4390007c78136/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Komedie
+https://jmp2.uk/plu-61c1e3a679a4390007c78136.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKultfilmer.se@SE" tvg-name="Pluto TV Kultfilmer" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/63dbe80f60bc8f0008aa7c78/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Kultfilmer
+https://jmp2.uk/plu-63dbe8c8a9957100087798a3.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWildWest.se@DK" tvg-name="Pluto TV Wild West (DK)" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Wild West (DK)
+https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8
 #EXTINF:-1 tvg-id="nx-real-crime.se" tvg-name="Real Crime" tvg-country="SE" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="1080p",Real Crime
 https://amg00426-littledotstudio-realcrimebeta-samsungse-lpne7.amagi.tv/playlist/amg00426-littledotstudio-realcrimebeta-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="Reno911.se@DK" tvg-name="Reno 911 (DK)" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/65e9766eec9fda0008cb418a/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Reno 911 (DK)
+https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8
+#EXTINF:-1 tvg-id="SabrinatheTeenageWitch.se@NO" tvg-name="Sabrina the Teenage Witch (NO)" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/6512ecf63a0d700008db506a/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Sabrina the Teenage Witch (NO)
+https://jmp2.uk/plu-6512d3c96a84140008513ff5.m3u8
+#EXTINF:-1 tvg-id="SouthParkArmageddon.se@SE" tvg-name="South Park Armageddon" tvg-country="SE" tvg-language="English;Swedish" tvg-logo="https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",South Park Armageddon
+https://jmp2.uk/plu-660bff7dc8311c0008b4bdb4.m3u8
+#EXTINF:-1 tvg-id="TheMillers.se@NO" tvg-name="The Millers (NO)" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoPNG_1776168453662.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",The Millers (NO)
+https://jmp2.uk/plu-69afef233bd16a4ed07108e9.m3u8
+#EXTINF:-1 tvg-id="TheTwilightZone.se@NO" tvg-name="The Twilight Zone (NO)" tvg-country="SE" tvg-language="English;Norwegian" tvg-logo="https://images.pluto.tv/channels/6512ec9f3a0d700008db4f0c/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",The Twilight Zone (NO)
+https://jmp2.uk/plu-6512d3a0bdcb19000799cc82.m3u8
+#EXTINF:-1 tvg-id="ViafreeMovies.se@DK" tvg-name="Viafree Movies (DK)" tvg-country="SE" tvg-language="English;Danish" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" group-title="Untested | Sweden" x-tier="community" x-status="untested" x-quality="720p",Viafree Movies (DK)
+https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 #EXTINF:-1 tvg-id="FolxSlovenija.si@SD" tvg-name="Folx Slovenija" tvg-country="SI" tvg-language="German" tvg-logo="https://i.imgur.com/RK1IASU.png" group-title="Untested | Slovenia" x-tier="community" x-status="untested" x-quality="sd",Folx Slovenija
 https://folxsloapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="TVRaj.sk@SD" tvg-name="TV Raj" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://i.imgur.com/CGckMyx.png" group-title="Untested | Slovakia" x-tier="community" x-status="untested" x-quality="720p",TV Raj
@@ -901,18 +1007,34 @@ https://amg00353-amg00353c56-samsung-gb-8654.playouts.now.amagi.tv/playlist/amg0
 https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-hls.m3u8
 #EXTINF:-1 tvg-id="SimayeAzadi.uk@SD" tvg-name="Simaye Azadi" tvg-country="UK" tvg-language="Persian" tvg-logo="https://i.imgur.com/yXcczMq.png" group-title="Untested | United Kingdom" x-tier="community" x-status="untested" x-quality="1080p",Simaye Azadi
 https://simaytv.akamaized.net/hls/live/2043550/simayhls/index.m3u8
+#EXTINF:-1 tvg-id="Thats70s.uk@HD" tvg-name="That's 70s" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/j2q53JQ.png" group-title="Untested | United Kingdom" x-tier="community" x-status="untested" x-quality="720p",That's 70s
+https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
 #EXTINF:-1 tvg-id="TogetherTV.uk@SD" tvg-name="Together TV" tvg-country="UK" tvg-language="English" tvg-logo="https://i.imgur.com/wf62HhM.png" group-title="Untested | United Kingdom" x-tier="community" x-status="untested" x-quality="sd",Together TV
 https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8
+#EXTINF:-1 tvg-id="48Hours.us@CA" tvg-name="48 Hours (CA)" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",48 Hours (CA)
+https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 #EXTINF:-1 tvg-id="Access19.us@SD" tvg-name="Access 19" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/7F4LJMT.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Access 19
 https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8
 #EXTINF:-1 tvg-id="Access4PAC.us@SD" tvg-name="Access 4 PAC" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/DQu3gES.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Access 4 PAC
 https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8
 #EXTINF:-1 tvg-id="AccessSacramentoChannel17.us@SD" tvg-name="Access Sacramento Channel 17" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/j0UC4ke.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Access Sacramento Channel 17
 https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8
+#EXTINF:-1 tvg-id="AccessTuolumne.us@SD" tvg-name="Access Tuolumne" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/sYtDaQ1.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Access Tuolumne
+https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="ARTNTV.us@SD" tvg-name="ARTN TV" tvg-country="US" tvg-language="Russian;Armenian" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",ARTN TV
 https://streamer1.connectto.com/ARTN_mobile/index.m3u8
 #EXTINF:-1 tvg-id="AuroraTV.us@SD" tvg-name="AuroraTV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/g8Q1ASR.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",AuroraTV
 https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8
+#EXTINF:-1 tvg-id="AvatarLaLeyendadeAang.us@LatAm" tvg-name="Avatar: La Leyenda de Aang" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Avatar: La Leyenda de Aang
+https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
+#EXTINF:-1 tvg-id="BETPlutoTV.us@BR" tvg-name="BET Pluto TV (BR)" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/Kq9WKZg.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",BET Pluto TV (BR)
+https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
+#EXTINF:-1 tvg-id="BeverlyHillbillies.us@US" tvg-name="Beverly Hillbillies" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/OV9hT93.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Beverly Hillbillies
+https://jmp2.uk/plu-5f7796e470510900070d4e3d.m3u8
+#EXTINF:-1 tvg-id="BIGCommunityChannel.us@SD" tvg-name="BIG Community Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/6HDMVBB.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",BIG Community Channel
+https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="BlazeLive.us@SD" tvg-name="Blaze Live" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/GwxneSQ.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Blaze Live
+https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8
 #EXTINF:-1 tvg-id="BPTV.us@SD" tvg-name="BPTV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/ObNBL7L.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",BPTV
 https://buenapark.cablecast.tv/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="BXInform.us@SD" tvg-name="BX Inform" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/PF71rdZ.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",BX Inform
@@ -925,8 +1047,12 @@ https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/canalinfantil/playlist.m3u8
 #EXTINF:-1 tvg-id="CapitalCityConnectionMontgomery.us@SD" tvg-name="Capital City Connection Montgomery" tvg-country="US" tvg-language="English" tvg-logo="https://image.roku.com/developer_channels/prod/a2cb55884ff88035ebbbb32ef9c60a228314d0a2ac4c86722aff5ea1cb9abcd8.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Capital City Connection Montgomery
 https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="CBSNewsBayArea.us@SD" tvg-name="CBS News Bay Area" tvg-country="US" tvg-language="English" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",CBS News Bay Area
+https://jmp2.uk/plu-5eb1afb21486df0007abc57c.m3u8
 #EXTINF:-1 tvg-id="CBSNewsChicago.us@SD" tvg-name="CBS News Chicago" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/qGbVQir.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",CBS News Chicago
 https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
+#EXTINF:-1 tvg-id="CBSNewsNewYork.us@SD" tvg-name="CBS News New York" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/bpc4v0u.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",CBS News New York
+https://jmp2.uk/plu-5dc9b8223687ff000936ed79.m3u8
 #EXTINF:-1 tvg-id="CBSNewsPhilly.us@SD" tvg-name="CBS News Philly" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/FmtTbNY.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",CBS News Philly
 https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8
 #EXTINF:-1 tvg-id="CBSNewsPittsburgh.us@SD" tvg-name="CBS News Pittsburgh" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/Un9IrUh.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",CBS News Pittsburgh
@@ -935,6 +1061,8 @@ https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/
 http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CGTV.us@SD" tvg-name="CGTV" tvg-country="US" tvg-language="English" tvg-logo="https://champaignil.gov/wp-content/uploads/2011/06/cgtv-page-logo.jpg" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",CGTV
 https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-id="CheersPlusFrasier.us@SD" tvg-name="Cheers + Frasier" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/66ba495ffe11e5000881f049/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Cheers + Frasier
+https://jmp2.uk/plu-66ba495ffe11e5000881f049.m3u8
 #EXTINF:-1 tvg-id="CineFamiliar.us@SD" tvg-name="Cine Familiar" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ZgP2hE3.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Cine Familiar
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CineHispano.us@SD" tvg-name="Cine Hispano" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/tfgyfrw.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Cine Hispano
@@ -945,12 +1073,20 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8
 https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8
 #EXTINF:-1 tvg-id="CityofMonroeGovernmentChannel.us@SD" tvg-name="City of Monroe Government Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/U5fZkCN.jpeg" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",City of Monroe Government Channel
 https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8
+#EXTINF:-1 tvg-id="CityTVWhittier.us@SD" tvg-name="CityTV Whittier" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/68n7ifH.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",CityTV Whittier
+https://whittier.cablecast.tv/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="ClassicMovieWesterns.us@SD" tvg-name="Classic Movie Westerns" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Classic Movie Westerns
+https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 #EXTINF:-1 tvg-id="CMAC1.us@SD" tvg-name="CMAC 1" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/PYhdQy9.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",CMAC 1
 https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CMAC3.us@SD" tvg-name="CMAC 3" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/ToZzguz.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",CMAC 3
 https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8
 #EXTINF:-1 tvg-id="CollierTV.us@SD" tvg-name="Collier TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/dkpTHI9.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Collier TV
 https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us@LatAm" tvg-name="Comedy Central Pluto TV (LatAm)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/9y6TtjF.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Comedy Central Pluto TV (LatAm)
+https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
+#EXTINF:-1 tvg-id="ComedyCentralSouthPark.us@LatAm" tvg-name="Comedy Central South Park (LatAm)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/7GKO6Fp.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Comedy Central South Park (LatAm)
+https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 #EXTINF:-1 tvg-id="CommunityTVChannel189.us@SD" tvg-name="CommunityTV Channel 189" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/jmkLR6L.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",CommunityTV Channel 189
 https://reflect-tacm.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="ConcordTV.us@SD" tvg-name="Concord TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/1vh2a3H.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Concord TV
@@ -967,14 +1103,26 @@ https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8
 https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="CreaTVChannel30.us@SD" tvg-name="CreaTV Channel 30" tvg-country="US" tvg-language="English;Spanish" tvg-logo="https://i.imgur.com/O5GXlmE.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",CreaTV Channel 30
 https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="CSI.us@SD" tvg-name="CSI" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/xLLNEfA.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",CSI
+https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8
+#EXTINF:-1 tvg-id="CurroJimenez.us@Spain" tvg-name="Curro Jimenez" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/e3biTY5.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Curro Jimenez
+https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8
+#EXTINF:-1 tvg-id="Daria.us@LatAm" tvg-name="Daria" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/62d0895ebe7a970008785244/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Daria
+https://jmp2.uk/plu-62d0895ebe7a970008785244.m3u8
 #EXTINF:-1 tvg-id="nx-dhe.us" tvg-name="DHE" tvg-country="US" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",DHE
 https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
+#EXTINF:-1 tvg-id="DossiersFBI.us@France" tvg-name="Dossiers FBI" tvg-country="US" tvg-language="French" tvg-logo="https://i.imgur.com/8Zx6dA7.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Dossiers FBI
+https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
 #EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@SD" tvg-name="DreamWorks Channel Latin America (Panregional)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/mZnH8ep.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",DreamWorks Channel Latin America (Panregional)
 https://cdn-5.nxplay.com.br/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-id="nx-drool.us" tvg-name="Drool" tvg-country="US" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Drool
 https://d119f55zk8yovc.cloudfront.net/Drool.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us@South" tvg-name="E! Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",E! Latin America
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Enelpuntodemira.us@Spain" tvg-name="En el punto de mira" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/E9grXd9.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",En el punto de mira
+https://jmp2.uk/plu-61922be835f3910007fc58f6.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us@Brazil" tvg-name="FailArmy (Brazil)" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/VIpQJxL.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",FailArmy (Brazil)
+https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
 #EXTINF:-1 tvg-id="FastTV.us@SD" tvg-name="Fast TV" tvg-country="US" tvg-language="English" tvg-logo="https://us1-prod-images.disco-api.com/2020/7/13/4f26aaf2-a993-480d-9675-0d501fb8d86f.png?bf=0&f=png&p=true&q=85&w=250" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Fast TV
 https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
 #EXTINF:-1 tvg-id="FCPublicMedia.us@SD" tvg-name="FC Public Media" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/naLbZuo.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",FC Public Media
@@ -985,10 +1133,14 @@ https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxDeportes.us@SD" tvg-name="Fox Deportes" tvg-country="US" tvg-language="Spanish;English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Fox Deportes
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
+#EXTINF:-1 tvg-id="FunnyAF.us@SD" tvg-name="Funny AF" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/UCwjdtQ.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Funny AF
+https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
 #EXTINF:-1 tvg-id="G10TV.us@SD" tvg-name="G10TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/5VPgAxB.jpg" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",G10TV
 https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8
 #EXTINF:-1 tvg-id="GCOtv.us@SD" tvg-name="GCO.tv" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/zHBR2zR.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",GCO.tv
 https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8
+#EXTINF:-1 tvg-id="GirlfriendsFilms.us@SD" tvg-name="Girlfriends Films" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/hCcdrOv.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Girlfriends Films
+https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
 #EXTINF:-1 tvg-id="GlendaleTV.us@SD" tvg-name="Glendale TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/akbtQ33.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Glendale TV
 https://reflect-gtv6-glendale.cablecast.tv/live-2/live/live.m3u8
 #EXTINF:-1 tvg-id="HBTV.us@SD" tvg-name="HBTV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/xADoSqE.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",HBTV
@@ -997,14 +1149,30 @@ https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8
 https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="HCTVPublicAccessChannel.us@SD" tvg-name="HCTV Public Access Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/bVbpgiD.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",HCTV Public Access Channel
 https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
+#EXTINF:-1 tvg-id="HeyArnold.us@LatAm" tvg-name="Hey Arnold!" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Hey Arnold!
+https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8
+#EXTINF:-1 tvg-id="HogansHeroes.us@SD" tvg-name="Hogan's Heroes" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/68939e206727ec919bb39061/colorLogoPNG_1757523507747.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Hogan's Heroes
+https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8
+#EXTINF:-1 tvg-id="iCarly.us@BR" tvg-name="iCarly" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/R6jWcqz.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",iCarly
+https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
+#EXTINF:-1 tvg-id="InazumaEleven.us@France" tvg-name="Inazuma Eleven" tvg-country="US" tvg-language="French" tvg-logo="https://i.imgur.com/pLv0T3D.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Inazuma Eleven
+https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8
+#EXTINF:-1 tvg-id="InkMaster.us@CA" tvg-name="Ink Master (CA)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/DiBojYh.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Ink Master (CA)
+https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8
+#EXTINF:-1 tvg-id="Investiga.us@US" tvg-name="Investiga (US)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/Sb5adD7.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Investiga (US)
+https://jmp2.uk/plu-5cf96b8f4f1ca3f0629f4bf1.m3u8
 #EXTINF:-1 tvg-id="nx-jacksonville-freedom-fountain-camera-live.us" tvg-name="Jacksonville Freedom Fountain Camera Live" tvg-country="US" group-title="Untested | United States" x-tier="community" x-status="untested",Jacksonville Freedom Fountain Camera Live
 https://reflect-jacksonville.cablecast.tv/live-7/live/live.m3u8
+#EXTINF:-1 tvg-id="JerseyShore.us@SD" tvg-name="Jersey Shore" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/SssCaj1.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Jersey Shore
+https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8
 #EXTINF:-1 tvg-id="KBEV.us@SD" tvg-name="KBEV" tvg-country="US" tvg-language="English;Spanish" tvg-logo="https://i.imgur.com/YFVrphZ.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",KBEV
 https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8
 #EXTINF:-1 tvg-id="KBRI8.us@SD" tvg-name="KBRI-8" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/r8lLsyh.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",KBRI-8
 https://brightonco.cablecast.tv/live-4/live/live.m3u8
 #EXTINF:-1 tvg-id="KCAT.us@SD" tvg-name="KCAT" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/ZAypRkk.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",KCAT
 https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8
+#EXTINF:-1 tvg-id="KenanKel.us@BR" tvg-name="Kenan & Kel (BR)" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/9PAY5Xz.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Kenan & Kel (BR)
+https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
 #EXTINF:-1 tvg-id="KFONTV.us@SD" tvg-name="KFON TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/MQHYm3V.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",KFON TV
 https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8
 #EXTINF:-1 tvg-id="LACityView35.us@SD" tvg-name="LA CityView 35" tvg-country="US" tvg-language="English;Spanish" tvg-logo="https://i.imgur.com/3PnD83G.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",LA CityView 35
@@ -1013,6 +1181,8 @@ https://reflect-losangeles.cablecast.tv/live-3/live/live.m3u8
 https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="LakeFrontTV.us@SD" tvg-name="LakeFront TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/ROb1BNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",LakeFront TV
 https://reflect-lakefront-leesburgflorida.cablecast.tv/live-6/live/live.m3u8
+#EXTINF:-1 tvg-id="LittleStarsUniverse.us@SD" tvg-name="Little Stars Universe" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/RasrA0s.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Little Stars Universe
+https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8
 #EXTINF:-1 tvg-id="LoneStar.us@US" tvg-name="Lone Star" tvg-country="US" tvg-language="English" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988e3bac4421ebc533621/images/logo_20231219_215208_70.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Lone Star
 https://cineverse.g-mana.live/media/901011e7-9149-48cb-aabc-9218760e54fe/master.m3u8
 #EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us@SD" tvg-name="Monroe Community Media Education Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/gS4x0uX.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Monroe Community Media Education Channel
@@ -1021,12 +1191,24 @@ https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8
 https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="MontgomeryChannel.us@SD" tvg-name="Montgomery Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/mU1Ixfj.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Montgomery Channel
 https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="MoreTVDrama.us@SD" tvg-name="More TV Drama" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/Tw3rTxP.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",More TV Drama
+https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
 #EXTINF:-1 tvg-id="Movies.us@SD" tvg-name="Movies!" tvg-country="US" tvg-language="English" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROuzUxiA3-WkEAJcL3-VPlUv2lU8jlRnUJhwkHXJvwc39Baksz1-d_ybJXCBJr5qHSi_8&usqp=CAU" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Movies!
 https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8
+#EXTINF:-1 tvg-id="MovieSphere.us@SD" tvg-name="MovieSphere (US)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/0sfk3yp.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",MovieSphere (US)
+https://jmp2.uk/plu-6401d85a49839300087b116c.m3u8
 #EXTINF:-1 tvg-id="MSTV.us@SD" tvg-name="MSTV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/x0lJqSp.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",MSTV
 https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8
+#EXTINF:-1 tvg-id="MTVFlowLatino.us@SD" tvg-name="MTV Flow Latino" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",MTV Flow Latino
+https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
+#EXTINF:-1 tvg-id="MTVReality.us@LatAm" tvg-name="MTV Reality (LatAm)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",MTV Reality (LatAm)
+https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8
+#EXTINF:-1 tvg-id="MTVRocks.us@LatAm" tvg-name="MTV Rocks (LatAm)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",MTV Rocks (LatAm)
+https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
 #EXTINF:-1 tvg-id="nx-nba-fast-channel.us" tvg-name="NBA FAST Channel" tvg-country="US" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",NBA FAST Channel
 https://live-manifest.production-public.tubi.io/live/553b8d5e-fd2a-4a61-bdfa-73b34c299d75/playlist.m3u8
+#EXTINF:-1 tvg-id="NCIS.us@LatAm" tvg-name="NCIS (LatAm)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",NCIS (LatAm)
+https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8
 #EXTINF:-1 tvg-id="NCMEducationalKidsChannel.us@SD" tvg-name="NCM Educational & Kids Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/3YPvfPn.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",NCM Educational & Kids Channel
 https://reflect-npa.cablecast.tv/live-9/live/live.m3u8
 #EXTINF:-1 tvg-id="NCMGovernmentPoliticsChannel.us@SD" tvg-name="NCM Government & Politics Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/3YPvfPn.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",NCM Government & Politics Channel
@@ -1037,8 +1219,60 @@ https://reflect-npa.cablecast.tv/live-6/live/live.m3u8
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
 #EXTINF:-1 tvg-id="NYXT.us@SD" tvg-name="NYXT" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/7kuluji.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",NYXT
 https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8
+#EXTINF:-1 tvg-id="OReinoInfantil.us@Brazil" tvg-name="O Reino Infantil" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/qoVxc13.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",O Reino Infantil
+https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnime.us@US" tvg-name="Pluto TV Anime" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Anime
+https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCars.us@SD" tvg-name="Pluto TV Cars" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/Tm3VFmq.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pluto TV Cars
+https://jmp2.uk/plu-5812b3a4249444e05d09cc46.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineClassicos.us@BR" tvg-name="Pluto TV Cine Classicos" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/N3UYHFS.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Cine Classicos
+https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineComedia.us@US" tvg-name="Pluto TV Cine Comedia" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/1H1MHb2.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Cine Comedia
+https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineCrime.us@BR" tvg-name="Pluto TV Cine Crime" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Cine Crime
+https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+#EXTINF:-1 tvg-id="PlutoTVComedy.us@US" tvg-name="Pluto TV Comedy" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/MTVrbd5.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pluto TV Comedy
+https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDocumentales.us@LatAm" tvg-name="Pluto TV Documentales" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/xaiWDjK.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Documentales
+https://jmp2.uk/plu-5ddc503ac7ef120009b101a2.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDogelcazarrecompensas.us@SD" tvg-name="Pluto TV Dog el cazarrecompensas" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/h3kSZLc.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pluto TV Dog el cazarrecompensas
+https://jmp2.uk/plu-5f9992c685a2a80007fa414a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVElReinoInfantil.us@SD" tvg-name="Pluto TV El Reino Infantil" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/u7DOoBK.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pluto TV El Reino Infantil
+https://jmp2.uk/plu-66fedd65d7de140008dccd66.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFantastic.us@SD" tvg-name="Pluto TV Fantastic" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/MCu7YTA.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pluto TV Fantastic
+https://jmp2.uk/plu-5b64a245a202b3337f09e51d.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFBI.us@CA" tvg-name="Pluto TV FBI" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/693adae77f21340ef9746f56/colorLogoPNG_1767879898099.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV FBI
+https://jmp2.uk/plu-693adae77f21340ef9746f56.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFranchiseFavorites.us@SD" tvg-name="Pluto TV Franchise Favorites" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/68fbf8101d26140175db8b58/colorLogoPNG_1762383685562.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Franchise Favorites
+https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8
+#EXTINF:-1 tvg-id="PlutoTVGameShows.us@SD" tvg-name="Pluto TV Game Shows" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/JXZEg2e.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pluto TV Game Shows
+https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVJunior.us@BR" tvg-name="Pluto TV Junior" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/7sApMZS.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Junior
+https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKids.us@LatAm" tvg-name="Pluto TV Kids (LatAm)" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/yVSLWy5.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Kids (LatAm)
+https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKidsClub.us@BR" tvg-name="Pluto TV Kids Club" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Kids Club
+https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVLives.us@US" tvg-name="Pluto TV Lives" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/laupYwG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pluto TV Lives
+https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8
+#EXTINF:-1 tvg-id="PlutoTVNovelasdeOtrosContinentes.us@LatAm" tvg-name="Pluto TV Novelas de Otros Continentes" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/686eed4c677f2f98b4a1ccd4/colorLogoPNG_1765466599084.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Novelas de Otros Continentes
+https://jmp2.uk/plu-686eed4c677f2f98b4a1ccd4.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPaisagensporStingray.us@BR" tvg-name="Pluto TV Paisagens por Stingray" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/6kElzw7.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Paisagens por Stingray
+https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
+#EXTINF:-1 tvg-id="PlutoTVPeleas.us@LatAm" tvg-name="Pluto TV Peleas" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/PWoudOz.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Peleas
+https://jmp2.uk/plu-5e98b0447665f200078caded.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRetro.us@BR" tvg-name="Pluto TV Retro" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/wztO3GM.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Retro
+https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
+#EXTINF:-1 tvg-id="PlutoTVTrueCrime.us@CA" tvg-name="Pluto TV True Crime (CA)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/lNfaxiv.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV True Crime (CA)
+https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8
+#EXTINF:-1 tvg-id="PlutoTVVelocidad.us@LatAm" tvg-name="Pluto TV Velocidad" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/4HNGHEf.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pluto TV Velocidad
+https://jmp2.uk/plu-5dd6dc7480e3550009133d4a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWesterns.us@US" tvg-name="Pluto TV Westerns" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/biepi4A.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pluto TV Westerns
+https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
 #EXTINF:-1 tvg-id="PomonaInternetStreamingChannel.us@SD" tvg-name="Pomona Internet Streaming Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/80gaUbq.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Pomona Internet Streaming Channel
 https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8
+#EXTINF:-1 tvg-id="ProntosocorroHistoriasDeEmergencia.us@Brazil" tvg-name="Pronto-socorro: Historias De Emergencia" tvg-country="US" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/0PkyJ3U.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Pronto-socorro: Historias De Emergencia
+https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
 #EXTINF:-1 tvg-id="PSDTV.us@SD" tvg-name="PSD TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/djT0Q8q.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",PSD TV
 https://reflect-broadcast-psdschools.cablecast.tv/live-6/live/live.m3u8
 #EXTINF:-1 tvg-id="PTLTVNetwork.us@SD" tvg-name="PTL TV Network" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/EhISpCd.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",PTL TV Network
@@ -1053,12 +1287,32 @@ https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8
 https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8
 #EXTINF:-1 tvg-id="ShalomWorld.us@Australia" tvg-name="Shalom World (Australia)" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/wnNd3b8.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Shalom World (Australia)
 https://broadcaster-1.cclouds.in/srt-3/channel3_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SouthParkColeccionStan.us@LatAm" tvg-name="South Park: Coleccion Stan" tvg-country="US" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/65df72db18036500081a8292/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",South Park: Coleccion Stan
+https://jmp2.uk/plu-65df72db18036500081a8292.m3u8
+#EXTINF:-1 tvg-id="SouthParkKennyCollection.us@CA" tvg-name="South Park: Kenny Collection" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/65df47f428730900089f83ac/colorLogoPNG.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",South Park: Kenny Collection
+https://jmp2.uk/plu-65df47f428730900089f83ac.m3u8
+#EXTINF:-1 tvg-id="SpikePlutoTV.us@SD" tvg-name="Spike Pluto TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/woY8Ecb.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Spike Pluto TV
+https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8
 #EXTINF:-1 tvg-id="STARRADIOSHOWTV.us@HD" tvg-name="STAR RADIO SHOW TV" tvg-country="US" tvg-language="Spanish" tvg-logo="https://cbox.im/i/kE0Bz.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",STAR RADIO SHOW TV
 https://novacasthd.com/hls/straradioshowtv/index.m3u8
+#EXTINF:-1 tvg-id="StarTrekDeepSpaceNine.us@SD" tvg-name="Star Trek: Deep Space Nine" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/65c69bbfd77d450008c7ffee/colorLogoPNG_1758310416057.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",Star Trek: Deep Space Nine
+https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8
+#EXTINF:-1 tvg-id="TeenMom.us@SD" tvg-name="Teen Mom" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/8o3ClCV.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Teen Mom
+https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8
 #EXTINF:-1 tvg-id="TemeculaTV.us@SD" tvg-name="Temecula TV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/El16S4C.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Temecula TV
 https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="TheChallenge.us@SD" tvg-name="The Challenge" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/MIXPSvC.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",The Challenge
+https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8
+#EXTINF:-1 tvg-id="TheWalkingDeadenEspanol.us@SD" tvg-name="The Walking Dead en Espanol" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/h17lAxc.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",The Walking Dead en Espanol
+https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8
 #EXTINF:-1 tvg-id="Thornton8.us@SD" tvg-name="Thornton 8" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/C013OWn.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Thornton 8
 https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8
+#EXTINF:-1 tvg-id="ThreesCompany.us@SD" tvg-name="Three's Company" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/5bTwwpD.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Three's Company
+https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8
+#EXTINF:-1 tvg-id="Tosh0.us@SD" tvg-name="Tosh.0" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/sXkluxg.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Tosh.0
+https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8
+#EXTINF:-1 tvg-id="TVLandSitcoms.us@SD" tvg-name="TV Land Sitcoms" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/phHHs7l.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",TV Land Sitcoms
+https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
 #EXTINF:-1 tvg-id="Vevo70s.us@SD" tvg-name="Vevo '70s" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Vevo '70s
 https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
 #EXTINF:-1 tvg-id="nx-vevo-2010s.us" tvg-name="Vevo 2010s" tvg-country="US" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Vevo 2010s
@@ -1067,6 +1321,8 @@ https://d3j50s1rkjmwi9.cloudfront.net/Vevo_2010s.m3u8
 https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8
 #EXTINF:-1 tvg-id="VevoRetroRock.us@SD" tvg-name="Vevo Retro Rock" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/H1Aap4E.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Vevo Retro Rock
 https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
+#EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us@SD" tvg-name="Vevo True School Hip-Hop" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/owUXUih.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="sd",Vevo True School Hip-Hop
+https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
 #EXTINF:-1 tvg-id="nx-victory.us" tvg-name="Victory+" tvg-country="US" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Victory+
 https://d2otd2h2i5t24h.cloudfront.net/Victory_National.m3u8
 #EXTINF:-1 tvg-id="nx-wbtv-classic-cinema.us" tvg-name="WBTV Classic Cinema" tvg-country="US" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="720p",WBTV Classic Cinema
@@ -1083,6 +1339,8 @@ https://live-manifest.production-public.tubi.io/live/5602f3d6-c62c-4109-8de7-b7d
 https://live-manifest.production-public.tubi.io/live/edb986fe-9600-4f83-8b6d-8593986f2f3a/playlist.m3u8
 #EXTINF:-1 tvg-id="WillametteFallsMediaCenter.us@SD" tvg-name="Willamette Falls Media Center" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/KwlFyem.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Willamette Falls Media Center
 https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="YoMTV.us@SD" tvg-name="Yo! MTV" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/hzNXDdY.png" group-title="Untested | United States" x-tier="community" x-status="untested" x-quality="1080p",Yo! MTV
+https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
 #EXTINF:-1 tvg-id="BIZMusic.uz@SD" tvg-name="BIZ Music" tvg-country="UZ" tvg-language="Uzbek" tvg-logo="https://i.ibb.co/DfsCJwk/Uz-biz-music-5462.jpg" group-title="Untested | Uzbekistan" x-tier="community" x-status="untested" x-quality="1080p",BIZ Music
 https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8
 #EXTINF:-1 tvg-id="CheksizTV.uz@SD" tvg-name="Cheksiz TV" tvg-country="UZ" tvg-language="Uzbek" tvg-logo="https://i.imgur.com/f7hHmmR.jpeg" group-title="Untested | Uzbekistan" x-tier="community" x-status="untested" x-quality="sd",Cheksiz TV
@@ -1101,10 +1359,6 @@ https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8
 https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
 #EXTINF:-1 tvg-id="HanoiTV1.vn@SD" tvg-name="HanoiTV1" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://i.imgur.com/Je3K25E.png" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="720p",HanoiTV1
 https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8
-#EXTINF:-1 tvg-id="ONPhimViet.vn@SD" tvg-name="ON Phim Viet" tvg-country="VN" tvg-language="Vietnamese" tvg-logo="https://i.ibb.co/Swvp1vwM/IMG-2525.jpg" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="1080p",ON Phim Viet
-https://vmttv.dpdns.org/tv360?id=175
-#EXTINF:-1 tvg-id="ONVFamily.vn@SD" tvg-name="ON VFamily" tvg-country="VN" tvg-language="Vietnamese" group-title="Untested | Vietnam" x-tier="community" x-status="untested" x-quality="sd",ON VFamily
-https://vmttv.dpdns.org/tv360?id=187
 #EXTINF:-1 tvg-id="SABC1.za@SD" tvg-name="SABC 1" tvg-country="ZA" tvg-language="English" tvg-logo="https://i.imgur.com/G8OXWe4.png" group-title="Untested | South Africa" x-tier="community" x-status="untested" x-quality="720p",SABC 1
 https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="SABC2.za@SD" tvg-name="SABC 2" tvg-country="ZA" tvg-language="English" tvg-logo="https://i.imgur.com/rj6i9sn.png" group-title="Untested | South Africa" x-tier="community" x-status="untested" x-quality="sd",SABC 2
