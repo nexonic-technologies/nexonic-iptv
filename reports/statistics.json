@@ -1,11 +1,11 @@
 {
   "reference_time": "2026-12-29T18:57:40Z",
   "records": {
-    "approved": 867,
+    "approved": 866,
     "pending": 5,
     "rejected": 16
   },
-  "published_channels": 684,
+  "published_channels": 683,
   "excluded_approved": 183,
   "countries": 104,
   "languages": 67,
@@ -17,20 +17,20 @@
     "started_at": "2026-12-29T18:50:42Z",
     "finished_at": "2026-12-29T18:57:40Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 867,
+    "checked": 866,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 70,
       "INVALID_STREAM": 13,
       "TIMEOUT": 33,
-      "UNAVAILABLE": 91,
+      "UNAVAILABLE": 90,
       "UNKNOWN": 61,
       "VERIFIED_WORKING": 597
     }
   },
   "latest_run_status_counts": {
     "VERIFIED_WORKING": 597,
-    "UNAVAILABLE": 91,
+    "UNAVAILABLE": 90,
     "GEO_RESTRICTED": 70,
     "AUTH_REQUIRED": 2,
     "RATE_LIMITED": 0,
@@ -41,7 +41,7 @@
     "NOT_TESTED": 0
   },
   "display_status_counts": {
-    "currently-failing": 6,
+    "currently-failing": 5,
     "geo-restricted": 39,
     "previously-working": 38,
     "unknown": 4,
@@ -196,7 +196,7 @@
     "ec": {
       "name": "Ecuador",
       "flag": "🇪🇨",
-      "channels": 2
+      "channels": 1
     },
     "ee": {
       "name": "Estonia",
@@ -624,7 +624,7 @@
     },
     "es": {
       "name": "Spanish",
-      "channels": 87
+      "channels": 86
     },
     "et": {
       "name": "Estonian",
@@ -862,7 +862,7 @@
     },
     "general": {
       "name": "General",
-      "channels": 251
+      "channels": 250
     },
     "kids": {
       "name": "Kids",
@@ -904,15 +904,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 684,
+      "published": 683,
       "verified": 609,
-      "not_verified": 75,
-      "with_measured_quality": 615,
+      "not_verified": 74,
+      "with_measured_quality": 614,
       "per_quality": {
         "1080p": 336,
         "4k": 1,
         "720p": 207,
-        "sd": 71
+        "sd": 70
       }
     },
     "community": {

@@ -10,9 +10,9 @@
 
 | Metric | Value |
 |---|---:|
-| Published channels | 684 |
+| Published channels | 683 |
 | In verified playlist | 609 |
-| Quarantined | 152 |
+| Quarantined | 151 |
 | Excluded approved records | 183 |
 | Pending authorization | 5 |
 | New candidates discovered (not published) | 0 |
@@ -22,7 +22,7 @@
 | Newly failing | 1 |
 | Newly quarantined | 4 |
 | Restored (verified again after quarantine) | 4 |
-| Removed from publication | 1 |
+| Removed from publication | 2 |
 
 ## Tiers
 
@@ -30,7 +30,7 @@ Tiers are published separately. Community streams are not limited to the broadca
 
 | Tier | Published | Verified | Not verified |
 |---|---:|---:|---:|
-| Official | 684 | 609 | 75 |
+| Official | 683 | 609 | 74 |
 | Community: verified | 5754 | 5754 | 0 |
 | Community: untested | 683 | 0 | 683 |
 | Free VOD (items) | 13729 | n/a | n/a |
@@ -45,7 +45,7 @@ Community catalogue: 11339 streams (built 2026-12-29T18:57:47Z); never checked: 
 | invalid | 1 |
 | restricted | 40 |
 | unknown | 5 |
-| unreachable | 4 |
+| unreachable | 3 |
 | working | 449 |
 
 ## Integrity
@@ -64,23 +64,24 @@ Community catalogue: 11339 streams (built 2026-12-29T18:57:47Z); never checked: 
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
-| moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| admitted | 671 |
+| aggregator-host | 1033 |
+| already-curated | 594 |
+| closed | 83 |
+| duplicate-channel-in-other-source | 171 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1443 |
+| host-not-owned-by-broadcaster | 8752 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
+| moderation-reject | 1 |
+| needs-special-headers | 1167 |
+| no-database-entry | 2806 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 499 |
+| streams | 22130 |
+| subscription-service | 122 |
+| url-policy | 4707 |
 
 ## Channels updated (metadata or URL) (1)
 
@@ -112,8 +113,9 @@ Community catalogue: 11339 streams (built 2026-12-29T18:57:47Z); never checked: 
 | QPVN (`qpvn-vn`) | vn | restored_at: 2026-12-29T18:54:05Z |
 | RTNB TV (`rtnb-tv-bi`) | bi | restored_at: 2026-12-29T18:50:52Z |
 
-## Removed from publication (1)
+## Removed from publication (2)
 
 | Channel | Country | Detail |
 |---|---|---|
 | NTD TV (`ntd-tv-us`) | us |  |
+| Sonovision (`sonovision-ec`) | ec |  |

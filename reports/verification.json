@@ -4,13 +4,13 @@
     "started_at": "2026-12-29T18:50:42Z",
     "finished_at": "2026-12-29T18:57:40Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 867,
+    "checked": 866,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 70,
       "INVALID_STREAM": 13,
       "TIMEOUT": 33,
-      "UNAVAILABLE": 91,
+      "UNAVAILABLE": 90,
       "UNKNOWN": 61,
       "VERIFIED_WORKING": 597
     },
@@ -14972,21 +14972,6 @@
           "target_duration": 3.0
         },
         "method": "httpx+ffprobe",
-        "location": "github-actions (Linux, GitHub-hosted runner)"
-      },
-      {
-        "channel_id": "sonovision-ec",
-        "status": "UNAVAILABLE",
-        "checked_at": "2026-12-29T18:51:32Z",
-        "level": 2,
-        "http_status": 404,
-        "latency_ms": 401,
-        "error": "HTTP 404 (stream not found)",
-        "media_readable": null,
-        "details": {
-          "run_id": "run-20261229T185042Z"
-        },
-        "method": "httpx",
         "location": "github-actions (Linux, GitHub-hosted runner)"
       },
       {

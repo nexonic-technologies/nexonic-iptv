@@ -4,11 +4,11 @@
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 684,
+    "published": 683,
     "verified_playlist": 609,
     "excluded": 183,
     "pending_authorization": 5,
-    "quarantined": 152,
+    "quarantined": 151,
     "duplicates_excluded_total": 0,
     "new_candidates": 0,
     "new_published": 0,
@@ -17,14 +17,14 @@
     "newly_failing": 1,
     "newly_quarantined": 4,
     "restored": 4,
-    "removed": 1
+    "removed": 2
   },
   "lifecycle_counts": {
     "intermittent": 185,
     "invalid": 1,
     "restricted": 40,
     "unknown": 5,
-    "unreachable": 4,
+    "unreachable": 3,
     "working": 449
   },
   "latest_run": {
@@ -32,35 +32,36 @@
     "started_at": "2026-12-29T18:50:42Z",
     "finished_at": "2026-12-29T18:57:40Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 867,
+    "checked": 866,
     "by_status": {
       "AUTH_REQUIRED": 2,
       "GEO_RESTRICTED": 70,
       "INVALID_STREAM": 13,
       "TIMEOUT": 33,
-      "UNAVAILABLE": 91,
+      "UNAVAILABLE": 90,
       "UNKNOWN": 61,
       "VERIFIED_WORKING": 597
     }
   },
   "discovery": {
-    "admitted": 603,
-    "aggregator-host": 998,
-    "already-curated": 558,
-    "closed": 98,
-    "duplicate-channel-in-other-source": 119,
-    "duplicate-of-existing": 1,
-    "excluded-category": 1223,
-    "host-not-owned-by-broadcaster": 7739,
-    "language-not-supported": 3,
-    "moderation-reject": 4,
-    "needs-special-headers": 964,
-    "no-database-entry": 3616,
-    "nsfw-or-blocklisted": 5,
-    "sanctions-exclusion": 621,
-    "streams": 21345,
-    "subscription-service": 101,
-    "url-policy": 4628
+    "admitted": 671,
+    "aggregator-host": 1033,
+    "already-curated": 594,
+    "closed": 83,
+    "duplicate-channel-in-other-source": 171,
+    "duplicate-of-existing": 2,
+    "excluded-category": 1443,
+    "host-not-owned-by-broadcaster": 8752,
+    "language-not-supported": 5,
+    "moderation-quarantine": 1,
+    "moderation-reject": 1,
+    "needs-special-headers": 1167,
+    "no-database-entry": 2806,
+    "nsfw-or-blocklisted": 8,
+    "sanctions-exclusion": 499,
+    "streams": 22130,
+    "subscription-service": 122,
+    "url-policy": 4707
   },
   "integrity": {
     "ok": true,
@@ -154,6 +155,11 @@
         "id": "ntd-tv-us",
         "name": "NTD TV",
         "country": "us"
+      },
+      {
+        "id": "sonovision-ec",
+        "name": "Sonovision",
+        "country": "ec"
       }
     ]
   },
@@ -161,15 +167,15 @@
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 684,
+      "published": 683,
       "verified": 609,
-      "not_verified": 75,
-      "with_measured_quality": 615,
+      "not_verified": 74,
+      "with_measured_quality": 614,
       "per_quality": {
         "1080p": 336,
         "4k": 1,
         "720p": 207,
-        "sd": 71
+        "sd": 70
       }
     },
     "community": {

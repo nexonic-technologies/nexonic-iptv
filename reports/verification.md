@@ -3,7 +3,7 @@
 - Run: `run-20261229T185042Z`
 - Started: 2026-12-29T18:50:42Z (UTC) · Finished: 2026-12-29T18:57:40Z (UTC)
 - Checked from: github-actions (Linux, GitHub-hosted runner)
-- Channels checked: 867
+- Channels checked: 866
 
 Results describe reachability **from the checker's network location at that time** only.
 
@@ -13,7 +13,7 @@ Results describe reachability **from the checker's network location at that time
 | `GEO_RESTRICTED` | 70 |
 | `INVALID_STREAM` | 13 |
 | `TIMEOUT` | 33 |
-| `UNAVAILABLE` | 91 |
+| `UNAVAILABLE` | 90 |
 | `UNKNOWN` | 61 |
 | `VERIFIED_WORKING` | 597 |
 
@@ -665,7 +665,6 @@ Results describe reachability **from the checker's network location at that time
 | SNN TV | `UNAVAILABLE` | 2 | 404 | 1032 ms | 2026-12-29T18:52:14Z | HTTP 404 (stream not found) |
 | Solo TV | `VERIFIED_WORKING` | 5 | 200 | 364 ms | 2026-12-29T18:51:06Z |  |
 | SolTV | `VERIFIED_WORKING` | 5 | 200 | 327 ms | 2026-12-29T18:51:49Z |  |
-| Sonovision | `UNAVAILABLE` | 2 | 404 | 401 ms | 2026-12-29T18:51:32Z | HTTP 404 (stream not found) |
 | Sound View Community Media | `VERIFIED_WORKING` | 5 | 200 | 98 ms | 2026-12-29T18:55:44Z | 720p |
 | Sports TV | `UNAVAILABLE` | 2 | – | – | 2026-12-29T18:53:42Z | connection error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed |
 | St Lucie Public Schools | `UNKNOWN` | 2 | 403 | 25 ms | 2026-12-29T18:54:46Z | HTTP 403 forbidden (could be regional limits or access control) |
@@ -900,11 +899,11 @@ Compared with the run at 2026-12-28T11:39:16Z (UTC).
 | Newly failing | 1 |
 | Newly quarantined | 4 |
 | Restored (verified again after quarantine) | 4 |
-| Removed from publication | 1 |
+| Removed from publication | 2 |
 
-Published 684 · verified playlist 609 · quarantined 152 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
+Published 683 · verified playlist 609 · quarantined 151 · pending authorization 5 · integrity OK. Details: `reports/changes.md`.
 
-Tiers: official 684 (609 verified) · community 5754 verified / 683 untested · free VOD 13729 items.
+Tiers: official 683 (609 verified) · community 5754 verified / 683 untested · free VOD 13729 items.
 
 **Needs attention:**
 
