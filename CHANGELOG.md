@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- The stream check no longer stops when a title contains a hidden line break. Some old NASA titles in the Internet
+  Archive have one; it cut the entry in two and the whole run was thrown away. Such characters are now removed.
 - Working streams were marked as down when their server also has an IPv6 address: the checker tried only that one, and
   the machines it runs on have no IPv6. It now tries IPv4 first and then the other addresses. This hid about 70
   official channels, among them Das Erste, NDR, BR, RTL and TRT; they return after the next checks.

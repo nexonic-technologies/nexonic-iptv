@@ -18,6 +18,18 @@ def test_control_characters_removed():
     assert m3u.parse(text)[0].title == "Bad Title"
 
 
+@pytest.mark.parametrize("char", ["\x85", "\u2028", "\u2029"])
+def test_unicode_line_breaks_do_not_cut_an_entry(char):
+    e = m3u.Entry(f"Radio{char}One", "https://a.example.com/x.m3u8", {"tvg-name": f"Radio{char}One"})
+    text = m3u.render([e])
+    assert len(text.splitlines()) == 3  # header + extinf + url, also for programs that split at these characters
+    parsed = m3u.parse(text)
+    assert parsed[0].title == parsed[0].attrs["tvg-name"] == "Radio One"
+    # A list made elsewhere may still contain them.
+    raw = f'#EXTM3U\r\n#EXTINF:-1 tvg-name="Radio{char}One",Radio{char}One\r\nhttps://a.example.com/x.m3u8\r\n'
+    assert m3u.parse(raw)[0].url == e.url
+
+
 def test_refuses_bad_url():
     with pytest.raises(ValueError):
         m3u.Entry("x", "https://a.example.com/x\n#EXTINF:-1,evil", {}).render()

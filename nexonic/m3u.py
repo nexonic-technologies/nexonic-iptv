@@ -6,7 +6,9 @@ import re
 from dataclasses import dataclass, field
 
 _ATTR = re.compile(r'([a-zA-Z0-9-]+)="([^"]*)"')
-_CTRL = re.compile(r"[\x00-\x1f\x7f]")
+# Control characters, and the Unicode line breaks (NEL, line and paragraph separator) that some titles contain:
+# many programs start a new line there, which cuts the entry in two.
+_CTRL = re.compile(r"[\x00-\x1f\x7f\x85\u2028\u2029]")
 
 
 def clean_attr(value: str) -> str:
@@ -56,7 +58,7 @@ def _split_extinf(rest: str) -> tuple[str, str, str]:
 
 def parse(text: str) -> list[Entry]:
     """Parse an extended M3U strictly: header first, every #EXTINF followed by exactly one URL line."""
-    lines = text.splitlines()
+    lines = text.split("\n")  # not splitlines(): that also splits at characters which may stand inside a name
     if not lines or not lines[0].startswith("#EXTM3U"):
         raise M3UError("missing #EXTM3U header")
     entries: list[Entry] = []
