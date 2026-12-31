@@ -13,9 +13,9 @@
 | Published channels | 684 |
 | In verified playlist | 609 |
 | Quarantined | 154 |
-| Excluded approved records | 182 |
+| Excluded approved records | 186 |
 | Pending authorization | 5 |
-| New candidates discovered (not published) | 0 |
+| New candidates discovered (not published) | 4 |
 | New channels published | 0 |
 | Channels updated (metadata or URL) | 0 |
 | Duplicates removed | 0 |
@@ -64,23 +64,33 @@ Community catalogue: 11354 streams (built 2026-12-30T18:40:28Z); never checked: 
 
 | Outcome | Count |
 |---|---:|
-| admitted | 603 |
-| aggregator-host | 998 |
-| already-curated | 558 |
-| closed | 98 |
-| duplicate-channel-in-other-source | 119 |
-| duplicate-of-existing | 1 |
-| excluded-category | 1223 |
-| host-not-owned-by-broadcaster | 7739 |
-| language-not-supported | 3 |
-| moderation-reject | 4 |
-| needs-special-headers | 964 |
-| no-database-entry | 3616 |
-| nsfw-or-blocklisted | 5 |
-| sanctions-exclusion | 621 |
-| streams | 21345 |
-| subscription-service | 101 |
-| url-policy | 4628 |
+| admitted | 675 |
+| aggregator-host | 1040 |
+| already-curated | 594 |
+| closed | 76 |
+| duplicate-channel-in-other-source | 168 |
+| duplicate-of-existing | 2 |
+| excluded-category | 1445 |
+| host-not-owned-by-broadcaster | 8793 |
+| language-not-supported | 5 |
+| moderation-quarantine | 1 |
+| moderation-reject | 1 |
+| needs-special-headers | 1174 |
+| no-database-entry | 2801 |
+| nsfw-or-blocklisted | 8 |
+| sanctions-exclusion | 499 |
+| streams | 22217 |
+| subscription-service | 122 |
+| url-policy | 4748 |
+
+## New candidates discovered (not published) (4)
+
+| Channel | Country | Detail |
+|---|---|---|
+| TVM (`tvm-mt`) | mt | record: approved, kind: awaiting-first-check |
+| TVMnews+ (`tvmnews-mt`) | mt | record: approved, kind: awaiting-first-check |
+| TVMsport+ (`tvmsport-mt`) | mt | record: approved, kind: awaiting-first-check |
+| ZikaTV (`zikatv-fr`) | fr | record: approved, kind: awaiting-first-check |
 
 ## Newly failing (3)
 

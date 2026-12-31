@@ -539,3 +539,43 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: zikatv-fr
+  name: ZikaTV
+  alt_names:
+  - ZikaMansleTV
+  broadcaster: Association ZikaMansle
+  country: fr
+  languages:
+  - fr
+  categories:
+  - general
+  - entertainment
+  - music
+  website: https://tv.zikamansle.fr
+  stream:
+    url: https://tv.zikamansle.fr/flux-direct/live.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/fr.m3u
+    evidence_url: https://tv.zikamansle.fr
+    evidence_summary: 'Automated owner-domain match: stream host tv.zikamansle.fr is on the broadcaster''s domain zikamansle.fr.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: ZikaTV.fr@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-12-31'
+  review:
+    status: approved
+    reviewer: automated (scripts/expand_catalog.py); not individually human-reviewed
+    reviewed_at: '2026-12-31'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: Published only after passing a live check.
+    rejection_reason: ''
