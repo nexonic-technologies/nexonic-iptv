@@ -1,67 +1,66 @@
 {
-  "reference_time": "2026-12-31T05:26:30Z",
-  "baseline_reference_time": "2026-12-30T18:39:55Z",
+  "reference_time": "2026-12-31T08:43:33Z",
+  "baseline_reference_time": "2026-12-31T05:26:30Z",
   "baseline_available": true,
   "note": "Results describe reachability from the checker's network location at the reference time only.",
   "counts": {
-    "published": 684,
-    "verified_playlist": 609,
-    "excluded": 186,
+    "published": 685,
+    "verified_playlist": 606,
+    "excluded": 185,
     "pending_authorization": 5,
-    "quarantined": 154,
+    "quarantined": 157,
     "duplicates_excluded_total": 0,
-    "new_candidates": 4,
-    "new_published": 0,
+    "new_candidates": 3,
+    "new_published": 1,
     "updated": 0,
     "duplicates_removed": 0,
-    "newly_failing": 3,
-    "newly_quarantined": 3,
-    "restored": 0,
+    "newly_failing": 4,
+    "newly_quarantined": 4,
+    "restored": 1,
     "removed": 0
   },
   "lifecycle_counts": {
-    "intermittent": 188,
+    "intermittent": 184,
     "invalid": 1,
-    "restricted": 41,
+    "restricted": 40,
     "unknown": 5,
-    "unreachable": 6,
-    "working": 443
+    "unreachable": 9,
+    "working": 446
   },
   "latest_run": {
-    "run_id": "run-20261231T051852Z",
-    "started_at": "2026-12-31T05:18:52Z",
-    "finished_at": "2026-12-31T05:26:30Z",
+    "run_id": "run-20261231T083634Z",
+    "started_at": "2026-12-31T08:36:34Z",
+    "finished_at": "2026-12-31T08:43:33Z",
     "location": "github-actions (Linux, GitHub-hosted runner)",
-    "checked": 866,
+    "checked": 870,
     "by_status": {
-      "AUTH_REQUIRED": 2,
-      "GEO_RESTRICTED": 71,
+      "AUTH_REQUIRED": 3,
+      "GEO_RESTRICTED": 70,
       "INVALID_STREAM": 12,
-      "TIMEOUT": 32,
+      "TIMEOUT": 31,
       "UNAVAILABLE": 98,
-      "UNKNOWN": 56,
-      "VERIFIED_WORKING": 595
+      "UNKNOWN": 60,
+      "VERIFIED_WORKING": 596
     }
   },
   "discovery": {
-    "admitted": 675,
-    "aggregator-host": 1040,
-    "already-curated": 594,
-    "closed": 76,
-    "duplicate-channel-in-other-source": 168,
-    "duplicate-of-existing": 2,
-    "excluded-category": 1445,
-    "host-not-owned-by-broadcaster": 8793,
-    "language-not-supported": 5,
-    "moderation-quarantine": 1,
-    "moderation-reject": 1,
-    "needs-special-headers": 1174,
-    "no-database-entry": 2801,
-    "nsfw-or-blocklisted": 8,
-    "sanctions-exclusion": 499,
-    "streams": 22217,
-    "subscription-service": 122,
-    "url-policy": 4748
+    "admitted": 603,
+    "aggregator-host": 998,
+    "already-curated": 558,
+    "closed": 98,
+    "duplicate-channel-in-other-source": 119,
+    "duplicate-of-existing": 1,
+    "excluded-category": 1223,
+    "host-not-owned-by-broadcaster": 7739,
+    "language-not-supported": 3,
+    "moderation-reject": 4,
+    "needs-special-headers": 964,
+    "no-database-entry": 3616,
+    "nsfw-or-blocklisted": 5,
+    "sanctions-exclusion": 621,
+    "streams": 21345,
+    "subscription-service": 101,
+    "url-policy": 4628
   },
   "integrity": {
     "ok": true,
@@ -72,7 +71,7 @@
     "note": "Full checks (URL policy, moderation, M3U syntax) run in scripts/validate.py before every commit."
   },
   "attention": [
-    "3 channel(s) newly quarantined (failing repeatedly)"
+    "4 channel(s) newly quarantined (failing repeatedly)"
   ],
   "lists": {
     "new_candidates": [
@@ -96,84 +95,103 @@
         "country": "mt",
         "record": "approved",
         "kind": "awaiting-first-check"
-      },
+      }
+    ],
+    "new_published": [
       {
         "id": "zikatv-fr",
         "name": "ZikaTV",
-        "country": "fr",
-        "record": "approved",
-        "kind": "awaiting-first-check"
+        "country": "fr"
       }
     ],
-    "new_published": [],
     "updated": [],
     "duplicates_removed": [],
     "newly_failing": [
       {
-        "id": "fortis-tv-ng",
-        "name": "Fortis TV",
-        "country": "ng",
-        "state": "unreachable",
-        "error": "HTTP 502 (server error)"
-      },
-      {
-        "id": "tjk-tv-tr",
-        "name": "TJK TV",
-        "country": "tr",
+        "id": "bonce-tv-cw",
+        "name": "Bonce TV",
+        "country": "cw",
         "state": "unreachable",
         "error": "HTTP 404 (stream not found)"
       },
       {
-        "id": "tv-pi-kanal-rs",
-        "name": "TV Pi Kanal",
-        "country": "rs",
+        "id": "dt-play-bo",
+        "name": "DT Play",
+        "country": "bo",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
+      },
+      {
+        "id": "icone-tv-bj",
+        "name": "ICONE TV",
+        "country": "bj",
         "state": "unreachable",
         "error": "no response within 10s"
+      },
+      {
+        "id": "maxima-tv-ve",
+        "name": "Maxima TV",
+        "country": "ve",
+        "state": "unreachable",
+        "error": "HTTP 404 (stream not found)"
       }
     ],
     "newly_quarantined": [
       {
-        "id": "fortis-tv-ng",
-        "name": "Fortis TV",
-        "country": "ng",
-        "since": "2026-12-31T05:20:59Z"
+        "id": "bonce-tv-cw",
+        "name": "Bonce TV",
+        "country": "cw",
+        "since": "2026-12-31T08:37:13Z"
       },
       {
-        "id": "tjk-tv-tr",
-        "name": "TJK TV",
-        "country": "tr",
-        "since": "2026-12-31T05:21:49Z"
+        "id": "dt-play-bo",
+        "name": "DT Play",
+        "country": "bo",
+        "since": "2026-12-31T08:36:48Z"
       },
       {
-        "id": "tv-pi-kanal-rs",
-        "name": "TV Pi Kanal",
-        "country": "rs",
-        "since": "2026-12-31T05:21:22Z"
+        "id": "icone-tv-bj",
+        "name": "ICONE TV",
+        "country": "bj",
+        "since": "2026-12-31T08:36:47Z"
+      },
+      {
+        "id": "maxima-tv-ve",
+        "name": "Maxima TV",
+        "country": "ve",
+        "since": "2026-12-31T08:39:53Z"
       }
     ],
-    "restored": [],
+    "restored": [
+      {
+        "id": "rtnb-divertissement-bi",
+        "name": "RTNB Divertissement",
+        "country": "bi",
+        "restored_at": "2026-12-31T08:36:44Z"
+      }
+    ],
     "removed": []
   },
   "truncated": {},
   "tiers": {
     "note": "Tiers are never mixed. 'Untested' community streams have not been confirmed working.",
     "official": {
-      "published": 684,
-      "verified": 609,
-      "not_verified": 75,
-      "with_measured_quality": 615,
+      "published": 685,
+      "verified": 606,
+      "not_verified": 79,
+      "with_measured_quality": 616,
       "per_quality": {
-        "1080p": 338,
+        "1080p": 334,
         "4k": 1,
-        "720p": 206,
-        "sd": 70
+        "720p": 213,
+        "sd": 68
       }
     },
     "community": {
-      "published": 6738,
-      "verified": 5769,
-      "untested": 969,
-      "held_back_after_failed_check": 2923,
+      "published": 6880,
+      "verified": 5765,
+      "untested": 1115,
+      "held_back_after_failed_check": 2781,
       "never_checked": 1158,
       "catalog_streams": 11354,
       "catalog_built_at": "2026-12-30T18:40:28Z",
@@ -181,8 +199,8 @@
       "countries": 165,
       "languages": 93,
       "lifecycle": {
-        "intermittent": 1474,
-        "invalid": 1917,
+        "intermittent": 1475,
+        "invalid": 1916,
         "restricted": 381,
         "unknown": 1448,
         "unreachable": 1491,
@@ -193,7 +211,7 @@
         {
           "code": "us",
           "name": "United States",
-          "streams": 1747
+          "streams": 1819
         },
         {
           "code": "in",
@@ -201,24 +219,29 @@
           "streams": 680
         },
         {
-          "code": "uk",
-          "name": "United Kingdom",
-          "streams": 267
-        },
-        {
           "code": "de",
           "name": "Germany",
-          "streams": 249
+          "streams": 276
+        },
+        {
+          "code": "uk",
+          "name": "United Kingdom",
+          "streams": 269
         },
         {
           "code": "it",
           "name": "Italy",
-          "streams": 200
+          "streams": 201
         },
         {
           "code": "do",
           "name": "Dominican Republic",
           "streams": 162
+        },
+        {
+          "code": "se",
+          "name": "Sweden",
+          "streams": 161
         },
         {
           "code": "ru",
@@ -228,17 +251,12 @@
         {
           "code": "es",
           "name": "Spain",
-          "streams": 149
+          "streams": 150
         },
         {
           "code": "cl",
           "name": "Chile",
           "streams": 147
-        },
-        {
-          "code": "ca",
-          "name": "Canada",
-          "streams": 141
         }
       ],
       "playlist_files": 1,
