@@ -38,7 +38,12 @@ A stream is admitted to the community catalogue only if **all** hold:
 6. Not a pay channel (beIN, HBO, Sky Sport, Canal+ and similar, by name), not on a server that carries whole pay-TV
    packages, and not an RT outlet (`not_free_or_sanctioned` in `nexonic/iptvorg.py`). Free, ad-supported channels of
    the same brands stay.
-7. Not a duplicate: a stream is dropped when its normalised URL or its channel identity is already published in an
+   Servers of operators and restreamers that hand out such channels are left out completely, and so are private
+   Cloudflare Workers (`*.workers.dev`), which hide where a stream comes from.
+7. Sports only from free, ad-supported services (`sports_without_rights` in `nexonic/iptvorg.py`). Sports rights are
+   sold country by country: a channel that is free at home may show matches that nobody can pass on abroad. A
+   broadcaster's own free sports stream can still enter the official tier, with evidence.
+8. Not a duplicate: a stream is dropped when its normalised URL or its channel identity is already published in an
    earlier tier, or earlier in the community catalogue. The official tier always wins. Only while the official stream
    of a channel does not work, a working community stream stands in for it.
 

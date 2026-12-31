@@ -336,3 +336,41 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: ntk-tv-ua
+  name: NTK TV
+  alt_names:
+  - TV
+  broadcaster: NTK TV
+  country: ua
+  languages:
+  - uk
+  categories:
+  - general
+  website: https://www.ntktv.ua/
+  stream:
+    url: https://stream.ntktv.ua/s/ntk/ntk.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/ua.m3u
+    evidence_url: https://www.ntktv.ua/
+    evidence_summary: 'Automated owner-domain match: stream host stream.ntktv.ua is on the broadcaster''s domain ntktv.ua.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: Not 24/7 according to iptv-org.
+    method: automated-domain-match
+  epg_id: NTKTV.ua@SD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: owner
+    reviewed_at: '2026-12-31'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: "Checked on 31 December 2026: the broadcaster's own live page (https://www.ntktv.ua/web-camery/trkntk/) names this stream address openly."
+    rejection_reason: ''

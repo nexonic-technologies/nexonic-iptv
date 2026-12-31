@@ -54,7 +54,8 @@ Three tiers exist and are never mixed ([TIERS.md](TIERS.md)).
   authorization. It is admitted only when: not on the iptv-org nsfw or dmca blocklist, not closed, adult screening
   passes, `http`/`https` URL with no credentials, token, signature, expiry parameter or IP-literal host, restream hosts
   only without tokens, no special headers, not in `data/community-exclusions.yaml`, and not already published in the
-  official tier (by URL or channel identity; official wins). Such streams are listed as **untested** until a check has
+  official tier (by URL or channel identity; official wins). Sports channels only from free, ad-supported
+  services; no server that carries pay channels. Such streams are listed as **untested** until a check has
   succeeded, and are never described as working before that.
 - **Free VOD** lists Internet Archive items whose licence is public domain or Creative Commons, recorded per item.
   Items with access restrictions, unclear rights, or on the exclusion list are dropped.
