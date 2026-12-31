@@ -207,7 +207,12 @@ PAID_NAME_TERMS = ("fox news channel", "fox business", "formula 1", "f1 ")
 # even the free channels, because the same server gives both.
 PAY_TV_SERVERS = re.compile(
     r"(^|\.)(omxx\.net|rundle\.tv|onnethn\.com|ranapkz\.site|hopslan\.com|iptv-24\.net|mangeinde4\.lat|rezofoot\.tv"
-    r"|(r|n-5-\d)\.(eu|il)\.cdn-redge\.media)$"
+    r"|(r|n-5-\d)\.(eu|il)\.cdn-redge\.media"
+    # Found on 31 December 2026: operators and restreamers that hand out Golf Channel, RTL, Sony, Ten Sports, Milan TV ...
+    r"|antik\.sk|dethich\.pw|msnetworks\.net|rabta\.stream|team-tv\.co|nxplay\.com\.br|smartplaytv\.in|thestream\.cyou"
+    r"|thaimomo\.com|tvkaista\.net|s\.gy"
+    # Private Cloudflare Workers that hide where a stream comes from. No broadcaster publishes its channel this way.
+    r"|workers\.dev)$"
 )
 # Channels sold only by subscription, by the start of their name. Their streams in public lists are not free offers.
 PAY_CHANNEL_RE = re.compile(
@@ -216,7 +221,7 @@ PAY_CHANNEL_RE = re.compile(
     r"series)|rmc sport|digi sport|polsat sport|tnt( sports?| \(west\))?$|tnt sports|nfl (redzone|network)|mlb network|"
     r"nba tv|star sports|star (movies|world)|sony (ten|sports|max|sab|pix)|axn|cartoon network|cartoonito|nickelodeon|"
     r"nick jr|nicktoons|disney (channel|junior|jr|xd)|discovery (channel|science|family|kids)|national geographic|"
-    r"nat geo|animal planet|tlc|hgtv|warner (tv|channel)|filmbox|syfy|fx$|movistar|planete\+|ppv)",
+    r"nat geo|animal planet|mtv$|comedy central|tlc|hgtv|warner (tv|channel)|filmbox|syfy|fx$|movistar|planete\+|ppv)",
     re.IGNORECASE,
 )
 # Free, ad-supported channels of the same brands ("beIN SPORTS XTRA", "Nickelodeon Pluto TV") come from these services
@@ -227,6 +232,34 @@ FREE_AD_SUPPORTED_HOSTS = re.compile(
 )
 RT_RE = re.compile(r"^rt( (de|france|india|balkan|uk|america|en espanol|arabic|documentary|doc))?$", re.IGNORECASE)
 RT_HOST_RE = re.compile(r"(^|\.)rttv\.com$")
+
+
+# Sports rights are sold country by country, so a sports channel that is free at home can still show matches that nobody
+# may pass on abroad. The community tier therefore lists sports only from the services that hand out free, ad-supported
+# channels worldwide. A broadcaster's own free sports stream can still enter the official tier, with evidence.
+FREE_SPORTS_HOSTS = re.compile(
+    r"(^|\.)(redbull\.com|otteravision\.com|getpublica\.com|cbsivideo\.com|zype\.com|dai\.google\.com"
+    r"|mediatailor\.[a-z0-9-]+\.amazonaws\.com)$"
+)
+SPORTS_NAME_RE = re.compile(
+    r"\b(sports?|deportes?|esportes?|f[uú]tbol|futebol|football|soccer|laliga|premier league|serie a|bundesliga|ufc|nba|nfl"
+    r"|nhl|mlb)\b",
+    re.IGNORECASE,
+)
+# Subscription sports channels that also turn up on the big shared CDNs, where the host says nothing about the offer.
+PAY_SPORTS_RE = re.compile(
+    r"^(premier sports|tap sports|willow|tudn|inter tv|milan tv|fox sports news|sky racing|dd sports|golf channel)\b",
+    re.IGNORECASE,
+)
+
+
+def sports_without_rights(name: str, categories, host: str) -> bool:
+    """A sports channel whose source is not a free, ad-supported service: never listed in the community tier."""
+    if PAY_SPORTS_RE.match(name):
+        return True
+    if "sports" not in categories and not SPORTS_NAME_RE.search(name):
+        return False
+    return not (FREE_AD_SUPPORTED_HOSTS.search(host) or FREE_SPORTS_HOSTS.search(host))
 
 
 def not_free_or_sanctioned(name: str, host: str) -> bool:

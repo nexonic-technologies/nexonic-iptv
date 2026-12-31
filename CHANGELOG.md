@@ -1,6 +1,14 @@
 # Changelog
 
 ## Unreleased
+- Sports: the community tier lists sports channels only from free, ad-supported services. Rights are sold country by
+  country, so a channel that is free at home may show matches that nobody can pass on abroad. The broadcasters' own
+  free streams in the official tier stay.
+- Eleven more servers that pass on pay channels are blocked, and private Cloudflare Workers that hide the source of a
+  stream. Together with the sports rule this takes out about 270 entries; many of the free channels among them have
+  another source and come back after its first good check.
+- Five waiting channels decided: S1 (Surgut), NTK TV (Kolomyia) and Master Chefs Academy TV accepted, each seen on the
+  broadcaster's own page; Dream Channel and Vergina TV rejected.
 - The stream check no longer stops when a title contains a hidden line break. Some old NASA titles in the Internet
   Archive have one; it cut the entry in two and the whole run was thrown away. Such characters are now removed.
 - Working streams were marked as down when their server also has an IPv6 address: the checker tried only that one, and

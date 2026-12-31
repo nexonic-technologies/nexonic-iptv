@@ -197,6 +197,10 @@ def test_entries_without_a_database_record_are_listed_by_name_and_country(source
         ("beIN Sports 1", "tv.example.org", True),
         ("beIN SPORTS XTRA", "bein-xtra-bein.amagi.tv", False),  # the free, ad-supported channel
         ("Local News", "edge02.cdn.omxx.net", True),  # a server that carries whole pay-TV packages
+        ("Local News", "dash4.antik.sk", True),
+        ("Local News", "somebody.workers.dev", True),  # a private relay that hides the real source
+        ("MTV", "tv.example.org", True),
+        ("MTV Lebanon", "tv.example.org", False),
         ("RT DE", "tv.example.org", True),
         ("RTS 1", "tv.example.org", False),
         ("Discovery Channel", "streaming.aurora.enhanced.live", False),  # free in Italy, from the broadcaster
@@ -207,6 +211,26 @@ def test_pay_channels_and_rt_are_never_listed(name, host, refused):
     row = stream(1)._replace(name=name, url=f"https://{host}/live/x.m3u8")
     kept, removed = c.apply_tier_rules([row], c.OfficialContext(), c.Exclusions(), True)
     assert (not kept) is refused and removed == ({"pay-channel-or-sanctioned": 1} if refused else {})
+
+
+@pytest.mark.parametrize(
+    ("name", "categories", "host", "refused"),
+    [
+        ("State Sport 1", ["sports"], "tv.example.org", True),  # free at home, but its rights end at the border
+        ("Bola", ["sports"], "tv.example.org", True),  # by category, whatever the name
+        ("T Sports", ["general"], "tv.example.org", True),  # by name, when the lists give no category
+        ("FIFA+", ["sports"], "95cedebd.wurl.com", False),  # a free, ad-supported service
+        ("NBA TV", ["sports"], "pb-1.akamaized.net", False),
+        ("Red Bull TV", ["sports"], "x.mediatailor.us-west-2.amazonaws.com", False),
+        ("Premier Sports 2", ["sports"], "a.playout.now3.amagi.tv", True),  # sold by subscription
+        ("Inter TV", ["sports"], "d1.cloudfront.net", True),
+        ("Transport TV", ["general"], "tv.example.org", False),
+    ],
+)
+def test_sports_only_from_free_worldwide_services(name, categories, host, refused):
+    row = stream(1)._replace(name=name, ct=categories, url=f"https://{host}/live/x.m3u8")
+    kept, removed = c.apply_tier_rules([row], c.OfficialContext(), c.Exclusions(), True)
+    assert (not kept) is refused and removed == ({"sports-without-rights": 1} if refused else {})
 
 
 def test_a_working_community_stream_stands_in_for_a_failing_official_one(dataset):
@@ -946,12 +970,12 @@ def test_verified_untested_and_failing_are_kept_apart():
 
 
 def test_dimension_playlists_label_every_entry_and_quality_prefers_measurement():
-    a = stream(1)._replace(lg=["de", "en"], ct=["news", "sports"], q=480)
+    a = stream(1)._replace(lg=["de", "en"], ct=["news", "music"], q=480)
     b = stream(2)._replace(q=1080)
     history = {a.id: [[iso(NOW), "W", 5, 1, 1080]]}  # measured 1080p beats the source label of 480
     p = planned([a, b], history)
     assert {"playlists/community/languages/de.m3u", "playlists/community/languages/en.m3u"} <= set(p.files)
-    assert {"playlists/community/categories/news.m3u", "playlists/community/categories/sports.m3u"} <= set(p.files)
+    assert {"playlists/community/categories/news.m3u", "playlists/community/categories/music.m3u"} <= set(p.files)
     q1080 = m3u.parse(p.files["playlists/community/quality/1080p.m3u"])
     assert {e.url for e in q1080} == {a.url, b.url} and "playlists/community/quality/sd.m3u" not in p.files
     assert q1080[0].attrs["group-title"].endswith("| Verified") and q1080[1].attrs["group-title"].endswith("| Untested")

@@ -231,3 +231,44 @@ channels:
     adult_screening: pass
     notes: Published only after passing a live check.
     rejection_reason: ''
+- id: master-chefs-academy-tv-uk
+  name: Master Chefs Academy TV
+  alt_names:
+  - MCA TV
+  - أكاديمية ماستر شيف TV
+  broadcaster: International Union of Arab Master Chefs Ltd
+  country: uk
+  languages:
+  - ar
+  - en
+  categories:
+  - lifestyle
+  - education
+  website: https://platform-iuoamc.uk/tv
+  stream:
+    url: https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
+    protocol: hls
+    quality: unknown
+  source:
+    reference_url: https://github.com/iptv-org/iptv/blob/master/streams/uk.m3u
+    evidence_url: https://platform-iuoamc.uk/tv
+    evidence_summary: 'Automated owner-domain match: stream host platform-iuoamc.uk is on the broadcaster''s domain platform-iuoamc.uk.
+      Channel metadata from iptv-org/database.'
+    evidence_checked: null
+    notes: ''
+    method: automated-domain-match
+  epg_id: MasterChefsAcademyTV.uk@HD
+  logo: null
+  geo:
+    restricted: unknown
+    regions: []
+  is_nsfw: false
+  first_discovered: '2026-10-17'
+  review:
+    status: approved
+    reviewer: owner
+    reviewed_at: '2026-12-31'
+    authorization_basis: official-broadcaster-stream
+    adult_screening: pass
+    notes: "Checked on 31 December 2026: the broadcaster's own TV page offers its channel openly, with an IPTV link. Cooking, food safety and prayer times."
+    rejection_reason: ''

@@ -55,6 +55,7 @@ from .iptvorg import (
     plain_title,
     resolution_rank,
     slug,
+    sports_without_rights,
 )
 from .moderation import Decision, Subject, screen_subject
 from .quality import BUCKET_LABELS, QUALITY_BUCKETS, height_of, quality_bucket
@@ -473,6 +474,7 @@ def build_catalog(
             or any(t in lname for t in PAID_NAME_TERMS)
             or PAID_HOST_PATTERNS.search(host)
             or not_free_or_sanctioned(ch["name"], host)
+            or sports_without_rights(ch["name"], ch["categories"].lower().split(";"), host)
         ):
             report["dropped"]["policy-exclusion"] += 1
             continue
@@ -763,6 +765,8 @@ def apply_tier_rules(
             removed[_policy_key(pol.reason)] += 1
         elif not_free_or_sanctioned(s.name, s.host):
             removed["pay-channel-or-sanctioned"] += 1
+        elif sports_without_rights(s.name, s.ct, s.host):
+            removed["sports-without-rights"] += 1
         elif exclusions.reason(s.ch, s.id, s.url):
             removed["excluded-by-takedown-list"] += 1
         elif official.overlap(s.ch, s.cc, s.name, s.url):
