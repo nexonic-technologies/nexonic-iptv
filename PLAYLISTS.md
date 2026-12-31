@@ -4,19 +4,19 @@
 
 Paste any URL below into VLC, Kodi or another IPTV player. Counts come from the generated files. Three tiers are published and never mixed; read [docs/TIERS.md](docs/TIERS.md) for what each one promises.
 
-Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
+Freshness reference (latest verification run): **2026-12-31T05:26:30Z**
 
 ## Main
 
 | Playlist | Channels | URL |
 |---|---:|---|
-| All channels | 6443 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u` |
+| All channels | 6453 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u` |
 
 ## Nexonic Verified
 
 | Playlist | Channels | URL |
 |---|---:|---|
-| Nexonic Verified (working in the last 48 h) | 6365 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u` |
+| Nexonic Verified (working in the last 48 h) | 6378 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u` |
 
 ## By country
 
@@ -33,7 +33,7 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | 🇦🇹 Austria | 29 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/at.m3u` |
 | 🇦🇺 Australia | 42 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/au.m3u` |
 | 🇦🇼 Aruba | 8 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/aw.m3u` |
-| 🇦🇿 Azerbaijan | 21 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/az.m3u` |
+| 🇦🇿 Azerbaijan | 22 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/az.m3u` |
 | 🇧🇦 Bosnia and Herzegovina | 5 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/ba.m3u` |
 | 🇧🇧 Barbados | 1 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/bb.m3u` |
 | 🇧🇩 Bangladesh | 9 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/bd.m3u` |
@@ -95,7 +95,7 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | 🇮🇩 Indonesia | 37 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/id.m3u` |
 | 🇮🇪 Ireland | 9 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/ie.m3u` |
 | 🇮🇱 Israel | 18 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/il.m3u` |
-| 🇮🇳 India | 661 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u` |
+| 🇮🇳 India | 671 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u` |
 | 🇮🇶 Iraq | 47 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/iq.m3u` |
 | 🇮🇷 Iran | 30 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/ir.m3u` |
 | 🇮🇸 Iceland | 4 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/is.m3u` |
@@ -178,7 +178,7 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | 🇺🇦 Ukraine | 39 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/ua.m3u` |
 | 🇺🇬 Uganda | 16 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/ug.m3u` |
 | 🇬🇧 United Kingdom | 205 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/uk.m3u` |
-| 🇺🇸 United States | 1507 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/us.m3u` |
+| 🇺🇸 United States | 1506 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/us.m3u` |
 | 🇺🇾 Uruguay | 7 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/uy.m3u` |
 | 🇻🇪 Venezuela | 40 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/ve.m3u` |
 | 🇻🇬 British Virgin Islands | 2 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/vg.m3u` |
@@ -197,17 +197,17 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | Arabic | 260 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ar.m3u` |
 | Assamese | 16 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/as.m3u` |
 | Aymara | 1 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ay.m3u` |
-| Azerbaijani | 10 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/az.m3u` |
+| Azerbaijani | 11 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/az.m3u` |
 | Belarusian | 6 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/be.m3u` |
 | Bulgarian | 23 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/bg.m3u` |
-| Bengali | 61 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/bn.m3u` |
+| Bengali | 62 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/bn.m3u` |
 | Bosnian | 3 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/bs.m3u` |
 | Catalan | 25 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ca.m3u` |
 | Czech | 26 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/cs.m3u` |
-| Danish | 13 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/da.m3u` |
+| Danish | 12 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/da.m3u` |
 | German | 172 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/de.m3u` |
 | Greek | 70 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/el.m3u` |
-| English | 1487 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/en.m3u` |
+| English | 1486 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/en.m3u` |
 | Spanish | 1270 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/es.m3u` |
 | Estonian | 8 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/et.m3u` |
 | Basque | 9 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/eu.m3u` |
@@ -218,9 +218,9 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | Western Frisian | 1 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/fy.m3u` |
 | Irish | 3 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ga.m3u` |
 | Galician | 9 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/gl.m3u` |
-| Gujarati | 17 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/gu.m3u` |
+| Gujarati | 18 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/gu.m3u` |
 | Hebrew | 15 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/he.m3u` |
-| Hindi | 263 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/hi.m3u` |
+| Hindi | 267 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/hi.m3u` |
 | Croatian | 7 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/hr.m3u` |
 | Haitian Creole | 8 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ht.m3u` |
 | Hungarian | 18 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/hu.m3u` |
@@ -243,7 +243,7 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | Latvian | 6 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/lv.m3u` |
 | Maori | 2 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/mi.m3u` |
 | Macedonian | 8 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/mk.m3u` |
-| Malayalam | 72 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ml.m3u` |
+| Malayalam | 73 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ml.m3u` |
 | Mongolian | 6 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/mn.m3u` |
 | Marathi | 21 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/mr.m3u` |
 | Malay | 3 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ms.m3u` |
@@ -251,9 +251,9 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | Burmese | 8 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/my.m3u` |
 | Nepali | 12 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ne.m3u` |
 | Dutch | 122 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/nl.m3u` |
-| Norwegian | 5 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/no.m3u` |
+| Norwegian | 6 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/no.m3u` |
 | Odia | 10 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/or.m3u` |
-| Punjabi | 63 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/pa.m3u` |
+| Punjabi | 64 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/pa.m3u` |
 | Polish | 42 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/pl.m3u` |
 | Pashto | 10 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ps.m3u` |
 | Portuguese | 157 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/pt.m3u` |
@@ -269,7 +269,7 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | Serbian | 24 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/sr.m3u` |
 | Swedish | 17 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/sv.m3u` |
 | Swahili | 6 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/sw.m3u` |
-| Tamil | 75 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ta.m3u` |
+| Tamil | 76 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ta.m3u` |
 | Telugu | 47 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/te.m3u` |
 | Tajik | 1 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/tg.m3u` |
 | Thai | 56 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/th.m3u` |
@@ -278,7 +278,7 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | Turkish | 136 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/tr.m3u` |
 | Tatar | 1 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/tt.m3u` |
 | Ukrainian | 39 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/uk.m3u` |
-| Urdu | 64 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ur.m3u` |
+| Urdu | 65 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/ur.m3u` |
 | Vietnamese | 78 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/vi.m3u` |
 | Wolof | 3 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/wo.m3u` |
 | Yoruba | 1 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/languages/yo.m3u` |
@@ -293,17 +293,17 @@ Freshness reference (latest verification run): **2026-12-30T18:39:55Z**
 | Culture | 714 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/culture.m3u` |
 | Documentary | 71 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/documentary.m3u` |
 | Education | 111 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/education.m3u` |
-| Entertainment | 530 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/entertainment.m3u` |
-| General | 3083 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/general.m3u` |
-| Kids | 138 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/kids.m3u` |
+| Entertainment | 529 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/entertainment.m3u` |
+| General | 3085 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/general.m3u` |
+| Kids | 139 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/kids.m3u` |
 | Legislative | 102 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/legislative.m3u` |
 | Lifestyle | 227 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/lifestyle.m3u` |
-| Movies | 205 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/movies.m3u` |
+| Movies | 206 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/movies.m3u` |
 | Music | 478 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/music.m3u` |
-| News | 696 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/news.m3u` |
+| News | 704 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/news.m3u` |
 | Science | 8 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/science.m3u` |
-| Series | 111 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/series.m3u` |
-| Sports | 182 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/sports.m3u` |
+| Series | 112 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/series.m3u` |
+| Sports | 181 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/sports.m3u` |
 | Weather | 14 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/categories/weather.m3u` |
 
 ## By measured quality
@@ -312,7 +312,7 @@ Official channels grouped by the resolution the checker measured (best variant o
 
 | Playlist | Channels | URL |
 |---|---:|---|
-| Measured 1080p | 3154 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u` |
+| Measured 1080p | 3164 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u` |
 | Measured 4K / 2160p | 5 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/4k.m3u` |
 | Measured 720p | 2162 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/720p.m3u` |
 | Measured SD (below 720p) | 1014 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/sd.m3u` |
@@ -325,7 +325,7 @@ Publicly listed free streams from the open lists named in [config/pipeline.toml]
 
 | Playlist | Streams | Verified | Untested | URL |
 |---|---:|---:|---:|---|
-| Community UNTESTED (never checked, not recently checked or inconclusive; not confirmed working) | 827 | 0 | 827 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/community/untested.m3u` |
+| Community UNTESTED (never checked, not recently checked or inconclusive; not confirmed working) | 969 | 0 | 969 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/community/untested.m3u` |
 
 ## Free VOD tier
 
@@ -335,7 +335,7 @@ On-demand films and TV from the Internet Archive that are public domain or carry
 
 | Playlist | Items | URL |
 |---|---:|---|
-| Free VOD: movies | 12715 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/movies.m3u` |
+| Free VOD: movies | 13052 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/movies.m3u` |
 
 ### Free VOD: Series
 
@@ -347,26 +347,26 @@ On-demand films and TV from the Internet Archive that are public domain or carry
 
 | Playlist | Items | URL |
 |---|---:|---|
-| Free VOD: Adventure | 129 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/adventure.m3u` |
+| Free VOD: Adventure | 131 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/adventure.m3u` |
 | Free VOD: Animation | 1948 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/animation.m3u` |
-| Free VOD: Comedy | 480 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/comedy.m3u` |
+| Free VOD: Comedy | 482 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/comedy.m3u` |
 | Free VOD: Crime | 220 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/crime.m3u` |
 | Free VOD: Documentary | 490 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/documentary.m3u` |
 | Free VOD: Drama | 368 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/drama.m3u` |
-| Free VOD: Education | 1103 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/education.m3u` |
-| Free VOD: Family | 53 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/family.m3u` |
+| Free VOD: Education | 1255 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/education.m3u` |
+| Free VOD: Family | 56 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/family.m3u` |
 | Free VOD: History | 7 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/history.m3u` |
 | Free VOD: Horror | 194 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/horror.m3u` |
 | Free VOD: Musical | 70 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/musical.m3u` |
 | Free VOD: Mystery | 175 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/mystery.m3u` |
 | Free VOD: Film noir | 201 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/noir.m3u` |
 | Free VOD: Romance | 189 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/romance.m3u` |
-| Free VOD: Science | 1379 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/science.m3u` |
+| Free VOD: Science | 1564 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/science.m3u` |
 | Free VOD: Science fiction | 137 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/scifi.m3u` |
 | Free VOD: Science fiction and horror | 128 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/scifi-horror.m3u` |
 | Free VOD: Short films | 2371 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/short.m3u` |
 | Free VOD: Silent films | 406 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/silent.m3u` |
-| Free VOD: War | 26 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/war.m3u` |
+| Free VOD: War | 27 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/war.m3u` |
 | Free VOD: Western | 244 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/genres/western.m3u` |
 
 ### Free VOD: By decade
@@ -377,17 +377,17 @@ On-demand films and TV from the Internet Archive that are public domain or carry
 | Free VOD: 1890s | 11 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1890s.m3u` |
 | Free VOD: 1900s | 96 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1900s.m3u` |
 | Free VOD: 1910s | 194 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1910s.m3u` |
-| Free VOD: 1920s | 474 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1920s.m3u` |
-| Free VOD: 1930s | 1520 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1930s.m3u` |
+| Free VOD: 1920s | 475 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1920s.m3u` |
+| Free VOD: 1930s | 1523 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1930s.m3u` |
 | Free VOD: 1940s | 1311 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1940s.m3u` |
-| Free VOD: 1950s | 1199 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1950s.m3u` |
+| Free VOD: 1950s | 1201 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1950s.m3u` |
 | Free VOD: 1960s | 756 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1960s.m3u` |
-| Free VOD: 1970s | 634 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1970s.m3u` |
-| Free VOD: 1980s | 401 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1980s.m3u` |
-| Free VOD: 1990s | 436 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1990s.m3u` |
-| Free VOD: 2000s | 1533 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/2000s.m3u` |
-| Free VOD: 2010s | 1159 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/2010s.m3u` |
-| Free VOD: 2020s | 748 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/2020s.m3u` |
+| Free VOD: 1970s | 635 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1970s.m3u` |
+| Free VOD: 1980s | 403 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1980s.m3u` |
+| Free VOD: 1990s | 439 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/1990s.m3u` |
+| Free VOD: 2000s | 1715 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/2000s.m3u` |
+| Free VOD: 2010s | 1289 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/2010s.m3u` |
+| Free VOD: 2020s | 752 | `https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/decades/2020s.m3u` |
 
 ## Open media
 
