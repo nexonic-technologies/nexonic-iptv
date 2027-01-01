@@ -1,14 +1,14 @@
 {
  "counters": {
-  "metadata_read": 367,
+  "metadata_read": 315,
   "rejected": {
-   "adult-screening": 77,
-   "no-open-licence": 73
+   "adult-screening": 68,
+   "no-open-licence": 77
   },
   "searched_pages": 10,
-  "seen": 2000
+  "seen": 1921
  },
- "last_run": "2027-01-01T00:44:28Z",
+ "last_run": "2027-01-01T11:18:59Z",
  "schema": 1,
  "views": {
   "Comedy_Films|cc": {
@@ -33,12 +33,12 @@
   "FedFlix|cc": {
    "done": false,
    "found": 5948,
-   "page": 17,
+   "page": 19,
    "rejected": {
-    "adult-screening": 23,
-    "no-open-licence": 671
+    "adult-screening": 25,
+    "no-open-licence": 747
    },
-   "seen": 3200
+   "seen": 3600
   },
   "FedFlix|rights": {
    "done": true,
@@ -148,14 +148,15 @@
    "seen": 0
   },
   "classic_tv|cc": {
-   "done": false,
+   "done": true,
+   "done_at": "2027-01-01T11:18:59Z",
    "found": 2521,
    "page": 13,
    "rejected": {
-    "adult-screening": 78,
-    "no-open-licence": 1231
+    "adult-screening": 93,
+    "no-open-licence": 1232
    },
-   "seen": 2400
+   "seen": 2521
   },
   "classic_tv|rights": {
    "done": true,
@@ -186,32 +187,32 @@
   "culturalandacademicfilms|cc": {
    "done": false,
    "found": 8509,
-   "page": 16,
+   "page": 18,
    "rejected": {
-    "adult-screening": 237,
+    "adult-screening": 252,
     "no-open-licence": 1
    },
-   "seen": 3000
+   "seen": 3400
   },
   "culturalandacademicfilms|rights": {
    "done": false,
    "found": 26129,
-   "page": 16,
+   "page": 18,
    "rejected": {
-    "adult-screening": 105,
+    "adult-screening": 113,
     "no-open-licence": 16
    },
-   "seen": 3000
+   "seen": 3400
   },
   "feature_films|cc": {
    "done": false,
    "found": 9204,
-   "page": 36,
+   "page": 39,
    "rejected": {
-    "adult-screening": 425,
+    "adult-screening": 453,
     "no-open-licence": 1528
    },
-   "seen": 7000
+   "seen": 7600
   },
   "feature_films|rights": {
    "done": true,
